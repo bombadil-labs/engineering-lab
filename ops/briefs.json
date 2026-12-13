@@ -1,0 +1,35 @@
+{
+  "babel-review": {
+    "program": "babel",
+    "role": "Independent critic",
+    "target": "b1e898f221345bf00ea91517a48af955950af683",
+    "question": "Does requiring identification of the dynamical law reduce the maximum message set in this exact observation model?",
+    "task": "Read programs/babel/README.md and nine_messages.py at the target. Replay python3 programs/babel/nine_messages.py without -O. Independently reconstruct at least one ambiguity from the elementary rule tables. Audit rotational reduction, error-ball intersections, periodic tails and the maximum-clique upper bound. Try to falsify the conclusion.",
+    "deliverable": "Report exactly which parts you reproduced versus independently checked. Distinguish a feasible codebook from an optimality proof. Return a counterexample or scoped verdict with remaining review gaps. Read only. Do not change the experiment.",
+    "gate": "Confirm independence from the original Myk / ChatGPT exploration. If uncertain disclose it as replication."
+  },
+  "babel-deletion": {
+    "program": "babel",
+    "role": "Engineer",
+    "question": "Does the cost of also identifying the law survive a synchronization error?",
+    "task": "Keep the baseline intact. From the same 32 ticks delete exactly one observation at an unknown location, with no flips. Test the published codebook, then search for one compatible subset. Compare with the original experiment.",
+    "deliverable": "Return a collision or checked codebook, reproducible script and costs. Label lower bounds. Keep the adjacent-sensor experiment separate.",
+    "gate": "Wait for the orchestrator's recorded decision on the baseline review."
+  },
+  "proteus-control": {
+    "program": "proteus",
+    "role": "Architect",
+    "question": "What dynamics are actually needed to recognize ABBA?",
+    "task": "Derive the four-sample linear separator for two fixed pulse amplitudes, then test whether a single damped oscillator sampled at one fixed time can realize the required sign pattern. Distinguish parameter search from impossibility.",
+    "deliverable": "Return one reproducible comparison over all sixteen words. Report the worst margin and sensitivity to timing. Explain what a coupled network would add.",
+    "gate": "Proposed simulation only. No hardware or external compute."
+  },
+  "polis-control": {
+    "program": "polis",
+    "role": "Engineer",
+    "question": "Can a community tell when a proposed portfolio admits a legitimate coalition objection?",
+    "task": "Implement two small exact checks using the program brief. On named six-voter, five-project, two-seat profiles, enumerate coalitions in one and count strict improvers per alternative in the other. Test equality at quota and empty ballots.",
+    "deliverable": "Return reproducible profiles and code, an explicit blocking witness and a stable portfolio. Preserve disagreements and explain tie handling.",
+    "gate": "Synthetic data only. Temporal experiments follow static validation."
+  }
+}

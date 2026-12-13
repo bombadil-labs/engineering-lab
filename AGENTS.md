@@ -1,5 +1,10 @@
 # Working in Engineering Lab
 
+Orchestrating in T3 Code? Start with [HANDOFF.md](HANDOFF.md) and
+[ops/STATE.md](ops/STATE.md). Keep decisions and pending work in the repo.
+For a worker assignment follow [ops/CHAT.md](ops/CHAT.md) and the supplied
+scope and immutable target. A printed brief alone assigns no work.
+
 Read README.md, CONTRIBUTING.md and the relevant program brief. Work from
 the requested capability. Keep the ambitious question visible when choosing
 a tractable experiment. Prefer a runnable demonstration or a precise obstruction.

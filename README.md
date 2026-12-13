@@ -8,6 +8,12 @@ Our sibling [Research Lab](https://github.com/bombadil-labs/research-lab)
 investigates the mathematical questions we run into. We test what its methods
 can do under real constraints.
 
+## Taking over in T3 Code?
+
+Start with the [orchestrator handoff](HANDOFF.md), [operator log](ops/STATE.md)
+and [chat pilot](ops/CHAT.md). For a preview run `python3 lab.py brief babel-review`.
+This prints a draft without dispatching a worker.
+
 ## Try the first prototype
 
 From this directory, with Python 3.10+ and no packages or network access, run
