@@ -1,14 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T14:18:09.950132Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 46
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6860e87660b07ac6f5d05624978f3d84a25813ff/ops/POOL.json)
+Observed: 2026-12-14T14:31:09.377056Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 47
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/2f9460db89a0b6a2303d3f87524c19c9b46dba53/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:POLIS-one-edit-recourse | running / 2h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PROTEUS-pair-adequacy | ready / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-one-edit-recourse | running / 3h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PROTEUS-pair-adequacy | ready / 1h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| POLIS-incremental-summary | ready / 0h | Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee. — Use the independently upheld static model at 8aeca988e4cc750ce08b097e6efbe47ad18fa668:ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js and 05493b3ce64dafb9c5675807d76edacce4ef157b:ops/runs/review:POLIS-control/V3-polis-review-20261214- |
 
 ## Recent evidence, decisions and negative results
 - TRANSFER-BABEL-unknown-gap: Exact finite optima 10 and 10 separately known gaps, 9 common cut/book with reliable gap bit, 8 without. Both known gaps attain 10 at k9 right; common book only 9 there. Explicit cross-gap one-flip collision in optimal tagged book; all 200 optima cer; exact-finite-common-codebook-and-hidden-gap-capacity-loss; limits: Finite fixed schedule, 80 rotation representatives, 26 readings, deadline27, one data flip, ideal separate reliable tag, buffered delivery. No adaptive, hardware, asymptotic, or independent approval; historical provenance unresolved. Aggregate finger; [report](https://github.com/bombadil-labs/engineering-lab/blob/fed916e3dd244d509bb6a3e6097bc7002017f95c/ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/REPORT.md).
@@ -24,7 +25,7 @@ Observed: 2026-12-14T14:18:09.950132Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 23, 'complete': 22, 'propose': 1}.
+Accepted command counts: {'claim': 23, 'complete': 22, 'propose': 2}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 2, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
