@@ -1,0 +1,108 @@
+{
+  "task_id": "POLIS-one-edit-recourse",
+  "attempt_id": "E2-POLIS-recourse-20261214T1126Z",
+  "worker": "E2",
+  "target_commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
+  "contributors": [
+    "E2",
+    "V3"
+  ],
+  "summary": "Exact one-edit census: 201924 eligible three-active transitions, 10560 force one replacement, none force two; five-candidate sample 142830, 2465 force one, none force two. Core-filtered approval churns unnecessarily when retention is still legitimate in 160518 and 125008 transitions, respectively; continuity-first static fallback still replaces both seats unnecessarily in 3826 and 799 cases. Unrestricted approval invalid in 25 and 55 eligible transitions. Score/continuity tradeoff retained; independent review pending.",
+  "limitations": "Exhaustive only within sorted three-active profile domain; five-candidate deterministic sample, named controls separate. Uniform weighting over eligible pre-core committee/index edits not a real institution distribution. No universal one-seat or core existence theorem, no strategic/variable-cost/multi-step/hardware inference; shared primitives and E2 checks not independent review. V3 credit is prerequisite review, not new computation.",
+  "outcome": "bounded-recourse-contrast-with-forced-and-avoidable-churn-witnesses",
+  "evidence_class": "executed exact integer finite enumeration and exact blocking witnesses; deterministic sampled second stratum; internal dual-check controls",
+  "commands_executed": [
+    "Executed run() in local JavaScript tool runtime; node recourse.js is replay command, not a separately executed command"
+  ],
+  "replay_paths": [
+    "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/recourse.js",
+    "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/results.json"
+  ],
+  "resource_cost": "344754 main eligible transitions plus 1080 named; 2779245 main post-core candidate distances, 163370 main alternative-first committee checks, 2820 total dual checker comparisons; no paid compute or measured runtime benchmark.",
+  "counterevidence": [
+    "Pure retention fails on explicit three-supporter singleton witness; 10560 and 2465 forced transitions.",
+    "Retention-first static fallback unnecessarily replaces two seats in 3826 and 799 eligible transitions.",
+    "Max-score core can impose one or two unnecessary replacements; tie-breaking can add more.",
+    "Unrestricted approval winner can be noncore even at tied maximum score; 25 and 55 invalid transitions.",
+    "Zero d*=2 or no-core observed is not universal proof; score sacrificed for continuity in many cases."
+  ],
+  "decision_changed": "Policy-induced churn dominates these finite transition counts, but continuity competes with approval score. Preserve a min-recourse core oracle and distinguish unavoidable, priority, and tie costs; do not equate retention with legitimacy.",
+  "retry_condition": "Independent exact-commit review of frozen coverage, replay, weighting, witness and score/tie decomposition. Synthesis may propose one bounded two-edit horizon comparison with cumulative recourse and score, or park if no new leverage.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet."
+      },
+      "claim": "Prospective continuation-sensitive equivalence for policy states and finite-horizon recourse, not evaluated here.",
+      "disposition": "lead only; no new assignment or mathematical claim; exchange contract pinned in report"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "POLIS-01-one-edit-recourse",
+      "desired_capability": "Preserve coalitional legitimacy while minimizing committee changes",
+      "representations": [
+        "full approval masks",
+        "incumbent committee",
+        "exact post-core set"
+      ],
+      "operations": [
+        "one-bit edit",
+        "minimum replacement oracle",
+        "score and tie excess decomposition"
+      ],
+      "substrate": "exact finite JavaScript integer computation",
+      "observation_control": "1716 exhaustive sorted three-active profiles and 512 LCG five-candidate draws; indexed edit multiplicity, all initial core committees",
+      "performance": "10560/201924 and 2465/142830 force one, none force two; core-filtered approval churn at d*=0 in 160518/191364 and 125008/140365; 2820 total dual checks, zero discrepancy",
+      "precision_resources": "n=6,m=5,k=2, integer quota and mask order; finite sample and census distinct, no paid compute",
+      "dependencies": [
+        "full ballots",
+        "core oracle",
+        "incumbent",
+        "explicit selection objective"
+      ],
+      "demonstrations": [
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/recourse.js",
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/results.json"
+      ],
+      "failure_modes": [
+        "pure retention can violate core",
+        "retention with arbitrary fallback over-replaces",
+        "score priority and ties impose extra churn",
+        "unrestricted approval may violate core"
+      ],
+      "obstacles": [
+        "score vs continuity tradeoff",
+        "finite horizon greediness untested",
+        "strategic and real community model absent"
+      ],
+      "retry_conditions": [
+        "independent review",
+        "bounded two-edit horizon only if reviewed synthesis supports"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet."
+        }
+      ],
+      "limitations": "Reported unreviewed local result; no general recourse guarantee or real-world prevalence."
+    }
+  ]
+}
