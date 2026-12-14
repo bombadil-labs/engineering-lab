@@ -526,6 +526,16 @@
       "task_id": "BABEL-moving-review",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T10:55:05.909520Z",
+      "id": "V3-babel-motion-complete-20261214-b",
+      "revision": 20,
+      "source_commit": "b9a1c29d11ae6b281bc301cf165493e06b3b9047",
+      "source_path": "ops/commands/V3-babel-motion-complete-20261214-b.json",
+      "task_id": "BABEL-moving-review",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -865,6 +875,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-babel-motion-complete-20261214-b": {
+      "command_blob": "05a798eab61e8a049ef31298a083a2edd6cc3602",
+      "fingerprint": "8e604b4a82dcc4b497b87c644bda09a09c8dee4c83c75e93216eabcf8068443d",
+      "id": "V3-babel-motion-complete-20261214-b",
+      "recorded_at": "2026-12-14T10:55:05.909520Z",
+      "response": {
+        "result_commit": "633e47a119e1f12372168233937723d076414bad",
+        "status": "completed",
+        "task_id": "BABEL-moving-review"
+      },
+      "revision": 20,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b9a1c29d11ae6b281bc301cf165493e06b3b9047",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-polis-claim-20261214-a": {
       "command_blob": "6ec6e1ec5d2b9abd2307eaa110e5fe7b008b7a3d",
       "fingerprint": "50280d0422a9145fce833aa7ed8a2c33b299c7f97c1a5e81b4c0038d937acac8",
@@ -905,7 +931,7 @@
       "worker": "V3"
     }
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -966,8 +992,20 @@
     },
     {
       "ambition": "Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-babel-motion-20261214-b",
+          "claimed_at": "2026-12-14T10:52:20.853940Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T10:55:05.909520Z",
+          "expires_at": "2026-12-14T12:22:20.853940Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:52:20.853940Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T10:55:05.909520Z",
       "contributors": [
         "external:original-babel-moving-conversation"
       ],
@@ -975,19 +1013,30 @@
       "generation": 1,
       "id": "BABEL-moving-review",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-babel-motion-20261214-b",
-        "claimed_at": "2026-12-14T10:52:20.853940Z",
-        "expires_at": "2026-12-14T12:22:20.853940Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T10:52:20.853940Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "babel",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T10:55:05.909520Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "633e47a119e1f12372168233937723d076414bad",
+        "contributors": [
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision_changed": "Treat moving-observation feasibility and the two length thresholds as computationally reproduced. Keep formal independence unresolved pending source attribution.",
+        "limitations": "The original assistant contributor is identified only as ChatGPT. Personal and repository history show no V3 Babel design, but direct original-session attribution remains unavailable. Formal independent approval is unresolved. The measurements concern predetermined adjacent movements, known orientation, no missed tick and at most one corrupted bit.",
+        "outcome": "finite-claims-reproduced-provenance-unresolved",
+        "report_path": "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/REPORT.md",
+        "result_path": "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/RESULT.json",
+        "retry_condition": "Establish original contributor identity against the V3 roster, or secure a documented independent reviewer. Adaptive observation needs a separately admitted, equal-cost corrupted-prefix comparison.",
+        "summary": "All five finite joint-decoding codebooks replayed without conflicts. Exact all-cuts searches yield maxima 9 at 25 readings and 10 at 32. Each of 58 fixed schedules at length 28 already confuses two seed/rule labels in the original nine. The minimum lengths for ten messages with a free codebook and a book retaining the original nine are 26 and 29 respectively.",
+        "verdict": "inconclusive",
+        "worker": "V3"
+      },
       "scope": "Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or contributor conflict: leave unapproved; do not change baseline.",
       "success": "Independent reproduction or exact counterexample, with evidence class and limits.",
       "target_commit": "55eca82f2cc3a61d3c14037fd040f388439c98bf",
@@ -1721,7 +1770,34 @@
         "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/RESULT.json"
       ],
       "target_task": "BABEL-baseline-review"
+    },
+    {
+      "ambition": "Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "V3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T10:55:05.909520Z",
+      "generation": 0,
+      "id": "synthesis:BABEL-moving-review",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "babel",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "633e47a119e1f12372168233937723d076414bad",
+      "target_paths": [
+        "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/REPORT.md",
+        "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/RESULT.json"
+      ],
+      "target_task": "BABEL-moving-review"
     }
   ],
-  "updated_at": "2026-12-14T10:52:20.853940Z"
+  "updated_at": "2026-12-14T10:55:05.909520Z"
 }
