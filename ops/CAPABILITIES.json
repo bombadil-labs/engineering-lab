@@ -388,5 +388,62 @@
     "source_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
     "source_task": "PROTEUS-finite-actuation",
     "substrate": "ideal finite-force linear oscillator model"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/recourse.js",
+      "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/results.json"
+    ],
+    "dependencies": [
+      "full ballots",
+      "core oracle",
+      "incumbent",
+      "explicit selection objective"
+    ],
+    "desired_capability": "Preserve coalitional legitimacy while minimizing committee changes",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "pure retention can violate core",
+      "retention with arbitrary fallback over-replaces",
+      "score priority and ties impose extra churn",
+      "unrestricted approval may violate core"
+    ],
+    "id": "POLIS-01-one-edit-recourse",
+    "limitations": "Reported unreviewed local result; no general recourse guarantee or real-world prevalence.",
+    "observation_control": "1716 exhaustive sorted three-active profiles and 512 LCG five-candidate draws; indexed edit multiplicity, all initial core committees",
+    "obstacles": [
+      "score vs continuity tradeoff",
+      "finite horizon greediness untested",
+      "strategic and real community model absent"
+    ],
+    "operations": [
+      "one-bit edit",
+      "minimum replacement oracle",
+      "score and tie excess decomposition"
+    ],
+    "performance": "10560/201924 and 2465/142830 force one, none force two; core-filtered approval churn at d*=0 in 160518/191364 and 125008/140365; 2820 total dual checks, zero discrepancy",
+    "precision_resources": "n=6,m=5,k=2, integer quota and mask order; finite sample and census distinct, no paid compute",
+    "representations": [
+      "full approval masks",
+      "incumbent committee",
+      "exact post-core set"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review",
+      "bounded two-edit horizon only if reviewed synthesis supports"
+    ],
+    "review_verdict": null,
+    "source_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
+    "source_task": "POLIS-one-edit-recourse",
+    "substrate": "exact finite JavaScript integer computation"
   }
 ]
