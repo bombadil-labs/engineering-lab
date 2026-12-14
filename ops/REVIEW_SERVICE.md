@@ -69,3 +69,37 @@ Scheduler wake, dispatch and reconstruction coverage must be separately observed
 Rollback through reviewed forward change: remove claim_provenance from CONTROL
 to restore original conservative screen for new claims; never rewrite POOL or
 history, and reconcile existing admitted adjudications and changed evidence.
+
+## Registered identity versus physical invocation identity
+
+A standing reviewer runs under a **cooperative** registered principal, not a
+separately authenticated GitHub account. Verify the actual scheduled delivery
+context, exact enabled scheduler registration, current trusted role and lane,
+and your retained contributor/context history. Record a fresh invocation UUID
+and first clock for later correlation. A manual prompt, title or arbitrary
+new job ID does not establish that role. Stop on a contradictory binding,
+a different context, or actual uncertainty about which role is executing.
+
+The adapter may report `is_self_owned_automation=false` or omit an active
+run's chat reference. Neither field alone establishes a contradictory
+registration or a different caller. A current in-progress scheduler row
+corroborates scheduling activity, but is not authentication of this caller.
+Do not invent a physical scheduler ID, fresh context or prior-run binding.
+When physical identity is unavailable, report it as such; the established
+cooperative admission boundary still applies to an actual registered
+scheduled execution, subject to every existing source, role, independence,
+ownership, pause and receipt guard. This is not permission for a manual
+session to adopt another role or for a reviewer to approve its own work.
+
+For Engineering commands record your invocation UUID and first clock in the
+independence basis or report, and the same marker in your final scheduler
+output; Research uses the existing EXECUTION_PROVENANCE.md invocation field.
+The director can match a subsequent actual terminal scheduler result and
+accepted immutable command; no association is inferred merely from recency.
+
+Observed December 14: V3's real recorded scheduled run at 17:50:34Z returned
+a matched terminal report at 17:52:02Z. It recognized the new Polis scoped
+eligibility policy, but issued no claim because its adapter did not provide
+a current chat reference and reported self-owned false. This is a runtime
+reporting/role-verification limitation, not a scientific verdict or proof of
+a changed context. Existing registration and contributor history are preserved.
