@@ -1254,6 +1254,16 @@
       "task_id": "POLIS-incremental-summary",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T15:27:41.778691Z",
+      "id": "V2-claim-POLIS-incremental-summary-r49-20261214",
+      "revision": 50,
+      "source_commit": "4f9445f3135c2fbbff42255ca8f87ba14cfbea1a",
+      "source_path": "ops/commands/V2-claim-POLIS-incremental-summary-r49-20261214.json",
+      "task_id": "review:POLIS-incremental-summary",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -2032,6 +2042,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-POLIS-incremental-summary-r49-20261214": {
+      "command_blob": "7e316a31b73607cdeba072d17ad75d5a2573438b",
+      "fingerprint": "cfd354cda1789d46bb9a5591b49ea9b59aee0d3ed6eeb6a4c2af77716b3be79c",
+      "id": "V2-claim-POLIS-incremental-summary-r49-20261214",
+      "recorded_at": "2026-12-14T15:27:41.778691Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-POLIS-incremental-summary-review-r49-20261214",
+          "claimed_at": "2026-12-14T15:27:41.778691Z",
+          "expires_at": "2026-12-14T16:57:41.778691Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T15:27:41.778691Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:POLIS-incremental-summary"
+      },
+      "revision": 50,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4f9445f3135c2fbbff42255ca8f87ba14cfbea1a",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -2221,7 +2254,7 @@
       "worker": "V3"
     }
   },
-  "revision": 49,
+  "revision": 50,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4256,15 +4289,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T14:44:39.398516Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:POLIS-incremental-summary",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-POLIS-incremental-summary-review-r49-20261214",
+        "claimed_at": "2026-12-14T15:27:41.778691Z",
+        "expires_at": "2026-12-14T16:57:41.778691Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T15:27:41.778691Z",
+        "worker": "V2"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
@@ -4275,5 +4315,5 @@
       "target_task": "POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T14:44:39.398516Z"
+  "updated_at": "2026-12-14T15:27:41.778691Z"
 }
