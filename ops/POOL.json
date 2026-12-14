@@ -1689,6 +1689,16 @@
       "task_id": "review:POLIS-two-edit-information",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T18:15:19.280837Z",
+      "id": "V1-checkpoint-POLIS-two-edit-r68-20261214T1810Z-retry",
+      "revision": 69,
+      "source_commit": "bbb1ceac668d893c86a67e24568136ff02a93abe",
+      "source_path": "ops/commands/V1-checkpoint-POLIS-two-edit-r68-20261214T1810Z-retry.json",
+      "task_id": "review:POLIS-two-edit-information",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -2569,6 +2579,54 @@
       "status": "rejected",
       "worker": "V1"
     },
+    "V1-checkpoint-POLIS-two-edit-r68-20261214T1810Z-retry": {
+      "command_blob": "d56cd2bc1c06a081fae95a8312825badce891919",
+      "fingerprint": "aeb244c7666eb0e05b7a3fab4de3c47ea7ffdc59661116bebf193788b5d0f2cc",
+      "id": "V1-checkpoint-POLIS-two-edit-r68-20261214T1810Z-retry",
+      "recorded_at": "2026-12-14T18:15:19.280837Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-POLIS-two-edit-20261214T1810Z",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RECONSTRUCTION.md",
+              "commit": "9e62c834a657ba01c819e81bf566783d59dac559"
+            }
+          ],
+          "claimed_at": "2026-12-14T18:11:47.574298Z",
+          "expires_at": "2026-12-14T19:45:19.280837Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:15:19.280837Z",
+          "review_adjudication": {
+            "id": "POLIS-two-edit-claim-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "empty_attempt": {
+                  "attempt_id": "V1-POLIS-recourse-20261214T1208Z",
+                  "head": "de5299bb9b3624a2da5158b007764dea9188d931",
+                  "task_id": "review:POLIS-one-edit-recourse"
+                },
+                "evidence": "de5299bb9b3624a2da5158b007764dea9188d931",
+                "rationale": "Host-verified empty ancestor review inventory, no final or checkpoint; next reviewer explicitly did not adopt V1 work. No target material contribution identified. Verify actual personal context, including unpublished contributions, before claim.",
+                "relationship": "empty-fenced-review"
+              }
+            ],
+            "scope": "New two-edit causal information obstruction and frozen two-edit computation only; independently reconstruct core feasibility and two-stage cost. Do not certify any prior review, incremental-summary theorem, or untested domain.",
+            "target_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c"
+          },
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:POLIS-two-edit-information"
+      },
+      "revision": 69,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bbb1ceac668d893c86a67e24568136ff02a93abe",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-POLIS-recourse-20261214-r32-retry1": {
       "command_blob": "04b10d32d5628d0a2394688045a1af99adaec82d",
       "fingerprint": "d05d9c0350768185358d5ef762d0847d815cc44ff15f2440f1e668aa7d03e171",
@@ -3053,7 +3111,7 @@
       "worker": "V3"
     }
   },
-  "revision": 68,
+  "revision": 69,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5540,10 +5598,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V1-POLIS-two-edit-20261214T1810Z",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RECONSTRUCTION.md",
+            "commit": "9e62c834a657ba01c819e81bf566783d59dac559"
+          }
+        ],
         "claimed_at": "2026-12-14T18:11:47.574298Z",
-        "expires_at": "2026-12-14T19:41:47.574298Z",
+        "expires_at": "2026-12-14T19:45:19.280837Z",
         "generation": 1,
-        "progress_at": "2026-12-14T18:11:47.574298Z",
+        "progress_at": "2026-12-14T18:15:19.280837Z",
         "review_adjudication": {
           "id": "POLIS-two-edit-claim-v1",
           "relationships": [
@@ -5836,5 +5900,5 @@
       "target_task": "MOSAIC-butterfly-failure-domain"
     }
   ],
-  "updated_at": "2026-12-14T18:11:47.574298Z"
+  "updated_at": "2026-12-14T18:15:19.280837Z"
 }
