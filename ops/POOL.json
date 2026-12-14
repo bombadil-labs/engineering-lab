@@ -1070,6 +1070,67 @@
       "source_commit": "507757a5f23044b46db6a32b61a6b8db5a15f94a",
       "source_task": "synthesis:review:POLIS-two-edit-information",
       "substrate": "exact finite synthetic approval committee model"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/results.json"
+      ],
+      "dependencies": [
+        "duplicate parity and independent direct rows",
+        "reliable zero-fill",
+        "single central erasure only"
+      ],
+      "desired_capability": "Exact two-bit multicast under either single central-slot erasure without relay or sink failure metadata",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "both-central erasure",
+        "one-fill corruption",
+        "unpriced erasure normalization"
+      ],
+      "id": "MOSAIC-02-idempotent-erasure-combiner",
+      "limitations": "Exact frozen model only; no hardware, physical cost or arbitrary network coding theorem.",
+      "observation_control": "two bits per sink, no failure tag for Boolean interface; reliable zero fill",
+      "obstacles": [
+        "physical cost not established",
+        "no general fault guarantee"
+      ],
+      "operations": [
+        "OR or NOR local truth table",
+        "XOR upstream parity",
+        "tagged selection alternative",
+        "extra forwarded observations alternative"
+      ],
+      "performance": "24 Boolean policies robust at 10 configured slots; selector 24 at 10 plus one ideal local flag; forwarding two extra observations 6 at 12 slots; fixed linear zero robust",
+      "precision_resources": "two central slots, two upstream XOR configured outputs, two X Boolean configured outputs, 2 reads/sink; fanout may share computation but fault domains unpriced",
+      "representations": [
+        "duplicate parity z",
+        "reliable zero-filled binary symbols",
+        "direct independent side information"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Compare explicit resource vectors rather than an assumed scalar physical cost",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Conditional and cross-pattern observation-fiber collisions",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent review, then only if worthwhile price erasure normalization or compare corruption-aware interface under a new scoped fault model"
+      ],
+      "review_verdict": null,
+      "source_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+      "source_task": "MOSAIC-local-combiner",
+      "substrate": "finite binary butterfly DAG"
     }
   ],
   "events": [
@@ -1852,6 +1913,16 @@
       "task_id": "MOSAIC-local-combiner",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T19:15:03.276812Z",
+      "id": "E1-complete-MOSAIC-local-r78-20261214",
+      "revision": 79,
+      "source_commit": "aeff3a3318890466fa8df0e01c99dbb860aaa7de",
+      "source_path": "ops/commands/E1-complete-MOSAIC-local-r78-20261214.json",
+      "task_id": "MOSAIC-local-combiner",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -2053,6 +2124,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-MOSAIC-local-r78-20261214": {
+      "command_blob": "886328831743a4fffc0509cd56047cc7cbc86ac1",
+      "fingerprint": "fb308afd9a261c15d29c9d4cfe5c9539974f7b879d0def6ec1e68854362bcd18",
+      "id": "E1-complete-MOSAIC-local-r78-20261214",
+      "recorded_at": "2026-12-14T19:15:03.276812Z",
+      "response": {
+        "result_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+        "status": "completed",
+        "task_id": "MOSAIC-local-combiner"
+      },
+      "revision": 79,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "aeff3a3318890466fa8df0e01c99dbb860aaa7de",
       "status": "accepted",
       "worker": "E1"
     },
@@ -3461,7 +3548,7 @@
       "worker": "V3"
     }
   },
-  "revision": 78,
+  "revision": 79,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6518,8 +6605,20 @@
     },
     {
       "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-MOSAIC-local-r77-20261214",
+          "claimed_at": "2026-12-14T19:11:45.666525Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T19:15:03.276812Z",
+          "expires_at": "2026-12-14T20:41:45.666525Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T19:11:45.666525Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T19:15:03.276812Z",
       "contributors": [
         "E1",
         "E3",
@@ -6529,19 +6628,88 @@
       "generation": 1,
       "id": "MOSAIC-local-combiner",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-MOSAIC-local-r77-20261214",
-        "claimed_at": "2026-12-14T19:11:45.666525Z",
-        "expires_at": "2026-12-14T20:41:45.666525Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T19:11:45.666525Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "mosaic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T19:15:03.276812Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+              "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/results.json"
+            ],
+            "dependencies": [
+              "duplicate parity and independent direct rows",
+              "reliable zero-fill",
+              "single central erasure only"
+            ],
+            "desired_capability": "Exact two-bit multicast under either single central-slot erasure without relay or sink failure metadata",
+            "failure_modes": [
+              "both-central erasure",
+              "one-fill corruption",
+              "unpriced erasure normalization"
+            ],
+            "id": "MOSAIC-02-idempotent-erasure-combiner",
+            "limitations": "Exact frozen model only; no hardware, physical cost or arbitrary network coding theorem.",
+            "observation_control": "two bits per sink, no failure tag for Boolean interface; reliable zero fill",
+            "obstacles": [
+              "physical cost not established",
+              "no general fault guarantee"
+            ],
+            "operations": [
+              "OR or NOR local truth table",
+              "XOR upstream parity",
+              "tagged selection alternative",
+              "extra forwarded observations alternative"
+            ],
+            "performance": "24 Boolean policies robust at 10 configured slots; selector 24 at 10 plus one ideal local flag; forwarding two extra observations 6 at 12 slots; fixed linear zero robust",
+            "precision_resources": "two central slots, two upstream XOR configured outputs, two X Boolean configured outputs, 2 reads/sink; fanout may share computation but fault domains unpriced",
+            "representations": [
+              "duplicate parity z",
+              "reliable zero-filled binary symbols",
+              "direct independent side information"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Compare explicit resource vectors rather than an assumed scalar physical cost",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Conditional and cross-pattern observation-fiber collisions",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent review, then only if worthwhile price erasure normalization or compare corruption-aware interface under a new scoped fault model"
+            ],
+            "substrate": "finite binary butterfly DAG"
+          }
+        ],
+        "category": "continuation",
+        "commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2"
+        ],
+        "decision_changed": "",
+        "limitations": "Frozen two-bit butterfly, binary linear upstream, reliable zero-fill, only central single erasure guarantee. Abstract configured slots/gates/read counts, no measured physical cost, flag delivery, normalization, decoder or hardware economics. Representative scalar replay shares observation function; no independent review. No arbitrary corruption guarantee.",
+        "outcome": "exact-finite-interface-repair-and-matched-resource-frontier-with-negative-controls",
+        "report_path": "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/REPORT.md",
+        "result_path": "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact 1,196,032-policy matched interface census: fixed linear 216 nominal/0 robust, arbitrary Boolean 24 robust at 10 slots and zero relay flags, tagged selector 24 at 10 slots plus one ideal flag, extra observations 6 at 12 slots; all robust are blind at sinks. OR or NOR of duplicated parity repairs zero-filled single erasures; both-central and one-fill OR controls fail.",
+        "worker": "E1"
+      },
       "scope": "Execute frozen interface comparison in synthesis REPORT.md: 4096 k2 upstream binary policies; fixed linear vs all 16 Boolean truth tables per sink vs local tagged priority selector vs extra forwarded sink observations. No/single central erasure and both-central control, conditional and blind injectivity over four inputs. Count configured slots, site/gate outputs, metadata and observations separately; upstream forwarding subset; compare exact robust and nominal minima, representative collision checks and OR construction.",
-      "status": "running",
+      "status": "completed",
       "stop": "One finite script, <=1.25M joint policies and <=20M joint policy-pattern-input evaluations or explicit bounded prefix; stop on mismatch/cap or no resource distinction. No hardware, larger alphabet, adaptive routing, general corruption, paid compute or deployment.",
       "success": "Replayable exact matched interface frontier; verify fixed-linear 216 nominal successes and zero robust; prove or refute OR repair and compare resource vector with charged selector and extra observations; common-mode negative and blind/tag distinction; preserve counterevidence.",
       "target_commit": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
@@ -6549,7 +6717,35 @@
         "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/REPORT.md",
         "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-14T19:15:03.276812Z",
+      "generation": 0,
+      "id": "review:MOSAIC-local-combiner",
+      "kind": "review",
+      "owner": null,
+      "program": "mosaic",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+      "target_paths": [
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/REPORT.md",
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/RESULT.json"
+      ],
+      "target_task": "MOSAIC-local-combiner"
     }
   ],
-  "updated_at": "2026-12-14T19:11:45.666525Z"
+  "updated_at": "2026-12-14T19:15:03.276812Z"
 }
