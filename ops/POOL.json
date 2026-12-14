@@ -221,6 +221,69 @@
       "source_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
       "source_task": "POLIS-control",
       "substrate": "exact finite JavaScript integer computation"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency.js",
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json"
+      ],
+      "dependencies": [
+        "known deterministic gap",
+        "fixed schedule",
+        "shared error budget"
+      ],
+      "desired_capability": "Joint seed/rule decoding with priced movement latency",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "count-only latency inference",
+        "same-rule different-seed collision"
+      ],
+      "id": "BABEL-01-latency-control",
+      "limitations": "Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review.",
+      "observation_control": "18 origin reads then left step; gap 0 or 1; 25 or 26 total reads",
+      "obstacles": [
+        "latency-resilient codebook or schedule unknown"
+      ],
+      "operations": [
+        "exact summary collision",
+        "one-step sensor relocation"
+      ],
+      "performance": "zero gap 38,880 scenarios no conflict; one gap at equal count 38,880 scenarios with 12 conflicts vs first, all message conflicts",
+      "precision_resources": "one adversarial bit flip, elapsed 25–27 ticks, no hardware claim",
+      "representations": [
+        "balanced 12-bit ring",
+        "fixed received-word schedule"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "exact received-word versus joint-answer grouping",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "charge elapsed ticks separately from readings; no optimizer claim",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "retrospective contributor C/E3; include actual spatiotemporal observations, no statistical independence claim",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+        }
+      ],
+      "retry_conditions": [
+        "After existing Babel reviews, independently replay and enumerate fixed one-move schedule/codebook frontier at g=0,1 and D=26,27,28; separate adaptivity, charge elapsed and readings."
+      ],
+      "review_verdict": null,
+      "source_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
+      "source_task": "TRANSFER-scout",
+      "substrate": "finite cellular automata simulation"
     }
   ],
   "events": [
@@ -313,6 +376,16 @@
       "task_id": "review:POLIS-control",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T09:51:32.141868Z",
+      "id": "E3-complete-TRANSFER-scout-r9-20261214T0946Z",
+      "revision": 10,
+      "source_commit": "5dc5607bdc9f4142f46dc69e598b3b727e2c37ba",
+      "source_path": "ops/commands/E3-complete-TRANSFER-scout-r9-20261214T0946Z.json",
+      "task_id": "TRANSFER-scout",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -418,6 +491,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-TRANSFER-scout-r9-20261214T0946Z": {
+      "command_blob": "0054b111c3b19afee111ea0b0df743078102d5a7",
+      "fingerprint": "d110027c630c2955ecbdfe11711b5a32d65d93ecdbae6e218be3525d88280f7d",
+      "id": "E3-complete-TRANSFER-scout-r9-20261214T0946Z",
+      "recorded_at": "2026-12-14T09:51:32.141868Z",
+      "response": {
+        "result_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
+        "status": "completed",
+        "task_id": "TRANSFER-scout"
+      },
+      "revision": 10,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5dc5607bdc9f4142f46dc69e598b3b727e2c37ba",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -497,7 +586,7 @@
       "worker": "V3"
     }
   },
-  "revision": 9,
+  "revision": 10,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -757,26 +846,108 @@
     },
     {
       "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-TRANSFER-scout-20261214T0946Z",
+          "claimed_at": "2026-12-14T09:48:01.733787Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T09:51:32.141868Z",
+          "expires_at": "2026-12-14T11:18:01.733787Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:48:01.733787Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T09:51:32.141868Z",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
       "generation": 1,
       "id": "TRANSFER-scout",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-TRANSFER-scout-20261214T0946Z",
-        "claimed_at": "2026-12-14T09:48:01.733787Z",
-        "expires_at": "2026-12-14T11:18:01.733787Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T09:48:01.733787Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "cross-lab",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T09:51:32.141868Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency.js",
+              "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json"
+            ],
+            "dependencies": [
+              "known deterministic gap",
+              "fixed schedule",
+              "shared error budget"
+            ],
+            "desired_capability": "Joint seed/rule decoding with priced movement latency",
+            "failure_modes": [
+              "count-only latency inference",
+              "same-rule different-seed collision"
+            ],
+            "id": "BABEL-01-latency-control",
+            "limitations": "Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review.",
+            "observation_control": "18 origin reads then left step; gap 0 or 1; 25 or 26 total reads",
+            "obstacles": [
+              "latency-resilient codebook or schedule unknown"
+            ],
+            "operations": [
+              "exact summary collision",
+              "one-step sensor relocation"
+            ],
+            "performance": "zero gap 38,880 scenarios no conflict; one gap at equal count 38,880 scenarios with 12 conflicts vs first, all message conflicts",
+            "precision_resources": "one adversarial bit flip, elapsed 25–27 ticks, no hardware claim",
+            "representations": [
+              "balanced 12-bit ring",
+              "fixed received-word schedule"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "exact received-word versus joint-answer grouping",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "charge elapsed ticks separately from readings; no optimizer claim",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "retrospective contributor C/E3; include actual spatiotemporal observations, no statistical independence claim",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+              }
+            ],
+            "retry_conditions": [
+              "After existing Babel reviews, independently replay and enumerate fixed one-move schedule/codebook frontier at g=0,1 and D=26,27,28; separate adaptivity, charge elapsed and readings."
+            ],
+            "substrate": "finite cellular automata simulation"
+          }
+        ],
+        "category": "exploration",
+        "commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
+        "contributors": [
+          "E3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision_changed": "Replace reading-count-only capability with explicit observation schedule, elapsed time, gap and decoder adequacy; do not infer latency resilience from fixed-move control.",
+        "limitations": "Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review.",
+        "outcome": "source-pinned-transfer-with-exact-negative-latency-witness",
+        "report_path": "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/REPORT.md",
+        "result_path": "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/RESULT.json",
+        "retry_condition": "After existing Babel reviews, independently replay and enumerate fixed one-move schedule/codebook frontier at g=0,1 and D=26,27,28; separate adaptivity, charge elapsed and readings.",
+        "summary": "Cross-lab transfer of explicit cost/observer accounting and summary collision yields an exact negative result for the fixed Babel ten-seed left-move candidate: one dead tick breaks even message decoding, including when deadline extends to retain all 26 readings. Zero-gap control passes all 38,880 scenarios.",
+        "worker": "E3"
+      },
       "scope": "Read a pinned Research Lab method graph and recent independently reviewed findings. Match at least one exact method and limitation to a previously blocked engineering capability or distant new opportunity; no unsupported truth promotion.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing graph or no defensible match: record precise limitation rather than invent a transfer.",
       "success": "One durable source-pinned proposal/commission or documented no-transfer outcome.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -950,7 +1121,34 @@
         "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/RESULT.json"
       ],
       "target_task": "review:POLIS-control"
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T09:51:32.141868Z",
+      "generation": 0,
+      "id": "review:TRANSFER-scout",
+      "kind": "review",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
+      "target_paths": [
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/REPORT.md",
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/RESULT.json"
+      ],
+      "target_task": "TRANSFER-scout"
     }
   ],
-  "updated_at": "2026-12-14T09:51:00.552799Z"
+  "updated_at": "2026-12-14T09:51:32.141868Z"
 }
