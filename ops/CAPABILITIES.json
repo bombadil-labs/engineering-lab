@@ -568,5 +568,63 @@
     "source_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
     "source_task": "TRANSFER-BABEL-latency-frontier",
     "substrate": "finite ECA simulation"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/PROTEUS-pair-adequacy/E2-PROTEUS-pair-20261214T1325Z/pair.js",
+      "ops/runs/PROTEUS-pair-adequacy/E2-PROTEUS-pair-20261214T1325Z/results.json"
+    ],
+    "dependencies": [
+      "exact bipolar pulses",
+      "causal timing/reset",
+      "linear oscillator",
+      "saturating uniform quantizer",
+      "arbitrary deterministic lookup"
+    ],
+    "desired_capability": "Recover both outer and inner temporal equality bits from four causal bipolar pulses with priced observations",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "same code different joint answer even nominally",
+      "complement invariance impossible with single affine scalar and four contiguous bins",
+      "additional event at matched bits insufficient"
+    ],
+    "id": "PROTEUS-01-pair-adequacy",
+    "limitations": "No all-linear multi-read or nonlinear/hardware impossibility; point witnesses not continuous distribution or general error rate.",
+    "observation_control": "One terminal read or early+terminal reads at fixed total 2/4/6 bits, no retuning",
+    "obstacles": [
+      "need distinguish both pair relations",
+      "physical acquisition/actuation/reset/readout cost unmeasured"
+    ],
+    "operations": [
+      "causal temporal filtering",
+      "quantization",
+      "joint code collision",
+      "two equality comparisons"
+    ],
+    "performance": "All six fail nominal exact classification; nominal conflicting buckets single 2/6/4, pair 4/4/2 respectively at B=2/4/6; each has certified corner witness; digital 16/16",
+    "precision_resources": "Width .40 force 2.5, read 1.5/4.5, 4096 corner configs, 16 nominal words, fixed-point directed 10^30 arithmetic; no hardware benchmark",
+    "representations": [
+      "affine oscillator state",
+      "uniform quantized scalar codes",
+      "joint complement-invariant equality label",
+      "digital acquired signs"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Applied exact same-code/different-joint-answer method with directed fixed-point point enclosures; continuous-domain failure via admissible witnesses, not sampled absence.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review",
+      "bounded distinct nonlinear/coupled or readout architecture only if reviewed synthesis supports"
+    ],
+    "review_verdict": null,
+    "source_commit": "3a127a9a5e6045251d87a32015b345847b656a19",
+    "source_task": "PROTEUS-pair-adequacy",
+    "substrate": "ideal dimensionless rectangular-pulse damped oscillator vs exact digital comparator"
   }
 ]
