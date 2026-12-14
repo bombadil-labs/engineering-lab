@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T13:08:37.130163Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 38
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/50ded3c4f4dba784ac9a8631460eb7d865332f72/ops/POOL.json)
+Observed: 2026-12-14T13:26:15.268551Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 39
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ad8a19263e2a6f6d191c911a70692456f3c6311f/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:POLIS-one-edit-recourse | running / 1h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PROTEUS-pair-adequacy | ready / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Freeze the target on all 16 bipolar four-symbol words x0..x3: the two independent equality bits (x0==x3, x1==x2), including all four answer classes; not the easier binary ABBA target. Use the unchanged causal rectangular .40-width single oscillator,  |
+| PROTEUS-pair-adequacy | running / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Freeze the target on all 16 bipolar four-symbol words x0..x3: the two independent equality bits (x0==x3, x1==x2), including all four answer classes; not the easier binary ABBA target. Use the unchanged causal rectangular .40-width single oscillator,  |
 
 ## Recent evidence, decisions and negative results
 - TRANSFER-BABEL-latency-frontier: Exact finite frontier: moving joint capacities D26/27/28 are 10/10/10 at zero gap and 9/10/10 at one gap. All 309 optima closed; ten messages feasible at D27 with changed cut and book. Stationary 7/7/8.; finite-recovery-hypothesis-met-certified-schedule-frontier; limits: Finite balanced 12-bit rings, 3 rules, known orientation and deterministic gap, fixed one move and one flip. No adaptive, hardware or asymptotic claim. No independent review yet; historical attribution blocker on prior claims unchanged.; [report](https://github.com/bombadil-labs/engineering-lab/blob/313f7631a42223ecfe3a0d5153a3a5655cdce5c0/ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T13:08:37.130163Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 19, 'complete': 18, 'propose': 1}.
+Accepted command counts: {'claim': 20, 'complete': 18, 'propose': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
