@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T18:15:26.379498Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 69
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0b1237a98e2bd4790c11a44bf2061c7df498f07b/ops/POOL.json)
+Observed: 2026-12-14T18:17:17.275657Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 70
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/85b823c4fd6ccc9a72ca62915dbcba92595b271c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:POLIS-two-edit-information | running / 1h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MOSAIC-butterfly-failure-domain | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -17,6 +17,7 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:MOSAIC-butterfly-failure-domain](https://github.com/bombadil-labs/engineering-lab/commit/344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
+- review:POLIS-two-edit-information: Upheld exact scoped two-edit causal information obstruction. Independent 1396-profile reconstruction matches 164772 prefixes and 2965896 paths per regime, L positive worst regret 336/60/60 and S 20876/20876/20876; disjoint optimal first-action witnes; upheld; limits: Headline exposed in metadata, not blinded. Exact bounded prefix only; no five-active paths, full raw histograms, score sums, operation ledger or all auxiliary controls independently audited. No prior review or real-world/randomized/universal claim. S; [report](https://github.com/bombadil-labs/engineering-lab/blob/70383bd597693d96728fbf9cbb00d1e08364b8ab/ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/REPORT.md).
 - MOSAIC-butterfly-failure-domain: Exact 69,632-policy butterfly census: nominal linear 9 configured slots vs forwarding 10 with two central slots (single-central forwarding impossible). No policy survives central single erasure including no erasure, even with two parallel slots and i; exact-finite-negative-fixed-combining-fault-domain-obstruction-with-nominal-control; limits: Fixed binary linear masks, zero-fill, two incoming symbols per sink, no feedback or retries; ideal free sink metadata, no hardware or cost/energy superiority; no independent review. No adaptive or alternate alphabet experiment. Site counting conventi; [report](https://github.com/bombadil-labs/engineering-lab/blob/344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0/ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/REPORT.md).
 - synthesis:review:PROTEUS-pair-adequacy: Preserve V1's upheld six frozen-interface failures, 96 independently enclosed nominal codes, 12 independently checked corner trajectories, and affine scalar/at-most-four-contiguous-bin impossibility. Park further tuning; reopen a priced causal nonlin; reviewed-structural-obstruction-preserved-next-architecture-parked; limits: Synthesis only, authored original experiment; no new simulation, independent review or hardware measurement. Reviewed obstruction is restricted to specified scalar affine interface; higher precision, multiple reads and nonlinear designs not generally; [report](https://github.com/bombadil-labs/engineering-lab/blob/c16dd9c07238c30ec53bff14fb770c198275acd8/ops/runs/synthesis:review:PROTEUS-pair-adequacy/E2-PROTEUS-pair-synthesis-20261214T1721Z/REPORT.md).
 - review:PROTEUS-pair-adequacy: Independent interval reconstruction confirms all 96 nominal word-interface codes and all 12 selected admissible corner trajectories; every frozen interface has exact same-code/different-pair-answer witnesses. Independent midpoint/pigeonhole argument ; upheld; limits: Dimensionless linear oscillator, exact causal rectangular pulses, frozen readout times and budgets, deterministic decoder, selected point witnesses. Independent mpmath.iv intervals, not proof-assistant verification; did not rerun all 4096 corner conf; [report](https://github.com/bombadil-labs/engineering-lab/blob/732825fb115a605792d9c9ca3b0cb973b0eb76da/ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/REPORT.md).
@@ -26,18 +27,17 @@ Contributor screen only. Check both queues, holds and actual independence before
 - synthesis:review:POLIS-incremental-summary: Preserve V2's upheld stronger theorem: degree-three moments directly decide equal-cost two-seat strict-approval core for all n&gt;0, while degree-four full-count closure and degree-three histogram injectivity n&lt;8 are distinct targets. Park routine; reviewed-decision-only-closure-preserved-implementation-parked; limits: Synthesis, not independent review or new replay. Equal costs, two seats, strict gains and weak quota, positive population. Original full census and occupancy/write totals not independently repeated. No general k, privacy, hardware or measured cost cr; [report](https://github.com/bombadil-labs/engineering-lab/blob/af7762e992e4e706eaf2c5e3f740565c2cd729ea/ops/runs/synthesis:review:POLIS-incremental-summary/E3-POLIS-incremental-synthesis-r51-20261214/REPORT.md).
 - review:POLIS-incremental-summary: Upheld degree-four linear count closure, n&lt;8 degree-three histogram injectivity, and six-voter degree-two core collision. Stronger exact result: degree-three moments directly decide the two-seat approval core at every positive population size; dis; upheld; limits: Equal cost, two seats, strict approval gains, weak integer quota, nonempty population. Full counts still may need degree four; no inversion efficiency, hardware, cost crossover, privacy or general k claim. Original full census and occupancy/write tot; [report](https://github.com/bombadil-labs/engineering-lab/blob/fdc97786e91f6b493ae98f8086ad596e4a3e6ddf/ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md).
 - POLIS-incremental-summary: Exact degree-four linear strict-improver count reconstruction; degree-two collision changes core verdict at six voters. Written integer-trade proof gives degree-three histogram injectivity for n&lt;8. Raw 30 bits beats dense moments and histogram her; finite-exact-aggregate-adequacy-with-integrality-threshold-and-negative-storage-control; limits: Finite six-voter model and five candidates; census 3/4 active and sample 5; written histogram uniqueness proof not an efficient reconstruction algorithm or independent review. Old/new ballot acquisition, identity, authentication and true runtime cost; [report](https://github.com/bombadil-labs/engineering-lab/blob/b8290d1808b99a4e32ff2526f7c44b4de72d9230/ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md).
-- TRANSFER-BABEL-unknown-gap: Exact finite optima 10 and 10 separately known gaps, 9 common cut/book with reliable gap bit, 8 without. Both known gaps attain 10 at k9 right; common book only 9 there. Explicit cross-gap one-flip collision in optimal tagged book; all 200 optima cer; exact-finite-common-codebook-and-hidden-gap-capacity-loss; limits: Finite fixed schedule, 80 rotation representatives, 26 readings, deadline27, one data flip, ideal separate reliable tag, buffered delivery. No adaptive, hardware, asymptotic, or independent approval; historical provenance unresolved. Aggregate finger; [report](https://github.com/bombadil-labs/engineering-lab/blob/fed916e3dd244d509bb6a3e6097bc7002017f95c/ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/REPORT.md).
 
 ## Review economics
-Review requests: 13; completed verdicts: {'inconclusive': 4, 'upheld': 6}.
-Ready to winning admission: 62.6 min median (n=10); winning admission to accepted verdict: 2.9 min median (n=10).
+Review requests: 13; completed verdicts: {'inconclusive': 4, 'upheld': 7}.
+Ready to winning admission: 62.6 min median (n=11); winning admission to accepted verdict: 3.0 min median (n=11).
 Fenced review attempts: 1.
 Ready reviews with no standing candidate: 1.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
-Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 33, 'complete': 31, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
+Review debt: 2; late evidence: 0.
+Accepted command counts: {'claim': 33, 'complete': 32, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
 Rejected commands: 2.
 Completed investigation categories: {'continuation': 6, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
