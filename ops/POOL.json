@@ -1588,6 +1588,16 @@
       "task_id": "synthesis:review:PROTEUS-pair-adequacy",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T17:42:40.180356Z",
+      "id": "E3-propose-MOSAIC-butterfly-r64-20261214",
+      "revision": 65,
+      "source_commit": "ea04dadd3dbf15bd2469c25fdb88acba2fe6cf20",
+      "source_path": "ops/commands/E3-propose-MOSAIC-butterfly-r64-20261214.json",
+      "task_id": "MOSAIC-butterfly-failure-domain",
+      "type": "propose",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -2402,6 +2412,21 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-propose-MOSAIC-butterfly-r64-20261214": {
+      "command_blob": "d1c2b81597b0e41c234d1d8280a210f22292cc7b",
+      "fingerprint": "6d5575fa33876bd8c51c2517f9d552ba40cd31ff5a83f21005b9284e0d408768",
+      "id": "E3-propose-MOSAIC-butterfly-r64-20261214",
+      "recorded_at": "2026-12-14T17:42:40.180356Z",
+      "response": {
+        "status": "ready",
+        "task_id": "MOSAIC-butterfly-failure-domain"
+      },
+      "revision": 65,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ea04dadd3dbf15bd2469c25fdb88acba2fe6cf20",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "V1-claim-POLIS-recourse-20261214-r32-retry1": {
       "command_blob": "04b10d32d5628d0a2394688045a1af99adaec82d",
       "fingerprint": "d05d9c0350768185358d5ef762d0847d815cc44ff15f2440f1e668aa7d03e171",
@@ -2844,7 +2869,7 @@
       "worker": "V3"
     }
   },
-  "revision": 64,
+  "revision": 65,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5460,7 +5485,32 @@
         "ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/RESULT.json"
       ],
       "target_task": "review:PROTEUS-pair-adequacy"
+    },
+    {
+      "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E3"
+      ],
+      "created_at": "2026-12-14T17:42:40.180356Z",
+      "generation": 0,
+      "id": "MOSAIC-butterfly-failure-domain",
+      "kind": "investigation",
+      "owner": null,
+      "program": "mosaic",
+      "recovery": [],
+      "result": null,
+      "scope": "Self-contained textbook-style binary butterfly benchmark (known network coding idea, not novelty claim). Source s holds independent bits a,b; DAG edges s→u,s→v,u→t1,v→t2,u→w,v→w,w→x,x→t1,x→t2. Compare one central w→x slot against two parallel central slots. One bit per active edge slot, fixed nonadaptive topological schedule, all source and relay coefficients fixed beforehand; missing incoming slot zero-filled, sink is given actual global failure pattern in both architectures (ideal free tag recorded separately), no retries. At each source outgoing slot allow coefficient mask 0..3 over (a,b); every relay outgoing slot chooses any subset of its incoming slots including empty=inactive. Forwarding baseline restrict each coefficient mask to popcount<=1, including at source; no extra processing or side channels. Linear architecture permits XOR. Each sink must recover both bits from its two incoming symbols; exact rank two over GF(2) for each allowed failure. Compare three regimes separately: no failure, any single central slot erased (including no erasure), any single physical slot erased (including no erasure). Count configured active transmissions even if a failure or all-zero payload occurs, separately source/relay XOR sites and parallel slots; report minimum active-slot budget by regime and architecture, Pareto controls for zero/one/multiple XOR sites, no claim about physical latency or energy. Exhaust 4096 policies for one-central topology and 65536 for two-central (derive actual counts and check), test each failure pattern and exact rank; independently check representative success/failure witnesses by enumerating four input pairs and comparing observed symbols under same failure. Explicitly distinguish independent parallel-slot failures from a common-mode central link failure; test erasing both central slots as additional negative control, and source-cut rank obstruction. Known butterfly nominal gain is a sanity control, not the desired discovery; the decision is whether that gain survives specific fault domains at matched budgets. Reference general Research Lab methods at 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revisions method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit cost minimax, origin W2) and method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (summary collision, historical W2/W3 evidence); method-use only, no adoption of prior experimental claims. Exchange contract engineering main 9f66434816752c4a8285bd22a2e7febfd88aea5a:exchange/README.md.",
+      "selection_reason": "No owned work or eligible investigation/synthesis at pinned revision 64; two ready reviews have no standing independent candidate, and Proteus continuation explicitly parked. New bounded capability benchmark unrelated to those three claim chains, not a relabeling or adoption of their findings. Portfolio 6 continuation / 3 exploration / 1 obstacle; this exploration prices distributed computation and failure domains. Original proposal contributor E3, no standing reviewer participated in this packet; actual independence still required at review. General method references are attributed as methods, not adopted engineering results.",
+      "status": "ready",
+      "stop": "One bounded script, <=69632 policies and <=12 failure cases per policy (or precise conservative cap with actual coverage); stop on definition discrepancy, compute limit, or if only textbook nominal coding advantage remains. No adaptive repair, nonlinear-code impossibility, real network throughput, new coding theorem, deployment, or extension of blocked Babel/Polis/Proteus chains.",
+      "success": "Reproducible exact local enumeration, check domain cardinality and rank-versus-four-input witnesses, provide architecture/failure/budget frontier including impossibilities and common-mode control, explicit cost ledger and changed engineering belief. Preserve contributor provenance and a review path; classify known theory separately from measured finite optimization. Capability update only if evidence warrants; no external service.",
+      "target_commit": "ea04dadd3dbf15bd2469c25fdb88acba2fe6cf20",
+      "target_paths": [
+        "ops/commands/E3-propose-MOSAIC-butterfly-r64-20261214.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T17:24:51.203044Z"
+  "updated_at": "2026-12-14T17:42:40.180356Z"
 }
