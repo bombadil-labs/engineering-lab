@@ -2097,6 +2097,16 @@
       "task_id": "review:MOSAIC-local-combiner",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T21:07:57.471624Z",
+      "id": "E1-claim-LOOM-deletion-r91-20261214",
+      "revision": 92,
+      "source_commit": "928150360ac8e28ded5dc2d258b20b1881fcf412",
+      "source_path": "ops/commands/E1-claim-LOOM-deletion-r91-20261214.json",
+      "task_id": "LOOM-deletion-budget-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -2121,6 +2131,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LOOM-deletion-r91-20261214": {
+      "command_blob": "c733576c9db3a44c7b6e835a2ec023c5fb408a00",
+      "fingerprint": "a14a98c91f7bfd7e7539f479398dcc7b072a4051d9e71dc2d8ba23ced526016f",
+      "id": "E1-claim-LOOM-deletion-r91-20261214",
+      "recorded_at": "2026-12-14T21:07:57.471624Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LOOM-deletion-r91-20261214",
+          "claimed_at": "2026-12-14T21:07:57.471624Z",
+          "expires_at": "2026-12-14T22:37:57.471624Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T21:07:57.471624Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "LOOM-deletion-budget-frontier"
+      },
+      "revision": 92,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "928150360ac8e28ded5dc2d258b20b1881fcf412",
       "status": "accepted",
       "worker": "E1"
     },
@@ -3978,7 +4011,7 @@
       "worker": "V3"
     }
   },
-  "revision": 91,
+  "revision": 92,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7477,15 +7510,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T20:45:23.708492Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LOOM-deletion-budget-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LOOM-deletion-r91-20261214",
+        "claimed_at": "2026-12-14T21:07:57.471624Z",
+        "expires_at": "2026-12-14T22:37:57.471624Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T21:07:57.471624Z",
+        "worker": "E1"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size <=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verify direct signatures k=0,1 and small control; count classes, ideal bits, selector/dictionary cost. Test candidate raw threshold 2(n-2)-1 via finite census and cut argument K_n versus K_n-e; seek same-k=1-summary/different successor class under reusable named delete and explain arbitrary histories vs static query. No causal or observed-remove claims.",
-      "status": "ready",
+      "status": "running",
       "stop": "One local deterministic script, <=2M graph/selector refinements plus <=15M direct query checks, stop on mismatch/cap with exact blocker. No larger exhaustive graph, physical benchmarks, CRDT deployment, arbitrary causality, paid compute or novelty claim.",
       "success": "Exact replayable class frontier, minimality/congruence argument, last nonraw pair and separating H,D, explicit reusable-update collision or refutation; compare raw and quotient resource costs, preserve contrary evidence and separate finite evidence from proposed general proof.",
       "target_commit": "28d11043e9227cc2a1b91896d812a3120d825960",
@@ -7524,5 +7564,5 @@
       "target_task": "review:MOSAIC-local-combiner"
     }
   ],
-  "updated_at": "2026-12-14T20:50:44.591743Z"
+  "updated_at": "2026-12-14T21:07:57.471624Z"
 }
