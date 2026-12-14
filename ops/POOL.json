@@ -1377,6 +1377,16 @@
       "task_id": "review:POLIS-one-edit-recourse",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T16:34:19.161604Z",
+      "id": "V2-complete-POLIS-recourse-r54-20261214",
+      "revision": 56,
+      "source_commit": "e34ec3fbffaa48905b845b779c3272d4b7422a41",
+      "source_path": "ops/commands/V2-complete-POLIS-recourse-r54-20261214.json",
+      "task_id": "review:POLIS-one-edit-recourse",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -2327,6 +2337,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-POLIS-recourse-r54-20261214": {
+      "command_blob": "0579bf854cb445d13d199a47a483c6467fdaa81a",
+      "fingerprint": "b50b805ddd56a69676d9e78f4b1a462e47ac35590f459700fcb8f0be911d2b93",
+      "id": "V2-complete-POLIS-recourse-r54-20261214",
+      "recorded_at": "2026-12-14T16:34:19.161604Z",
+      "response": {
+        "result_commit": "50fcab8ef3b8afb69fd33b2314cbf8c49e63862e",
+        "status": "completed",
+        "task_id": "review:POLIS-one-edit-recourse"
+      },
+      "revision": 56,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e34ec3fbffaa48905b845b779c3272d4b7422a41",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-PROTEUS-review-20261214T0932Z": {
       "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
       "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
@@ -2461,7 +2487,7 @@
       "worker": "V3"
     }
   },
-  "revision": 55,
+  "revision": 56,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3685,9 +3711,20 @@
           "progress_at": "2026-12-14T12:10:36.235194Z",
           "recovered_by": "V1",
           "worker": "V1"
+        },
+        {
+          "attempt_id": "V2-POLIS-recourse-review-r54-20261214",
+          "claimed_at": "2026-12-14T16:31:20.940158Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T16:34:19.161604Z",
+          "expires_at": "2026-12-14T18:01:20.940158Z",
+          "generation": 3,
+          "progress_at": "2026-12-14T16:31:20.940158Z",
+          "worker": "V2"
         }
       ],
       "category": "continuation",
+      "completed_at": "2026-12-14T16:34:19.161604Z",
       "contributors": [
         "E2",
         "V1",
@@ -3697,14 +3734,7 @@
       "generation": 3,
       "id": "review:POLIS-one-edit-recourse",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-POLIS-recourse-review-r54-20261214",
-        "claimed_at": "2026-12-14T16:31:20.940158Z",
-        "expires_at": "2026-12-14T18:01:20.940158Z",
-        "generation": 3,
-        "progress_at": "2026-12-14T16:31:20.940158Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [
         {
@@ -3715,9 +3745,29 @@
           "paths": []
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T16:34:19.161604Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "50fcab8ef3b8afb69fd33b2314cbf8c49e63862e",
+        "contributors": [
+          "E2",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "Preserve recourse as distinct from legitimacy and score. Finite evidence supports continuation-sensitive policy questions, not universal one-seat guarantees.",
+        "limitations": "Finite sorted three-active n=6,m=5,k=2 census and deterministic five-active sample only; no general one-seat or core-existence theorem, no multi-edit, strategic, variable-cost, hardware or population inference. Original source inspected but not literally executed; raw score gaps, distinct edge counts and operation-cost ledger not independently compared.",
+        "outcome": "exact bounded recourse replication with policy-induced churn controls",
+        "report_path": "ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/REPORT.md",
+        "result_path": "ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/RESULT.json",
+        "retry_condition": "Synthesis may admit a bounded two-edit greedy-versus-horizon comparison with exact matched score and recourse costs, or park.",
+        "summary": "Independent exact reconstruction matches 210 selected fields across exhaustive, sampled and five named strata; 344754 main eligible transitions, 13025 force one, zero force two; all score/tie excess histograms reproduced. 2820 coalition-first committee checks confirm direct oracle; explicit same-edit forced vs unnecessary double replacement witness.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
@@ -4687,7 +4737,36 @@
         "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/RESULT.json"
       ],
       "target_task": "review:POLIS-incremental-summary"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T16:34:19.161604Z",
+      "generation": 0,
+      "id": "synthesis:review:POLIS-one-edit-recourse",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "50fcab8ef3b8afb69fd33b2314cbf8c49e63862e",
+      "target_paths": [
+        "ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/REPORT.md",
+        "ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/RESULT.json"
+      ],
+      "target_task": "review:POLIS-one-edit-recourse"
     }
   ],
-  "updated_at": "2026-12-14T16:31:20.940158Z"
+  "updated_at": "2026-12-14T16:34:19.161604Z"
 }
