@@ -174,7 +174,7 @@ def main():
             print(cid,receipt['status'])
     # Projection has no admission authority and is refreshed even on a quiet sweep.
     observed=now()
-    head=api.publish(head,{'ops/DIRECTOR.md':render(state,head,main,observed),
+    head=api.publish(head,{'ops/DIRECTOR.md':render(state,head,main,observed,control['workers']),
                            'ops/CAPABILITIES.json':j(state['capabilities'])},
                      'engineering: refresh director and capabilities',main)
     print('Observed revision',state['revision'],'at',observed)

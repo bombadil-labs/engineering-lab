@@ -56,3 +56,25 @@ class Gateway(unittest.TestCase):
   self.assertEqual(r['tasks'][0]['status'],'ready')
   self.assertEqual(r['tasks'][0]['contributors'],['E1'])
   with self.assertRaises(Rejected):apply(r,cmd(r,'E1','complete',cid='late',generation=1),'E1',C,'2026-12-14T12:02:00Z',facts('E1'))
+
+class ReviewRouting(unittest.TestCase):
+    def test_alias_and_full_pool_exclusion(self):
+        from director import render
+        s = bootstrap([packet('first', 'review', ['old-V']),
+                       packet('second', 'review', ['old-V', 'V2'])], SHA, T, [])
+        before = deepcopy(s)
+        report = render(s, SHA, SHA, T, C['workers'])
+        self.assertIn('[first](https://github.com/bombadil-labs/engineering-lab/commit/' + SHA + ') — V2', report)
+        self.assertEqual(report.count('No standing candidate'), 1)
+        self.assertEqual(s, before)
+        for w in ('V1', 'V2'):
+            with self.assertRaisesRegex(Rejected, 'Actual contributor conflict'):
+                apply(s, cmd(s, w, tid='second'), w, C, T, facts(w))
+
+    def test_running_review_is_not_routed_again(self):
+        from director import render
+        s = bootstrap([packet(kind='review')], SHA, T, [])
+        claim = cmd(s, 'V1', data={'independence': {
+            'checked': True, 'target_commit': SHA, 'basis': 'Checked the original author list.'}})
+        running, _ = apply(s, claim, 'V1', C, T, facts('V1'))
+        self.assertNotIn('Review routing', render(running, SHA, SHA, T, C['workers']))
