@@ -1059,6 +1059,16 @@
       "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T13:49:59.148080Z",
+      "id": "E3-complete-BABEL-frontier-synthesis-r43-20261214T1346Z",
+      "revision": 44,
+      "source_commit": "568789965f95d760b0ddfe578a24d9bb13cd47f7",
+      "source_path": "ops/commands/E3-complete-BABEL-frontier-synthesis-r43-20261214T1346Z.json",
+      "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1560,6 +1570,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-BABEL-frontier-synthesis-r43-20261214T1346Z": {
+      "command_blob": "35898e68e523c2dce6f89dcf157c80c09f816441",
+      "fingerprint": "82b393b6309e7b103e649e985856a471f5532c27c90529009b679ddbc7f4e4b7",
+      "id": "E3-complete-BABEL-frontier-synthesis-r43-20261214T1346Z",
+      "recorded_at": "2026-12-14T13:49:59.148080Z",
+      "response": {
+        "result_commit": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
+        "status": "completed",
+        "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 44,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "568789965f95d760b0ddfe578a24d9bb13cd47f7",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -1917,7 +1943,7 @@
       "worker": "V3"
     }
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3603,8 +3629,20 @@
     },
     {
       "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-BABEL-frontier-synthesis-20261214T1346Z",
+          "claimed_at": "2026-12-14T13:47:21.835316Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T13:49:59.148080Z",
+          "expires_at": "2026-12-14T15:17:21.835316Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T13:47:21.835316Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T13:49:59.148080Z",
       "contributors": [
         "E3",
         "V1",
@@ -3616,19 +3654,33 @@
       "generation": 1,
       "id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-BABEL-frontier-synthesis-20261214T1346Z",
-        "claimed_at": "2026-12-14T13:47:21.835316Z",
-        "expires_at": "2026-12-14T15:17:21.835316Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T13:47:21.835316Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "cross-lab",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T13:49:59.148080Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
+        "contributors": [
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision": "continue",
+        "decision_changed": "Distinguish forced common codebook/cut from loss of one nuisance bit at decoding, rather than repeating known-gap sweep or immediately optimizing adaptive policies. Preserve formal provenance blocker. Select exploration category to address a new requirement.",
+        "limitations": "Source-pinned synthesis, not a new experiment or review. Historical contributor attribution unresolved. Fixed 26 data reads, worst deadline 27, buffered delivery and reliable tag are proposed ideal assumptions; no adaptive, general, or hardware result.",
+        "outcome": "finite-frontier-retained-uncertain-gap-test-frozen",
+        "report_path": "ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/RESULT.json",
+        "retry_condition": "Historical approval only with durable original attribution or demonstrably independent reviewer; new experiment requires exact gateway claim and subsequent review. Stop uncertain-gap branch if it does not change a design decision.",
+        "summary": "Retain technically replicated finite latency frontier without independent approval; freeze a matched-budget common-codebook experiment distinguishing unknown gap, reliable gap tag and known-gap optimization.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2e4ac09857e3c76180100bd9b8206683866329fe",
@@ -3637,7 +3689,36 @@
         "ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/RESULT.json"
       ],
       "target_task": "review:TRANSFER-BABEL-latency-frontier"
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T13:49:59.148080Z",
+      "generation": 0,
+      "id": "TRANSFER-BABEL-unknown-gap",
+      "kind": "investigation",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute frozen REPORT.md packet: 80 balanced rotation classes, rules30/45/110, all 48 hidden site/start pairs, 26 data reads, one adversarial flip, common deadline27, one fixed adjacent move k=1..25 dir +/-1, latent g=0/1. For 50 cuts compare separate known-gap graphs, common fixed book with reliable tag, untagged union-traces graph. Up to 200 exact graph solves, 10M total clique nodes/100k per graph. Buffered delivery hides timing; tag outside flip budget explicitly costed. No adaptive policy.",
+      "status": "ready",
+      "stop": "Stop at control discrepancy, declared finite grid or node ceiling; retain bounds on abort. No adaptive follow-on or hardware/novelty/approval claim; stop branch if no meaningful new design decision.",
+      "success": "Reproduce known-gap controls, certify or bound all four optima, check graph inclusions and per-cut inequalities, give attaining cuts/books, and actual cross-gap received-word collision for excluded tagged book if available. Distinguish common cut/book loss from absence of reliable tag; report negative result if no optimum loss.",
+      "target_commit": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
+      "target_paths": [
+        "ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/REPORT.md",
+        "ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T13:47:21.835316Z"
+  "updated_at": "2026-12-14T13:49:59.148080Z"
 }
