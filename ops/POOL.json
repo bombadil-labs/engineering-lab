@@ -748,6 +748,16 @@
       "task_id": "review:PROTEUS-finite-actuation",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T12:06:41.047345Z",
+      "id": "E1-claim-PROTEUS-finite-synthesis-r30-20261214T1206Z",
+      "revision": 31,
+      "source_commit": "26eed18a06a8d35f7c6554b086670ddc2f7b40d6",
+      "source_path": "ops/commands/E1-claim-PROTEUS-finite-synthesis-r30-20261214T1206Z.json",
+      "task_id": "synthesis:review:PROTEUS-finite-actuation",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -795,6 +805,29 @@
       "revision": 21,
       "schema": "engineering-receipt-v1",
       "source_commit": "1043b87ed23bcf1dc4a73530266564496cbf2aab",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-PROTEUS-finite-synthesis-r30-20261214T1206Z": {
+      "command_blob": "35e6182c8420e59d582e815c0bffc49168bb5e9e",
+      "fingerprint": "2c90c0a6ee1f37b75459271a20c714d8c74cc99667bdd0f123a471d8c55759ea",
+      "id": "E1-claim-PROTEUS-finite-synthesis-r30-20261214T1206Z",
+      "recorded_at": "2026-12-14T12:06:41.047345Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PROTEUS-finite-synthesis-20261214T1206Z",
+          "claimed_at": "2026-12-14T12:06:41.047345Z",
+          "expires_at": "2026-12-14T13:36:41.047345Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:06:41.047345Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PROTEUS-finite-actuation"
+      },
+      "revision": 31,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "26eed18a06a8d35f7c6554b086670ddc2f7b40d6",
       "status": "accepted",
       "worker": "E1"
     },
@@ -1338,7 +1371,7 @@
       "worker": "V3"
     }
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2583,15 +2616,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T11:50:03.462101Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PROTEUS-finite-actuation",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-PROTEUS-finite-synthesis-20261214T1206Z",
+        "claimed_at": "2026-12-14T12:06:41.047345Z",
+        "expires_at": "2026-12-14T13:36:41.047345Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T12:06:41.047345Z",
+        "worker": "E1"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "362642d9ae43cdf8211b86affe14fda25433b232",
@@ -2602,5 +2642,5 @@
       "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T11:50:03.462101Z"
+  "updated_at": "2026-12-14T12:06:41.047345Z"
 }
