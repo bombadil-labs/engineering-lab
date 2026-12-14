@@ -1,0 +1,110 @@
+{
+  "task_id": "LOOM-merge-adequacy",
+  "attempt_id": "E1-LOOM-r82-20261214",
+  "worker": "E1",
+  "target_commit": "64dd64f23d8c7bd9d53d7d4ec7bacab547da9f5f",
+  "contributors": [
+    "E1",
+    "E3"
+  ],
+  "summary": "Exhaustive 1024-graph census: exact minimal union-compatible Q0 quotient 38 states (6 bits), Q0 plus any one global named deletion 305 states (9 bits). Terminal-saturated partitions and their eleven-coordinate vector respectively realize exactly those fibers. Current-answer vectors and ordinary partitions fail the full query; explicit witnesses. Raw 10-bit mask not necessary.",
+  "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered.",
+  "outcome": "exact-finite-operation-relative-merge-quotient-with-collision-witnesses",
+  "evidence_class": "Executed complete finite census, exact equality, independent BFS-vs-partition control and congruence proof; unreviewed",
+  "commands_executed": [
+    "Executed loom.js run() via Function(code + ';return run()')() in V8 after accepted claim; wrote script and JSON results",
+    "Read exact method and exchange contract pins"
+  ],
+  "replay_paths": [
+    "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/loom.js",
+    "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/results.json"
+  ],
+  "resource_cost": "11,534,336 base selector lookups, 2,097,152 paired join checks, 11,264 BFS/partition comparisons, 12,288 representation/signature state visits; no paid compute.",
+  "counterevidence": [
+    "G=0 versus G'=1; shared current 11-answer vector zero; continuation H=64 distinguishes Q0.",
+    "G=3 versus G'=17 same component partition; H=66, delete 01 distinguishes.",
+    "G=8 versus G'=9 terminal-saturated top; H=64, delete 04 distinguishes.",
+    "G=11 and G'=25 share full signature, refuting raw-state necessity."
+  ],
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "initial_pool": "eb0d2fa9ec65590ba3d66bfe0c602302e43c59d3",
+    "claim_receipt": "7c88ff77486900f4bb45fb3a296e5509c8499c19",
+    "frozen": "64dd64f23d8c7bd9d53d7d4ec7bacab547da9f5f",
+    "executed_results": "50d62d3eab488582247529807e5ff821e3a17b3e"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "LOOM-01-continuation-quotient",
+      "desired_capability": "Exact terminal connectivity and single named global edge-removal queries after replicated union, without edge reconstruction",
+      "representations": [
+        "terminal-saturated component partition",
+        "pointwise vector of eleven saturated partitions",
+        "exact continuation signature class index"
+      ],
+      "operations": [
+        "union",
+        "partition equivalence closure",
+        "pointwise join",
+        "global removal query"
+      ],
+      "substrate": "finite simple undirected labeled 5-vertex graph",
+      "observation_control": "Q0 and optional one global named deletion, common encoding for arbitrary overlapping replicas",
+      "performance": "38/305 exact minimal states, 6/9 ideal fixed bits vs raw 10; 52 ordinary partition states; marginal full vector 42 states insufficient",
+      "precision_resources": "Exact index dictionary and merge implementation needed; selector 4 bits separately; straightforward partition encodings 15/165 bits",
+      "dependencies": [
+        "union semilattice",
+        "global removal distributes over union",
+        "fixed vertex labels and terminal pair"
+      ],
+      "demonstrations": [
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/loom.js",
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/results.json"
+      ],
+      "failure_modes": [
+        "marginal answer collisions after merge",
+        "partition loses edge-removal distinctions",
+        "saturation loses deletion-sensitive state"
+      ],
+      "obstacles": [
+        "dynamic observed-remove semantics untested",
+        "index dictionary may dominate savings"
+      ],
+      "retry_conditions": [
+        "independent review; new explicit bounded query family if warranted"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately."
+        }
+      ],
+      "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately."
+      },
+      "claim": "A finite operation-relative adequate summary can be minimized by complete continuation signatures; union induces congruence. Changing query algebra changes quotient cardinality, 38 to 305 here.",
+      "disposition": "Method lead only; no external assignment."
+    }
+  ]
+}
