@@ -1,19 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T18:22:54.076060Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 72
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/bda7ee0f474469ac4b5f593c8d6dfa169153ca56/ops/POOL.json)
+Observed: 2026-12-14T18:28:42.358872Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 73
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7a2eb4dfb50817f30962476bebc32f2950932c89/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 4h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MOSAIC-butterfly-failure-domain | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MOSAIC-butterfly-failure-domain | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:MOSAIC-butterfly-failure-domain](https://github.com/bombadil-labs/engineering-lab/commit/344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:POLIS-two-edit-information: Preserve scoped upheld core-only causal obstruction, independent 1396-profile reconstruction (164772 prefixes, 2965896 paths per regime), L worst regret 336/60/60 and S 20876/20876/20876, 276 avoidable tie cases versus disjoint optimum-set witness. P; reviewed-causal-information-obstruction-preserved-parked; limits: Synthesis, not independent review or new numerical replay. Exact finite prefix; 320 profiles and all five-active main sample paths untested, no prevalence, randomized or longer-horizon result; prior score/ledger and auxiliary controls not all indepen; [report](https://github.com/bombadil-labs/engineering-lab/blob/507757a5f23044b46db6a32b61a6b8db5a15f94a/ops/runs/synthesis:review:POLIS-two-edit-information/E2-POLIS-two-edit-synthesis-r70-20261214/REPORT.md).
@@ -36,7 +35,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 34, 'complete': 33, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
+Accepted command counts: {'claim': 35, 'complete': 33, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
 Rejected commands: 2.
 Completed investigation categories: {'continuation': 6, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
