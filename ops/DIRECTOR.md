@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T16:46:31.687951Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 58
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c013803b8f0c8726781d83d7631a7354e709b4b4/ops/POOL.json)
+Observed: 2026-12-14T17:04:25.538070Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 59
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/67f409b2f8f6e081e17ef6693fa3a7e0b97b87dc/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:PROTEUS-pair-adequacy | ready / 3h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 2h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute exact frozen two-edit packet in synthesis REPORT.md; n=6,m=5,k=2, 1716 three-active sorted profiles and 128 fixed LCG five-active draws; all ordered two toggles and pre-core incumbents. Compare greedy, robust tie, robust unrestricted, clairvo |
+| POLIS-two-edit-information | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute exact frozen two-edit packet in synthesis REPORT.md; n=6,m=5,k=2, 1716 three-active sorted profiles and 128 fixed LCG five-active draws; all ordered two toggles and pre-core incumbents. Compare greedy, robust tie, robust unrestricted, clairvo |
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:POLIS-one-edit-recourse: V2 upheld exact one-edit recourse: 344754 main transitions, 13025 forced one, none forced two in frozen scope; core-filtered score and fallback cause avoidable churn. Continue one bounded two-edit test separating deterministic causal greedy, robust t; reviewed-recourse-preserved-continuation-information-gap-packet; limits: Source-pinned synthesis only; no new numerical execution, no independent review by E3. Finite synthetic model, no universal guarantee, real institutions, strategy, randomization or measured cost. V1 recovery history preserved; original raw score gap ; [report](https://github.com/bombadil-labs/engineering-lab/blob/7ca21c4a4dc138449b9a42a623bdbcad3f5990fe/ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T16:46:31.687951Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 28, 'complete': 27, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 29, 'complete': 27, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
