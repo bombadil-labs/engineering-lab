@@ -1131,6 +1131,60 @@
       "source_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
       "source_task": "MOSAIC-local-combiner",
       "substrate": "finite binary butterfly DAG"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/loom.js",
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/results.json"
+      ],
+      "dependencies": [
+        "union semilattice",
+        "global removal distributes over union",
+        "fixed vertex labels and terminal pair"
+      ],
+      "desired_capability": "Exact terminal connectivity and single named global edge-removal queries after replicated union, without edge reconstruction",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "marginal answer collisions after merge",
+        "partition loses edge-removal distinctions",
+        "saturation loses deletion-sensitive state"
+      ],
+      "id": "LOOM-01-continuation-quotient",
+      "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered.",
+      "observation_control": "Q0 and optional one global named deletion, common encoding for arbitrary overlapping replicas",
+      "obstacles": [
+        "dynamic observed-remove semantics untested",
+        "index dictionary may dominate savings"
+      ],
+      "operations": [
+        "union",
+        "partition equivalence closure",
+        "pointwise join",
+        "global removal query"
+      ],
+      "performance": "38/305 exact minimal states, 6/9 ideal fixed bits vs raw 10; 52 ordinary partition states; marginal full vector 42 states insufficient",
+      "precision_resources": "Exact index dictionary and merge implementation needed; selector 4 bits separately; straightforward partition encodings 15/165 bits",
+      "representations": [
+        "terminal-saturated component partition",
+        "pointwise vector of eleven saturated partitions",
+        "exact continuation signature class index"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent review; new explicit bounded query family if warranted"
+      ],
+      "review_verdict": null,
+      "source_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
+      "source_task": "LOOM-merge-adequacy",
+      "substrate": "finite simple undirected labeled 5-vertex graph"
     }
   ],
   "events": [
@@ -1963,6 +2017,16 @@
       "task_id": "LOOM-merge-adequacy",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T20:10:03.001809Z",
+      "id": "E1-complete-LOOM-r83-20261214",
+      "revision": 84,
+      "source_commit": "ec398c869585b8bc5097b08658430ff2cd4da64b",
+      "source_path": "ops/commands/E1-complete-LOOM-r83-20261214.json",
+      "task_id": "LOOM-merge-adequacy",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -2187,6 +2251,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LOOM-r83-20261214": {
+      "command_blob": "c3be108adc7ce04af8e870dc86e2f35fb59c08cf",
+      "fingerprint": "d86afbd82fce873a06cbbc123f184533b87dc4094c4371d5b2f77f34106bca8b",
+      "id": "E1-complete-LOOM-r83-20261214",
+      "recorded_at": "2026-12-14T20:10:03.001809Z",
+      "response": {
+        "result_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
+        "status": "completed",
+        "task_id": "LOOM-merge-adequacy"
+      },
+      "revision": 84,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ec398c869585b8bc5097b08658430ff2cd4da64b",
       "status": "accepted",
       "worker": "E1"
     },
@@ -3678,7 +3758,7 @@
       "worker": "V3"
     }
   },
-  "revision": 83,
+  "revision": 84,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6891,8 +6971,20 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LOOM-r82-20261214",
+          "claimed_at": "2026-12-14T20:07:20.802206Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T20:10:03.001809Z",
+          "expires_at": "2026-12-14T21:37:20.802206Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T20:07:20.802206Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T20:10:03.001809Z",
       "contributors": [
         "E3"
       ],
@@ -6900,27 +6992,115 @@
       "generation": 1,
       "id": "LOOM-merge-adequacy",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-LOOM-r82-20261214",
-        "claimed_at": "2026-12-14T20:07:20.802206Z",
-        "expires_at": "2026-12-14T21:37:20.802206Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T20:07:20.802206Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T20:10:03.001809Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/loom.js",
+              "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/results.json"
+            ],
+            "dependencies": [
+              "union semilattice",
+              "global removal distributes over union",
+              "fixed vertex labels and terminal pair"
+            ],
+            "desired_capability": "Exact terminal connectivity and single named global edge-removal queries after replicated union, without edge reconstruction",
+            "failure_modes": [
+              "marginal answer collisions after merge",
+              "partition loses edge-removal distinctions",
+              "saturation loses deletion-sensitive state"
+            ],
+            "id": "LOOM-01-continuation-quotient",
+            "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered.",
+            "observation_control": "Q0 and optional one global named deletion, common encoding for arbitrary overlapping replicas",
+            "obstacles": [
+              "dynamic observed-remove semantics untested",
+              "index dictionary may dominate savings"
+            ],
+            "operations": [
+              "union",
+              "partition equivalence closure",
+              "pointwise join",
+              "global removal query"
+            ],
+            "performance": "38/305 exact minimal states, 6/9 ideal fixed bits vs raw 10; 52 ordinary partition states; marginal full vector 42 states insufficient",
+            "precision_resources": "Exact index dictionary and merge implementation needed; selector 4 bits separately; straightforward partition encodings 15/165 bits",
+            "representations": [
+              "terminal-saturated component partition",
+              "pointwise vector of eleven saturated partitions",
+              "exact continuation signature class index"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent review; new explicit bounded query family if warranted"
+            ],
+            "substrate": "finite simple undirected labeled 5-vertex graph"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
+        "contributors": [
+          "E1",
+          "E3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered.",
+        "outcome": "exact-finite-operation-relative-merge-quotient-with-collision-witnesses",
+        "report_path": "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/REPORT.md",
+        "result_path": "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exhaustive 1024-graph census: exact minimal union-compatible Q0 quotient 38 states (6 bits), Q0 plus any one global named deletion 305 states (9 bits). Terminal-saturated partitions and their eleven-coordinate vector respectively realize exactly those fibers. Current-answer vectors and ordinary partitions fail the full query; explicit witnesses. Raw 10-bit mask not necessary.",
+        "worker": "E1"
+      },
       "scope": "Finite reference benchmark: simple undirected labeled graphs on five vertices (s=0,t=4), 10 possible edges, all 1024 masks. Two replicas hold arbitrary overlapping edge sets G,H; merge is set union (duplicates idempotent); no causality, clocks, identity of replicas, or observed-remove semantics. Query Q0 is s-t connectivity after merge. Q1(e) is s-t connectivity after merge followed by one global removal of named edge e from the merged set (including absent edges); also Q0 as no-delete case. The edge label is supplied reliably to both architectures and priced separately. Reference raw 10-bit edge mask and BFS. Compare (a) current Q0 bit, (b) current 11-bit Q0/Q1 vector, (c) ordinary component partition with exact partition join, (d) terminal-saturated partition (collapse all s-t connected states to top) with exact join, and (e) vector of terminal-saturated partitions for no-delete and each named deletion, joined pointwise because global removal distributes over union; report both straightforward encodings and exact number of reachable states, ceil(log2(count)) as ideal fixed-width class-index cost only, no hidden free dictionary assumption. Derive the exact coarsest merge-compatible summary for each query family by grouping G according to complete continuation signature over all H (and all 11 deletion selectors for Q1), compare against representation fibers, and verify congruence via exact paired-union checks or a written proof backed by exhaustive signature checks. Report explicit same-summary/different-future-answer witnesses for failed representations, check duplicate merge G union G, commutativity and associativity by construction or finite verification, compare marginal Q1 vector vs continuation-sensitive Q1 class; if minimal class count equals raw state count, prove finite lower bound on exact deterministic same-summary-per-replica protocols for this query family, otherwise report actual savings and construction. Distinguish a single global removal query from dynamic deletion/re-addition or tombstone CRDTs; do not claim to solve observed-remove replication. Pinned Research Lab method catalog 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json, revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (historical W2/W3 summary-collision evidence; extend target to complete continuation signature, not a claim that method itself minimizes bisimulation). Exchange contract main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. Known component-partition join is reference, not novelty.",
       "selection_reason": "Pinned r79 has no owned or ready engineer tasks; Mosaic review is ready and has V1/V3 candidates, Babel review is separately excluded. New obstacle benchmark for exact distributed graph-state summaries, not a continuation of or adoption of Mosaic, Babel, Polis or Proteus results. Original design E3, no standing reviewer contributed; actual independence still required. Completed category counts 7 continuation / 4 exploration / 1 obstacle. Method-use attribution below; no prior engineering experimental result adopted.",
-      "status": "running",
+      "status": "completed",
       "stop": "At most 1024 graph masks × 1024 continuation masks × 11 selectors = 11,534,336 base exact lookups plus <=30 million total comparisons/union checks; precompute BFS for each graph/selector, exact signatures with no probabilistic collision assumption. Stop on inconsistent oracle, ceiling, or completed finite comparison. No larger graphs, arbitrary edit histories, CRDT implementation/deployment, asymptotic cost advantage, real network benchmark or new theorem claim in this checkpoint.",
       "success": "One exact reproducible census with domain count, full-signature equality using exact bytes not hash-only, independent BFS/control on small subset, class counts, explicit witnesses, cost comparison including dictionary/label caveats, and precise changed belief about operation-relative compression. Preserve evidence of any counterexample to claimed join. Record capability evidence and exchange lead only if warranted. Review path available subject to actual contribution checks.",
       "target_commit": "64dd64f23d8c7bd9d53d7d4ec7bacab547da9f5f",
       "target_paths": [
         "ops/commands/E3-propose-LOOM-merge-adequacy-r79-20261214.json"
       ]
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E3"
+      ],
+      "created_at": "2026-12-14T20:10:03.001809Z",
+      "generation": 0,
+      "id": "review:LOOM-merge-adequacy",
+      "kind": "review",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
+      "target_paths": [
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/REPORT.md",
+        "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/RESULT.json"
+      ],
+      "target_task": "LOOM-merge-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T20:07:20.802206Z"
+  "updated_at": "2026-12-14T20:10:03.001809Z"
 }
