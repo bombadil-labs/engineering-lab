@@ -1357,6 +1357,16 @@
       "task_id": "synthesis:review:POLIS-incremental-summary",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T16:16:23.405935Z",
+      "id": "V1-recover-POLIS-recourse-r53-20261214T1615Z",
+      "revision": 54,
+      "source_commit": "de5299bb9b3624a2da5158b007764dea9188d931",
+      "source_path": "ops/commands/V1-recover-POLIS-recourse-r53-20261214T1615Z.json",
+      "task_id": "review:POLIS-one-edit-recourse",
+      "type": "recover",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -2128,6 +2138,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-recover-POLIS-recourse-r53-20261214T1615Z": {
+      "command_blob": "473594edf176bcd1035145eb74358a70a37cb901",
+      "fingerprint": "dad08c8de4a6a7a61a3b8eba1b6781366ffcc5e7efe6f67c354e38f611f4a689",
+      "id": "V1-recover-POLIS-recourse-r53-20261214T1615Z",
+      "recorded_at": "2026-12-14T16:16:23.405935Z",
+      "response": {
+        "saved_paths": 0,
+        "status": "ready",
+        "task_id": "review:POLIS-one-edit-recourse"
+      },
+      "revision": 54,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "de5299bb9b3624a2da5158b007764dea9188d931",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V2-claim-BABEL-baseline-20261214T1033Z": {
       "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
       "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
@@ -2402,7 +2428,7 @@
       "worker": "V3"
     }
   },
-  "revision": 53,
+  "revision": 54,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3615,29 +3641,43 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-POLIS-recourse-20261214T1208Z",
+          "claimed_at": "2026-12-14T12:10:36.235194Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-14T16:16:23.405935Z",
+          "expires_at": "2026-12-14T13:40:36.235194Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:10:36.235194Z",
+          "recovered_by": "V1",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E2",
+        "V1",
         "V3"
       ],
       "created_at": "2026-12-14T11:30:45.885994Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:POLIS-one-edit-recourse",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-POLIS-recourse-20261214T1208Z",
-        "claimed_at": "2026-12-14T12:10:36.235194Z",
-        "expires_at": "2026-12-14T13:40:36.235194Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T12:10:36.235194Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "polis",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V1-POLIS-recourse-20261214T1208Z",
+          "final_result": false,
+          "head": "de5299bb9b3624a2da5158b007764dea9188d931",
+          "lane": "ops/commands-v1",
+          "paths": []
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
@@ -4609,5 +4649,5 @@
       "target_task": "review:POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T15:41:34.460964Z"
+  "updated_at": "2026-12-14T16:16:23.405935Z"
 }
