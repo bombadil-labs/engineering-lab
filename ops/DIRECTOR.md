@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T12:26:11.071722Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 35
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/975b48d83329ef741dc379288e9d3afe8b6ae923/ops/POOL.json)
+Observed: 2026-12-14T12:41:10.700003Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 36
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/78ebd11846a614ae28001a10537e73cf76d16ff2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:POLIS-one-edit-recourse | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certi |
+| review:POLIS-one-edit-recourse | running / 1h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| TRANSFER-BABEL-latency-frontier | running / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certi |
 
 ## Recent evidence, decisions and negative results
 - synthesis:BABEL-moving-review: Park original moving-observer approval while retaining technically reproduced no-gap thresholds 26 (free ten-message book) and 29 (retaining original nine). Existing latency-frontier owns the next fixed-cost test. Give an exact prospective corrupted-; replicated-fixed-motion-evidence-parked-provenance-and-frontier-gates; limits: Synthesis of pinned records and a written finite criterion only, no fresh replay, no formal independent approval. Original contributor attribution unresolved. Adaptive gain, hardware, runtime and all-book capacity gain not established; fixed-cut dire; [report](https://github.com/bombadil-labs/engineering-lab/blob/3329f9a2a50d93f52bc66143f31e8cc9629139bd/ops/runs/synthesis:BABEL-moving-review/E2-BABEL-motion-synthesis-20261214T1223Z/REPORT.md).
@@ -23,7 +23,7 @@ Observed: 2026-12-14T12:26:11.071722Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 18, 'complete': 17}.
+Accepted command counts: {'claim': 19, 'complete': 17}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 4, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
