@@ -188,6 +188,16 @@
       "task_id": "PROTEUS-control",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T09:22:27.461556Z",
+      "id": "E2-claim-POLIS-control-20261214T0921Z",
+      "revision": 3,
+      "source_commit": "1e6cb5719f5dee50947c91714dd7e7ecd9bcb565",
+      "source_path": "ops/commands/E2-claim-POLIS-control-20261214T0921Z.json",
+      "task_id": "POLIS-control",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -230,9 +240,32 @@
       "source_commit": "ece2eab0a3e31c33f70865aad601c153b98a373d",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E2-claim-POLIS-control-20261214T0921Z": {
+      "command_blob": "491c34c29df9deff01e725fc67cc4ea4eaedd259",
+      "fingerprint": "9ca019eb45fa54efb918bc2f92a47c1dd00cf48a36adaccc58f028eacb38af44",
+      "id": "E2-claim-POLIS-control-20261214T0921Z",
+      "recorded_at": "2026-12-14T09:22:27.461556Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-POLIS-control-20261214T0921Z",
+          "claimed_at": "2026-12-14T09:22:27.461556Z",
+          "expires_at": "2026-12-14T10:52:27.461556Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:22:27.461556Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "POLIS-control"
+      },
+      "revision": 3,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1e6cb5719f5dee50947c91714dd7e7ecd9bcb565",
+      "status": "accepted",
+      "worker": "E2"
     }
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -393,15 +426,22 @@
       "category": "continuation",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
-      "generation": 0,
+      "generation": 1,
       "id": "POLIS-control",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-POLIS-control-20261214T0921Z",
+        "claimed_at": "2026-12-14T09:22:27.461556Z",
+        "expires_at": "2026-12-14T10:52:27.461556Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T09:22:27.461556Z",
+        "worker": "E2"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Implement two independent small exact core-checkers on six-voter, five-project, two-seat synthetic profiles; test quota equality and empty ballots before temporal churn.",
-      "status": "ready",
+      "status": "running",
       "stop": "If formulations disagree, preserve the smallest discrepancy and narrow the claim.",
       "success": "Reproducible checker and explicit blocking witnesses/stable examples.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -460,5 +500,5 @@
       "target_task": "PROTEUS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:14:19.749609Z"
+  "updated_at": "2026-12-14T09:22:27.461556Z"
 }
