@@ -416,6 +416,16 @@
       "task_id": "synthesis:review:POLIS-control",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T10:29:34.376163Z",
+      "id": "E2-complete-POLIS-synthesis-20261214T1026Z",
+      "revision": 14,
+      "source_commit": "2b005342893047f437de9e7920b0966bf8af83c2",
+      "source_path": "ops/commands/E2-complete-POLIS-synthesis-20261214T1026Z.json",
+      "task_id": "synthesis:review:POLIS-control",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -560,6 +570,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-POLIS-synthesis-20261214T1026Z": {
+      "command_blob": "c44a14949b5c450ed230dcaa180cebe293865cae",
+      "fingerprint": "b72ca90e02abb868064887a70ccf9511cc2f135ce78bda484931d832db7524cd",
+      "id": "E2-complete-POLIS-synthesis-20261214T1026Z",
+      "recorded_at": "2026-12-14T10:29:34.376163Z",
+      "response": {
+        "result_commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
+        "status": "completed",
+        "task_id": "synthesis:review:POLIS-control"
+      },
+      "revision": 14,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2b005342893047f437de9e7920b0966bf8af83c2",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E3-claim-TRANSFER-scout-r6-20261214T0946Z": {
       "command_blob": "6e01f9216a9d8fb3097ddb19373a4c21d3c9204d",
       "fingerprint": "96fd38729aa7f35543b4f7a373c32674e60c43751bd5a5e12975c4ea8b199c7d",
@@ -678,7 +704,7 @@
       "worker": "V3"
     }
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1219,8 +1245,20 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-POLIS-synthesis-20261214T1026Z",
+          "claimed_at": "2026-12-14T10:27:17.802984Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T10:29:34.376163Z",
+          "expires_at": "2026-12-14T11:57:17.802984Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:27:17.802984Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T10:29:34.376163Z",
       "contributors": [
         "E2",
         "V3"
@@ -1229,19 +1267,30 @@
       "generation": 1,
       "id": "synthesis:review:POLIS-control",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-POLIS-synthesis-20261214T1026Z",
-        "claimed_at": "2026-12-14T10:27:17.802984Z",
-        "expires_at": "2026-12-14T11:57:17.802984Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T10:27:17.802984Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T10:29:34.376163Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
+        "contributors": [
+          "E2",
+          "V3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Use the reviewed alternative-first oracle for adaptation; separate unavoidable legitimacy-preserving changes from score-priority and tie-induced changes rather than treating total turnover as the cost of democracy.",
+        "limitations": "Synthesis only; no new dynamic computation, universal core existence, runtime, strategic, variable-cost, multi-step or actual community claim. Original full five-candidate domain sampled.",
+        "outcome": "reviewed-static-baseline-accepted-next-dynamic-recourse-gate",
+        "report_path": "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/RESULT.json",
+        "retry_condition": "After one bounded exact/sampled one-edit test and independent review, continue only if meaningful forced recourse or policy excess motivates a multi-step question, otherwise park.",
+        "summary": "Accept independently upheld static checker and tally counterexample; freeze exact one-edit minimum-recourse experiment against retention, static core, unrestricted approval and core-filtered approval policies, decomposing forced, score-priority and tie-induced churn.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
@@ -1303,7 +1352,33 @@
         "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/REPORT.md",
         "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T10:29:34.376163Z",
+      "generation": 0,
+      "id": "POLIS-one-edit-recourse",
+      "kind": "investigation",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate. All pre-core committees; exact post-core oracle, retention, static core, approval and core-filtered approval policies; decompose forced/score/tie churn. Cache sorted profiles, retain indexed edge multiplicities, verify witnesses via coalition-first checker.",
+      "status": "ready",
+      "stop": "Stop after frozen one-edit census/sample or smallest checker discrepancy; no post-hoc optimization, multi-step, strategic, variable-cost, universal existence or hardware claim.",
+      "success": "Reproducible exact histograms and smallest witnesses or scoped absence, separate no-core and invalid selections, distinguish exhaustive from sampled strata, verify decisive witnesses and 100 cached profiles per stratum.",
+      "target_commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
+      "target_paths": [
+        "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/REPORT.md",
+        "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T10:27:17.802984Z"
+  "updated_at": "2026-12-14T10:29:34.376163Z"
 }
