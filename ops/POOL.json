@@ -1953,6 +1953,16 @@
       "task_id": "review:MOSAIC-local-combiner",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T20:07:20.802206Z",
+      "id": "E1-claim-LOOM-r82-20261214",
+      "revision": 83,
+      "source_commit": "4b46842f993f7973d0c1e912d0bbda47800084e3",
+      "source_path": "ops/commands/E1-claim-LOOM-r82-20261214.json",
+      "task_id": "LOOM-merge-adequacy",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -1977,6 +1987,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LOOM-r82-20261214": {
+      "command_blob": "aa294e449344fb18fb5656a99c5000a8efc3de48",
+      "fingerprint": "fcea14c624890000632bbfef8111363b63077d7dd15fbc4df8d3c91501ac081f",
+      "id": "E1-claim-LOOM-r82-20261214",
+      "recorded_at": "2026-12-14T20:07:20.802206Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LOOM-r82-20261214",
+          "claimed_at": "2026-12-14T20:07:20.802206Z",
+          "expires_at": "2026-12-14T21:37:20.802206Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T20:07:20.802206Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "LOOM-merge-adequacy"
+      },
+      "revision": 83,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4b46842f993f7973d0c1e912d0bbda47800084e3",
       "status": "accepted",
       "worker": "E1"
     },
@@ -3645,7 +3678,7 @@
       "worker": "V3"
     }
   },
-  "revision": 82,
+  "revision": 83,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6864,16 +6897,23 @@
         "E3"
       ],
       "created_at": "2026-12-14T19:46:45.919107Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LOOM-merge-adequacy",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LOOM-r82-20261214",
+        "claimed_at": "2026-12-14T20:07:20.802206Z",
+        "expires_at": "2026-12-14T21:37:20.802206Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T20:07:20.802206Z",
+        "worker": "E1"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Finite reference benchmark: simple undirected labeled graphs on five vertices (s=0,t=4), 10 possible edges, all 1024 masks. Two replicas hold arbitrary overlapping edge sets G,H; merge is set union (duplicates idempotent); no causality, clocks, identity of replicas, or observed-remove semantics. Query Q0 is s-t connectivity after merge. Q1(e) is s-t connectivity after merge followed by one global removal of named edge e from the merged set (including absent edges); also Q0 as no-delete case. The edge label is supplied reliably to both architectures and priced separately. Reference raw 10-bit edge mask and BFS. Compare (a) current Q0 bit, (b) current 11-bit Q0/Q1 vector, (c) ordinary component partition with exact partition join, (d) terminal-saturated partition (collapse all s-t connected states to top) with exact join, and (e) vector of terminal-saturated partitions for no-delete and each named deletion, joined pointwise because global removal distributes over union; report both straightforward encodings and exact number of reachable states, ceil(log2(count)) as ideal fixed-width class-index cost only, no hidden free dictionary assumption. Derive the exact coarsest merge-compatible summary for each query family by grouping G according to complete continuation signature over all H (and all 11 deletion selectors for Q1), compare against representation fibers, and verify congruence via exact paired-union checks or a written proof backed by exhaustive signature checks. Report explicit same-summary/different-future-answer witnesses for failed representations, check duplicate merge G union G, commutativity and associativity by construction or finite verification, compare marginal Q1 vector vs continuation-sensitive Q1 class; if minimal class count equals raw state count, prove finite lower bound on exact deterministic same-summary-per-replica protocols for this query family, otherwise report actual savings and construction. Distinguish a single global removal query from dynamic deletion/re-addition or tombstone CRDTs; do not claim to solve observed-remove replication. Pinned Research Lab method catalog 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json, revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (historical W2/W3 summary-collision evidence; extend target to complete continuation signature, not a claim that method itself minimizes bisimulation). Exchange contract main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. Known component-partition join is reference, not novelty.",
       "selection_reason": "Pinned r79 has no owned or ready engineer tasks; Mosaic review is ready and has V1/V3 candidates, Babel review is separately excluded. New obstacle benchmark for exact distributed graph-state summaries, not a continuation of or adoption of Mosaic, Babel, Polis or Proteus results. Original design E3, no standing reviewer contributed; actual independence still required. Completed category counts 7 continuation / 4 exploration / 1 obstacle. Method-use attribution below; no prior engineering experimental result adopted.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 1024 graph masks × 1024 continuation masks × 11 selectors = 11,534,336 base exact lookups plus <=30 million total comparisons/union checks; precompute BFS for each graph/selector, exact signatures with no probabilistic collision assumption. Stop on inconsistent oracle, ceiling, or completed finite comparison. No larger graphs, arbitrary edit histories, CRDT implementation/deployment, asymptotic cost advantage, real network benchmark or new theorem claim in this checkpoint.",
       "success": "One exact reproducible census with domain count, full-signature equality using exact bytes not hash-only, independent BFS/control on small subset, class counts, explicit witnesses, cost comparison including dictionary/label caveats, and precise changed belief about operation-relative compression. Preserve evidence of any counterexample to claimed join. Record capability evidence and exchange lead only if warranted. Review path available subject to actual contribution checks.",
       "target_commit": "64dd64f23d8c7bd9d53d7d4ec7bacab547da9f5f",
@@ -6882,5 +6922,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T19:50:34.401159Z"
+  "updated_at": "2026-12-14T20:07:20.802206Z"
 }
