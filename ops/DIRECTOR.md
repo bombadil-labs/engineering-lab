@@ -1,20 +1,19 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T22:48:00.319505Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 104
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3005d1331b4cce78ed157a7ee87c58173263397f/ops/POOL.json)
+Observed: 2026-12-14T22:53:36.014650Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 105
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8c6affe103a0449176e85cc505d0702379ce79ae/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 8h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LOOM-deletion-budget-frontier | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LOOM-deletion-budget-frontier | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-epoch-reuse | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LOOM-deletion-budget-frontier](https://github.com/bombadil-labs/engineering-lab/commit/861f093326eedb99c58f1e74b6592a2f9954a9d5) — V1, V3
 - [review:LATCH-epoch-reuse](https://github.com/bombadil-labs/engineering-lab/commit/c607c21352104a552f6d47df44e27b67db6c5b00) — V1, V3
 
 ## Recent evidence, decisions and negative results
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 47, 'complete': 46, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
+Accepted command counts: {'claim': 48, 'complete': 46, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 9, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
