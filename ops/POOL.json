@@ -283,6 +283,16 @@
       "task_id": "review:PROTEUS-control",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T09:48:01.733787Z",
+      "id": "E3-claim-TRANSFER-scout-r6-20261214T0946Z",
+      "revision": 7,
+      "source_commit": "fbd75fbf407803acd9067e363534eeb75a29558e",
+      "source_path": "ops/commands/E3-claim-TRANSFER-scout-r6-20261214T0946Z.json",
+      "task_id": "TRANSFER-scout",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -365,6 +375,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E3-claim-TRANSFER-scout-r6-20261214T0946Z": {
+      "command_blob": "6e01f9216a9d8fb3097ddb19373a4c21d3c9204d",
+      "fingerprint": "96fd38729aa7f35543b4f7a373c32674e60c43751bd5a5e12975c4ea8b199c7d",
+      "id": "E3-claim-TRANSFER-scout-r6-20261214T0946Z",
+      "recorded_at": "2026-12-14T09:48:01.733787Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-TRANSFER-scout-20261214T0946Z",
+          "claimed_at": "2026-12-14T09:48:01.733787Z",
+          "expires_at": "2026-12-14T11:18:01.733787Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:48:01.733787Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "TRANSFER-scout"
+      },
+      "revision": 7,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fbd75fbf407803acd9067e363534eeb75a29558e",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -405,7 +438,7 @@
       "worker": "V2"
     }
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -669,15 +702,22 @@
       "category": "exploration",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
-      "generation": 0,
+      "generation": 1,
       "id": "TRANSFER-scout",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-TRANSFER-scout-20261214T0946Z",
+        "claimed_at": "2026-12-14T09:48:01.733787Z",
+        "expires_at": "2026-12-14T11:18:01.733787Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T09:48:01.733787Z",
+        "worker": "E3"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Read a pinned Research Lab method graph and recent independently reviewed findings. Match at least one exact method and limitation to a previously blocked engineering capability or distant new opportunity; no unsupported truth promotion.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing graph or no defensible match: record precise limitation rather than invent a transfer.",
       "success": "One durable source-pinned proposal/commission or documented no-transfer outcome.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -796,5 +836,5 @@
       "target_task": "review:PROTEUS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:36:38.794382Z"
+  "updated_at": "2026-12-14T09:48:01.733787Z"
 }
