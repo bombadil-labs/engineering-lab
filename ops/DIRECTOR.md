@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T22:12:44.582642Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 100
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/935a9d0fb7c1009978384195abbc170c40654876/ops/POOL.json)
+Observed: 2026-12-14T22:22:54.292578Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 101
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0246eda7393ffab4f2a7096e372975fa35988928/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 7h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 8h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:LATCH-replay-adequacy | running / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:LOOM-deletion-budget-frontier | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 45, 'complete': 44, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
+Accepted command counts: {'claim': 46, 'complete': 44, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 8, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
