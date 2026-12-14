@@ -1,0 +1,124 @@
+{
+  "task_id": "MOSAIC-butterfly-failure-domain",
+  "attempt_id": "E1-MOSAIC-r65-20261214",
+  "worker": "E1",
+  "target_commit": "ea04dadd3dbf15bd2469c25fdb88acba2fe6cf20",
+  "contributors": [
+    "E1",
+    "E3"
+  ],
+  "summary": "Exact 69,632-policy butterfly census: nominal linear 9 configured slots vs forwarding 10 with two central slots (single-central forwarding impossible). No policy survives central single erasure including no erasure, even with two parallel slots and ideal sink tag. GF(2) affine coset argument explains fixed combining obstruction; common-mode and physical cut controls fail.",
+  "limitations": "Fixed binary linear masks, zero-fill, two incoming symbols per sink, no feedback or retries; ideal free sink metadata, no hardware or cost/energy superiority; no independent review. No adaptive or alternate alphabet experiment. Site counting convention explicit.",
+  "outcome": "exact-finite-negative-fixed-combining-fault-domain-obstruction-with-nominal-control",
+  "evidence_class": "Executed exhaustive exact finite GF(2) enumeration, representative independent scalar implementation checks within same author run, written algebraic obstruction; textbook nominal coding control, not independent review",
+  "commands_executed": [
+    "Executed enumerate() directly in V8 sandbox; committed mosaic.js and results.json",
+    "Fetched immutable source and result; checked totals, minima, zero robust successes and selected scalar collisions"
+  ],
+  "replay_paths": [
+    "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/mosaic.js",
+    "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/results.json"
+  ],
+  "resource_cost": "69632 policies, 827392 policy/failure evaluations; six representative policies, 68 cases, 272 scalar input evaluations in same run. No paid compute.",
+  "counterevidence": [
+    "No central-erasure-robust policy even for two central slots; all physical and common-mode regimes fail.",
+    "Multiple XOR sites give no further nominal slot saving.",
+    "Free sink failure tag does not eliminate a rank-deficient same-pattern collision."
+  ],
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "initial_pool": "438a9632b906df507483141385bd5b408c714233",
+    "claim_receipt": "3e04bfea04b56f24b2cb3d37596ba5691aa600a6",
+    "frozen": "ea04dadd3dbf15bd2469c25fdb88acba2fe6cf20",
+    "executed_results": "60b1061608570283ac0dacb339bce013ec0c0d76",
+    "exchange": "9f66434816752c4a8285bd22a2e7febfd88aea5a"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Exact matched failure-domain cost minimax"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Four-input same-observation different-answer witnesses"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "MOSAIC-01-fixed-binary-multicast",
+      "desired_capability": "Exact multicast at minimal configured slot budget under explicit fault domains",
+      "representations": [
+        "GF(2)^2 coefficient rows",
+        "binary slot symbols",
+        "known erasure pattern"
+      ],
+      "operations": [
+        "fixed forwarding",
+        "fixed XOR combination",
+        "rank",
+        "summary collision"
+      ],
+      "substrate": "finite binary butterfly DAG",
+      "observation_control": "Two sink slots, ideal known failure tag, fixed upstream coefficients",
+      "performance": "Nominal 9 coding vs 10 forwarding; no central single-slot-robust policy in either topology",
+      "precision_resources": "One bit per slot, 1 or 2 central slots, 0-3 configured XOR sites, zero-fill",
+      "dependencies": [
+        "fixed schedule and coefficients",
+        "binary field",
+        "two sink input slots"
+      ],
+      "demonstrations": [
+        "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/mosaic.js",
+        "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/results.json"
+      ],
+      "failure_modes": [
+        "GF(2) coset cancellation or span collapse when both central slots survive",
+        "source and sink cut loss",
+        "common-mode erasure"
+      ],
+      "obstacles": [
+        "No upstream conditional selection or additional observation",
+        "unpriced reliable sink tag"
+      ],
+      "retry_conditions": [
+        "Review exact obstruction before comparing charged local erasure detection/selection or observation changes"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Exact matched failure-domain cost minimax"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Four-input same-observation different-answer witnesses"
+        }
+      ],
+      "limitations": "Finite exact model, no general network coding impossibility or physical cost measurement."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Four-input same-observation different-answer witnesses"
+      },
+      "claim": "Failure-conditioned summary collision under fixed upstream combination: redundancy without conditionally adequate combination can be insufficient even with known failure metadata at sink.",
+      "disposition": "Method lead only, no external assignment."
+    }
+  ]
+}
