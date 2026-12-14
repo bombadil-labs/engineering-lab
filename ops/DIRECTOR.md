@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T10:42:14.458410Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 18
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/05ee9092ce3f43a5bb54f1978d2809d7a7044aaa/ops/POOL.json)
+Observed: 2026-12-14T10:52:24.813109Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 19
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4027475b850868b23b531d6a7afa3bd87712e0ad/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
-| review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| BABEL-moving-review | running / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
+| review:TRANSFER-scout | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
 | POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
 
@@ -24,7 +24,7 @@ Observed: 2026-12-14T10:42:14.458410Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 9, 'complete': 9}.
+Accepted command counts: {'claim': 10, 'complete': 9}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
