@@ -1,14 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T20:10:09.841013Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 84
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f171f38ff275b0b8d1b0cf39069e8f1744007676/ops/POOL.json)
+Observed: 2026-12-14T20:25:03.973988Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 85
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/37c68a39121539ce5b6140457e53000eb6c43d1e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 5h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MOSAIC-local-combiner | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 6h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MOSAIC-local-combiner | running / 1h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LOOM-merge-adequacy | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Self-contained finite protocol benchmark, no production changes. One authenticated sender, immutable unique command IDs i=1..8 with immutable payloads, durable exact effect per accepted new ID; receiver output is NEW (apply once), DUPLICATE (no apply |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 39, 'complete': 37, 'propose': 4, 'recover': 1, 'checkpoint': 3}.
+Accepted command counts: {'claim': 39, 'complete': 37, 'propose': 5, 'recover': 1, 'checkpoint': 3}.
 Rejected commands: 3.
 Completed investigation categories: {'continuation': 7, 'exploration': 4, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
