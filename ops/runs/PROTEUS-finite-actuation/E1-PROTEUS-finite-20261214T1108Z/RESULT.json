@@ -1,0 +1,88 @@
+{
+  "task_id": "PROTEUS-finite-actuation",
+  "attempt_id": "E1-PROTEUS-finite-20261214T1108Z",
+  "worker": "E1",
+  "target_commit": "0c07631f78d43c9061bda3c656976d752a33da89",
+  "contributors": [
+    "E1",
+    "V2"
+  ],
+  "summary": "Causal rectangular unit-area pulses at widths .10 and .20 meet force ceiling 10 and preserve positive continuous-box ABBA classification margins >=.100806 and .042265 with bounded reset and noise. Centered .40 also certified but needs advance knowledge. Causal .40 sampled positive, certificate inconclusive. Fixed threshold/no retuning.",
+  "limitations": "Ideal linear oscillator, exact rectangular amplitude/width, specified timing/damping/frequency/noise/reset only. Nominal mechanical quadrature not robust energy or physical implementation. Not independent review. No hardware or digital cost advantage.",
+  "outcome": "frozen-finite-force-gate-met-with-unresolved-lower-force-causal-case",
+  "evidence_class": "written analytic deduction with executed exact BigInt rational interval certificate; finite corner diagnostics and refined quadrature",
+  "commands_executed": [
+    "Python preliminary corner diagnostic in local container",
+    "finite.js run in V8 isolate; all assertions passed; first wrapper syntax error before execution"
+  ],
+  "replay_paths": [
+    "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/finite.js",
+    "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/results.json"
+  ],
+  "resource_cost": "24576 corner scores, 1536 rational boxes, nominal all-word work quadrature and 64/128 kernel refinement; no paid compute",
+  "counterevidence": "Causal .40 certificate lower bound -.072609 despite positive sampled worst .016042; cannot infer failure. Prior ideal 20% jitter false positive remains. Centered requires advance symbol knowledge.",
+  "decision_changed": "Finite peak force 5, causal operation and nonzero reset error do not defeat the simple single oscillator. Do not introduce coupling merely to recognize ABBA. A stricter actual force/precision or generalized task requirement is needed.",
+  "retry_condition": "Independent review, then consider only an actual stricter force/precision requirement, actuator/reset cost model, or more demanding recognition family; otherwise park.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Read exact finite summary-collision scope; prospective quantized observations at weaker causal margin, not executed here."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "PROTEUS-01-finite-actuation",
+      "desired_capability": "Causal finite-force ABBA recognition with one fixed readout and imperfect reset",
+      "representations": [
+        "signed unit-area rectangular pulse trains",
+        "linear oscillator x,v"
+      ],
+      "operations": [
+        "temporal filtering",
+        "fixed threshold",
+        "exact interval certification"
+      ],
+      "substrate": "ideal finite-force linear oscillator model",
+      "observation_control": "one read at 4.5 with +/- .02 timing; causal pulses no advance availability",
+      "performance": "Certified raw margin >=.100806 at force 10, >=.042265 at force 5, with .005 reset and .02G noise; centered force 2.5 certified .113827 but requires .20 advance",
+      "precision_resources": "dimensionless width .20, force 5; maximum nominal positive work 3.8270762 and read energy 3.0137154; no actual driver/reset cost",
+      "dependencies": [
+        "rectangular force shape",
+        "fixed threshold",
+        "timing",
+        "reset bound",
+        "linear dynamics"
+      ],
+      "demonstrations": [
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/finite.js",
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/results.json"
+      ],
+      "failure_modes": [
+        "20% ideal jitter false positive",
+        "causal force 2.5 certificate unresolved"
+      ],
+      "obstacles": [
+        "actual actuator error and reset cost",
+        "readout precision",
+        "hardware economics"
+      ],
+      "retry_conditions": [
+        "independent review",
+        "real stricter requirement"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Read exact finite summary-collision scope; prospective quantized observations at weaker causal margin, not executed here."
+        }
+      ],
+      "limitations": "Reported analytic/numerical evidence, not hardware or independent approval."
+    }
+  ]
+}
