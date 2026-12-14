@@ -696,5 +696,70 @@
     "source_commit": "fed916e3dd244d509bb6a3e6097bc7002017f95c",
     "source_task": "TRANSFER-BABEL-unknown-gap",
     "substrate": "finite ECA simulation"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/incremental.js",
+      "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/results-summary.json",
+      "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md"
+    ],
+    "dependencies": [
+      "known n",
+      "trusted old/new ballot",
+      "strict-gain definition",
+      "fixed committee and alternative sizes"
+    ],
+    "desired_capability": "Maintain exact core-legitimacy query counts under authenticated ballot edits with priced aggregate state",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "same singleton/pair moments opposite core",
+      "finite-population injectivity means moments may reveal full histogram",
+      "aggregate cannot authenticate individual edit"
+    ],
+    "id": "POLIS-01-incremental-summary",
+    "limitations": "No general privacy, speed, recourse or hardware claim; proof and experiment awaiting review.",
+    "observation_control": "n=6,m=5,k=2, weak quota, strict gains; 3/4 active sorted census plus seeded sample, one indexed edit per visit",
+    "obstacles": [
+      "no efficient degree3 inversion demonstrated",
+      "identity and access costs unpriced",
+      "raw cheaper at current size"
+    ],
+    "operations": [
+      "Boolean Mobius transform",
+      "same-summary collision",
+      "incremental signed update",
+      "integer trade induction"
+    ],
+    "performance": "Degree4 linearly sufficient; degree3 histogram unique at n<8 by written proof; degree2 changes core; 16,947,600 query-index pre/post comparisons zero mismatch.",
+    "precision_resources": "30 raw bits vs 96 dense hist, 75 degree3,90 degree4,450 counters; 600 degree4 signed terms vs 900 raw predicates, no measured speed; histogram two writes per edit.",
+    "representations": [
+      "raw indexed approval masks",
+      "ballot histogram",
+      "subset moments degrees 1–4",
+      "strict improver counters"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Same-summary/different-count and same-summary/different-core witnesses; finite-population integrality proof adds a separate scope.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Explicit separate storage, update and query operation costs; identity and acquisition costs unknown.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Independent review of proof and witnesses; reopen only for concrete larger-population/high-query or separated-interface requirement."
+    ],
+    "review_verdict": null,
+    "source_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+    "source_task": "POLIS-incremental-summary",
+    "substrate": "finite exact Node integer computation and written deduction"
   }
 ]
