@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T23:20:30.280275Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 108
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7b3486c1c880fb6fb320ee9512dff8ffa9437e25/ops/POOL.json)
+Observed: 2026-12-14T23:43:05.775362Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 109
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9e93783de5e4c15273239e19cb9b997f9e1527fb/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,6 +10,7 @@ Observed: 2026-12-14T23:20:30.280275Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:LOOM-deletion-budget-frontier | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-epoch-reuse | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISM-diagnostic-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
+| BRAID-buffer-interleaving | ready / 0h | Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces. — Finite bounded-buffer reference: two actors each supply a word of length 0..6 over {+1,-1}, preserving local order, no loss, no partial execution, no timestamps, no simultaneous events. Each event changes shared integer occupancy by its sign; every p |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -38,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 49, 'complete': 46, 'propose': 6, 'recover': 1, 'checkpoint': 6}.
+Accepted command counts: {'claim': 49, 'complete': 46, 'propose': 7, 'recover': 1, 'checkpoint': 6}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 9, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
