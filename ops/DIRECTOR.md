@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T13:26:15.268551Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 39
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ad8a19263e2a6f6d191c911a70692456f3c6311f/ops/POOL.json)
+Observed: 2026-12-14T13:29:16.203405Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 40
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/262f5cbd0a1d0ceea18aff4bd83f3bbc8971aac5/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:POLIS-one-edit-recourse | running / 1h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-latency-frontier | running / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PROTEUS-pair-adequacy | running / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Freeze the target on all 16 bipolar four-symbol words x0..x3: the two independent equality bits (x0==x3, x1==x2), including all four answer classes; not the easier binary ABBA target. Use the unchanged causal rectangular .40-width single oscillator,  |
 
 ## Recent evidence, decisions and negative results
@@ -24,7 +24,7 @@ Observed: 2026-12-14T13:26:15.268551Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 20, 'complete': 18, 'propose': 1}.
+Accepted command counts: {'claim': 21, 'complete': 18, 'propose': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
