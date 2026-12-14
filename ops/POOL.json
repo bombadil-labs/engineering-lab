@@ -851,6 +851,16 @@
       "task_id": "synthesis:BABEL-moving-review",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T12:41:04.225989Z",
+      "id": "E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z",
+      "revision": 36,
+      "source_commit": "5186a20461941c70de477cd6894f0fe6587322f1",
+      "source_path": "ops/commands/E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z.json",
+      "task_id": "TRANSFER-BABEL-latency-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1187,6 +1197,29 @@
       "revision": 17,
       "schema": "engineering-receipt-v1",
       "source_commit": "ec8dd45b12021b586ff90bc35e78f5377cccafd1",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z": {
+      "command_blob": "0f42540321d2d2b5bb2dd3c881098c7e87512098",
+      "fingerprint": "9cae5cc1db2b575ba5aa5bea1eb22db107cd858d266fbf5469aebe9ab20dee25",
+      "id": "E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z",
+      "recorded_at": "2026-12-14T12:41:04.225989Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-BABEL-latency-frontier-20261214T1240Z",
+          "claimed_at": "2026-12-14T12:41:04.225989Z",
+          "expires_at": "2026-12-14T14:11:04.225989Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:41:04.225989Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 36,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5186a20461941c70de477cd6894f0fe6587322f1",
       "status": "accepted",
       "worker": "E3"
     },
@@ -1554,7 +1587,7 @@
       "worker": "V3"
     }
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2810,15 +2843,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T11:41:30.314855Z",
-      "generation": 0,
+      "generation": 1,
       "id": "TRANSFER-BABEL-latency-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-BABEL-latency-frontier-20261214T1240Z",
+        "claimed_at": "2026-12-14T12:41:04.225989Z",
+        "expires_at": "2026-12-14T14:11:04.225989Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T12:41:04.225989Z",
+        "worker": "E3"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certified clique bounds, exact controls and witnesses. 309 graph/30M node ceiling; no adaptive policy.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop at control discrepancy, one frozen grid or resource ceiling; do not report an optimum without bound, change scope, or promote earlier inconclusive provenance.",
       "success": "For each D,g report max certified or interval, witness book and schedule, exact graph controls; test existence of ten-message joint codebook for g=1 at D=27 or 28, distinguish all-codebook vs fixed-book failure and matched read vs elapsed comparisons.",
       "target_commit": "7ccf266f1bd0619c37bd6c2bf9257d52a2710914",
@@ -2937,5 +2977,5 @@
       "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T12:26:03.690226Z"
+  "updated_at": "2026-12-14T12:41:04.225989Z"
 }
