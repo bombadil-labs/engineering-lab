@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T11:16:27.655133Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 24
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/595e3c075328868db8fae60eec43ab58387f6194/ops/POOL.json)
+Observed: 2026-12-14T11:27:29.984508Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 25
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f0bda920957776c05b49fe8c4851e3c828992aab/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
+| POLIS-one-edit-recourse | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
 | synthesis:BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
@@ -25,7 +25,7 @@ Observed: 2026-12-14T11:16:27.655133Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 12, 'complete': 12}.
+Accepted command counts: {'claim': 13, 'complete': 12}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 3, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
