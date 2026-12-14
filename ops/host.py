@@ -25,7 +25,7 @@ def now(): return datetime.now(timezone.utc).isoformat().replace('+00:00','Z')
 class API:
     def __init__(self,token):self.token=token
     def request(self,method,path,body=None):
-        req=Request('https://api.github.com/repos/'+REPO+'/'+path,
+        req=Request('https://api.github.com/repos/'+REPO+('/'+path if path else ''),
             method=method,data=None if body is None else json.dumps(body).encode(),
             headers={'Authorization':'Bearer '+self.token,'Accept':'application/vnd.github+json',
                      'X-GitHub-Api-Version':'2022-11-28','User-Agent':'bombadil-engineering-gateway'})
