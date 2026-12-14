@@ -389,6 +389,63 @@
       "source_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
       "source_task": "PROTEUS-finite-actuation",
       "substrate": "ideal finite-force linear oscillator model"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/recourse.js",
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/results.json"
+      ],
+      "dependencies": [
+        "full ballots",
+        "core oracle",
+        "incumbent",
+        "explicit selection objective"
+      ],
+      "desired_capability": "Preserve coalitional legitimacy while minimizing committee changes",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "pure retention can violate core",
+        "retention with arbitrary fallback over-replaces",
+        "score priority and ties impose extra churn",
+        "unrestricted approval may violate core"
+      ],
+      "id": "POLIS-01-one-edit-recourse",
+      "limitations": "Reported unreviewed local result; no general recourse guarantee or real-world prevalence.",
+      "observation_control": "1716 exhaustive sorted three-active profiles and 512 LCG five-candidate draws; indexed edit multiplicity, all initial core committees",
+      "obstacles": [
+        "score vs continuity tradeoff",
+        "finite horizon greediness untested",
+        "strategic and real community model absent"
+      ],
+      "operations": [
+        "one-bit edit",
+        "minimum replacement oracle",
+        "score and tie excess decomposition"
+      ],
+      "performance": "10560/201924 and 2465/142830 force one, none force two; core-filtered approval churn at d*=0 in 160518/191364 and 125008/140365; 2820 total dual checks, zero discrepancy",
+      "precision_resources": "n=6,m=5,k=2, integer quota and mask order; finite sample and census distinct, no paid compute",
+      "representations": [
+        "full approval masks",
+        "incumbent committee",
+        "exact post-core set"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent review",
+        "bounded two-edit horizon only if reviewed synthesis supports"
+      ],
+      "review_verdict": null,
+      "source_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
+      "source_task": "POLIS-one-edit-recourse",
+      "substrate": "exact finite JavaScript integer computation"
     }
   ],
   "events": [
@@ -641,6 +698,16 @@
       "task_id": "POLIS-one-edit-recourse",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T11:30:45.885994Z",
+      "id": "E2-complete-POLIS-recourse-20261214T1126Z",
+      "revision": 26,
+      "source_commit": "d10f91f5c720eb311a41a1c09eaa2f4a5e07d3c7",
+      "source_path": "ops/commands/E2-complete-POLIS-recourse-20261214T1126Z.json",
+      "task_id": "POLIS-one-edit-recourse",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -844,6 +911,22 @@
       "revision": 4,
       "schema": "engineering-receipt-v1",
       "source_commit": "4f1cae855c904939caf5d4ddb05b7143b678385a",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-POLIS-recourse-20261214T1126Z": {
+      "command_blob": "23f57e5bd0525dfa93a58c1b42b7dda9bb9862a2",
+      "fingerprint": "4a992d27f948e8db39efaa62892eedc53f1cdc69f7997e8d3f680a887bd8615e",
+      "id": "E2-complete-POLIS-recourse-20261214T1126Z",
+      "recorded_at": "2026-12-14T11:30:45.885994Z",
+      "response": {
+        "result_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
+        "status": "completed",
+        "task_id": "POLIS-one-edit-recourse"
+      },
+      "revision": 26,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d10f91f5c720eb311a41a1c09eaa2f4a5e07d3c7",
       "status": "accepted",
       "worker": "E2"
     },
@@ -1137,7 +1220,7 @@
       "worker": "V3"
     }
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1960,8 +2043,20 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-POLIS-recourse-20261214T1126Z",
+          "claimed_at": "2026-12-14T11:27:23.249541Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T11:30:45.885994Z",
+          "expires_at": "2026-12-14T12:57:23.249541Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:27:23.249541Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T11:30:45.885994Z",
       "contributors": [
         "E2",
         "V3"
@@ -1970,19 +2065,83 @@
       "generation": 1,
       "id": "POLIS-one-edit-recourse",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-POLIS-recourse-20261214T1126Z",
-        "claimed_at": "2026-12-14T11:27:23.249541Z",
-        "expires_at": "2026-12-14T12:57:23.249541Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T11:27:23.249541Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T11:30:45.885994Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/recourse.js",
+              "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/results.json"
+            ],
+            "dependencies": [
+              "full ballots",
+              "core oracle",
+              "incumbent",
+              "explicit selection objective"
+            ],
+            "desired_capability": "Preserve coalitional legitimacy while minimizing committee changes",
+            "failure_modes": [
+              "pure retention can violate core",
+              "retention with arbitrary fallback over-replaces",
+              "score priority and ties impose extra churn",
+              "unrestricted approval may violate core"
+            ],
+            "id": "POLIS-01-one-edit-recourse",
+            "limitations": "Reported unreviewed local result; no general recourse guarantee or real-world prevalence.",
+            "observation_control": "1716 exhaustive sorted three-active profiles and 512 LCG five-candidate draws; indexed edit multiplicity, all initial core committees",
+            "obstacles": [
+              "score vs continuity tradeoff",
+              "finite horizon greediness untested",
+              "strategic and real community model absent"
+            ],
+            "operations": [
+              "one-bit edit",
+              "minimum replacement oracle",
+              "score and tie excess decomposition"
+            ],
+            "performance": "10560/201924 and 2465/142830 force one, none force two; core-filtered approval churn at d*=0 in 160518/191364 and 125008/140365; 2820 total dual checks, zero discrepancy",
+            "precision_resources": "n=6,m=5,k=2, integer quota and mask order; finite sample and census distinct, no paid compute",
+            "representations": [
+              "full approval masks",
+              "incumbent committee",
+              "exact post-core set"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Target-specific adequacy caution; prior static application upheld locally; no fresh collision search in this packet.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent review",
+              "bounded two-edit horizon only if reviewed synthesis supports"
+            ],
+            "substrate": "exact finite JavaScript integer computation"
+          }
+        ],
+        "category": "continuation",
+        "commit": "aa67cae96ff0261d086d1183976d62548c835c56",
+        "contributors": [
+          "E2",
+          "V3"
+        ],
+        "decision_changed": "Policy-induced churn dominates these finite transition counts, but continuity competes with approval score. Preserve a min-recourse core oracle and distinguish unavoidable, priority, and tie costs; do not equate retention with legitimacy.",
+        "limitations": "Exhaustive only within sorted three-active profile domain; five-candidate deterministic sample, named controls separate. Uniform weighting over eligible pre-core committee/index edits not a real institution distribution. No universal one-seat or core existence theorem, no strategic/variable-cost/multi-step/hardware inference; shared primitives and E2 checks not independent review. V3 credit is prerequisite review, not new computation.",
+        "outcome": "bounded-recourse-contrast-with-forced-and-avoidable-churn-witnesses",
+        "report_path": "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/REPORT.md",
+        "result_path": "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/RESULT.json",
+        "retry_condition": "Independent exact-commit review of frozen coverage, replay, weighting, witness and score/tie decomposition. Synthesis may propose one bounded two-edit horizon comparison with cumulative recourse and score, or park if no new leverage.",
+        "summary": "Exact one-edit census: 201924 eligible three-active transitions, 10560 force one replacement, none force two; five-candidate sample 142830, 2465 force one, none force two. Core-filtered approval churns unnecessarily when retention is still legitimate in 160518 and 125008 transitions, respectively; continuity-first static fallback still replaces both seats unnecessarily in 3826 and 799 cases. Unrestricted approval invalid in 25 and 55 eligible transitions. Score/continuity tradeoff retained; independent review pending.",
+        "worker": "E2"
+      },
       "scope": "Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate. All pre-core committees; exact post-core oracle, retention, static core, approval and core-filtered approval policies; decompose forced/score/tie churn. Cache sorted profiles, retain indexed edge multiplicities, verify witnesses via coalition-first checker.",
-      "status": "running",
+      "status": "completed",
       "stop": "Stop after frozen one-edit census/sample or smallest checker discrepancy; no post-hoc optimization, multi-step, strategic, variable-cost, universal existence or hardware claim.",
       "success": "Reproducible exact histograms and smallest witnesses or scoped absence, separate no-core and invalid selections, distinguish exhaustive from sampled strata, verify decisive witnesses and 100 cached profiles per stratum.",
       "target_commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
@@ -2177,7 +2336,34 @@
         "ops/runs/review:TRANSFER-scout/V1-TRANSFER-20261214T1112Z/RESULT.json"
       ],
       "target_task": "review:TRANSFER-scout"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T11:30:45.885994Z",
+      "generation": 0,
+      "id": "review:POLIS-one-edit-recourse",
+      "kind": "review",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
+      "target_paths": [
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/REPORT.md",
+        "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/RESULT.json"
+      ],
+      "target_task": "POLIS-one-edit-recourse"
     }
   ],
-  "updated_at": "2026-12-14T11:27:23.249541Z"
+  "updated_at": "2026-12-14T11:30:45.885994Z"
 }
