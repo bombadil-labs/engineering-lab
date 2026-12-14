@@ -1792,6 +1792,16 @@
       "task_id": "synthesis:review:POLIS-two-edit-information",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T18:28:36.964992Z",
+      "id": "V2-claim-MOSAIC-r72-20261214",
+      "revision": 73,
+      "source_commit": "2ca97cd0028f68cf1eb6eaeb102de79e52e6979c",
+      "source_path": "ops/commands/V2-claim-MOSAIC-r72-20261214.json",
+      "task_id": "review:MOSAIC-butterfly-failure-domain",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -2992,6 +3002,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-MOSAIC-r72-20261214": {
+      "command_blob": "92e3116025c4624459ad8eb1ac2112c0dad17bd7",
+      "fingerprint": "e3eca12e540c0086bb3905225f71e67ce4344ef169081ef4db7a0f4bb486763a",
+      "id": "V2-claim-MOSAIC-r72-20261214",
+      "recorded_at": "2026-12-14T18:28:36.964992Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-MOSAIC-review-r72-20261214",
+          "claimed_at": "2026-12-14T18:28:36.964992Z",
+          "expires_at": "2026-12-14T19:58:36.964992Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:28:36.964992Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:MOSAIC-butterfly-failure-domain"
+      },
+      "revision": 73,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2ca97cd0028f68cf1eb6eaeb102de79e52e6979c",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-POLIS-incremental-summary-r49-20261214": {
       "command_blob": "7e316a31b73607cdeba072d17ad75d5a2573438b",
       "fingerprint": "cfd354cda1789d46bb9a5591b49ea9b59aee0d3ed6eeb6a4c2af77716b3be79c",
@@ -3259,7 +3292,7 @@
       "worker": "V3"
     }
   },
-  "revision": 72,
+  "revision": 73,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6075,15 +6108,22 @@
         "E3"
       ],
       "created_at": "2026-12-14T18:05:17.718826Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:MOSAIC-butterfly-failure-domain",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-MOSAIC-review-r72-20261214",
+        "claimed_at": "2026-12-14T18:28:36.964992Z",
+        "expires_at": "2026-12-14T19:58:36.964992Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T18:28:36.964992Z",
+        "worker": "V2"
+      },
       "program": "mosaic",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0",
@@ -6219,5 +6259,5 @@
       "target_task": "review:POLIS-two-edit-information"
     }
   ],
-  "updated_at": "2026-12-14T18:22:45.084519Z"
+  "updated_at": "2026-12-14T18:28:36.964992Z"
 }
