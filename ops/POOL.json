@@ -166,6 +166,61 @@
       "source_commit": "f2d24da81edda67b686841f6a928529242236a87",
       "source_task": "PROTEUS-control",
       "substrate": "ideal simulated damped oscillator"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js",
+        "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/results.json"
+      ],
+      "dependencies": [
+        "full ballot co-approval structure",
+        "strict utility gain",
+        "weak quota equality"
+      ],
+      "desired_capability": "Certify coalitional stability before minimizing temporal recourse",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "tally-only certification",
+        "singleton-only alternative restriction",
+        "strict instead of weak quota"
+      ],
+      "id": "POLIS-01-static-control",
+      "limitations": "Finite synthetic static experiment; not independent review or full domain enumeration.",
+      "observation_control": "synthetic static six-voter, five-project, two-seat profiles",
+      "obstacles": [
+        "temporal recourse not yet tested",
+        "no universal sufficiency for compressed summaries"
+      ],
+      "operations": [
+        "coalition enumeration",
+        "alternative-first counting",
+        "blocking witness",
+        "summary collision"
+      ],
+      "performance": "22,330 dual checks, zero disagreement; 3,343 strict-quota mutant differences; exact alternative-first equivalence",
+      "precision_resources": "exact bitmask and integer quota; <=63*15 vs 15 candidate checks per committee, no runtime advantage measured",
+      "representations": [
+        "approval ballot masks",
+        "fixed committee",
+        "strict-improver sets"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "applied exact summary/answer collision grouping to tally plus committee; independent review pending",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent reproduction",
+        "reviewed synthesis before one-edit recourse"
+      ],
+      "review_verdict": null,
+      "source_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+      "source_task": "POLIS-control",
+      "substrate": "exact finite JavaScript integer computation"
     }
   ],
   "events": [
@@ -197,6 +252,16 @@
       "source_path": "ops/commands/E2-claim-POLIS-control-20261214T0921Z.json",
       "task_id": "POLIS-control",
       "type": "claim",
+      "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T09:25:07.260268Z",
+      "id": "E2-complete-POLIS-control-20261214T0921Z",
+      "revision": 4,
+      "source_commit": "4f1cae855c904939caf5d4ddb05b7143b678385a",
+      "source_path": "ops/commands/E2-complete-POLIS-control-20261214T0921Z.json",
+      "task_id": "POLIS-control",
+      "type": "complete",
       "worker": "E2"
     }
   ],
@@ -263,9 +328,25 @@
       "source_commit": "1e6cb5719f5dee50947c91714dd7e7ecd9bcb565",
       "status": "accepted",
       "worker": "E2"
+    },
+    "E2-complete-POLIS-control-20261214T0921Z": {
+      "command_blob": "66f5da90267ace903274ef19be23097d420d5555",
+      "fingerprint": "2fa1b6dd4fe7abf5aeb0ea135a9867efe6de1a11fcf55723ce1d72077e42153b",
+      "id": "E2-complete-POLIS-control-20261214T0921Z",
+      "recorded_at": "2026-12-14T09:25:07.260268Z",
+      "response": {
+        "result_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+        "status": "completed",
+        "task_id": "POLIS-control"
+      },
+      "revision": 4,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4f1cae855c904939caf5d4ddb05b7143b678385a",
+      "status": "accepted",
+      "worker": "E2"
     }
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -422,26 +503,99 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-POLIS-control-20261214T0921Z",
+          "claimed_at": "2026-12-14T09:22:27.461556Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T09:25:07.260268Z",
+          "expires_at": "2026-12-14T10:52:27.461556Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:22:27.461556Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T09:25:07.260268Z",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
       "generation": 1,
       "id": "POLIS-control",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-POLIS-control-20261214T0921Z",
-        "claimed_at": "2026-12-14T09:22:27.461556Z",
-        "expires_at": "2026-12-14T10:52:27.461556Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T09:22:27.461556Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T09:25:07.260268Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js",
+              "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/results.json"
+            ],
+            "dependencies": [
+              "full ballot co-approval structure",
+              "strict utility gain",
+              "weak quota equality"
+            ],
+            "desired_capability": "Certify coalitional stability before minimizing temporal recourse",
+            "failure_modes": [
+              "tally-only certification",
+              "singleton-only alternative restriction",
+              "strict instead of weak quota"
+            ],
+            "id": "POLIS-01-static-control",
+            "limitations": "Finite synthetic static experiment; not independent review or full domain enumeration.",
+            "observation_control": "synthetic static six-voter, five-project, two-seat profiles",
+            "obstacles": [
+              "temporal recourse not yet tested",
+              "no universal sufficiency for compressed summaries"
+            ],
+            "operations": [
+              "coalition enumeration",
+              "alternative-first counting",
+              "blocking witness",
+              "summary collision"
+            ],
+            "performance": "22,330 dual checks, zero disagreement; 3,343 strict-quota mutant differences; exact alternative-first equivalence",
+            "precision_resources": "exact bitmask and integer quota; <=63*15 vs 15 candidate checks per committee, no runtime advantage measured",
+            "representations": [
+              "approval ballot masks",
+              "fixed committee",
+              "strict-improver sets"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "applied exact summary/answer collision grouping to tally plus committee; independent review pending",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent reproduction",
+              "reviewed synthesis before one-edit recourse"
+            ],
+            "substrate": "exact finite JavaScript integer computation"
+          }
+        ],
+        "category": "continuation",
+        "commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+        "contributors": [
+          "E2"
+        ],
+        "decision_changed": "Use alternative-first exact witness checker as baseline; retain ballot co-approval structure, do not reduce to candidate tallies before dynamic recourse.",
+        "limitations": "Synthetic n=6,m=5,k=2, exhaustive unordered three-candidate ballot subdomain plus 512 deterministic five-candidate samples and five named controls. Shared utility routine; not independent review. No full five-candidate census, dynamic recourse or universal existence theorem, novelty or hardware/cost claim.",
+        "outcome": "bounded-static-control-with-exact-negative-summary-witness",
+        "report_path": "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/REPORT.md",
+        "result_path": "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/RESULT.json",
+        "retry_condition": "Independent exact-commit reviewer replays script and hand-checks quota and tally collision; only after reviewed synthesis test minimum recourse for one ballot edit.",
+        "summary": "Two exact static core checkers agree on 22,330 committee/profile evaluations, including quota equality, empty ballots and a two-seat-only blocking witness. Alternative-first strict-improver counting is equivalent by coalition inclusion. Identical candidate tallies and fixed committee BC yield opposite core verdicts on explicit profiles, so tally-only certification fails.",
+        "worker": "E2"
+      },
       "scope": "Implement two independent small exact core-checkers on six-voter, five-project, two-seat synthetic profiles; test quota equality and empty ballots before temporal churn.",
-      "status": "running",
+      "status": "completed",
       "stop": "If formulations disagree, preserve the smallest discrepancy and narrow the claim.",
       "success": "Reproducible checker and explicit blocking witnesses/stable examples.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -498,7 +652,33 @@
         "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/RESULT.json"
       ],
       "target_task": "PROTEUS-control"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2"
+      ],
+      "created_at": "2026-12-14T09:25:07.260268Z",
+      "generation": 0,
+      "id": "review:POLIS-control",
+      "kind": "review",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+      "target_paths": [
+        "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/REPORT.md",
+        "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/RESULT.json"
+      ],
+      "target_task": "POLIS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:22:27.461556Z"
+  "updated_at": "2026-12-14T09:25:07.260268Z"
 }
