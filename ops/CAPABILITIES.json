@@ -1006,5 +1006,68 @@
     "source_commit": "344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0",
     "source_task": "MOSAIC-butterfly-failure-domain",
     "substrate": "finite binary butterfly DAG"
+  },
+  {
+    "demonstrations": [
+      "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c:ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/REPORT.md",
+      "70383bd597693d96728fbf9cbb00d1e08364b8ab:ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/REPORT.md",
+      "70383bd597693d96728fbf9cbb00d1e08364b8ab:ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/verify.js"
+    ],
+    "dependencies": [
+      "strict improvement",
+      "weak quota",
+      "matched feasible sets",
+      "fixed deterministic two-edit model"
+    ],
+    "desired_capability": "Causal low-churn core-stable committee selection across changes with explicitly priced information",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "disjoint optimum sets at identical prefix",
+      "avoidable greedy tie regret",
+      "unpriced future oracle"
+    ],
+    "id": "POLIS-01-reviewed-two-edit-information",
+    "limitations": "Reviewed bounded deterministic two-stage obstruction; no universal regret, randomization, real-world or signal acquisition performance.",
+    "observation_control": "First edit and incumbent observed; realized second edit hidden until second choice; compare clairvoyant lower bound only",
+    "obstacles": [
+      "no concrete priced signal or different decision model",
+      "future independent eligibility must be established on exact claim"
+    ],
+    "operations": [
+      "strict core feasibility",
+      "two-stage replacement cost",
+      "minimax regret",
+      "common optimum intersection"
+    ],
+    "performance": "Independent 164772 prefixes and 2965896 paths per regime; L 60 irreducible positive worst-regret prefixes, 276 avoidable greedy tie cases; S 20876 irreducible in tested prefix.",
+    "precision_resources": "Six voters, five candidates, two seats, three-active starting profiles 1396/1716; exact integer arithmetic; no measured deployment cost",
+    "representations": [
+      "full labeled current ballots",
+      "continuation-specific optimal action sets",
+      "possible next edits"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Generalize same-summary/different-answer to set-valued action adequacy; ordinary unequal sets are insufficient.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Matched feasible sets and explicit two-stage cost; distinguish deterministic minimax and hindsight.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Reopen only when a concrete decision requires a priced additional observation (a real pre-action signal about the next edit, not an oracle that reads the future), a changed horizon, or an explicit uncertainty model; freeze matched legitimacy, score, delay, information-acquisition and churn costs and a no-signal minimax baseline. A continuation also requires actual independent coverage under trusted exact claim-specific adjudication or separately authorized review capacity. Do not rerun the remaining census merely to complete a table, or relabel a continuation as new."
+    ],
+    "review_verdict": null,
+    "source_commit": "507757a5f23044b46db6a32b61a6b8db5a15f94a",
+    "source_task": "synthesis:review:POLIS-two-edit-information",
+    "substrate": "exact finite synthetic approval committee model"
   }
 ]
