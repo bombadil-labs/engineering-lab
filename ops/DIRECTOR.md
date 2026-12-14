@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T20:50:50.326623Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 91
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/90ac97cc87de7d8db03215c1e8c42a3a3d3316b3/ops/POOL.json)
+Observed: 2026-12-14T21:08:05.490635Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 92
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/cfc5d822aa24b4057ce2f2368e139df85c62cb3c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 6h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Self-contained finite protocol benchmark, no production changes. One authenticated sender, immutable unique command IDs i=1..8 with immutable payloads, durable exact effect per accepted new ID; receiver output is NEW (apply once), DUPLICATE (no apply |
-| LOOM-deletion-budget-frontier | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size &lt;=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verif |
+| LOOM-deletion-budget-frontier | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size &lt;=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verif |
 | synthesis:review:MOSAIC-local-combiner | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 41, 'complete': 40, 'propose': 5, 'recover': 1, 'checkpoint': 4}.
+Accepted command counts: {'claim': 42, 'complete': 40, 'propose': 5, 'recover': 1, 'checkpoint': 4}.
 Rejected commands: 4.
 Completed investigation categories: {'continuation': 7, 'exploration': 4, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
