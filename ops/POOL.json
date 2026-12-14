@@ -2057,6 +2057,16 @@
       "task_id": "review:LOOM-merge-adequacy",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T20:34:06.436160Z",
+      "id": "V2-complete-LOOM-r87-20261214",
+      "revision": 88,
+      "source_commit": "871b51a9f38a04e535bf2a336b9473152d3f3e87",
+      "source_path": "ops/commands/V2-complete-LOOM-r87-20261214.json",
+      "task_id": "review:LOOM-merge-adequacy",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -3633,6 +3643,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-LOOM-r87-20261214": {
+      "command_blob": "6c35444a4ff387b315d345d57207c50b68677946",
+      "fingerprint": "37557d7c067bda5447a89fe853fe87e80b6fed6e3b5cb20d43217ffbd7a0d07a",
+      "id": "V2-complete-LOOM-r87-20261214",
+      "recorded_at": "2026-12-14T20:34:06.436160Z",
+      "response": {
+        "result_commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+        "status": "completed",
+        "task_id": "review:LOOM-merge-adequacy"
+      },
+      "revision": 88,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "871b51a9f38a04e535bf2a336b9473152d3f3e87",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-MOSAIC-r72-20261214": {
       "command_blob": "4d19acb45c315826423ef406c5f9c1c7fba5c8ff",
       "fingerprint": "581c1a9cd975ac60004bbe530e16424f2a1b7f2b0aaeaff55d3c188fe1363047",
@@ -3867,7 +3893,7 @@
       "worker": "V3"
     }
   },
-  "revision": 87,
+  "revision": 88,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7185,8 +7211,26 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-LOOM-review-r85-20261214",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RECONSTRUCTION.md",
+              "commit": "d2f4b192e59956fa391d6bd727e6aa6be07c38f0"
+            }
+          ],
+          "claimed_at": "2026-12-14T20:30:15.528221Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T20:34:06.436160Z",
+          "expires_at": "2026-12-14T22:02:27.758921Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T20:32:27.758921Z",
+          "worker": "V2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T20:34:06.436160Z",
       "contributors": [
         "E1",
         "E3"
@@ -7195,25 +7239,31 @@
       "generation": 1,
       "id": "review:LOOM-merge-adequacy",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-LOOM-review-r85-20261214",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RECONSTRUCTION.md",
-            "commit": "d2f4b192e59956fa391d6bd727e6aa6be07c38f0"
-          }
-        ],
-        "claimed_at": "2026-12-14T20:30:15.528221Z",
-        "expires_at": "2026-12-14T22:02:27.758921Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T20:32:27.758921Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T20:34:06.436160Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2"
+        ],
+        "decision_changed": "",
+        "limitations": "Five labeled vertices, union of arbitrary overlapping replicas, no-delete or one named global edge-removal query. Ideal fixed-width index only, no dynamic deletions, causality, general graph-size theorem or physical cost. Author primitive runtime not independently certified. Persistent cooperative V2 context, physical invocation ID unverified.",
+        "outcome": "upheld-exact-finite-operation-relative-merge-quotient",
+        "report_path": "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md",
+        "result_path": "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact independent census reproduces all six representation cardinalities, adequacy judgments, 38/305 minimal continuation classes and congruence proof; raw necessity refuted.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
@@ -7247,7 +7297,35 @@
       "target_paths": [
         "ops/commands/E2-propose-LATCH-replay-adequacy-r84-20261214.json"
       ]
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-14T20:34:06.436160Z",
+      "generation": 0,
+      "id": "synthesis:review:LOOM-merge-adequacy",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+      "target_paths": [
+        "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md",
+        "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RESULT.json"
+      ],
+      "target_task": "review:LOOM-merge-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T20:32:27.758921Z"
+  "updated_at": "2026-12-14T20:34:06.436160Z"
 }
