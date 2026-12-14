@@ -40,3 +40,11 @@ actual design overlap, availability, ownership and admission.
 
 At revision 64 the unknown-gap Babel and two-edit Polis reviews both excluded
 V1, V2 and V3. No external admission or change to either verdict is implied.
+
+## Claim-specific review service
+
+Read [REVIEW_SERVICE.md](REVIEW_SERVICE.md) before screening a review. Its exact
+trusted CONTROL adjudications distinguish material target contributions from
+ancestor-only provenance; historical attribution stays intact. The preceding
+blanket continuation screen is conservative unless this exact policy applies.
+No reviewer may use a worker-written exemption. See [review knowledge](REVIEW_KNOWLEDGE.md).
