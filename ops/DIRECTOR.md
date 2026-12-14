@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T15:31:23.828370Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 51
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d2c5aed182e7fa79d6ddd0e17f19e88b6d54a60d/ops/POOL.json)
+Observed: 2026-12-14T15:38:55.689797Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 52
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e385d51494d5771814ff1647d21ed063e748f28d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-14T15:31:23.828370Z · trusted main 0550649f2cd802bc75b2b387bb
 | review:POLIS-one-edit-recourse | running / 4h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PROTEUS-pair-adequacy | ready / 2h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:POLIS-incremental-summary | ready / 0h | Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:POLIS-incremental-summary | running / 0h | Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - review:POLIS-incremental-summary: Upheld degree-four linear count closure, n&lt;8 degree-three histogram injectivity, and six-voter degree-two core collision. Stronger exact result: degree-three moments directly decide the two-seat approval core at every positive population size; dis; upheld; limits: Equal cost, two seats, strict approval gains, weak integer quota, nonempty population. Full counts still may need degree four; no inversion efficiency, hardware, cost crossover, privacy or general k claim. Original full census and occupancy/write tot; [report](https://github.com/bombadil-labs/engineering-lab/blob/fdc97786e91f6b493ae98f8086ad596e4a3e6ddf/ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md).
@@ -25,7 +25,7 @@ Observed: 2026-12-14T15:31:23.828370Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 25, 'complete': 24, 'propose': 2}.
+Accepted command counts: {'claim': 26, 'complete': 24, 'propose': 2}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
