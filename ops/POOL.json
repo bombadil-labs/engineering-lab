@@ -1,0 +1,244 @@
+{
+  "capabilities": [
+    {
+      "demonstrations": [
+        "b1e898f221345bf00ea91517a48af955950af683:programs/babel/nine_messages.py"
+      ],
+      "dependencies": [
+        "additional observation",
+        "error-ball geometry"
+      ],
+      "desired_capability": "Recover message and channel rule across unknown cellular dynamics",
+      "failure_modes": [
+        "same trace from different rules"
+      ],
+      "id": "BABEL-01",
+      "observation_control": "fixed or prearranged moving probe; one shared error budget",
+      "obstacles": [
+        "BABEL-01"
+      ],
+      "operations": [
+        "decoding",
+        "collision detection"
+      ],
+      "performance": "baseline nine message-only, eight joint; moving candidate unreviewed",
+      "precision_resources": "12-bit ring, exact finite search; no hardware claim",
+      "program": "babel",
+      "representations": [
+        "balanced 12-bit rings",
+        "single-site trace",
+        "moving observation"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "proposed retrospective transfer, not review",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent replay of moving probe",
+        "adjacent probe with shared error budget"
+      ],
+      "status": "awaiting independent assessment",
+      "substrate": "finite cellular automata simulation"
+    },
+    {
+      "demonstrations": [],
+      "dependencies": [
+        "noise",
+        "inverse design",
+        "temporal memory"
+      ],
+      "desired_capability": "Robust ABBA recognition by a physical readout",
+      "failure_modes": [
+        "margin lost under refinement"
+      ],
+      "id": "PROTEUS-01",
+      "observation_control": "one fixed-time displacement threshold",
+      "obstacles": [
+        "PROTEUS-01"
+      ],
+      "operations": [
+        "temporal classification"
+      ],
+      "performance": "unknown",
+      "precision_resources": "margin, timing, damping, energy; simulation only",
+      "program": "proteus",
+      "representations": [
+        "fixed pulse sequence",
+        "oscillator state"
+      ],
+      "research_method_refs": [],
+      "retry_conditions": [
+        "baseline comparison",
+        "precision and noise controls"
+      ],
+      "status": "proposed",
+      "substrate": "simulated damped oscillators"
+    },
+    {
+      "demonstrations": [],
+      "dependencies": [
+        "coalition stability",
+        "recourse"
+      ],
+      "desired_capability": "Low-churn core portfolios",
+      "failure_modes": [
+        "static core gives no churn bound"
+      ],
+      "id": "POLIS-01",
+      "observation_control": "single ballot edit",
+      "obstacles": [
+        "POLIS-01"
+      ],
+      "operations": [
+        "coalition witness",
+        "minimum recourse"
+      ],
+      "performance": "unknown",
+      "precision_resources": "six voters, five candidates, two seats",
+      "program": "polis",
+      "representations": [
+        "approval ballots",
+        "equal-cost committees"
+      ],
+      "research_method_refs": [],
+      "retry_conditions": [
+        "validate two static checkers",
+        "enumerate neighboring profiles"
+      ],
+      "status": "proposed",
+      "substrate": "synthetic finite profile"
+    }
+  ],
+  "events": [],
+  "late_results": [],
+  "receipts": {},
+  "revision": 0,
+  "schema": "engineering-pool-v1",
+  "tasks": [
+    {
+      "ambition": "Communicate across unknown deterministic channels without identifying the law.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "external:original-babel-conversation"
+      ],
+      "created_at": "2026-12-14T09:01:32.254050Z",
+      "generation": 0,
+      "id": "BABEL-baseline-review",
+      "kind": "review",
+      "owner": null,
+      "program": "babel",
+      "recovery": [],
+      "result": null,
+      "scope": "Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved.",
+      "source_note": "Original Myk/ChatGPT exploration; exact original context must be checked by reviewer.",
+      "status": "ready",
+      "stop": "No verified source or unknown independence: record blocker; do not approve.",
+      "success": "Scoped verdict, reproducible decisive check and limitations.",
+      "target_commit": "b1e898f221345bf00ea91517a48af955950af683",
+      "target_paths": [
+        "programs/babel/README.md",
+        "programs/babel/nine_messages.py"
+      ]
+    },
+    {
+      "ambition": "Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T09:01:32.254050Z",
+      "generation": 0,
+      "id": "BABEL-moving-review",
+      "kind": "review",
+      "owner": null,
+      "program": "babel",
+      "recovery": [],
+      "result": null,
+      "scope": "Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement.",
+      "status": "ready",
+      "stop": "Missing evidence or contributor conflict: leave unapproved; do not change baseline.",
+      "success": "Independent reproduction or exact counterexample, with evidence class and limits.",
+      "target_commit": "55eca82f2cc3a61d3c14037fd040f388439c98bf",
+      "target_paths": [
+        "ops/packets/BABEL-MOVING.md"
+      ]
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [],
+      "created_at": "2026-12-14T09:01:32.254050Z",
+      "generation": 0,
+      "id": "PROTEUS-control",
+      "kind": "investigation",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Implement and compare four-sample linear separator and one damped oscillator on all sixteen fixed four-pulse words; charge margin, timing and precision; simulations only.",
+      "status": "ready",
+      "stop": "No competitive margin or missing numerical capability: preserve exact obstruction and retry conditions.",
+      "success": "Runnable comparison with worst signed margin, integration refinement and limits.",
+      "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
+      "target_paths": [
+        "programs/proteus/README.md",
+        "ops/briefs.json"
+      ]
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [],
+      "created_at": "2026-12-14T09:01:32.254050Z",
+      "generation": 0,
+      "id": "POLIS-control",
+      "kind": "investigation",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Implement two independent small exact core-checkers on six-voter, five-project, two-seat synthetic profiles; test quota equality and empty ballots before temporal churn.",
+      "status": "ready",
+      "stop": "If formulations disagree, preserve the smallest discrepancy and narrow the claim.",
+      "success": "Reproducible checker and explicit blocking witnesses/stable examples.",
+      "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
+      "target_paths": [
+        "programs/polis/README.md",
+        "ops/briefs.json"
+      ]
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [],
+      "created_at": "2026-12-14T09:01:32.254050Z",
+      "generation": 0,
+      "id": "TRANSFER-scout",
+      "kind": "investigation",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Read a pinned Research Lab method graph and recent independently reviewed findings. Match at least one exact method and limitation to a previously blocked engineering capability or distant new opportunity; no unsupported truth promotion.",
+      "status": "ready",
+      "stop": "Missing graph or no defensible match: record precise limitation rather than invent a transfer.",
+      "success": "One durable source-pinned proposal/commission or documented no-transfer outcome.",
+      "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
+      "target_paths": [
+        "exchange/README.md",
+        "obstacles.json"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-14T09:01:32.254050Z"
+}
