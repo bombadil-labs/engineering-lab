@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T11:09:32.178621Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 21
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d33a911d908431dfafd1e0f6db23cae3944d6e19/ops/POOL.json)
+Observed: 2026-12-14T11:13:50.248188Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 22
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fddd68dd2b786d0528f9dfeed1f04e918aeb1dd1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-scout | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PROTEUS-finite-actuation | running / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
+| review:TRANSFER-scout | running / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| PROTEUS-finite-actuation | running / 1h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
 | POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
 | synthesis:BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
@@ -25,7 +25,7 @@ Observed: 2026-12-14T11:09:32.178621Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 11, 'complete': 10}.
+Accepted command counts: {'claim': 12, 'complete': 10}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
