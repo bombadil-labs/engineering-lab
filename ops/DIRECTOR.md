@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T13:50:06.041780Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 44
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/081b572b34621a9ffd1db9bc20ab64e68c53cca4/ops/POOL.json)
+Observed: 2026-12-14T14:12:32.197437Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 45
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5103cc7f19a59182e7f64d1c9d1c965732aaa3b7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:POLIS-one-edit-recourse | running / 2h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PROTEUS-pair-adequacy | ready / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| TRANSFER-BABEL-unknown-gap | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen REPORT.md packet: 80 balanced rotation classes, rules30/45/110, all 48 hidden site/start pairs, 26 data reads, one adversarial flip, common deadline27, one fixed adjacent move k=1..25 dir +/-1, latent g=0/1. For 50 cuts compare separat |
+| TRANSFER-BABEL-unknown-gap | running / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen REPORT.md packet: 80 balanced rotation classes, rules30/45/110, all 48 hidden site/start pairs, 26 data reads, one adversarial flip, common deadline27, one fixed adjacent move k=1..25 dir +/-1, latent g=0/1. For 50 cuts compare separat |
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:TRANSFER-BABEL-latency-frontier: Retain technically replicated finite latency frontier without independent approval; freeze a matched-budget common-codebook experiment distinguishing unknown gap, reliable gap tag and known-gap optimization.; finite-frontier-retained-uncertain-gap-test-frozen; limits: Source-pinned synthesis, not a new experiment or review. Historical contributor attribution unresolved. Fixed 26 data reads, worst deadline 27, buffered delivery and reliable tag are proposed ideal assumptions; no adaptive, general, or hardware resul; [report](https://github.com/bombadil-labs/engineering-lab/blob/34ffa3f9f67b31390e70601eb070db06cfd74c1f/ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T13:50:06.041780Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 22, 'complete': 21, 'propose': 1}.
+Accepted command counts: {'claim': 23, 'complete': 21, 'propose': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 1, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
