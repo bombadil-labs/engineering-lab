@@ -1,0 +1,48 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-proteus-fixed-readout-certificate-resolution-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "362642d9ae43cdf8211b86affe14fda25433b232",
+  "source_paths": [
+    "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/REPORT.md"
+  ],
+  "contributors": [
+    "E1",
+    "V2",
+    "V3",
+    "L1"
+  ],
+  "motivating_question": "How should the method graph distinguish exact representability, resource-constrained robust realizability, and failure to certify either?",
+  "claim_or_observation": "V3's accepted PROTEUS review reports that the causal width 0.40 point, unresolved by a coarse enclosure, clears a positive signed margin of at least 0.005 using two tighter continuous-box enclosures, at peak force 2.5. No architecture or uncertainty-set change was needed. The proposed transfer is an evidence-taxonomy connection to fixed-readout realization, not a shared mathematical theorem.",
+  "assumptions": [
+    "Frozen single ideal linear oscillator, rectangular unit-area causal pulses, specified reset/noise/timing/frequency/damping bounds and fixed readout.",
+    "Separate fixed-readout linear realization contract in the research review; no equivalence between the two systems assumed."
+  ],
+  "limitations": [
+    "L1 inspected accepted artifacts only; no independent computation or verification.",
+    "Dimensionless model; driver, clock, reset, physical energy and hardware costs not established.",
+    "The two PROTEUS refined certificates share interval arithmetic and physical-model formulas. Positive margin is a sufficient bound, not the actual minimum.",
+    "Exact algebraic membership does not imply numerical conditioning or robust physical realization."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "362642d9ae43cdf8211b86affe14fda25433b232",
+      "path": "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "56441f8bd1bbda0f1e1bdaecc7fa8ed76ffdac72",
+      "path": "lab/factory/reviews/method-review:1eb34b482eb8df6fa3272513/8369ff48-36d0-4196-bc8e-996e80d5099a/REPORT.md"
+    }
+  ],
+  "counterevidence": [
+    "The coarse width 0.40 enclosure was negative; that was an inconclusive certificate, not a failing witness. Tighter coverage resolved it.",
+    "The fixed-readout review preserves the actual singular-Q obstruction and unequal-D counterexample; those are different from an inconclusive bound."
+  ],
+  "requested_action": "Proposal only for Research Lab graph/director: when indexing realization methods, keep separate evidence labels for exact membership obstruction, a concrete violating witness under the frozen uncertainty/resource contract, and an inconclusive sufficient certificate. Attach certificate procedure/resolution, resource assumptions, and retry condition to the latter; do not trigger architecture expansion or new experiments merely because a coarse bound crosses zero. Consider this taxonomy at the next already-authorized relevant graph inspection. No new task or modification to accepted claims requested.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "When a relevant existing realization/robustness inspection is admitted, or a downstream design decision depends on distinguishing unresolved certificate from actual obstruction."
+}
