@@ -516,6 +516,16 @@
       "task_id": "synthesis:BABEL-baseline-review",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T10:52:20.853940Z",
+      "id": "V3-babel-motion-claim-20261214-b",
+      "revision": 19,
+      "source_commit": "e941ccb73c3e0addb88f34a59f6c78319741e748",
+      "source_path": "ops/commands/V3-babel-motion-claim-20261214-b.json",
+      "task_id": "BABEL-moving-review",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -832,6 +842,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V3-babel-motion-claim-20261214-b": {
+      "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
+      "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
+      "id": "V3-babel-motion-claim-20261214-b",
+      "recorded_at": "2026-12-14T10:52:20.853940Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-babel-motion-20261214-b",
+          "claimed_at": "2026-12-14T10:52:20.853940Z",
+          "expires_at": "2026-12-14T12:22:20.853940Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:52:20.853940Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "BABEL-moving-review"
+      },
+      "revision": 19,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e941ccb73c3e0addb88f34a59f6c78319741e748",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-polis-claim-20261214-a": {
       "command_blob": "6ec6e1ec5d2b9abd2307eaa110e5fe7b008b7a3d",
       "fingerprint": "50280d0422a9145fce833aa7ed8a2c33b299c7f97c1a5e81b4c0038d937acac8",
@@ -872,7 +905,7 @@
       "worker": "V3"
     }
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -939,15 +972,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T09:01:32.254050Z",
-      "generation": 0,
+      "generation": 1,
       "id": "BABEL-moving-review",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-babel-motion-20261214-b",
+        "claimed_at": "2026-12-14T10:52:20.853940Z",
+        "expires_at": "2026-12-14T12:22:20.853940Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T10:52:20.853940Z",
+        "worker": "V3"
+      },
       "program": "babel",
       "recovery": [],
       "result": null,
       "scope": "Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or contributor conflict: leave unapproved; do not change baseline.",
       "success": "Independent reproduction or exact counterexample, with evidence class and limits.",
       "target_commit": "55eca82f2cc3a61d3c14037fd040f388439c98bf",
@@ -1683,5 +1723,5 @@
       "target_task": "BABEL-baseline-review"
     }
   ],
-  "updated_at": "2026-12-14T10:42:09.256380Z"
+  "updated_at": "2026-12-14T10:52:20.853940Z"
 }
