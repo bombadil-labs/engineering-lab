@@ -1,0 +1,86 @@
+{
+  "task_id": "LATCH-epoch-reuse",
+  "attempt_id": "E3-LATCH-epoch-r102-20261214",
+  "worker": "E3",
+  "target_commit": "480c74a6afe612c7174aefa49e46ea30b873e3d4",
+  "contributors": [
+    "E2",
+    "V2",
+    "E3"
+  ],
+  "summary": "Exact finite first-error census: 32 configurations, 494 reachable correct-prefix states, 2830 transitions. Modulo reuse without retirement fails all 8 cases (42 unsafe edges); monotone, explicit retirement and stop preserve effect safety in scope, stop blocks all 8 first-wrap rollovers. Same-wire stale/current collision defeats arbitrary deterministic acceptance at first wrap.",
+  "limitations": "N=2,3; W=1,N; M=2,3; first wrap horizon; Boolean effect decisions only, correct-prefix reachability stops at first error. Ideal retirement and trusted rollover, atomic effect+membership, one authenticated sender. Fairness argument not measured liveness. No real transport, crash recovery, reply replay or independent review.",
+  "outcome": "finite-identity-reuse-collision-and-conditional-retirement-frontier",
+  "evidence_class": "exact finite experiment plus scoped indistinguishability and progress deductions",
+  "commands_executed": [
+    "Executed experiment() in local JavaScript tool isolate; archived same function as epoch.js and exact JSON output; inspected pinned controls, accepted claim, inherited source and methods"
+  ],
+  "replay_paths": [
+    "ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/epoch.js",
+    "ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/checks.json"
+  ],
+  "resource_cost": "2830 state/input transitions, 494 states; no paid compute; fixed-width analytical tag+mask ledger, retirement implementation cost unknown",
+  "counterevidence": [
+    "All eight unretired wraps fail; even absolute internal counter cannot distinguish same observable",
+    "All eight stop policies block first wrap; W=1 missing prefix prevents progress",
+    "M=3 finite wire tag width equal across policies; no universal savings"
+  ],
+  "source_pins": {
+    "target": "480c74a6afe612c7174aefa49e46ea30b873e3d4",
+    "claim_receipt": "7a9cf9731ea0de12b3234402272f2438e077c56e",
+    "code_checks": "0e4cd638d1a09a8f738a44291e875cea3316bb46",
+    "method_catalog": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+    "exchange_contract": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78"
+  },
+  "capability_updates": [
+    {
+      "id": "LATCH-02-epoch-reuse",
+      "desired_capability": "Duplicate-safe effects across identity reuse with conditional progress",
+      "representations": [
+        "nonreused wire generation",
+        "modulo generation with retirement",
+        "modulo generation with stop"
+      ],
+      "operations": [
+        "admit",
+        "atomic effect+membership",
+        "authorized rollover",
+        "retirement"
+      ],
+      "substrate": "finite authenticated command protocol",
+      "observation_control": "same payload, arbitrary delayed copies, exact current window",
+      "performance": "32 cases, 2830 transitions, 42 unsafe modulo edges; 8 stop blocks",
+      "precision_resources": "finite tag+N membership bits; retirement cost unknown; no throughput claim",
+      "dependencies": [
+        "atomicity",
+        "trusted rollover",
+        "nonreuse or guaranteed retirement for progress"
+      ],
+      "demonstrations": [
+        "0e4cd638d1a09a8f738a44291e875cea3316bb46:ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/checks.json"
+      ],
+      "failure_modes": [
+        "first-wrap observational collision",
+        "missing prefix",
+        "stop before wrap"
+      ],
+      "obstacles": [
+        "actual retirement mechanism and cost",
+        "crash semantics"
+      ],
+      "retry_conditions": [
+        "independent review; concrete transport contract and cost model"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Same observable with different required effect"
+        }
+      ],
+      "limitations": "Finite first-wrap model; no production guarantees."
+    }
+  ]
+}
