@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T14:44:45.117517Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 49
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/162a0e6e1e07f3504fdd7255f87d151cc2bb72eb/ops/POOL.json)
+Observed: 2026-12-14T15:27:46.634400Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 50
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/31c2951747b1fb4e08767949affc73046e050da7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:POLIS-one-edit-recourse | running / 3h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PROTEUS-pair-adequacy | ready / 1h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:TRANSFER-BABEL-unknown-gap | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:POLIS-incremental-summary | ready / 0h | Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-incremental-summary | running / 0h | Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Recent evidence, decisions and negative results
 - POLIS-incremental-summary: Exact degree-four linear strict-improver count reconstruction; degree-two collision changes core verdict at six voters. Written integer-trade proof gives degree-three histogram injectivity for n&lt;8. Raw 30 bits beats dense moments and histogram her; finite-exact-aggregate-adequacy-with-integrality-threshold-and-negative-storage-control; limits: Finite six-voter model and five candidates; census 3/4 active and sample 5; written histogram uniqueness proof not an efficient reconstruction algorithm or independent review. Old/new ballot acquisition, identity, authentication and true runtime cost; [report](https://github.com/bombadil-labs/engineering-lab/blob/b8290d1808b99a4e32ff2526f7c44b4de72d9230/ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md).
@@ -25,7 +25,7 @@ Observed: 2026-12-14T14:44:45.117517Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 24, 'complete': 23, 'propose': 2}.
+Accepted command counts: {'claim': 25, 'complete': 23, 'propose': 2}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
