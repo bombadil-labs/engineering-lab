@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T21:25:37.068253Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 94
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8b285da298f0adf5aceaf9f4faf908f7179577ff/ops/POOL.json)
+Observed: 2026-12-14T21:30:54.091161Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 95
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8dd9c1788159a62bc2701c274530cbf7dce10fe9/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-14T21:25:37.068253Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:TRANSFER-BABEL-unknown-gap | ready / 7h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LOOM-deletion-budget-frontier | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size &lt;=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verif |
 | synthesis:review:MOSAIC-local-combiner | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LATCH-replay-adequacy | running / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LATCH-replay-adequacy](https://github.com/bombadil-labs/engineering-lab/commit/a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - LATCH-replay-adequacy: Exact 559232 census transitions: W=1/2/3/4/8 reachable masks 9/16/28/48/256, all distinct next-output vectors, exact ideal bits 4/4/5/6/8. Raw and watermark+selective bitmap closed; 2856 transitions agree with set oracle and direct bitmap updater. Re; exact-finite-window-dependent-replay-state-bound-and-crash-atomicity-obstacle; limits: Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel a; [report](https://github.com/bombadil-labs/engineering-lab/blob/a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3/ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 43, 'complete': 41, 'propose': 5, 'recover': 1, 'checkpoint': 4}.
+Accepted command counts: {'claim': 44, 'complete': 41, 'propose': 5, 'recover': 1, 'checkpoint': 4}.
 Rejected commands: 4.
 Completed investigation categories: {'continuation': 7, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
