@@ -831,6 +831,16 @@
       "task_id": "review:POLIS-one-edit-recourse",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T12:23:35.332152Z",
+      "id": "E2-claim-BABEL-motion-synthesis-20261214T1223Z",
+      "revision": 34,
+      "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "source_path": "ops/commands/E2-claim-BABEL-motion-synthesis-20261214T1223Z.json",
+      "task_id": "synthesis:BABEL-moving-review",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -990,6 +1000,29 @@
       "source_commit": "5552ae12307f42a4c01edb9e76c615f85fdc8fde",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E2-claim-BABEL-motion-synthesis-20261214T1223Z": {
+      "command_blob": "229cd3305b48f8639fb47f024f49a5b2a4c435fc",
+      "fingerprint": "10c310f55d916cf98a99b75328efab0a5a9e7e79d175a0c953dff625c712380c",
+      "id": "E2-claim-BABEL-motion-synthesis-20261214T1223Z",
+      "recorded_at": "2026-12-14T12:23:35.332152Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-BABEL-motion-synthesis-20261214T1223Z",
+          "claimed_at": "2026-12-14T12:23:35.332152Z",
+          "expires_at": "2026-12-14T13:53:35.332152Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:23:35.332152Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:BABEL-moving-review"
+      },
+      "revision": 34,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "status": "accepted",
+      "worker": "E2"
     },
     "E2-claim-POLIS-control-20261214T0921Z": {
       "command_blob": "491c34c29df9deff01e725fc67cc4ea4eaedd259",
@@ -1495,7 +1528,7 @@
       "worker": "V3"
     }
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2539,15 +2572,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T10:55:05.909520Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:BABEL-moving-review",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-BABEL-motion-synthesis-20261214T1223Z",
+        "claimed_at": "2026-12-14T12:23:35.332152Z",
+        "expires_at": "2026-12-14T13:53:35.332152Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T12:23:35.332152Z",
+        "worker": "E2"
+      },
       "program": "babel",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "633e47a119e1f12372168233937723d076414bad",
@@ -2847,5 +2887,5 @@
       "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T12:10:36.235194Z"
+  "updated_at": "2026-12-14T12:23:35.332152Z"
 }
