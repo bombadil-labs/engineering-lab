@@ -1069,10 +1069,43 @@
       "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T14:12:22.559732Z",
+      "id": "E1-claim-BABEL-unknown-gap-r44-20261214T1411Z",
+      "revision": 45,
+      "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "source_path": "ops/commands/E1-claim-BABEL-unknown-gap-r44-20261214T1411Z.json",
+      "task_id": "TRANSFER-BABEL-unknown-gap",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
   "receipts": {
+    "E1-claim-BABEL-unknown-gap-r44-20261214T1411Z": {
+      "command_blob": "6a8a2d807f5515d53de581e6bfb3c2ddb083c798",
+      "fingerprint": "bcbae9c4b654920f2c31f33cb1ebd2ac3f7d6dbb7474657c4e3426f3c5e9d31a",
+      "id": "E1-claim-BABEL-unknown-gap-r44-20261214T1411Z",
+      "recorded_at": "2026-12-14T14:12:22.559732Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-BABEL-unknown-gap-20261214T1411Z",
+          "claimed_at": "2026-12-14T14:12:22.559732Z",
+          "expires_at": "2026-12-14T15:42:22.559732Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T14:12:22.559732Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "TRANSFER-BABEL-unknown-gap"
+      },
+      "revision": 45,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
     "E1-claim-PROTEUS-control-20261214T0905Z": {
       "command_blob": "e867ac108da787bf8d02dfe0bf05ba5e5ae77049",
       "fingerprint": "5e92dc0e4b85a8b8af9336e54697c8ddf0e5bddd3d311ec11a04616e400b5028",
@@ -1943,7 +1976,7 @@
       "worker": "V3"
     }
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3702,15 +3735,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T13:49:59.148080Z",
-      "generation": 0,
+      "generation": 1,
       "id": "TRANSFER-BABEL-unknown-gap",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-BABEL-unknown-gap-20261214T1411Z",
+        "claimed_at": "2026-12-14T14:12:22.559732Z",
+        "expires_at": "2026-12-14T15:42:22.559732Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T14:12:22.559732Z",
+        "worker": "E1"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Execute frozen REPORT.md packet: 80 balanced rotation classes, rules30/45/110, all 48 hidden site/start pairs, 26 data reads, one adversarial flip, common deadline27, one fixed adjacent move k=1..25 dir +/-1, latent g=0/1. For 50 cuts compare separate known-gap graphs, common fixed book with reliable tag, untagged union-traces graph. Up to 200 exact graph solves, 10M total clique nodes/100k per graph. Buffered delivery hides timing; tag outside flip budget explicitly costed. No adaptive policy.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop at control discrepancy, declared finite grid or node ceiling; retain bounds on abort. No adaptive follow-on or hardware/novelty/approval claim; stop branch if no meaningful new design decision.",
       "success": "Reproduce known-gap controls, certify or bound all four optima, check graph inclusions and per-cut inequalities, give attaining cuts/books, and actual cross-gap received-word collision for excluded tagged book if available. Distinguish common cut/book loss from absence of reliable tag; report negative result if no optimum loss.",
       "target_commit": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
@@ -3720,5 +3760,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T13:49:59.148080Z"
+  "updated_at": "2026-12-14T14:12:22.559732Z"
 }
