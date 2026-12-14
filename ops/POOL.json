@@ -631,6 +631,16 @@
       "task_id": "review:TRANSFER-scout",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T11:27:23.249541Z",
+      "id": "E2-claim-POLIS-recourse-20261214T1126Z",
+      "revision": 25,
+      "source_commit": "98337dece3ae480d907ce7d08c63b0552ddc74e3",
+      "source_path": "ops/commands/E2-claim-POLIS-recourse-20261214T1126Z.json",
+      "task_id": "POLIS-one-edit-recourse",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -772,6 +782,29 @@
       "revision": 3,
       "schema": "engineering-receipt-v1",
       "source_commit": "1e6cb5719f5dee50947c91714dd7e7ecd9bcb565",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-POLIS-recourse-20261214T1126Z": {
+      "command_blob": "7b7bf29eccf0fe39896b248ab1621b71c45132a0",
+      "fingerprint": "126471fd572f53956751d50b52244d2a9b1130c52f3885234c31459cbc7e27a3",
+      "id": "E2-claim-POLIS-recourse-20261214T1126Z",
+      "recorded_at": "2026-12-14T11:27:23.249541Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-POLIS-recourse-20261214T1126Z",
+          "claimed_at": "2026-12-14T11:27:23.249541Z",
+          "expires_at": "2026-12-14T12:57:23.249541Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:27:23.249541Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "POLIS-one-edit-recourse"
+      },
+      "revision": 25,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "98337dece3ae480d907ce7d08c63b0552ddc74e3",
       "status": "accepted",
       "worker": "E2"
     },
@@ -1104,7 +1137,7 @@
       "worker": "V3"
     }
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1934,15 +1967,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T10:29:34.376163Z",
-      "generation": 0,
+      "generation": 1,
       "id": "POLIS-one-edit-recourse",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-POLIS-recourse-20261214T1126Z",
+        "claimed_at": "2026-12-14T11:27:23.249541Z",
+        "expires_at": "2026-12-14T12:57:23.249541Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T11:27:23.249541Z",
+        "worker": "E2"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate. All pre-core committees; exact post-core oracle, retention, static core, approval and core-filtered approval policies; decompose forced/score/tie churn. Cache sorted profiles, retain indexed edge multiplicities, verify witnesses via coalition-first checker.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop after frozen one-edit census/sample or smallest checker discrepancy; no post-hoc optimization, multi-step, strategic, variable-cost, universal existence or hardware claim.",
       "success": "Reproducible exact histograms and smallest witnesses or scoped absence, separate no-core and invalid selections, distinguish exhaustive from sampled strata, verify decisive witnesses and 100 cached profiles per stratum.",
       "target_commit": "1b69287b728d56a2c90d1be51e135c2aa070e266",
@@ -2139,5 +2179,5 @@
       "target_task": "review:TRANSFER-scout"
     }
   ],
-  "updated_at": "2026-12-14T11:16:21.819191Z"
+  "updated_at": "2026-12-14T11:27:23.249541Z"
 }
