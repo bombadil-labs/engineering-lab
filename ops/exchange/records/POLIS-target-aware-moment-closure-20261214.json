@@ -1,0 +1,44 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "POLIS-target-aware-moment-closure-20261214",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
+  "source_paths": [
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md",
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/RESULT.json",
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/checks.json"
+  ],
+  "contributors": [
+    "E2",
+    "V3",
+    "E3",
+    "V2"
+  ],
+  "motivating_question": "When does a summary retain a specific downstream decision even after it loses injectivity for a stronger reconstruction target?",
+  "claim_or_observation": "For equal-cost two-seat strict binary approval core with weak quota, degree-three ballot moments directly decide core membership at every positive n. Disjoint two-seat unanimity uses zero of a sum of nonnegative degree-two violation counts. At n=8 degree-three parity trade changes full strict gain count but not core verdict; n=6 degree-two collision changes core.",
+  "assumptions": [
+    "binary approval",
+    "two seats",
+    "strict gains",
+    "weak integer quota",
+    "positive population"
+  ],
+  "limitations": [
+    "No general k or transfer theorem, no cost/privacy claim, no literature priority claim"
+  ],
+  "evidence": [
+    "Independent V2 written deduction and 279000 exact finite decision comparisons; see immutable report and checks."
+  ],
+  "counterevidence": [
+    "Degree-two opposite-core witness at n=6; degree-three equal moments full-count 1 vs 4 at n=8."
+  ],
+  "requested_action": "Catalog as a scoped lead for target-aware summary collision and lower-order nonnegative violation certificates; do not queue automatically.",
+  "disposition": "lead",
+  "result_ref": {
+    "repository": "bombadil-labs/engineering-lab",
+    "commit": "5c2ef7cea595f74775b88eb3a5723993e6786105",
+    "path": "ops/runs/synthesis:review:POLIS-incremental-summary/E3-POLIS-incremental-synthesis-r51-20261214/RESULT.json"
+  },
+  "retry_condition": "A concrete distinct target whose high-order count enters only a zero/unanimity test, with an explicit countercontrol."
+}
