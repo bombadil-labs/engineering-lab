@@ -114,10 +114,45 @@
       "substrate": "synthetic finite profile"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "at": "2026-12-14T09:06:04.214353Z",
+      "id": "E1-claim-PROTEUS-control-20261214T0905Z",
+      "revision": 1,
+      "source_commit": "2834a786e32f7bad0771102fadc6d027d7d6c3d4",
+      "source_path": "ops/commands/E1-claim-PROTEUS-control-20261214T0905Z.json",
+      "task_id": "PROTEUS-control",
+      "type": "claim",
+      "worker": "E1"
+    }
+  ],
   "late_results": [],
-  "receipts": {},
-  "revision": 0,
+  "receipts": {
+    "E1-claim-PROTEUS-control-20261214T0905Z": {
+      "command_blob": "e867ac108da787bf8d02dfe0bf05ba5e5ae77049",
+      "fingerprint": "5e92dc0e4b85a8b8af9336e54697c8ddf0e5bddd3d311ec11a04616e400b5028",
+      "id": "E1-claim-PROTEUS-control-20261214T0905Z",
+      "recorded_at": "2026-12-14T09:06:04.214353Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PROTEUS-control-20261214T0905Z",
+          "claimed_at": "2026-12-14T09:06:04.214353Z",
+          "expires_at": "2026-12-14T10:36:04.214353Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:06:04.214353Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "PROTEUS-control"
+      },
+      "revision": 1,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2834a786e32f7bad0771102fadc6d027d7d6c3d4",
+      "status": "accepted",
+      "worker": "E1"
+    }
+  },
+  "revision": 1,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -176,15 +211,22 @@
       "category": "continuation",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
-      "generation": 0,
+      "generation": 1,
       "id": "PROTEUS-control",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-PROTEUS-control-20261214T0905Z",
+        "claimed_at": "2026-12-14T09:06:04.214353Z",
+        "expires_at": "2026-12-14T10:36:04.214353Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T09:06:04.214353Z",
+        "worker": "E1"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Implement and compare four-sample linear separator and one damped oscillator on all sixteen fixed four-pulse words; charge margin, timing and precision; simulations only.",
-      "status": "ready",
+      "status": "running",
       "stop": "No competitive margin or missing numerical capability: preserve exact obstruction and retry conditions.",
       "success": "Runnable comparison with worst signed margin, integration refinement and limits.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -240,5 +282,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T09:01:32.254050Z"
+  "updated_at": "2026-12-14T09:06:04.214353Z"
 }
