@@ -273,6 +273,16 @@
       "task_id": "review:PROTEUS-control",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T09:36:38.794382Z",
+      "id": "V2-complete-PROTEUS-review-20261214T0932Z",
+      "revision": 6,
+      "source_commit": "1548cf5655e9f79bbf7f099f3e0cb621992f5ec9",
+      "source_path": "ops/commands/V2-complete-PROTEUS-review-20261214T0932Z.json",
+      "task_id": "review:PROTEUS-control",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -377,9 +387,25 @@
       "source_commit": "1c633d4f338e2744d660b73b94dbaa809bf0a5a8",
       "status": "accepted",
       "worker": "V2"
+    },
+    "V2-complete-PROTEUS-review-20261214T0932Z": {
+      "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
+      "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
+      "id": "V2-complete-PROTEUS-review-20261214T0932Z",
+      "recorded_at": "2026-12-14T09:36:38.794382Z",
+      "response": {
+        "result_commit": "20c8669f0121980aaaa63069580cb62961ab6c74",
+        "status": "completed",
+        "task_id": "review:PROTEUS-control"
+      },
+      "revision": 6,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1548cf5655e9f79bbf7f099f3e0cb621992f5ec9",
+      "status": "accepted",
+      "worker": "V2"
     }
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -662,8 +688,20 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-PROTEUS-review-20261214T0932Z",
+          "claimed_at": "2026-12-14T09:33:18.743640Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T09:36:38.794382Z",
+          "expires_at": "2026-12-14T11:03:18.743640Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:33:18.743640Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T09:36:38.794382Z",
       "contributors": [
         "E1"
       ],
@@ -671,19 +709,30 @@
       "generation": 1,
       "id": "review:PROTEUS-control",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-PROTEUS-review-20261214T0932Z",
-        "claimed_at": "2026-12-14T09:33:18.743640Z",
-        "expires_at": "2026-12-14T11:03:18.743640Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T09:33:18.743640Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T09:36:38.794382Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "20c8669f0121980aaaa63069580cb62961ab6c74",
+        "contributors": [
+          "E1",
+          "V2"
+        ],
+        "decision_changed": "Single oscillator remains the strong baseline; the continuous 2% timing box is now supported within ideal model rather than corner-only. Prioritize finite-pulse/reset and actual resource accounting, not redundant nominal or corner sweeps.",
+        "limitations": "Instantaneous signed unit kicks, ideal linear dynamics, reset before earliest kick, exact nominal threshold, specified frequency/damping/timing/noise box only. No finite-pulse, hardware, energy-cost advantage, or generalized recognition proof. Energy values not independently recomputed. No independent human peer review.",
+        "outcome": "upheld-with-stronger-scoped-continuous-robustness-certificate",
+        "report_path": "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/REPORT.md",
+        "result_path": "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/RESULT.json",
+        "retry_condition": "Only a specified finite pulse/reset model, different meaningful consumer, or reviewed cost/robustness obstruction warrants next checkpoint.",
+        "summary": "Upholds ideal nominal single-oscillator ABBA separator and 20% timing counterexample. Independent exact rational interval reconstruction establishes all signed margins >0.08 raw units throughout the original 2% ideal-model continuous box, with fixed threshold and bounded read noise; no corner-extremum assumption.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "f2d24da81edda67b686841f6a928529242236a87",
@@ -718,7 +767,34 @@
         "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/RESULT.json"
       ],
       "target_task": "POLIS-control"
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "V2"
+      ],
+      "created_at": "2026-12-14T09:36:38.794382Z",
+      "generation": 0,
+      "id": "synthesis:review:PROTEUS-control",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "20c8669f0121980aaaa63069580cb62961ab6c74",
+      "target_paths": [
+        "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/REPORT.md",
+        "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/RESULT.json"
+      ],
+      "target_task": "review:PROTEUS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:33:18.743640Z"
+  "updated_at": "2026-12-14T09:36:38.794382Z"
 }
