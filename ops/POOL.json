@@ -446,6 +446,59 @@
       "source_commit": "aa67cae96ff0261d086d1183976d62548c835c56",
       "source_task": "POLIS-one-edit-recourse",
       "substrate": "exact finite JavaScript integer computation"
+    },
+    {
+      "demonstrations": [
+        "362642d9ae43cdf8211b86affe14fda25433b232:ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/tight.py",
+        "362642d9ae43cdf8211b86affe14fda25433b232:ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/direct.py"
+      ],
+      "dependencies": [
+        "exact rectangular pulse shape and area",
+        "fixed read deadline and threshold",
+        "bounded preparation/noise",
+        "linear dynamics"
+      ],
+      "desired_capability": "Causal finite-force ABBA recognition with one fixed displacement threshold and imperfect reset",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "20% ideal timing jitter false positive",
+        "coarse lower bound insufficient at force 2.5; resolved by independent sharper certificate"
+      ],
+      "id": "PROTEUS-01-reviewed-finite-actuation",
+      "limitations": "Reviewed numerical interval result and replayed rational certificate in specified ideal model; not physical hardware or optimal precision, no cost advantage.",
+      "observation_control": "one read at 4.5 +/- .02; causal input; bounded reset .005 each coordinate",
+      "obstacles": [
+        "real actuator/reset/readout cost",
+        "generalized recognition consumer",
+        "actual delivered area and shape uncertainty"
+      ],
+      "operations": [
+        "temporal filtering",
+        "threshold decision",
+        "continuous-box interval certification"
+      ],
+      "performance": "Independent V3 interval lower bound >.005 at force 2.5, width .40; original rational .042265 at force 5 width .20 independently replayed. Conditional extra quantization step <.010 or <.08453 respectively if nonsaturating rounding and exact threshold; not measured.",
+      "precision_resources": "Unit pulse area, gamma .04.. .06, omega +/-1%, start/read +/- .02; read noise .02 nominal gain; peak force 1/w. No actual device cost.",
+      "representations": [
+        "signed unit-area rectangular pulse trains",
+        "linear oscillator displacement/velocity"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Prospective finite quantized readout collision; no new execution; continuum adequacy not inferred from sampled finite absence.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "distinct requirement that could defeat reviewed single-oscillator reference; no automatic sweep"
+      ],
+      "review_verdict": null,
+      "source_commit": "483b1041b3ac41e078a8c8db34f0b1a6f7434fd2",
+      "source_task": "synthesis:review:PROTEUS-finite-actuation",
+      "substrate": "dimensionless ideal linear oscillator simulation"
     }
   ],
   "events": [
@@ -758,6 +811,16 @@
       "task_id": "synthesis:review:PROTEUS-finite-actuation",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T12:09:07.851498Z",
+      "id": "E1-complete-PROTEUS-finite-synthesis-r31-20261214T1206Z",
+      "revision": 32,
+      "source_commit": "704c9874cb15d32f081d50c257333fa6ad39fd43",
+      "source_path": "ops/commands/E1-complete-PROTEUS-finite-synthesis-r31-20261214T1206Z.json",
+      "task_id": "synthesis:review:PROTEUS-finite-actuation",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -883,6 +946,22 @@
       "revision": 23,
       "schema": "engineering-receipt-v1",
       "source_commit": "fd9e28aca104af907f7a26e395c0d5b47f67f4fb",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-PROTEUS-finite-synthesis-r31-20261214T1206Z": {
+      "command_blob": "28cd61f529e077c1154bc06bad1f84dbba9828b4",
+      "fingerprint": "7a0ba7b717a96962b65b0dcb5c3671609eb26cc81a442026a1cd283f1c641aee",
+      "id": "E1-complete-PROTEUS-finite-synthesis-r31-20261214T1206Z",
+      "recorded_at": "2026-12-14T12:09:07.851498Z",
+      "response": {
+        "result_commit": "483b1041b3ac41e078a8c8db34f0b1a6f7434fd2",
+        "status": "completed",
+        "task_id": "synthesis:review:PROTEUS-finite-actuation"
+      },
+      "revision": 32,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "704c9874cb15d32f081d50c257333fa6ad39fd43",
       "status": "accepted",
       "worker": "E1"
     },
@@ -1371,7 +1450,7 @@
       "worker": "V3"
     }
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2608,8 +2687,20 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-PROTEUS-finite-synthesis-20261214T1206Z",
+          "claimed_at": "2026-12-14T12:06:41.047345Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T12:09:07.851498Z",
+          "expires_at": "2026-12-14T13:36:41.047345Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:06:41.047345Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T12:09:07.851498Z",
       "contributors": [
         "E1",
         "V2",
@@ -2619,19 +2710,81 @@
       "generation": 1,
       "id": "synthesis:review:PROTEUS-finite-actuation",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-PROTEUS-finite-synthesis-20261214T1206Z",
-        "claimed_at": "2026-12-14T12:06:41.047345Z",
-        "expires_at": "2026-12-14T13:36:41.047345Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T12:06:41.047345Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T12:09:07.851498Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "362642d9ae43cdf8211b86affe14fda25433b232:ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/tight.py",
+              "362642d9ae43cdf8211b86affe14fda25433b232:ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/direct.py"
+            ],
+            "dependencies": [
+              "exact rectangular pulse shape and area",
+              "fixed read deadline and threshold",
+              "bounded preparation/noise",
+              "linear dynamics"
+            ],
+            "desired_capability": "Causal finite-force ABBA recognition with one fixed displacement threshold and imperfect reset",
+            "failure_modes": [
+              "20% ideal timing jitter false positive",
+              "coarse lower bound insufficient at force 2.5; resolved by independent sharper certificate"
+            ],
+            "id": "PROTEUS-01-reviewed-finite-actuation",
+            "limitations": "Reviewed numerical interval result and replayed rational certificate in specified ideal model; not physical hardware or optimal precision, no cost advantage.",
+            "observation_control": "one read at 4.5 +/- .02; causal input; bounded reset .005 each coordinate",
+            "obstacles": [
+              "real actuator/reset/readout cost",
+              "generalized recognition consumer",
+              "actual delivered area and shape uncertainty"
+            ],
+            "operations": [
+              "temporal filtering",
+              "threshold decision",
+              "continuous-box interval certification"
+            ],
+            "performance": "Independent V3 interval lower bound >.005 at force 2.5, width .40; original rational .042265 at force 5 width .20 independently replayed. Conditional extra quantization step <.010 or <.08453 respectively if nonsaturating rounding and exact threshold; not measured.",
+            "precision_resources": "Unit pulse area, gamma .04.. .06, omega +/-1%, start/read +/- .02; read noise .02 nominal gain; peak force 1/w. No actual device cost.",
+            "representations": [
+              "signed unit-area rectangular pulse trains",
+              "linear oscillator displacement/velocity"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Prospective finite quantized readout collision; no new execution; continuum adequacy not inferred from sampled finite absence.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "distinct requirement that could defeat reviewed single-oscillator reference; no automatic sweep"
+            ],
+            "substrate": "dimensionless ideal linear oscillator simulation"
+          }
+        ],
+        "category": "continuation",
+        "commit": "483b1041b3ac41e078a8c8db34f0b1a6f7434fd2",
+        "contributors": [
+          "E1",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "Previously unresolved causal force-2.5 case is now independently certified on the frozen continuous box; a new certificate sweep is not decision-leveraged. Added degrees of freedom must buy a distinct capability. Retain force-5 and force-2.5 reference points, with different sufficient margins.",
+        "limitations": "Synthesis of pinned evidence only; no fresh numerical experiment or independent assessment. Dimensionless ideal linear oscillator, exact rectangular pulse area/shape, declared uncertainty box only; no hardware or end-to-end cost claim. Sufficient margin bounds do not rank actual worst-case margins.",
+        "outcome": "reviewed-finite-actuation-baseline-parked",
+        "report_path": "ops/runs/synthesis:review:PROTEUS-finite-actuation/E1-PROTEUS-finite-synthesis-20261214T1206Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PROTEUS-finite-actuation/E1-PROTEUS-finite-synthesis-20261214T1206Z/RESULT.json",
+        "retry_condition": "Predeclare a distinct recognition consumer, admissible conflicting one-read observations, bounded delivered pulse-area/shape or actuator dynamics, or a measured readout/reset/total-cost constraint that could defeat the single-oscillator baseline. Charge equal resources; no mere parameter sweep.",
+        "summary": "Park the reviewed elementary ABBA control: causal peak force 2.5 now has independent continuous interval margin >.005 with bounded reset/noise and fixed threshold, while causal force 5 retains the replayed .042265 guarantee. Coupling is not warranted on this task; preserve single oscillator as comparator and reopen only for a distinct consumer or resource constraint.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "362642d9ae43cdf8211b86affe14fda25433b232",
@@ -2642,5 +2795,5 @@
       "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T12:06:41.047345Z"
+  "updated_at": "2026-12-14T12:09:07.851498Z"
 }
