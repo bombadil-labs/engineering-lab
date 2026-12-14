@@ -2571,6 +2571,16 @@
       "task_id": "BRAID-buffer-interleaving",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T23:54:47.903252Z",
+      "id": "V3-LOOM-frontier-825bd7aa-complete",
+      "revision": 110,
+      "source_commit": "bd84c3ba97a8babaea602ac3a3de6904e346e854",
+      "source_path": "ops/commands/V3-LOOM-frontier-825bd7aa-complete.json",
+      "task_id": "review:LOOM-deletion-budget-frontier",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -4646,6 +4656,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-LOOM-frontier-825bd7aa-complete": {
+      "command_blob": "5025c429be526ead7b2303ffb380be3dcbd721f8",
+      "fingerprint": "57b4e2439da5378902d615e0fa7fc43dbfcb7283aa028c1b3b8d5feb8670ab55",
+      "id": "V3-LOOM-frontier-825bd7aa-complete",
+      "recorded_at": "2026-12-14T23:54:47.903252Z",
+      "response": {
+        "result_commit": "9bcfe7af1a9aad529af022dddd4497f7a2923562",
+        "status": "completed",
+        "task_id": "review:LOOM-deletion-budget-frontier"
+      },
+      "revision": 110,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bd84c3ba97a8babaea602ac3a3de6904e346e854",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MOSAIC-local-98ecd661-checkpoint": {
       "command_blob": "899a8dcbf8f43b6f55a0a038993d6a2ff80104f5",
       "fingerprint": "2e80f2f1fbd778ec6d82664ca24267066de7abdbdce46bddc7007c4aad0a8474",
@@ -4832,7 +4858,7 @@
       "worker": "V3"
     }
   },
-  "revision": 109,
+  "revision": 110,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -8817,8 +8843,26 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-LOOM-frontier-825bd7aa",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/RECONSTRUCTION.md",
+              "commit": "1319d8c648a04ad8184c8d632ba8129fb45ef32f"
+            }
+          ],
+          "claimed_at": "2026-12-14T22:53:30.162988Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T23:54:47.903252Z",
+          "expires_at": "2026-12-15T00:24:58.539525Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T22:54:58.539525Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T23:54:47.903252Z",
       "contributors": [
         "E1",
         "E3",
@@ -8828,25 +8872,32 @@
       "generation": 1,
       "id": "review:LOOM-deletion-budget-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-LOOM-frontier-825bd7aa",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/RECONSTRUCTION.md",
-            "commit": "1319d8c648a04ad8184c8d632ba8129fb45ef32f"
-          }
-        ],
-        "claimed_at": "2026-12-14T22:53:30.162988Z",
-        "expires_at": "2026-12-15T00:24:58.539525Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T22:54:58.539525Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T23:54:47.903252Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "9bcfe7af1a9aad529af022dddd4497f7a2923562",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Unrestricted graph union, labeled distinct terminals, simple undirected graphs and global named deletion. Ideal table sizes only. No causal deletion or actual storage benchmark.",
+        "outcome": "finite-and-general-threshold-supported-with-selector-proof-correction",
+        "report_path": "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/REPORT.md",
+        "result_path": "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 22 finite census and resource rows, threshold witnesses and both reusable-delete counterexamples match. The general cut threshold 2(n-2)-1 holds for n>=4. The coordinate-signature proof requires downward closure of the selector family.",
+        "verdict": "narrowed",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
@@ -9046,7 +9097,36 @@
       "target_paths": [
         "ops/commands/E3-propose-BRAID-buffer-interleaving-r108-20261214.json"
       ]
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T23:54:47.903252Z",
+      "generation": 0,
+      "id": "synthesis:review:LOOM-deletion-budget-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "9bcfe7af1a9aad529af022dddd4497f7a2923562",
+      "target_paths": [
+        "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/REPORT.md",
+        "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/RESULT.json"
+      ],
+      "target_task": "review:LOOM-deletion-budget-frontier"
     }
   ],
-  "updated_at": "2026-12-14T23:42:59.176350Z"
+  "updated_at": "2026-12-14T23:54:47.903252Z"
 }
