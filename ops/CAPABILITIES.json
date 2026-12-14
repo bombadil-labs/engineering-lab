@@ -283,5 +283,55 @@
     "source_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
     "source_task": "TRANSFER-scout",
     "substrate": "finite cellular automata simulation"
+  },
+  {
+    "demonstrations": [
+      "b1e898f221345bf00ea91517a48af955950af683:programs/babel/nine_messages.py",
+      "688abed1159c46a9b0ea5a157b5b2652003b7545:ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/checks.json"
+    ],
+    "dependencies": [
+      "fixed rule set 30/45/110",
+      "original contributor provenance for approval"
+    ],
+    "desired_capability": "Decode seed or joint seed and rule across unknown stationary CA channels",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "same infinite trace from two rules",
+      "more pairwise edges without larger clique"
+    ],
+    "id": "BABEL-01-stationary-replication",
+    "limitations": "Reported replicated finite stationary evidence only; synthesis not review; do not infer moving/adaptive, hardware or asymptotic claims.",
+    "observation_control": "unknown fixed site/start 1–4; no movement, feedback or reset",
+    "obstacles": [
+      "independence inconclusive"
+    ],
+    "operations": [
+      "exact compatibility graph",
+      "maximum clique",
+      "summary collision"
+    ],
+    "performance": "Reported exact replication: 32 or unlimited reads 9 message-only / 8 joint; 24 reads 7/6; 25 reads 8/7; 31 reads 8/8",
+    "precision_resources": "one global flip, 80 rotation classes; 42,768 decoder scenarios; no hardware estimate",
+    "representations": [
+      "balanced 12-cell rotation representatives",
+      "stationary binary traces",
+      "radius-one received-word balls"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "retrospective scope check: distinguish message and joint answer; no additional independent approval",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "Establish provenance or demonstrably independent reviewer before approval"
+    ],
+    "review_verdict": null,
+    "source_commit": "9fe95829639fa10bca581018a51bf0f075340099",
+    "source_task": "synthesis:BABEL-baseline-review",
+    "substrate": "finite cellular automata simulation"
   }
 ]
