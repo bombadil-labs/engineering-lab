@@ -1,13 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T17:24:58.276428Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 64
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/33c431be34af7edec8dd3ae101cb343b533ef17b/ops/POOL.json)
+Observed: 2026-12-14T17:31:53.409255Z · trusted main 9f66434816752c4a8285bd22a2e7febfd88aea5a · canonical revision 64
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/342ef47e226bf94d04c74727673b7afc5558d27b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+
+## Review routing
+Contributor screen only. Check both queues, holds and actual independence before claiming.
+- [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
+- [review:POLIS-two-edit-information](https://github.com/bombadil-labs/engineering-lab/commit/473522479f1aae46ad86a8a3f855cd4d9f6c5b8c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:PROTEUS-pair-adequacy: Preserve V1's upheld six frozen-interface failures, 96 independently enclosed nominal codes, 12 independently checked corner trajectories, and affine scalar/at-most-four-contiguous-bin impossibility. Park further tuning; reopen a priced causal nonlin; reviewed-structural-obstruction-preserved-next-architecture-parked; limits: Synthesis only, authored original experiment; no new simulation, independent review or hardware measurement. Reviewed obstruction is restricted to specified scalar affine interface; higher precision, multiple reads and nonlinear designs not generally; [report](https://github.com/bombadil-labs/engineering-lab/blob/c16dd9c07238c30ec53bff14fb770c198275acd8/ops/runs/synthesis:review:PROTEUS-pair-adequacy/E2-PROTEUS-pair-synthesis-20261214T1721Z/REPORT.md).
