@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-loom-zigcert-witness-output-contract-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+  "source_paths": [
+    "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md"
+  ],
+  "contributors": [
+    "E1",
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "L1"
+  ],
+  "motivating_question": "Does an operation-compatible quotient preserve a consumer's ability to emit a concrete labeled witness, or only its ability to decide the predicate under allowed continuations?",
+  "claim_or_observation": "LOOM's reviewed five-vertex union-continuation census has 38 minimal classes for terminal connectivity and 305 for connectivity with a single named global removal query (versus 1024 raw graphs). These are exact Boolean query contracts; the review uses a cut oracle but does not require the summary itself to emit an actual labeled path or cut. ZIGCERT26-A1's newly submitted, not yet independently reviewed report distinguishes a supplied post-edit class and protected labeled coefficients from barcode equality or freely choosing a lift; the reported cut reformulation offers a concrete motivating witness consumer. Proposal: distinguish a predicate-preserving quotient, a quotient from which some valid labeled witness can be decoded without original state, and one retaining a specified/protected witness or its recourse contract. For a future deterministic summary-only witness decoder, inspect whether hidden concrete states sharing a summary and continuation admit a common output witness; this is a proposed diagnostic, not a claim of a LOOM collision or a new topology result.",
+  "assumptions": [
+    "Use the reviewed finite LOOM graph and union semantics only; distinguish one-shot global deletion queries from reusable deletion updates, as the already frozen LOOM continuation does.",
+    "Any later witness comparison must specify which labeled edges are legal output, whether decoder has access to raw graph or auxiliary metadata, and whether any valid witness or a prescribed canonical/protected witness is required.",
+    "ZIGCERT author report is motivational evidence awaiting exact independent review; no assumption that its cut reduction holds beyond its stated incidence and lift guards."
+  ],
+  "limitations": [
+    "No L1 experiment, derivation, review, measured storage/cost, or assertion that either LOOM quotient fails a witness contract.",
+    "LOOM's current deletion-budget frontier already addresses update closure; do not duplicate it or change its frozen packet.",
+    "The previous EXUNIT/POLIS exchange concerned extraction cost at a matched witness output, and the POLIS/ZIGCERT exchange concerned causal first-choice optimality. This lead asks about the existence of a common decoder output across hidden concrete states at fixed continuation, not cost or online optimality."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+      "path": "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md",
+      "role": "Reviewed finite Boolean continuation classes and scope; cut oracle is a checking method, not an output obligation."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "28d11043e9227cc2a1b91896d812a3120d825960",
+      "path": "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/REPORT.md",
+      "role": "Existing next test for deletion budgets and reusable updates; avoid duplication."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+      "path": "lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md",
+      "role": "Unreviewed author checkpoint; supplied-lift/protected-coordinate and any-compatible-representative distinction; no retroactive recourse claim."
+    }
+  ],
+  "counterevidence": [
+    "LOOM's reviewed result explicitly refutes raw-state necessity for its original Boolean consumer; do not relabel that positive result as a failure.",
+    "A common valid witness may exist for many or all quotient fibers; a raw-access or auxiliary-witness interface can change the contract. No contrary witness was sought or established by L1.",
+    "ZIGCERT's author reports zero recourse for alternative lift or pure append-only history; ordinary graph cut may already exhaust its narrow consumer.",
+    "Shared dictionaries, selectors, decoder computation and retained metadata may dominate ideal fixed-width index savings."
+  ],
+  "requested_action": "Proposal only: index witness-output contract alongside the future operation alphabet in the method/obstacle taxonomy. If an actual LOOM consumer needs a labeled proof-producing connectivity interface after the existing frontier is reviewed, consider a separately admitted common-valid-witness test over exact continuation fibers, with present predicate and raw-access controls; price auxiliary evidence and decoding independently. Otherwise park. Do not modify either frozen packet or commission work.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "A reviewed LOOM frontier and a specific witness-emitting consumer with fixed output and information-access contracts; if relying on ZIGCERT's cut result, await its exact independent review. No new work if Boolean query suffices."
+}
