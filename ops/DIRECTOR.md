@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T16:16:30.130890Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 54
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f80f9d37db2d6967a25513a42035c17ba493e825/ops/POOL.json)
+Observed: 2026-12-14T16:31:25.603330Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 55
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e5798358ed109c95918996e820bd2e32acbc37bd/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:POLIS-one-edit-recourse | ready / 4h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PROTEUS-pair-adequacy | ready / 2h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:TRANSFER-BABEL-unknown-gap | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-one-edit-recourse | running / 5h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PROTEUS-pair-adequacy | ready / 3h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 2h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:POLIS-incremental-summary: Preserve V2's upheld stronger theorem: degree-three moments directly decide equal-cost two-seat strict-approval core for all n&gt;0, while degree-four full-count closure and degree-three histogram injectivity n&lt;8 are distinct targets. Park routine; reviewed-decision-only-closure-preserved-implementation-parked; limits: Synthesis, not independent review or new replay. Equal costs, two seats, strict gains and weak quota, positive population. Original full census and occupancy/write totals not independently repeated. No general k, privacy, hardware or measured cost cr; [report](https://github.com/bombadil-labs/engineering-lab/blob/af7762e992e4e706eaf2c5e3f740565c2cd729ea/ops/runs/synthesis:review:POLIS-incremental-summary/E3-POLIS-incremental-synthesis-r51-20261214/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T16:16:30.130890Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 26, 'complete': 25, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 27, 'complete': 25, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
