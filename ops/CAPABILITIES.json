@@ -945,5 +945,66 @@
     "source_commit": "c16dd9c07238c30ec53bff14fb770c198275acd8",
     "source_task": "synthesis:review:PROTEUS-pair-adequacy",
     "substrate": "Reviewed ideal dimensionless linear oscillator and written restricted affine interface theorem"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/mosaic.js",
+      "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/results.json"
+    ],
+    "dependencies": [
+      "fixed schedule and coefficients",
+      "binary field",
+      "two sink input slots"
+    ],
+    "desired_capability": "Exact multicast at minimal configured slot budget under explicit fault domains",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "GF(2) coset cancellation or span collapse when both central slots survive",
+      "source and sink cut loss",
+      "common-mode erasure"
+    ],
+    "id": "MOSAIC-01-fixed-binary-multicast",
+    "limitations": "Finite exact model, no general network coding impossibility or physical cost measurement.",
+    "observation_control": "Two sink slots, ideal known failure tag, fixed upstream coefficients",
+    "obstacles": [
+      "No upstream conditional selection or additional observation",
+      "unpriced reliable sink tag"
+    ],
+    "operations": [
+      "fixed forwarding",
+      "fixed XOR combination",
+      "rank",
+      "summary collision"
+    ],
+    "performance": "Nominal 9 coding vs 10 forwarding; no central single-slot-robust policy in either topology",
+    "precision_resources": "One bit per slot, 1 or 2 central slots, 0-3 configured XOR sites, zero-fill",
+    "representations": [
+      "GF(2)^2 coefficient rows",
+      "binary slot symbols",
+      "known erasure pattern"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact matched failure-domain cost minimax",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Four-input same-observation different-answer witnesses",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "Review exact obstruction before comparing charged local erasure detection/selection or observation changes"
+    ],
+    "review_verdict": null,
+    "source_commit": "344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0",
+    "source_task": "MOSAIC-butterfly-failure-domain",
+    "substrate": "finite binary butterfly DAG"
   }
 ]
