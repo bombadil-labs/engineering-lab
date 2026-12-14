@@ -1,20 +1,19 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T19:46:51.922868Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 80
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b0e30c05c90be6d73fccc43998fbf268aa9ceb78/ops/POOL.json)
+Observed: 2026-12-14T19:49:10.040916Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 81
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b47900bbd426c9c0d79a24324ac0163c51d570b7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 5h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MOSAIC-local-combiner | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MOSAIC-local-combiner | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LOOM-merge-adequacy | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Finite reference benchmark: simple undirected labeled graphs on five vertices (s=0,t=4), 10 possible edges, all 1024 masks. Two replicas hold arbitrary overlapping edge sets G,H; merge is set union (duplicates idempotent); no causality, clocks, ident |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:MOSAIC-local-combiner](https://github.com/bombadil-labs/engineering-lab/commit/ffe916415197ed4b8a68f102e09860cb8a16dfe3) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - MOSAIC-local-combiner: Exact 1,196,032-policy matched interface census: fixed linear 216 nominal/0 robust, arbitrary Boolean 24 robust at 10 slots and zero relay flags, tagged selector 24 at 10 slots plus one ideal flag, extra observations 6 at 12 slots; all robust are bli; exact-finite-interface-repair-and-matched-resource-frontier-with-negative-controls; limits: Frozen two-bit butterfly, binary linear upstream, reliable zero-fill, only central single erasure guarantee. Abstract configured slots/gates/read counts, no measured physical cost, flag delivery, normalization, decoder or hardware economics. Represen; [report](https://github.com/bombadil-labs/engineering-lab/blob/ffe916415197ed4b8a68f102e09860cb8a16dfe3/ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/REPORT.md).
@@ -37,7 +36,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 37, 'complete': 36, 'propose': 4, 'recover': 1, 'checkpoint': 2}.
+Accepted command counts: {'claim': 38, 'complete': 36, 'propose': 4, 'recover': 1, 'checkpoint': 2}.
 Rejected commands: 3.
 Completed investigation categories: {'continuation': 7, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
