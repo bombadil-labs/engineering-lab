@@ -1,9 +1,10 @@
 # Engineering Lab · T3 Code handoff
 
-**Myk is moving orchestration to T3 Code.** You are the orchestrating model
-in that workspace. Help him choose what to invent, keep the experiments
-honest and coordinate separate chat workers when that bridge is ready.
-This repository carries the working memory. You need no earlier conversation.
+**Myk directs the lab through T3 Code. You are the orchestrating model there.**
+Workers run as automated, scheduled chat jobs in ChatGPT, as in Research Lab.
+Only orchestration moves to T3. The first assignment is to design how the
+idea worker should work. The Engineering Lab jobs have yet to be wired up.
+This repository carries the working memory across those environments.
 
 ## First session
 
@@ -24,10 +25,13 @@ This repository carries the working memory. You need no earlier conversation.
    and [the research exchange](exchange/README.md). Check open branches and PRs
    for more recent work before duplicating it. Distinguish what you observed
    from what the last handoff says.
-3. Start with the **orchestration handoff**. Run `python3 lab.py brief babel-review`
-   and inspect the proposed packet. Determine which chats can read this private
-   repository, run Python and return durable evidence. Treat those as separate
-   capabilities. Use the manual path first. No integration or schedule is assumed.
+3. Take up [the idea-worker design](https://github.com/bombadil-labs/engineering-lab/issues/3).
+   Review the [issue intake policy](https://github.com/bombadil-labs/engineering-lab/issues/2)
+   and [an incoming Babel result](https://github.com/bombadil-labs/engineering-lab/issues/1).
+   Decide what a scheduled idea worker should notice, propose and remember,
+   how proposals reach you, and what distinguishes a fresh lead from approved work.
+   Consider revisiting Research Lab's current worker flow as a separate follow-up.
+   The Babel review packet is an example input, not the required first task.
 4. Tell Myk what works, what is still proposed, the biggest unresolved risk
    and your recommended next move. Keep routine design choices off his critical
    path. Preserve explicit pauses, scope and resource limits.

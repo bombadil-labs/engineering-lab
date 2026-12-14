@@ -2,6 +2,7 @@
 
 Orchestrating in T3 Code? Start with [HANDOFF.md](HANDOFF.md) and
 [ops/STATE.md](ops/STATE.md). Keep decisions and pending work in the repo.
+Design the idea-worker flow in T3. Workers run as scheduled ChatGPT jobs.
 For a worker assignment follow [ops/CHAT.md](ops/CHAT.md) and the supplied
 scope and immutable target. A printed brief alone assigns no work.
 

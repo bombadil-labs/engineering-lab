@@ -11,7 +11,9 @@ can do under real constraints.
 ## Taking over in T3 Code?
 
 Start with the [orchestrator handoff](HANDOFF.md), [operator log](ops/STATE.md)
-and [chat pilot](ops/CHAT.md). For a preview run `python3 lab.py brief babel-review`.
+and [worker notes](ops/CHAT.md). T3 Code directs the lab. Scheduled ChatGPT
+jobs execute worker assignments. The [idea-worker design](https://github.com/bombadil-labs/engineering-lab/issues/3)
+is the first T3 task. For a draft brief run `python3 lab.py brief babel-review`.
 This prints a draft without dispatching a worker.
 
 ## Try the first prototype

@@ -9,9 +9,15 @@ changes. Check remote state before treating a snapshot as current.
 - No worker assigned here. No active schedules, gateway, deployment, cross-lab
   writes or compute allocation were set up by the scaffold. Research Lab workers
   remain separate. The exchange commission is a draft.
-- Next operational milestone is a manual round trip with a fresh reviewer.
-  Confirm repository access, independent execution, evidence return and recovery
-  after a lost chat before considering recurring workers. See [CHAT.md](CHAT.md).
+- **Direction from Myk.** T3 Code owns orchestration. ChatGPT remains the
+  scheduler and execution environment for chat workers. T3's first task is
+  [designing the idea-worker flow](https://github.com/bombadil-labs/engineering-lab/issues/3).
+  A possible second task is reassessing Research Lab's current worker flow.
+  No changes to that lab or its jobs are implied.
+- [Issue #1](https://github.com/bombadil-labs/engineering-lab/issues/1) records
+  a candidate moving-observer result for Babel. It awaits independent replay
+  and leaves the original static review target intact. Follow
+  [#2](https://github.com/bombadil-labs/engineering-lab/issues/2) for issue intake.
 
 ## Portfolio and decision points
 
@@ -29,7 +35,7 @@ Research Lab installation.
 ## Assignment ledger
 
 No entries at bootstrap. Append a row on actual assignment and on each transition.
-Use one writer during the manual pilot. Keep superseded rows as history.
+T3 maintains this operator log. Keep superseded rows as history.
 Record full immutable commits instead of relying on a moving branch name.
 
 | UTC | Assignment / attempt | Role and actual chat | Base or review target | State | Evidence or blocker | Next action and check-in UTC |
@@ -37,7 +43,6 @@ Record full immutable commits instead of relying on a moving branch name.
 
 ## Open choices
 
-Choose the actual worker transport with Myk after a manual replay. Decide where
-workers can write, how T3 observes returns, how activity is paused and how
-concurrency and costs are bounded. No cadence, vendor-specific integration,
-model configuration or extra services are assumed.
+T3 should decide how scheduled jobs receive work and return durable evidence,
+how ideas are evaluated, and how to handle pauses, concurrency and costs.
+The schedule, model choices and worker count for Engineering Lab remain open.

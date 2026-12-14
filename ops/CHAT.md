@@ -1,11 +1,30 @@
-# Manual pilot and future chat workers
+# T3 Code orchestration and scheduled ChatGPT workers
 
-This is an operating agreement for people and assistants. No background
-process enforces it. The orchestrator in T3 owns the portfolio, the
-[ledger](STATE.md), assignment decisions and synthesis. A chat takes one
-bounded attempt. Keep author, reviewer and integrator visible.
+## Decided
 
-## First round trip
+Myk works with the orchestrator in T3 Code on direction, priorities, assignment
+decisions and synthesis. Workers wake through ChatGPT automations. They need
+enough durable context to work without a live T3 session or the founding chat.
+No Engineering Lab automation is installed by these files.
+
+## Design in T3
+
+Start with [issue #3](https://github.com/bombadil-labs/engineering-lab/issues/3).
+Design how the idea worker generates, revisits and retires proposals, including
+what triggers it and what it hands back. Decide where assignments, receipts
+and results live. Check which interfaces each environment can actually access.
+Do not assume T3 can read private ChatGPT threads, that a job sees T3's local
+checkout or that a GitHub issue automatically enters the work queue.
+
+If revisiting Research Lab, trace a real task from discovery through review
+and recovery using current code and observed outcomes. Look for unnecessary
+waiting, lost proposals and incentives to prefer easy tasks. Separate observations
+from recommendations. Keep its running jobs unchanged during design.
+
+## Example only · a scheduled Babel review
+
+The following sketch and [ledger](STATE.md) are design inputs. T3 can adapt
+or replace them. A manual dispatch trial is optional.
 
 1. On a clean checkout inspect `python3 lab.py brief babel-review`. Check
    the exact target is reachable and the reviewer is separate from the
@@ -19,13 +38,14 @@ bounded attempt. Keep author, reviewer and integrator visible.
 
    ```text
    Engineering Lab assignment <id> / attempt <number>
-   Operator <name> · worker <chat identifier> · ledger commit <sha>
+   Operator <name> · worker <job identity> · ledger commit <sha>
    Target <full sha> · return here <conversation or approved branch>
    Stop after <time or compute bound> · check in by <UTC>
    Write scope <none or paths on named task branch>
    ```
 
-3. A chat with read-only GitHub access can return evidence in its reply.
+3. Give the scheduled job a return path T3 can observe after a restart.
+   A reply confined to a chat is insufficient until the evidence is relayed.
    With no private-repo access, provide only the approved pinned files,
    paths and checksums in an authorized private context. If execution is
    unavailable, request a static critique and label the missing replay.
