@@ -396,6 +396,16 @@
       "task_id": "synthesis:review:PROTEUS-control",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T10:12:50.163817Z",
+      "id": "E1-complete-PROTEUS-synthesis-r11-20261214T1009Z",
+      "revision": 12,
+      "source_commit": "5552ae12307f42a4c01edb9e76c615f85fdc8fde",
+      "source_path": "ops/commands/E1-complete-PROTEUS-synthesis-r11-20261214T1009Z.json",
+      "task_id": "synthesis:review:PROTEUS-control",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -459,6 +469,22 @@
       "revision": 2,
       "schema": "engineering-receipt-v1",
       "source_commit": "ece2eab0a3e31c33f70865aad601c153b98a373d",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-PROTEUS-synthesis-r11-20261214T1009Z": {
+      "command_blob": "ab773898c348c754bbcc068d91f28a3cd6adeb52",
+      "fingerprint": "0518b25d3eca8659a3eaffb2f09d57e2229c98a5e560019ea6bf151f89a9bffe",
+      "id": "E1-complete-PROTEUS-synthesis-r11-20261214T1009Z",
+      "recorded_at": "2026-12-14T10:12:50.163817Z",
+      "response": {
+        "result_commit": "0c07631f78d43c9061bda3c656976d752a33da89",
+        "status": "completed",
+        "task_id": "synthesis:review:PROTEUS-control"
+      },
+      "revision": 12,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5552ae12307f42a4c01edb9e76c615f85fdc8fde",
       "status": "accepted",
       "worker": "E1"
     },
@@ -619,7 +645,7 @@
       "worker": "V3"
     }
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1103,8 +1129,20 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-PROTEUS-synthesis-20261214T1009Z",
+          "claimed_at": "2026-12-14T10:10:24.530395Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T10:12:50.163817Z",
+          "expires_at": "2026-12-14T11:40:24.530395Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:10:24.530395Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T10:12:50.163817Z",
       "contributors": [
         "E1",
         "V2"
@@ -1113,19 +1151,30 @@
       "generation": 1,
       "id": "synthesis:review:PROTEUS-control",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-PROTEUS-synthesis-20261214T1009Z",
-        "claimed_at": "2026-12-14T10:10:24.530395Z",
-        "expires_at": "2026-12-14T11:40:24.530395Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T10:10:24.530395Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T10:12:50.163817Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "0c07631f78d43c9061bda3c656976d752a33da89",
+        "contributors": [
+          "E1",
+          "V2"
+        ],
+        "decision": "continue",
+        "decision_changed": "The reviewed ideal continuous 2% box replaces the previous corner-only evidence; finite peak force, causal timing and reset are the next meaningful constraint, not coupling.",
+        "limitations": "Synthesis only; no new finite-pulse numerical or certified result, hardware, digital energy advantage or independence from original E1 result. Review certificate applies only to ideal kicks and exact reset.",
+        "outcome": "reviewed-baseline-accepted-next-actuation-gate",
+        "report_path": "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/RESULT.json",
+        "retry_condition": "After one finite-actuation packet and independent review, continue only if a real requirement or unresolved certificate has decision leverage.",
+        "summary": "Continue Proteus with a frozen finite-force/reset test, comparing centered and causal rectangular pulses and charging latency and peak force. V2 upheld ideal ABBA control and independently certified the continuous 2% box; no coupling warranted yet.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "20c8669f0121980aaaa63069580cb62961ab6c74",
@@ -1188,7 +1237,33 @@
         "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/RESULT.json"
       ],
       "target_task": "TRANSFER-scout"
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "V2"
+      ],
+      "created_at": "2026-12-14T10:12:50.163817Z",
+      "generation": 0,
+      "id": "PROTEUS-finite-actuation",
+      "kind": "investigation",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bounded .005 displacement/velocity at t=-.25; price force 1/w, advance availability, timing, and mechanical/reset cost. No retuning. Use analytic average impulse response and independent numerical refinement, and one certified envelope attempt. Force <=10 is the declared engineering target (w>=.10), smaller widths controls only.",
+      "status": "ready",
+      "stop": "One grid and one analytic certification attempt; stop if only redoing ideal tests. Do not introduce coupling, claim hardware or total energy advantage, or treat failure of a loose bound as impossibility.",
+      "success": "Positive continuous-box margin at a finite-force point OR explicit counterexample/precise bound obstacle; compare centered and causal widths, identify which meet force <=10, report reproducible checks and limitations. Distinguish sampled from certified bounds and digital cost assumptions.",
+      "target_commit": "0c07631f78d43c9061bda3c656976d752a33da89",
+      "target_paths": [
+        "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/REPORT.md",
+        "ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T10:10:24.530395Z"
+  "updated_at": "2026-12-14T10:12:50.163817Z"
 }
