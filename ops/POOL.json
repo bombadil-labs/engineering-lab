@@ -546,6 +546,16 @@
       "task_id": "PROTEUS-finite-actuation",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T11:13:44.253691Z",
+      "id": "V1-claim-TRANSFER-20261214T1112Z",
+      "revision": 22,
+      "source_commit": "a47c2a4082cf725c04b802980ba30880e73bb79d",
+      "source_path": "ops/commands/V1-claim-TRANSFER-20261214T1112Z.json",
+      "task_id": "review:TRANSFER-scout",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -807,6 +817,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "V1-claim-TRANSFER-20261214T1112Z": {
+      "command_blob": "046ee0eba2a600660de71b4358944738fe04f2b4",
+      "fingerprint": "c60df37fe49173b05a95d613e81e9a77e9ac0fe0ec321fd9152848b51455999d",
+      "id": "V1-claim-TRANSFER-20261214T1112Z",
+      "recorded_at": "2026-12-14T11:13:44.253691Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-TRANSFER-20261214T1112Z",
+          "claimed_at": "2026-12-14T11:13:44.253691Z",
+          "expires_at": "2026-12-14T12:43:44.253691Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:13:44.253691Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:TRANSFER-scout"
+      },
+      "revision": 22,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a47c2a4082cf725c04b802980ba30880e73bb79d",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V2-claim-BABEL-baseline-20261214T1033Z": {
       "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
       "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
@@ -964,7 +997,7 @@
       "worker": "V3"
     }
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1629,15 +1662,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T09:51:32.141868Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:TRANSFER-scout",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-TRANSFER-20261214T1112Z",
+        "claimed_at": "2026-12-14T11:13:44.253691Z",
+        "expires_at": "2026-12-14T12:43:44.253691Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T11:13:44.253691Z",
+        "worker": "V1"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
@@ -1839,5 +1879,5 @@
       "target_task": "BABEL-moving-review"
     }
   ],
-  "updated_at": "2026-12-14T11:09:24.396406Z"
+  "updated_at": "2026-12-14T11:13:44.253691Z"
 }
