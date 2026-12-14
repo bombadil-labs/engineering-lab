@@ -1,21 +1,20 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T20:25:03.973988Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 85
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/37c68a39121539ce5b6140457e53000eb6c43d1e/ops/POOL.json)
+Observed: 2026-12-14T20:30:21.047379Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 86
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fb882c4b809d5bd4074feb9e52790850b6c83ac8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 6h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MOSAIC-local-combiner | running / 1h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LOOM-merge-adequacy | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LOOM-merge-adequacy | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Self-contained finite protocol benchmark, no production changes. One authenticated sender, immutable unique command IDs i=1..8 with immutable payloads, durable exact effect per accepted new ID; receiver output is NEW (apply once), DUPLICATE (no apply |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LOOM-merge-adequacy](https://github.com/bombadil-labs/engineering-lab/commit/9870429fb1a09a68b818f12f58e0743be4778ac1) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - LOOM-merge-adequacy: Exhaustive 1024-graph census: exact minimal union-compatible Q0 quotient 38 states (6 bits), Q0 plus any one global named deletion 305 states (9 bits). Terminal-saturated partitions and their eleven-coordinate vector respectively realize exactly thos; exact-finite-operation-relative-merge-quotient-with-collision-witnesses; limits: Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector c; [report](https://github.com/bombadil-labs/engineering-lab/blob/9870429fb1a09a68b818f12f58e0743be4778ac1/ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 39, 'complete': 37, 'propose': 5, 'recover': 1, 'checkpoint': 3}.
+Accepted command counts: {'claim': 40, 'complete': 37, 'propose': 5, 'recover': 1, 'checkpoint': 3}.
 Rejected commands: 3.
 Completed investigation categories: {'continuation': 7, 'exploration': 4, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
