@@ -1069,5 +1069,66 @@
     "source_commit": "507757a5f23044b46db6a32b61a6b8db5a15f94a",
     "source_task": "synthesis:review:POLIS-two-edit-information",
     "substrate": "exact finite synthetic approval committee model"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+      "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/results.json"
+    ],
+    "dependencies": [
+      "duplicate parity and independent direct rows",
+      "reliable zero-fill",
+      "single central erasure only"
+    ],
+    "desired_capability": "Exact two-bit multicast under either single central-slot erasure without relay or sink failure metadata",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "both-central erasure",
+      "one-fill corruption",
+      "unpriced erasure normalization"
+    ],
+    "id": "MOSAIC-02-idempotent-erasure-combiner",
+    "limitations": "Exact frozen model only; no hardware, physical cost or arbitrary network coding theorem.",
+    "observation_control": "two bits per sink, no failure tag for Boolean interface; reliable zero fill",
+    "obstacles": [
+      "physical cost not established",
+      "no general fault guarantee"
+    ],
+    "operations": [
+      "OR or NOR local truth table",
+      "XOR upstream parity",
+      "tagged selection alternative",
+      "extra forwarded observations alternative"
+    ],
+    "performance": "24 Boolean policies robust at 10 configured slots; selector 24 at 10 plus one ideal local flag; forwarding two extra observations 6 at 12 slots; fixed linear zero robust",
+    "precision_resources": "two central slots, two upstream XOR configured outputs, two X Boolean configured outputs, 2 reads/sink; fanout may share computation but fault domains unpriced",
+    "representations": [
+      "duplicate parity z",
+      "reliable zero-filled binary symbols",
+      "direct independent side information"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Compare explicit resource vectors rather than an assumed scalar physical cost",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Conditional and cross-pattern observation-fiber collisions",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review, then only if worthwhile price erasure normalization or compare corruption-aware interface under a new scoped fault model"
+    ],
+    "review_verdict": null,
+    "source_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+    "source_task": "MOSAIC-local-combiner",
+    "substrate": "finite binary butterfly DAG"
   }
 ]
