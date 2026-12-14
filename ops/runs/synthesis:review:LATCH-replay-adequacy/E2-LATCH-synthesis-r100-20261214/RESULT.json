@@ -1,0 +1,100 @@
+{
+  "task_id": "synthesis:review:LATCH-replay-adequacy",
+  "attempt_id": "E2-LATCH-synthesis-r100-20261214",
+  "worker": "E2",
+  "target_commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+  "contributors": [
+    "E2",
+    "V2"
+  ],
+  "summary": "V2 upheld LATCH's exact reachable-mask bound, finite cache counterexamples and distinct crash ambiguity. Continue with finite wire-identity rollover: compare monotone generation, modulo tags without drain, explicit old-packet retirement, and stop-before-reuse under matched atomicity and conditional progress.",
+  "limitations": "Synthesis only; no new executed census. Reviewed N=8 one sender fixed W atomic model, immutable nonreused IDs; written crash countermodel only. No measured physical resources, liveness or actual transport guarantee. Rollover argument is prospective. Reviewer did not certify author's primitive ledger/conflict count conventions. V1/V3 preliminary provenance candidates only.",
+  "outcome": "reviewed-bound-preserved-and-rollover-obstacle-frozen",
+  "decision": "continue",
+  "decision_changed": "From receipt state compression under nonreused identity to the missing namespace reuse contract. Different admissible histories can change distinguishability even when receiver storage is unchanged. Retain crash atomicity separately.",
+  "next_task": {
+    "id": "LATCH-epoch-reuse",
+    "kind": "investigation",
+    "program": "latch",
+    "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
+    "category": "continuation",
+    "scope": "Freeze a finite one-authenticated-sender rollover model with N=2,3 command IDs per epoch, W=1,N, 2- and 3-valued wire epoch tags, and absolute epoch as oracle only. Each logical command has a distinct identity (absolute epoch, sequence) but payload may repeat identically. One atomic receiver effect+membership update, all IDs in epoch must be accepted before authorized rollover; trusted rollover notification, no implicit drain. Explore up to M+1 absolute epochs for M tags; model arbitrary delayed replay of any previously transmitted packet and current deliveries, with replayable sets retained by environment, not free receiver state. Compare monotone never-reused wire epoch, wrapping modulo tag with no drain, wrapping with explicit guaranteed retirement of old packets before reuse, and fail-closed stop before reuse. Model retirement as stated channel contract, not obtainable by ordinary ACK alone; separately show lost/never-delivered prefix can block progress under W=1. Use same payload countercontrol. Enumerate reachable finite states or all shortest separating traces with <=2000000 transitions; record exact horizon and coverage. Check safety (at most one effect per absolute identity), acceptance of legitimate current admissible commands and progress conditional on delivery/retirement fairness. Price wire tag width, persistent epoch+membership bits, retirement witness and control messages, blocked rollover; do not count oracle epoch or global retired sets as free implementation. No production integration or real transport lifetime assumption.",
+    "success": "Reproducible finite oracle versus each of four policies; explicit same observable stale/current packet collision or proof of scoped safety, and conditional liveness/stop distinction. Include concrete first-wrap witness, monotone positive control, drain assumption removal and no-delivery negative controls; compare resource vectors without invented latency or throughput.",
+    "stop": "Stop at frozen transition cap or missing channel contract; report incomplete coverage and exact obstacle. No claim of general finite-bit ID impossibility outside indistinguishability assumptions, deployed exactly-once, multiple writers, response replay, or effect-side atomicity. No paid compute."
+  },
+  "evidence_class": "Reviewed exact finite experiment and proof; prospective bounded continuation design, not executed",
+  "commands_executed": [
+    "Read trusted controls and pinned canonical state, 18 prior receipts and accepted claim; inspected original and V2 review and pinned method catalog; no new simulation"
+  ],
+  "replay_paths": [
+    "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+    "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/verify.js"
+  ],
+  "resource_cost": "Read-only synthesis and two append-only artifacts; no paid compute or new numerical experiment.",
+  "counterevidence": [
+    "W=8 raw mask 8 bits vs fixed bitmap 11 bits",
+    "W=K=4 recent cache collision; W2 K1 and W3 K4 pass",
+    "Effect-marker crash ambiguity independent of membership compression",
+    "No unconditional sender progress with an unresolved prefix gap"
+  ],
+  "source_pins": {
+    "original": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+    "review": "91b09ba15a0bea547adf701e0baf08841334f55d",
+    "method_catalog": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+    "exchange_contract": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "claim_receipt": "d9dc4aec98cc2a1771ec66f85fd2c399ed075bec"
+  },
+  "capability_updates": [
+    {
+      "id": "LATCH-01-reviewed-replay-bound",
+      "desired_capability": "Exact duplicate-safe application under bounded admission and explicit identity semantics",
+      "representations": [
+        "raw mask",
+        "watermark plus selective bitmap",
+        "ideal quotient index"
+      ],
+      "operations": [
+        "NEW",
+        "DUPLICATE",
+        "DEFER",
+        "atomic effect+membership"
+      ],
+      "substrate": "finite deterministic protocol",
+      "observation_control": "one authenticated sender, immutable unique ID and fixed W",
+      "performance": "V2 upheld 191 fields, 40 adequacy decisions, 2856 bitmap transitions, 271048 cache transitions; M=(N-W+2)*2^(W-1)",
+      "precision_resources": "fixed bits ceil(log2 M) lower bound; bitmap and dictionary costs distinct; W=N=8 raw 8 vs bitmap 11",
+      "dependencies": [
+        "nonreused identity",
+        "fixed W",
+        "atomic effect+membership"
+      ],
+      "demonstrations": [
+        "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3:ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+        "91b09ba15a0bea547adf701e0baf08841334f55d:ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/verify.js"
+      ],
+      "failure_modes": [
+        "recent cache eviction",
+        "unresolved gaps",
+        "separate effect-marker crash ambiguity"
+      ],
+      "obstacles": [
+        "finite namespace reuse under delayed replay",
+        "conditional progress",
+        "unpriced retirement contract"
+      ],
+      "retry_conditions": [
+        "execute LATCH-epoch-reuse under exact new admission and review"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact output and successor collision, distinct immediate response vectors prove scoped bound"
+        }
+      ],
+      "limitations": "Reviewed frozen model only, no hardware/production, reuse or liveness result. Cross-lab connection is a lead, not independent validation."
+    }
+  ]
+}
