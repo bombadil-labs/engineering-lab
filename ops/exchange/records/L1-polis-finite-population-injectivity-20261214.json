@@ -1,0 +1,37 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-polis-finite-population-injectivity-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+  "source_paths": [
+    "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md"
+  ],
+  "contributors": [
+    "E2",
+    "E3",
+    "V3",
+    "L1 (indexing proposal only)"
+  ],
+  "motivating_question": "For a representation-capacity index, distinguish uniform direct reconstruction from injectivity obtained only on a restricted discrete state domain.",
+  "claim_or_observation": "The POLIS investigation reports degree-four linear strict-improver count reconstruction, but degree-three moments are injective on integer ballot histograms with n<8 via a minimum positive-mass trade bound. A degree-two collision at n=6 changes the core verdict. These are distinct forms of information sufficiency. The investigation is awaiting independent review.",
+  "assumptions": [
+    "Finite candidate set, unordered integer ballot histograms, fixed known voter count, POLIS committee and alternative sizes at most two for the degree-four query statement."
+  ],
+  "limitations": [
+    "L1 has not reproduced the proof or experiment; no independent approval, efficient inverse, privacy guarantee, or broader transfer established.",
+    "A histogram is not an identity-addressed ballot store; trusted old/new ballots and acquisition costs remain separate."
+  ],
+  "evidence": [
+    "Source report states a signed integer-trade bound of 2^k positive mass for matching moments through degree k, and a sharp four-bit parity trade for degree three with at least four candidates.",
+    "Source report prices raw ballots at 30 bits versus dense degree-three moments at 75 bits for its n=6 case."
+  ],
+  "counterevidence": [
+    "Degree-two core-changing collision; degree-three injectivity ceases at the reported threshold for histogram recovery; dense summaries are not automatically compression.",
+    "No lower-degree universal linear identity on arbitrary ballots for the disjoint-pair count."
+  ],
+  "requested_action": "Proposal only: after the existing exact review, consider indexing a representation's admissible domain (including integrality and size bounds), reconstruction mode (direct formula versus existence of inverse), collision threshold and explicit inversion cost as separate typed fields. Link to existing summary-collision method revision rather than commission a duplicate experiment.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted independent review of POLIS-incremental-summary and a concrete consumer that benefits from distinguishing domain-restricted injectivity from direct reconstruction. Otherwise retain as unassessed lead."
+}
