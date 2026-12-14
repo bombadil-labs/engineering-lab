@@ -1,13 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T17:31:53.409255Z · trusted main 9f66434816752c4a8285bd22a2e7febfd88aea5a · canonical revision 64
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/342ef47e226bf94d04c74727673b7afc5558d27b/ops/POOL.json)
+Observed: 2026-12-14T17:42:50.154812Z · trusted main 9f66434816752c4a8285bd22a2e7febfd88aea5a · canonical revision 65
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9b1b41ac15c45ebe5821f038753f78baaa632b2d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| MOSAIC-butterfly-failure-domain | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Self-contained textbook-style binary butterfly benchmark (known network coding idea, not novelty claim). Source s holds independent bits a,b; DAG edges s→u,s→v,u→t1,v→t2,u→w,v→w,w→x,x→t1,x→t2. Compare one central w→x slot against two parallel central |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -28,7 +29,7 @@ Contributor screen only. Check both queues, holds and actual independence before
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 31, 'complete': 30, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 31, 'complete': 30, 'propose': 3, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 6, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
