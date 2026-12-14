@@ -1250,5 +1250,65 @@
     "source_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
     "source_task": "LATCH-replay-adequacy",
     "substrate": "finite deterministic protocol model"
+  },
+  {
+    "demonstrations": [
+      "ffe916415197ed4b8a68f102e09860cb8a16dfe3:ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+      "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c:ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/verify.js"
+    ],
+    "dependencies": [
+      "reliable zero fill",
+      "single independent central erasure",
+      "direct side bits intact"
+    ],
+    "desired_capability": "Two-bit multicast despite single central erasure with explicit resource vector",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "both-central loss",
+      "one-fill collision",
+      "arbitrary untagged replacement not covered"
+    ],
+    "id": "MOSAIC-02-reviewed-interface-frontier",
+    "limitations": "Reviewed finite model only, not physical dominance; three-slot majority observation new and unreviewed.",
+    "observation_control": "two reads/sink for Boolean and tagged selector; three for extra forwarding; no sink tag",
+    "obstacles": [
+      "no concrete consumer or physical normalization contract"
+    ],
+    "operations": [
+      "XOR upstream",
+      "OR/NOR local",
+      "tagged selection",
+      "extra forwarding"
+    ],
+    "performance": "V3 upheld 0/24/24/6 robust policies; 10/10/12 slots for feasible families; ideal shared selector tag 1 bit",
+    "precision_resources": "configured logical slots and outputs only; zero-fill reliability not priced",
+    "representations": [
+      "duplicate parity",
+      "zero-filled erased symbols",
+      "direct independent side bits"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Conditional vs pooled disturbance fibers",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Price normalization, metadata and slot resources separately",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Concrete consumer or specified stronger fault model with explicit independent-slot failure, tag/normalization contract and comparable resource budget; verify independent reviewer coverage before continuation."
+    ],
+    "review_verdict": null,
+    "source_commit": "14070211b93ea179cb8d6907ed9c02d715437a99",
+    "source_task": "synthesis:review:MOSAIC-local-combiner",
+    "substrate": "finite binary butterfly DAG"
   }
 ]
