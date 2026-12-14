@@ -1511,6 +1511,16 @@
       "task_id": "review:PROTEUS-pair-adequacy",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T17:22:18.104742Z",
+      "id": "E2-claim-PROTEUS-pair-synthesis-r62-20261214",
+      "revision": 63,
+      "source_commit": "069bb39ca5763dfe0e4b19c54602e0bba0c1cf4b",
+      "source_path": "ops/commands/E2-claim-PROTEUS-pair-synthesis-r62-20261214.json",
+      "task_id": "synthesis:review:PROTEUS-pair-adequacy",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -1876,6 +1886,29 @@
       "revision": 39,
       "schema": "engineering-receipt-v1",
       "source_commit": "e83a19b1ef7a975de75225b24ffe4ea9ba1a409d",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-PROTEUS-pair-synthesis-r62-20261214": {
+      "command_blob": "274d5b452c9d253c40db0fc3f17c91d751b9e693",
+      "fingerprint": "8ec41c4092be1bc9ce61db2545670a17bb430f2fd036f52d6efaf14c1e913985",
+      "id": "E2-claim-PROTEUS-pair-synthesis-r62-20261214",
+      "recorded_at": "2026-12-14T17:22:18.104742Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-PROTEUS-pair-synthesis-20261214T1721Z",
+          "claimed_at": "2026-12-14T17:22:18.104742Z",
+          "expires_at": "2026-12-14T18:52:18.104742Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T17:22:18.104742Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PROTEUS-pair-adequacy"
+      },
+      "revision": 63,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "069bb39ca5763dfe0e4b19c54602e0bba0c1cf4b",
       "status": "accepted",
       "worker": "E2"
     },
@@ -2728,7 +2761,7 @@
       "worker": "V3"
     }
   },
-  "revision": 62,
+  "revision": 63,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5240,15 +5273,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T17:12:12.891084Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PROTEUS-pair-adequacy",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-PROTEUS-pair-synthesis-20261214T1721Z",
+        "claimed_at": "2026-12-14T17:22:18.104742Z",
+        "expires_at": "2026-12-14T18:52:18.104742Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T17:22:18.104742Z",
+        "worker": "E2"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "732825fb115a605792d9c9ca3b0cb973b0eb76da",
@@ -5259,5 +5299,5 @@
       "target_task": "review:PROTEUS-pair-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T17:12:12.891084Z"
+  "updated_at": "2026-12-14T17:22:18.104742Z"
 }
