@@ -1,0 +1,28 @@
+{
+  "task_id": "review:PROTEUS-control",
+  "attempt_id": "V2-PROTEUS-review-20261214T0932Z",
+  "worker": "V2",
+  "target_commit": "f2d24da81edda67b686841f6a928529242236a87",
+  "reviewed_target_commit": "f2d24da81edda67b686841f6a928529242236a87",
+  "contributors": [
+    "V2"
+  ],
+  "summary": "Upholds ideal nominal single-oscillator ABBA separator and 20% timing counterexample. Independent exact rational interval reconstruction establishes all signed margins >0.08 raw units throughout the original 2% ideal-model continuous box, with fixed threshold and bounded read noise; no corner-extremum assumption.",
+  "limitations": "Instantaneous signed unit kicks, ideal linear dynamics, reset before earliest kick, exact nominal threshold, specified frequency/damping/timing/noise box only. No finite-pulse, hardware, energy-cost advantage, or generalized recognition proof. Energy values not independently recomputed. No independent human peer review.",
+  "outcome": "upheld-with-stronger-scoped-continuous-robustness-certificate",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "evidence_class": "independent written argument; executed exact rational certificate and independent numerical word census/RK4/negative control",
+  "commands_executed": [
+    "Independent analytical and numerical JS in V8 isolate; independent 16-word and 20% corner calculation",
+    "verify() executed in V8 isolate; rational comparisons, 16 words, 13824 RK4 steps, explicit false positive passed"
+  ],
+  "replay_paths": [
+    "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/verify.js",
+    "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/checks.json"
+  ],
+  "resource_cost": "Local V8 only; 13824 independent RK4 steps and bounded arithmetic, no paid compute",
+  "counterevidence": "BBBA at 20% jitter crosses nominal threshold without noise; ideal 2% proof does not extend to physical finite-width/reset errors.",
+  "decision_changed": "Single oscillator remains the strong baseline; the continuous 2% timing box is now supported within ideal model rather than corner-only. Prioritize finite-pulse/reset and actual resource accounting, not redundant nominal or corner sweeps.",
+  "retry_condition": "Only a specified finite pulse/reset model, different meaningful consumer, or reviewed cost/robustness obstruction warrants next checkpoint."
+}
