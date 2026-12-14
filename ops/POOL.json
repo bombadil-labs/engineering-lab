@@ -284,6 +284,56 @@
       "source_commit": "0cfd4980dcf61a32cd540cf0687eff733d51c25f",
       "source_task": "TRANSFER-scout",
       "substrate": "finite cellular automata simulation"
+    },
+    {
+      "demonstrations": [
+        "b1e898f221345bf00ea91517a48af955950af683:programs/babel/nine_messages.py",
+        "688abed1159c46a9b0ea5a157b5b2652003b7545:ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/checks.json"
+      ],
+      "dependencies": [
+        "fixed rule set 30/45/110",
+        "original contributor provenance for approval"
+      ],
+      "desired_capability": "Decode seed or joint seed and rule across unknown stationary CA channels",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "same infinite trace from two rules",
+        "more pairwise edges without larger clique"
+      ],
+      "id": "BABEL-01-stationary-replication",
+      "limitations": "Reported replicated finite stationary evidence only; synthesis not review; do not infer moving/adaptive, hardware or asymptotic claims.",
+      "observation_control": "unknown fixed site/start 1–4; no movement, feedback or reset",
+      "obstacles": [
+        "independence inconclusive"
+      ],
+      "operations": [
+        "exact compatibility graph",
+        "maximum clique",
+        "summary collision"
+      ],
+      "performance": "Reported exact replication: 32 or unlimited reads 9 message-only / 8 joint; 24 reads 7/6; 25 reads 8/7; 31 reads 8/8",
+      "precision_resources": "one global flip, 80 rotation classes; 42,768 decoder scenarios; no hardware estimate",
+      "representations": [
+        "balanced 12-cell rotation representatives",
+        "stationary binary traces",
+        "radius-one received-word balls"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "retrospective scope check: distinguish message and joint answer; no additional independent approval",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Establish provenance or demonstrably independent reviewer before approval"
+      ],
+      "review_verdict": null,
+      "source_commit": "9fe95829639fa10bca581018a51bf0f075340099",
+      "source_task": "synthesis:BABEL-baseline-review",
+      "substrate": "finite cellular automata simulation"
     }
   ],
   "events": [
@@ -455,6 +505,16 @@
       "source_path": "ops/commands/E3-claim-BABEL-baseline-synthesis-r16-20261214T1039Z.json",
       "task_id": "synthesis:BABEL-baseline-review",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T10:42:09.256380Z",
+      "id": "E3-complete-BABEL-baseline-synthesis-r17-20261214T1039Z",
+      "revision": 18,
+      "source_commit": "550c0769eb222bb100e8aa854948d7725d23c0ea",
+      "source_path": "ops/commands/E3-complete-BABEL-baseline-synthesis-r17-20261214T1039Z.json",
+      "task_id": "synthesis:BABEL-baseline-review",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -662,6 +722,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-BABEL-baseline-synthesis-r17-20261214T1039Z": {
+      "command_blob": "f4b1fc9334a76eeb22ae85cd727d2cb7ba79b296",
+      "fingerprint": "6519795ea76613f1840f4bcdf6077fa8de9652977711407fe6d073d8f5ef88b6",
+      "id": "E3-complete-BABEL-baseline-synthesis-r17-20261214T1039Z",
+      "recorded_at": "2026-12-14T10:42:09.256380Z",
+      "response": {
+        "result_commit": "9fe95829639fa10bca581018a51bf0f075340099",
+        "status": "completed",
+        "task_id": "synthesis:BABEL-baseline-review"
+      },
+      "revision": 18,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "550c0769eb222bb100e8aa854948d7725d23c0ea",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-scout-r9-20261214T0946Z": {
       "command_blob": "0054b111c3b19afee111ea0b0df743078102d5a7",
       "fingerprint": "d110027c630c2955ecbdfe11711b5a32d65d93ecdbae6e218be3525d88280f7d",
@@ -796,7 +872,7 @@
       "worker": "V3"
     }
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1503,8 +1579,20 @@
     },
     {
       "ambition": "Communicate across unknown deterministic channels without identifying the law.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-BABEL-baseline-synthesis-20261214T1039Z",
+          "claimed_at": "2026-12-14T10:39:53.003138Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T10:42:09.256380Z",
+          "expires_at": "2026-12-14T12:09:53.003138Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:39:53.003138Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T10:42:09.256380Z",
       "contributors": [
         "V2",
         "external:original-babel-conversation"
@@ -1513,19 +1601,78 @@
       "generation": 1,
       "id": "synthesis:BABEL-baseline-review",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-BABEL-baseline-synthesis-20261214T1039Z",
-        "claimed_at": "2026-12-14T10:39:53.003138Z",
-        "expires_at": "2026-12-14T12:09:53.003138Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T10:39:53.003138Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "babel",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T10:42:09.256380Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "b1e898f221345bf00ea91517a48af955950af683:programs/babel/nine_messages.py",
+              "688abed1159c46a9b0ea5a157b5b2652003b7545:ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/checks.json"
+            ],
+            "dependencies": [
+              "fixed rule set 30/45/110",
+              "original contributor provenance for approval"
+            ],
+            "desired_capability": "Decode seed or joint seed and rule across unknown stationary CA channels",
+            "failure_modes": [
+              "same infinite trace from two rules",
+              "more pairwise edges without larger clique"
+            ],
+            "id": "BABEL-01-stationary-replication",
+            "limitations": "Reported replicated finite stationary evidence only; synthesis not review; do not infer moving/adaptive, hardware or asymptotic claims.",
+            "observation_control": "unknown fixed site/start 1–4; no movement, feedback or reset",
+            "obstacles": [
+              "independence inconclusive"
+            ],
+            "operations": [
+              "exact compatibility graph",
+              "maximum clique",
+              "summary collision"
+            ],
+            "performance": "Reported exact replication: 32 or unlimited reads 9 message-only / 8 joint; 24 reads 7/6; 25 reads 8/7; 31 reads 8/8",
+            "precision_resources": "one global flip, 80 rotation classes; 42,768 decoder scenarios; no hardware estimate",
+            "representations": [
+              "balanced 12-cell rotation representatives",
+              "stationary binary traces",
+              "radius-one received-word balls"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "retrospective scope check: distinguish message and joint answer; no additional independent approval",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Establish provenance or demonstrably independent reviewer before approval"
+            ],
+            "substrate": "finite cellular automata simulation"
+          }
+        ],
+        "category": "continuation",
+        "commit": "9fe95829639fa10bca581018a51bf0f075340099",
+        "contributors": [
+          "E3",
+          "V2",
+          "external:original-babel-conversation"
+        ],
+        "decision": "park",
+        "decision_changed": "Separate exact finite replication from independent approval, and pairwise discrimination from global optimal codebook size. Preserve scoped comparator; another duplicate replay would not resolve provenance.",
+        "limitations": "Synthesis of immutable source, report, result and saved checks only. No new Python or JavaScript execution, independent approval, moving-observer theorem, asymptotic capacity or hardware claim.",
+        "outcome": "technical-replication-preserved-provenance-gate-parked",
+        "report_path": "ops/runs/synthesis:BABEL-baseline-review/E3-BABEL-baseline-synthesis-20261214T1039Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:BABEL-baseline-review/E3-BABEL-baseline-synthesis-20261214T1039Z/RESULT.json",
+        "retry_condition": "Durable original contributor attribution or demonstrably noncontributing reviewer with exact original claim pin and explicit independence assessment. Existing moving and transfer review obligations remain separate.",
+        "summary": "Preserve the exactly reproduced stationary Babel 9-message/8-joint maxima at 32 or unlimited reads as a provisional comparator; park independent approval until actual original contributor provenance is established. Do not repeat stationary enumeration or gate unrelated work.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2221e7bf0acd495a38812ae2517e35d8b07fc135",
@@ -1536,5 +1683,5 @@
       "target_task": "BABEL-baseline-review"
     }
   ],
-  "updated_at": "2026-12-14T10:39:53.003138Z"
+  "updated_at": "2026-12-14T10:42:09.256380Z"
 }
