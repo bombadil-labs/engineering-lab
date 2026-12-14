@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T19:50:39.533563Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 82
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/77afcc10a07e456546c19fbb69136f6ce04121f6/ops/POOL.json)
+Observed: 2026-12-14T20:07:31.036636Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 83
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/55da8b80fdd67649dca4b4e76bdbcc8355f7ac92/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 5h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MOSAIC-local-combiner | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LOOM-merge-adequacy | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Finite reference benchmark: simple undirected labeled graphs on five vertices (s=0,t=4), 10 possible edges, all 1024 masks. Two replicas hold arbitrary overlapping edge sets G,H; merge is set union (duplicates idempotent); no causality, clocks, ident |
+| LOOM-merge-adequacy | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Finite reference benchmark: simple undirected labeled graphs on five vertices (s=0,t=4), 10 possible edges, all 1024 masks. Two replicas hold arbitrary overlapping edge sets G,H; merge is set union (duplicates idempotent); no causality, clocks, ident |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -36,7 +36,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 38, 'complete': 36, 'propose': 4, 'recover': 1, 'checkpoint': 3}.
+Accepted command counts: {'claim': 39, 'complete': 36, 'propose': 4, 'recover': 1, 'checkpoint': 3}.
 Rejected commands: 3.
 Completed investigation categories: {'continuation': 7, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
