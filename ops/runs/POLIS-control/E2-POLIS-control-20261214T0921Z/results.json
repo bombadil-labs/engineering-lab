@@ -1,0 +1,195 @@
+{
+  "profiles": 2233,
+  "checks": 22330,
+  "blocked": 6315,
+  "stable": 16015,
+  "noCore": 0,
+  "quotaMutant": 3343,
+  "multisets": 1716,
+  "fiveCandidateSample": 512,
+  "named": [
+    {
+      "label": "quota-equality",
+      "ballots": [
+        "A",
+        "A",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "committee": "BC",
+      "core": [
+        "AB",
+        "AC",
+        "AD",
+        "AE"
+      ],
+      "witness": {
+        "voters": [
+          1,
+          2,
+          3
+        ],
+        "alternative": "A"
+      },
+      "alternativeWitness": {
+        "voters": [
+          1,
+          2,
+          3
+        ],
+        "alternative": "A"
+      }
+    },
+    {
+      "label": "one-below-quota",
+      "ballots": [
+        "A",
+        "A",
+        "-",
+        "B",
+        "C",
+        "D"
+      ],
+      "committee": "BC",
+      "core": [
+        "AB",
+        "AC",
+        "BC",
+        "AD",
+        "BD",
+        "CD",
+        "AE",
+        "BE",
+        "CE",
+        "DE"
+      ],
+      "witness": null,
+      "alternativeWitness": null
+    },
+    {
+      "label": "all-empty",
+      "ballots": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "committee": "BC",
+      "core": [
+        "AB",
+        "AC",
+        "BC",
+        "AD",
+        "BD",
+        "CD",
+        "AE",
+        "BE",
+        "CE",
+        "DE"
+      ],
+      "witness": null,
+      "alternativeWitness": null
+    },
+    {
+      "label": "two-seat-only",
+      "ballots": [
+        "ABC",
+        "ABC",
+        "ABC",
+        "ABD",
+        "ABD",
+        "ABD"
+      ],
+      "committee": "CD",
+      "core": [
+        "AB",
+        "AC",
+        "BC",
+        "AD",
+        "BD"
+      ],
+      "witness": {
+        "voters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "alternative": "AB"
+      },
+      "alternativeWitness": {
+        "voters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "alternative": "AB"
+      }
+    },
+    {
+      "label": "strict-gain-tie",
+      "ballots": [
+        "AB",
+        "AB",
+        "AB",
+        "-",
+        "-",
+        "-"
+      ],
+      "committee": "AC",
+      "core": [
+        "AB",
+        "AC",
+        "BC",
+        "AD",
+        "BD",
+        "AE",
+        "BE"
+      ],
+      "witness": null,
+      "alternativeWitness": null
+    }
+  ],
+  "collision": {
+    "tallies": [
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    "committee": "BC",
+    "profile1": [
+      "-",
+      "-",
+      "-",
+      "A",
+      "A",
+      "AB"
+    ],
+    "core1": true,
+    "profile2": [
+      "-",
+      "-",
+      "A",
+      "A",
+      "A",
+      "B"
+    ],
+    "core2": false,
+    "witness": {
+      "coalition": 28,
+      "alternative": "A"
+    }
+  },
+  "disagreements": 0
+}
