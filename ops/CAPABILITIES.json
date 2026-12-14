@@ -1310,5 +1310,65 @@
     "source_commit": "14070211b93ea179cb8d6907ed9c02d715437a99",
     "source_task": "synthesis:review:MOSAIC-local-combiner",
     "substrate": "finite binary butterfly DAG"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/frontier.js",
+      "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/results.json"
+    ],
+    "dependencies": [
+      "fixed vertex labels",
+      "global removal distributes over union",
+      "arbitrary union continuations"
+    ],
+    "desired_capability": "Exact replicated terminal connectivity under bounded global removal queries or reusable named removals",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "one-shot summary lacks closure under repeated delete",
+      "raw threshold under unrestricted merge and removal"
+    ],
+    "id": "LOOM-02-deletion-language-boundary",
+    "limitations": "Finite n=3 control and n=4,5 exhaustive graph census; arbitrary overlapping union, global named removal, fixed labeled terminals. General cut proof is proposed and not independently reviewed. No dynamic causal/observed-remove semantics, physical cost, or larger exhaustive graphs. Packed tables are illustrative resource estimates, not benchmarks.",
+    "observation_control": "fixed terminal pair, arbitrary overlapping union, global removal selector budget k",
+    "obstacles": [
+      "causal delete semantics untested",
+      "no physical cost evaluation"
+    ],
+    "operations": [
+      "union",
+      "one-shot removal query",
+      "reusable named global delete"
+    ],
+    "performance": "n=3: 4, 8, 8, 8; first raw k=1; n=4: 11, 41, 63, 64, 64, 64, 64; first raw k=3; n=5: 38, 305, 739, 981, 1021, 1024, 1024, 1024, 1024, 1024, 1024; first raw k=5",
+    "precision_resources": "Ideal index bits, selector bits and illustrative packed dictionary/merge table sizes recorded per k",
+    "representations": [
+      "exact continuation quotient",
+      "vector of terminal-saturated partitions",
+      "raw edge mask"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Extend summary collisions to reusable operation languages and separating continuations.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Resource accounting of ideal state width versus selector and dictionary costs.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent review of finite witnesses and cut proof",
+      "concrete restricted language or measured use case"
+    ],
+    "review_verdict": null,
+    "source_commit": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
+    "source_task": "LOOM-deletion-budget-frontier",
+    "substrate": "finite labeled simple undirected graph"
   }
 ]
