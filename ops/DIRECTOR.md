@@ -1,18 +1,19 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T10:27:24.526607Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 13
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6e5c19590c6e3afb2ee186d7807381a48ad8477e/ops/POOL.json)
+Observed: 2026-12-14T10:29:41.591168Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 14
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4e9364d958be70fa5aac6f1942a814fb3233b683/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | BABEL-baseline-review | ready / 1h | Communicate across unknown deterministic channels without identifying the law. — Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved. |
 | BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
-| synthesis:review:POLIS-control | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
+| POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
 
 ## Recent evidence, decisions and negative results
+- synthesis:review:POLIS-control: Accept independently upheld static checker and tally counterexample; freeze exact one-edit minimum-recourse experiment against retention, static core, unrestricted approval and core-filtered approval policies, decomposing forced, score-priority and t; reviewed-static-baseline-accepted-next-dynamic-recourse-gate; limits: Synthesis only; no new dynamic computation, universal core existence, runtime, strategic, variable-cost, multi-step or actual community claim. Original full five-candidate domain sampled.; [report](https://github.com/bombadil-labs/engineering-lab/blob/1b69287b728d56a2c90d1be51e135c2aa070e266/ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/REPORT.md).
 - synthesis:review:PROTEUS-control: Continue Proteus with a frozen finite-force/reset test, comparing centered and causal rectangular pulses and charging latency and peak force. V2 upheld ideal ABBA control and independently certified the continuous 2% box; no coupling warranted yet.; reviewed-baseline-accepted-next-actuation-gate; limits: Synthesis only; no new finite-pulse numerical or certified result, hardware, digital energy advantage or independence from original E1 result. Review certificate applies only to ideal kicks and exact reset.; [report](https://github.com/bombadil-labs/engineering-lab/blob/0c07631f78d43c9061bda3c656976d752a33da89/ops/runs/synthesis:review:PROTEUS-control/E1-PROTEUS-synthesis-20261214T1009Z/REPORT.md).
 - TRANSFER-scout: Cross-lab transfer of explicit cost/observer accounting and summary collision yields an exact negative result for the fixed Babel ten-seed left-move candidate: one dead tick breaks even message decoding, including when deadline extends to retain all ; source-pinned-transfer-with-exact-negative-latency-witness; limits: Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review.; [report](https://github.com/bombadil-labs/engineering-lab/blob/0cfd4980dcf61a32cd540cf0687eff733d51c25f/ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/REPORT.md).
 - review:POLIS-control: Upheld for the six-voter, two-seat static approval model. The independent census recovered opposite core verdicts for the same tally and fixed committee. The original replay matched all 22,330 recorded committee evaluations and the full saved JSON.; upheld; limits: The independently enumerated domain uses three candidates. The submitted five-candidate controls include a sample. Temporal replacement cost, universal existence and runtime speedup remain unmeasured.; [report](https://github.com/bombadil-labs/engineering-lab/blob/05493b3ce64dafb9c5675807d76edacce4ef157b/ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md).
@@ -22,7 +23,7 @@ Observed: 2026-12-14T10:27:24.526607Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 7, 'complete': 6}.
+Accepted command counts: {'claim': 7, 'complete': 7}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
