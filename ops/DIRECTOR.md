@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T11:30:51.863813Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 26
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/40932a2548984c7fd00778d4b3c1da2101e84baf/ops/POOL.json)
+Observed: 2026-12-14T11:38:50.918267Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 27
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9cc51e72d15b5d3a614f5540c010da938ed750ae/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | synthesis:BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:TRANSFER-scout | running / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Recent evidence, decisions and negative results
@@ -25,7 +25,7 @@ Observed: 2026-12-14T11:30:51.863813Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 13, 'complete': 13}.
+Accepted command counts: {'claim': 14, 'complete': 13}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 4, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
