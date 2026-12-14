@@ -1407,6 +1407,16 @@
       "task_id": "synthesis:review:POLIS-one-edit-recourse",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T17:04:16.570447Z",
+      "id": "E1-claim-POLIS-two-edit-r58-20261214",
+      "revision": 59,
+      "source_commit": "dc3ccfca8ab30bc3a97590fefec5a336e97cad42",
+      "source_path": "ops/commands/E1-claim-POLIS-two-edit-r58-20261214.json",
+      "task_id": "POLIS-two-edit-information",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -1431,6 +1441,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-POLIS-two-edit-r58-20261214": {
+      "command_blob": "074ad33151197aa2556995dc0204254ad92aa1c6",
+      "fingerprint": "b7a7bd690eaf79b8a39ce4835d21447c77d051d7e8febacefcdf6a4b20b2f603",
+      "id": "E1-claim-POLIS-two-edit-r58-20261214",
+      "recorded_at": "2026-12-14T17:04:16.570447Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-POLIS-two-edit-r58-20261214",
+          "claimed_at": "2026-12-14T17:04:16.570447Z",
+          "expires_at": "2026-12-14T18:34:16.570447Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T17:04:16.570447Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "POLIS-two-edit-information"
+      },
+      "revision": 59,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dc3ccfca8ab30bc3a97590fefec5a336e97cad42",
       "status": "accepted",
       "worker": "E1"
     },
@@ -2546,7 +2579,7 @@
       "worker": "V3"
     }
   },
-  "revision": 58,
+  "revision": 59,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4871,15 +4904,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T16:46:25.886344Z",
-      "generation": 0,
+      "generation": 1,
       "id": "POLIS-two-edit-information",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-POLIS-two-edit-r58-20261214",
+        "claimed_at": "2026-12-14T17:04:16.570447Z",
+        "expires_at": "2026-12-14T18:34:16.570447Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T17:04:16.570447Z",
+        "worker": "E1"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Execute exact frozen two-edit packet in synthesis REPORT.md; n=6,m=5,k=2, 1716 three-active sorted profiles and 128 fixed LCG five-active draws; all ordered two toggles and pre-core incumbents. Compare greedy, robust tie, robust unrestricted, clairvoyant lower bound under core-only and stagewise max-score core. Preserve indexed multiplicities and no-core cases, exact action-set intersection and regret witnesses. 50 million declared evaluation ceiling; deterministic prefix if capped.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop after frozen packet, ceiling or first discrepancy; no universal or real-world inference, no three-step, strategic, randomized, deployment or paid work. Park absent decision leverage.",
       "success": "Exact scoped regret and cumulative churn histograms, matched score constraints, causal information obstruction witness or scoped absence, robust policy contrasts and operation ledger; coalition-first and brute force witness/control checks; replayable output.",
       "target_commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
@@ -4889,5 +4929,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T16:46:25.886344Z"
+  "updated_at": "2026-12-14T17:04:16.570447Z"
 }
