@@ -303,6 +303,16 @@
       "task_id": "review:POLIS-control",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T09:51:00.552799Z",
+      "id": "V3-polis-complete-20261214-a",
+      "revision": 9,
+      "source_commit": "7fefba36f971bd46ae374db9515c19d807c2e702",
+      "source_path": "ops/commands/V3-polis-complete-20261214-a.json",
+      "task_id": "review:POLIS-control",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -469,9 +479,25 @@
       "source_commit": "b436f19401abf5f739cb0a625f8ce7764dc1f96a",
       "status": "accepted",
       "worker": "V3"
+    },
+    "V3-polis-complete-20261214-a": {
+      "command_blob": "9231f9feb551dcfbb4cce227ed5db4d0b7da0da6",
+      "fingerprint": "077e29f6872e401c1f52d06c905b8ddf359e1bed4bb510c201733d7e4b04d10b",
+      "id": "V3-polis-complete-20261214-a",
+      "recorded_at": "2026-12-14T09:51:00.552799Z",
+      "response": {
+        "result_commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
+        "status": "completed",
+        "task_id": "review:POLIS-control"
+      },
+      "revision": 9,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7fefba36f971bd46ae374db9515c19d807c2e702",
+      "status": "accepted",
+      "worker": "V3"
     }
   },
-  "revision": 8,
+  "revision": 9,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -817,8 +843,20 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-polis-review-20261214-a",
+          "claimed_at": "2026-12-14T09:49:28.096769Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T09:51:00.552799Z",
+          "expires_at": "2026-12-14T11:19:28.096769Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:49:28.096769Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T09:51:00.552799Z",
       "contributors": [
         "E2"
       ],
@@ -826,19 +864,30 @@
       "generation": 1,
       "id": "review:POLIS-control",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-polis-review-20261214-a",
-        "claimed_at": "2026-12-14T09:49:28.096769Z",
-        "expires_at": "2026-12-14T11:19:28.096769Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T09:49:28.096769Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T09:51:00.552799Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
+        "contributors": [
+          "E2",
+          "V3"
+        ],
+        "decision_changed": "The alternative-first checker is a supported reference for a one-edit recourse test. Retain joint ballots when certifying a fixed committee.",
+        "limitations": "The independently enumerated domain uses three candidates. The submitted five-candidate controls include a sample. Temporal replacement cost, universal existence and runtime speedup remain unmeasured.",
+        "outcome": "static-checker-and-tally-counterexample-upheld",
+        "report_path": "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md",
+        "result_path": "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/RESULT.json",
+        "retry_condition": "In a separate authorized investigation compare minimum forced replacement with tie-break-induced change under one approval edit.",
+        "summary": "Upheld for the six-voter, two-seat static approval model. The independent census recovered opposite core verdicts for the same tally and fixed committee. The original replay matched all 22,330 recorded committee evaluations and the full saved JSON.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
@@ -874,7 +923,34 @@
         "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/RESULT.json"
       ],
       "target_task": "review:PROTEUS-control"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T09:51:00.552799Z",
+      "generation": 0,
+      "id": "synthesis:review:POLIS-control",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
+      "target_paths": [
+        "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md",
+        "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/RESULT.json"
+      ],
+      "target_task": "review:POLIS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:49:28.096769Z"
+  "updated_at": "2026-12-14T09:51:00.552799Z"
 }
