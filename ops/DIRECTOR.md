@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T11:50:08.326614Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 30
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5dd4946ccdb203d391ca674d481130903694dbdf/ops/POOL.json)
+Observed: 2026-12-14T12:06:47.497588Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 31
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8417678f3a55a1d57e60afb64a64237d0af0424f/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| synthesis:BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certi |
-| synthesis:review:PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PROTEUS-finite-actuation | running / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - review:PROTEUS-finite-actuation: Upheld for the frozen single-oscillator model. Causal width .20 satisfies the original force ceiling with bounded reset and noise. Review also resolves the previously open causal width .40: two continuous-box enclosures certify raw signed margin abov; upheld; limits: Dimensionless simulation with exactly rectangular force and fixed pulse area, specified uncertainty intervals, linear dynamics, bounded preparation errors and one read. The interval checks rely on mpmath 1.3.0 interval arithmetic. The bound is suffic; [report](https://github.com/bombadil-labs/engineering-lab/blob/362642d9ae43cdf8211b86affe14fda25433b232/ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/REPORT.md).
@@ -25,7 +25,7 @@ Observed: 2026-12-14T11:50:08.326614Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 15, 'complete': 15}.
+Accepted command counts: {'claim': 16, 'complete': 15}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 4, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
