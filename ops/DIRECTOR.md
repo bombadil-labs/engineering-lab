@@ -1,21 +1,19 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T18:05:25.074689Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 67
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/902206f9bf85921c25f51654478e613e65b00ae5/ops/POOL.json)
+Observed: 2026-12-14T18:11:52.489189Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 68
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a14830c20cdcde5a2c92a9a0b70ebf8eaf7f28de/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-two-edit-information | running / 1h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MOSAIC-butterfly-failure-domain | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:POLIS-two-edit-information](https://github.com/bombadil-labs/engineering-lab/commit/473522479f1aae46ad86a8a3f855cd4d9f6c5b8c) — V1, V3
-  - Claim-specific assessment POLIS-two-edit-claim-v1: New two-edit causal information obstruction and frozen two-edit computation only; independently reconstruct core feasibility and two-stage cost. Do not certify any prior review, incremental-summary theorem, or untested domain.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:MOSAIC-butterfly-failure-domain](https://github.com/bombadil-labs/engineering-lab/commit/344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
@@ -39,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 32, 'complete': 31, 'propose': 3, 'recover': 1}.
+Accepted command counts: {'claim': 33, 'complete': 31, 'propose': 3, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 6, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
