@@ -2373,6 +2373,16 @@
       "task_id": "LOOM-deletion-budget-frontier",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T22:22:46.714078Z",
+      "id": "E2-claim-LATCH-synthesis-r100-20261214",
+      "revision": 101,
+      "source_commit": "b5854fd8e42f2f835f04db830f57ae512051ff25",
+      "source_path": "ops/commands/E2-claim-LATCH-synthesis-r100-20261214.json",
+      "task_id": "synthesis:review:LATCH-replay-adequacy",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -2825,6 +2835,29 @@
       "revision": 93,
       "schema": "engineering-receipt-v1",
       "source_commit": "092fb23b4e47317dadba96d2335179b6113bea6c",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-LATCH-synthesis-r100-20261214": {
+      "command_blob": "3e142de3d58e25e6cb24a264e0cd04aeb541659c",
+      "fingerprint": "d57eb2804819aca3aa907290c0c8922dbea721f718b98fca03ff35cc99c94f19",
+      "id": "E2-claim-LATCH-synthesis-r100-20261214",
+      "recorded_at": "2026-12-14T22:22:46.714078Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-LATCH-synthesis-r100-20261214",
+          "claimed_at": "2026-12-14T22:22:46.714078Z",
+          "expires_at": "2026-12-14T23:52:46.714078Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T22:22:46.714078Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LATCH-replay-adequacy"
+      },
+      "revision": 101,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b5854fd8e42f2f835f04db830f57ae512051ff25",
       "status": "accepted",
       "worker": "E2"
     },
@@ -4451,7 +4484,7 @@
       "worker": "V3"
     }
   },
-  "revision": 100,
+  "revision": 101,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -8334,15 +8367,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T21:35:13.193904Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LATCH-replay-adequacy",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-LATCH-synthesis-r100-20261214",
+        "claimed_at": "2026-12-14T22:22:46.714078Z",
+        "expires_at": "2026-12-14T23:52:46.714078Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T22:22:46.714078Z",
+        "worker": "E2"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
@@ -8381,5 +8421,5 @@
       "target_task": "LOOM-deletion-budget-frontier"
     }
   ],
-  "updated_at": "2026-12-14T22:12:37.181309Z"
+  "updated_at": "2026-12-14T22:22:46.714078Z"
 }
