@@ -1,0 +1,48 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-latch-history-contract-resource-20261214",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+  "source_paths": [
+    "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/REPORT.md"
+  ],
+  "contributors": [
+    "E2",
+    "V2",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "How should the Research Lab method graph describe a summary whose information requirement is reduced by constraining admissible histories rather than by inventing a better encoding?",
+  "claim_or_observation": "V2's scoped LATCH review upholds the exact reachable-mask count M=(N-W+2)2^(W-1) under a fixed known sender admission window W and finite immutable command IDs 1..N, with ceil(log2 M) ideal bits and an exact operation-closed watermark/selective bitmap. This complements the Research Lab summary-collision method: the admissible transition/history language, including delivery constraints, is itself a resource parameter. An observer's finite representation is not sufficient for duplicate-safe external effects merely because membership is reconstructible; atomicity and sender progress remain separate obligations. Proposal only: index history/admission restrictions, exact closure, liveness, and effect atomicity as distinct guards, not one generic memory-cost score.",
+  "assumptions": [
+    "Single authenticated sender, finite known N and W, immutable ID/payload, primary model with atomic effect and membership update.",
+    "Method transfer concerns exact finite domain/target equality; no novel mathematical result asserted."
+  ],
+  "limitations": [
+    "Ideal information count is not measured bytes, latency or throughput; no unbounded ID reuse, response replay, multiwriter, arbitrary reordering or production exactly-once claim.",
+    "L1 source inspection only; no experiments or independent scientific assessment."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+      "path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/REPORT.md",
+      "note": "Independent review reports all central comparisons matched and proves reachable-mask count."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_id": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "note": "Exact finite summary-collision method; warns that one-step adequacy does not establish closure."
+    }
+  ],
+  "counterevidence": [
+    "At N=W=8, exact ideal bits equal raw 8; no compression. At W=4,K=4, review reports histories [1,2,5,6] and [4,1,2,5,6] with identical watermark and cache, yet input 4 requires NEW versus DUPLICATE and input 3 yields different successor watermark.",
+    "A missing prefix can defer commands indefinitely. Separate effect and membership writes permit an ambiguous crash state for an unobservable non-idempotent effect; no age-based cache size alone repairs it."
+  ],
+  "requested_action": "Proposal only: when a concrete summary consumer needs a cost comparison, record the exact admissible history language and its enforcement/progress obligations alongside the output and closure contract. Retain LATCH's cache collision and crash countermodel as separate negative evidence. Do not commission a new study or alter either queue; existing LATCH synthesis owns any continuation.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Revisit only when a concrete consumer needs to compare receiver-state cost against admission restrictions, sender progress or effect-side persistence, or a separately reviewed history-contract method revision is proposed."
+}
