@@ -1,0 +1,34 @@
+{
+  "task_id": "review:LOOM-deletion-budget-frontier",
+  "attempt_id": "V3-LOOM-frontier-825bd7aa",
+  "worker": "V3",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2",
+    "V3"
+  ],
+  "target_commit": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
+  "reviewed_target_commit": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "summary": "All 22 finite census and resource rows, threshold witnesses and both reusable-delete counterexamples match. The general cut threshold 2(n-2)-1 holds for n>=4. The coordinate-signature proof requires downward closure of the selector family.",
+  "outcome": "finite-and-general-threshold-supported-with-selector-proof-correction",
+  "limitations": "Unrestricted graph union, labeled distinct terminals, simple undirected graphs and global named deletion. Ideal table sizes only. No causal deletion or actual storage benchmark.",
+  "evidence_class": "Staged independent cut-based enumeration, proof audit, exhaustive counterexample and direct witness verification.",
+  "commands_executed": [
+    "python3 check.py results.json"
+  ],
+  "replay_paths": [
+    "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/check.py",
+    "ops/runs/review:LOOM-deletion-budget-frontier/V3-LOOM-frontier-825bd7aa/RECONSTRUCTION.md"
+  ],
+  "resource_cost": "Local Python, n<=5, at most 1024 graphs and 1024 selectors; no paid compute.",
+  "counterevidence": "D={01} on four vertices gives identical legal fibers for {12,13} and {23}; unrestricted post-delete addition of 01 separates them. The aggregate proof is repaired by legal selector D minus H.",
+  "source_pins": {
+    "target": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
+    "frozen": "28d11043e9227cc2a1b91896d812a3120d825960",
+    "reconstruction": "1319d8c648a04ad8184c8d632ba8129fb45ef32f"
+  },
+  "invocation": "87ea078c-9c6b-4b7b-93f1-b4f0077ebb36 2026-12-14T23:52:56.003865+00:00"
+}
