@@ -1812,6 +1812,16 @@
       "task_id": "review:MOSAIC-butterfly-failure-domain",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T18:33:31.376827Z",
+      "id": "V2-complete-MOSAIC-r72-20261214",
+      "revision": 75,
+      "source_commit": "d9f8059493e961fa4b66bffcfab244539a8bc9a2",
+      "source_path": "ops/commands/V2-complete-MOSAIC-r72-20261214.json",
+      "task_id": "review:MOSAIC-butterfly-failure-domain",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -3177,6 +3187,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-MOSAIC-r72-20261214": {
+      "command_blob": "4d19acb45c315826423ef406c5f9c1c7fba5c8ff",
+      "fingerprint": "581c1a9cd975ac60004bbe530e16424f2a1b7f2b0aaeaff55d3c188fe1363047",
+      "id": "V2-complete-MOSAIC-r72-20261214",
+      "recorded_at": "2026-12-14T18:33:31.376827Z",
+      "response": {
+        "result_commit": "c41ceb648f14f54a596912abb29560f4559917b0",
+        "status": "completed",
+        "task_id": "review:MOSAIC-butterfly-failure-domain"
+      },
+      "revision": 75,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d9f8059493e961fa4b66bffcfab244539a8bc9a2",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-POLIS-incremental-summary-r49-20261214": {
       "command_blob": "e19bc62aea9385c2659970e88b1b7dc676a086a4",
       "fingerprint": "97868452f8cb6b2093b8a93ea488f0a10fb4d66e67d7888a40d274aa0f6505f2",
@@ -3343,7 +3369,7 @@
       "worker": "V3"
     }
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6152,8 +6178,26 @@
     },
     {
       "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-MOSAIC-review-r72-20261214",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RECONSTRUCTION.md",
+              "commit": "e13d319c0c149dffe74be3c83382cee6ab9b5e77"
+            }
+          ],
+          "claimed_at": "2026-12-14T18:28:36.964992Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T18:33:31.376827Z",
+          "expires_at": "2026-12-14T20:01:38.322376Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:31:38.322376Z",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T18:33:31.376827Z",
       "contributors": [
         "E1",
         "E3"
@@ -6162,25 +6206,31 @@
       "generation": 1,
       "id": "review:MOSAIC-butterfly-failure-domain",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-MOSAIC-review-r72-20261214",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RECONSTRUCTION.md",
-            "commit": "e13d319c0c149dffe74be3c83382cee6ab9b5e77"
-          }
-        ],
-        "claimed_at": "2026-12-14T18:28:36.964992Z",
-        "expires_at": "2026-12-14T20:01:38.322376Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T18:31:38.322376Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "mosaic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T18:33:31.376827Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "c41ceb648f14f54a596912abb29560f4559917b0",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2"
+        ],
+        "decision_changed": "",
+        "limitations": "Frozen binary fixed linear masks, zero fill, known sink tag, two observations; no adaptive, nonlinear, larger-field, hardware or physical-cost theorem. No independent certification of every secondary XOR-output tie-break. Archived enumerator formatting differs from local executed version only. No fresh context or physical run ID.",
+        "outcome": "upheld-exact-finite-obstruction",
+        "report_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/REPORT.md",
+        "result_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent four-input exhaustive truth-table census reproduces all central counts and site-count minima. No central-erasure-robust fixed binary policy even with two parallel slots and known sink failure tag. Author single-sink coset obstruction verified.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "344c4c7916f88e240cdd7ebd9f2f4014bfaff0a0",
@@ -6314,7 +6364,35 @@
         "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RESULT.json"
       ],
       "target_task": "review:POLIS-two-edit-information"
+    },
+    {
+      "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-14T18:33:31.376827Z",
+      "generation": 0,
+      "id": "synthesis:review:MOSAIC-butterfly-failure-domain",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "mosaic",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "c41ceb648f14f54a596912abb29560f4559917b0",
+      "target_paths": [
+        "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/REPORT.md",
+        "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RESULT.json"
+      ],
+      "target_task": "review:MOSAIC-butterfly-failure-domain"
     }
   ],
-  "updated_at": "2026-12-14T18:31:38.322376Z"
+  "updated_at": "2026-12-14T18:33:31.376827Z"
 }
