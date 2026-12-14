@@ -728,6 +728,16 @@
       "task_id": "synthesis:review:TRANSFER-scout",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T11:47:25.027047Z",
+      "id": "V3-proteus-finite-claim-20261214-c",
+      "revision": 29,
+      "source_commit": "2af170bfd453f3fce7f897ae6ff30bc1be6a232b",
+      "source_path": "ops/commands/V3-proteus-finite-claim-20261214-c.json",
+      "task_id": "review:PROTEUS-finite-actuation",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -1277,9 +1287,32 @@
       "source_commit": "7fefba36f971bd46ae374db9515c19d807c2e702",
       "status": "accepted",
       "worker": "V3"
+    },
+    "V3-proteus-finite-claim-20261214-c": {
+      "command_blob": "006aeef21847f23d9ec3d85d8471b5d569d75955",
+      "fingerprint": "26cd3b047915056ce1ef5c75b9ef70b00880c53b898a995bc12d03eda7733aec",
+      "id": "V3-proteus-finite-claim-20261214-c",
+      "recorded_at": "2026-12-14T11:47:25.027047Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-proteus-finite-20261214-c",
+          "claimed_at": "2026-12-14T11:47:25.027047Z",
+          "expires_at": "2026-12-14T13:17:25.027047Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:47:25.027047Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:PROTEUS-finite-actuation"
+      },
+      "revision": 29,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2af170bfd453f3fce7f897ae6ff30bc1be6a232b",
+      "status": "accepted",
+      "worker": "V3"
     }
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2350,15 +2383,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T11:14:24.466345Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PROTEUS-finite-actuation",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-proteus-finite-20261214-c",
+        "claimed_at": "2026-12-14T11:47:25.027047Z",
+        "expires_at": "2026-12-14T13:17:25.027047Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T11:47:25.027047Z",
+        "worker": "V3"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
@@ -2484,5 +2524,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T11:41:30.314855Z"
+  "updated_at": "2026-12-14T11:47:25.027047Z"
 }
