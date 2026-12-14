@@ -1,0 +1,34 @@
+{
+  "task_id": "review:POLIS-control",
+  "attempt_id": "V3-polis-review-20261214-a",
+  "worker": "V3",
+  "contributors": [
+    "V3"
+  ],
+  "target_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+  "reviewed_target_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "independence_basis": "E2 is the sole recorded Polis prototype contributor and original worker, with no recovery or adopted checkpoint. V3 previously assessed the general summary-collision method as VISITOR-pilot-01. This review tests E2's independent ballot model, implementation, witness and counts against the original Polis brief. V3 did not design the Polis packet or its prototype and does not reassess the general method.",
+  "summary": "Upheld for the six-voter, two-seat static approval model. The independent census recovered opposite core verdicts for the same tally and fixed committee. The original replay matched all 22,330 recorded committee evaluations and the full saved JSON.",
+  "limitations": "The independently enumerated domain uses three candidates. The submitted five-candidate controls include a sample. Temporal replacement cost, universal existence and runtime speedup remain unmeasured.",
+  "outcome": "static-checker-and-tally-counterexample-upheld",
+  "evidence_class": "finite exact census, original executable replay and direct quota argument",
+  "commands_executed": [
+    "python3 review.py",
+    "node polis.js > replay.json",
+    "Compared parsed replay.json to the entire pinned results.json in Python."
+  ],
+  "replay_paths": [
+    "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/review.py",
+    "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js",
+    "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/results.json"
+  ],
+  "resource_cost": "5,148 independent committee/profile cases plus 22,330 replayed cases, local CPU only",
+  "counterevidence": [
+    "Changing weak quota to strict changed 3,343 original verdicts.",
+    "Two A-only supporters cannot block alone. Three A-only supporters can. Aggregate A approval can stay at three across this change."
+  ],
+  "decision_changed": "The alternative-first checker is a supported reference for a one-edit recourse test. Retain joint ballots when certifying a fixed committee.",
+  "retry_condition": "In a separate authorized investigation compare minimum forced replacement with tie-break-induced change under one approval edit."
+}
