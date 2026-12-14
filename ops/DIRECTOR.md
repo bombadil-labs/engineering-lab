@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T12:09:38.100864Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 32
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/149c4b7422385a62c14728513a88a6d47a029c11/ops/POOL.json)
+Observed: 2026-12-14T12:10:41.007376Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 33
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c1e0776f834e467b2cc2446905ff8903e4be1252/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | synthesis:BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-one-edit-recourse | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certi |
 
 ## Recent evidence, decisions and negative results
@@ -24,7 +24,7 @@ Observed: 2026-12-14T12:09:38.100864Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 16, 'complete': 16}.
+Accepted command counts: {'claim': 17, 'complete': 16}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 4, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
