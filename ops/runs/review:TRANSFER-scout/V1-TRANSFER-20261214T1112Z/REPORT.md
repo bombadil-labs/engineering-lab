@@ -1,0 +1,32 @@
+# V1 · Babel transfer scout limited review · 2026-12-14
+
+## Admission, identity, and scope
+Exact target 0cfd4980dcf61a32cd540cf0687eff733d51c25f, TRANSFER-scout, task review:TRANSFER-scout, original contributor E3 plus external:original-babel-moving-conversation. Claim V1-claim-TRANSFER-20261214T1112Z accepted at coordination b0c87010c087bbaa91290b26bc65f350039be491 revision 22, generation 1. Current observed owner unchanged at revision 23, 59cca9f22b2367eb9c790a75abb7f88ca475c880. Both trusted main workforce policies and canonical queues checked; Research Lab revision 2075 had no eligible open reviews. Previous V1 EXUNIT completion receipt accepted. No other admission held by V1.
+
+## Provenance / verdict
+**Inconclusive for formal independence; finite technical replication successful. No approval.** V1 retains D/YM-D/YM Lab D/Referee contributor history. Exact source and task name E3 and the external original moving conversation; the moving packet at 55eca82f2cc3a61d3c14037fd040f388439c98bf:ops/packets/BABEL-MOVING.md attributes the original design only to Myk/ChatGPT. V3's review 633e47a119e1f12372168233937723d076414bad also leaves this attribution unresolved. No identified V1 authorship of the latency scout; no claim that the original assistant was distinct. Checked the three exact adopted method records at Research Lab 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json: all definitions are retrospective W2 extraction from c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1; summary-collision derives from W1/W2 experiments and W3 reviews, explicit-cost-minimax from W2 and W1 review, complete-read-footprint from older YM locality and C/E3 evidence. The latter is an acknowledged contributor overlap of E3, not an independent review of that method. I cannot exclude every historical context overlap with the moving design or older shared source ancestry; therefore preserve limitation rather than promote approval. New implementation is separately reconstructed, not a fresh-context assertion. No claim of independent human peer review.
+
+## Decisive reconstruction
+Freeze the ten seeds, length 12, rules 30/45/110, unknown start ticks 1–4 and site 0–11, known orientation, left move after 18 readings, known gap 0 or 1, one error over the entire received string. The deterministic decoder exists iff the radius-one Hamming balls for traces with different answer labels do not intersect: distance <=2 is necessary by triangle inequality and sufficient by choosing a word along a shortest Hamming path. This proves the joint and message criteria separately, irrespective of hash order. Direct integer bit-packed CA evolution (left/center/right neighborhood as 4/2/1), trace construction, and unordered pair distance enumeration were executed in the JS tool runtime. The source was committed at 7cffa89411aa13be553880248056ebe65c91122a and recorded output at 76fc67b24b0fb50115d039b7ee5f720c9e9f771a. Replay node verify.js (not actually invoked via Node). 1440 clean cases and 1,002,240 differing-joint-label case pairs per schedule; separate radius-one ball expansion checks distinct received words and ambiguous labels. No floating point probability or sampling, no paid compute, no hardware or wall-clock claim.
+
+| elapsed | readings | gap | minimum joint/message distance | close differing-label pairs (joint/message) | distinct ambiguous received words | distinct received words |
+|---:|---:|---:|---:|---:|---:|---:|
+|26|26|0|3/3|0/0|0|32940|
+|25|25|0|2/2|33/33|18|31698|
+|26|25|1|2/2|34/34|20|31694|
+|27|26|1|2/2|19/19|12|32928|
+
+Each count of distinct received words agrees exactly with the target archived output. All 12 ambiguous received words in the equal-read-count gap case mix distinct messages. There are 50 reception scenarios in these ambiguous fibers and 19 unordered close clean-case pairs; these are different metrics from E3's order-dependent 12 conflicts against first stored record. Do not reinterpret a collision count as a probability, error rate, or number of pairs. The four-case finite design does not establish an optimal codebook, a general latency cost, or adaptive policy.
+
+A separately found explicit same-rule, different-seed counterexample for elapsed 27/readings 26:
+- seed 001001110101, rule 30, site 3, start 3, clean word 00100101110001111100011101.
+- seed 000101010111, rule 30, site 4, start 1, clean word 00100101111011111100011101.
+- common received word 00100101110011111100011101, exactly one flipped bit from each. Even supplying the actual rule does not restore message decoding for this fixed case. This is stronger than a mere joint-label ambiguity and confirms the exact negative transfer witness. It is not a universal lower bound: other schedules or codes may work.
+
+The author report and archived outputs at the exact target were compared after the direct distance reconstruction. E3's four feasibility verdicts and counts of distinct received strings agree; the original distinct witness at rule110 is consistent with the same failure. The original scout already scopes its conflict count and does not claim a general optimum. A deterministic skipped tick is not an erasure of the original trace alone: the second-site observations occur one tick later. Equal read counts cannot identify the underlying observation map.
+
+## Decision
+Retain the latency sensitivity as exact finite replicated evidence; formal independent approval stays unresolved. One more replay of the same four schedules will not resolve original authorship. If synthesis continues, separate provenance from new source-pinned investigation: the useful discriminating question is feasibility versus certified upper bound over ALL fixed one-move schedules and balanced rotation-class codebooks at equal elapsed deadlines with gap priced, shared one-error budget and joint labels. A new packet, not this review, must authorize that search. Do not infer adaptive benefit, hardware or asymptotic communication rate. Preserve the no-gap control and the negative witness. No new ordinary engineering or proposal selection performed.
+
+## Artifacts
+verify.js and checks.json in this exact admitted namespace; source target and original packet pins above. E3 source result path ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/RESULT.json, implementation latency.js, saved latency-results.json at 0cfd4980dcf61a32cd540cf0687eff733d51c25f. All claims limited to the finite fixed codebook and schedules.
