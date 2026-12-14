@@ -697,6 +697,71 @@
       "source_commit": "fed916e3dd244d509bb6a3e6097bc7002017f95c",
       "source_task": "TRANSFER-BABEL-unknown-gap",
       "substrate": "finite ECA simulation"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/incremental.js",
+        "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/results-summary.json",
+        "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md"
+      ],
+      "dependencies": [
+        "known n",
+        "trusted old/new ballot",
+        "strict-gain definition",
+        "fixed committee and alternative sizes"
+      ],
+      "desired_capability": "Maintain exact core-legitimacy query counts under authenticated ballot edits with priced aggregate state",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "same singleton/pair moments opposite core",
+        "finite-population injectivity means moments may reveal full histogram",
+        "aggregate cannot authenticate individual edit"
+      ],
+      "id": "POLIS-01-incremental-summary",
+      "limitations": "No general privacy, speed, recourse or hardware claim; proof and experiment awaiting review.",
+      "observation_control": "n=6,m=5,k=2, weak quota, strict gains; 3/4 active sorted census plus seeded sample, one indexed edit per visit",
+      "obstacles": [
+        "no efficient degree3 inversion demonstrated",
+        "identity and access costs unpriced",
+        "raw cheaper at current size"
+      ],
+      "operations": [
+        "Boolean Mobius transform",
+        "same-summary collision",
+        "incremental signed update",
+        "integer trade induction"
+      ],
+      "performance": "Degree4 linearly sufficient; degree3 histogram unique at n<8 by written proof; degree2 changes core; 16,947,600 query-index pre/post comparisons zero mismatch.",
+      "precision_resources": "30 raw bits vs 96 dense hist, 75 degree3,90 degree4,450 counters; 600 degree4 signed terms vs 900 raw predicates, no measured speed; histogram two writes per edit.",
+      "representations": [
+        "raw indexed approval masks",
+        "ballot histogram",
+        "subset moments degrees 1–4",
+        "strict improver counters"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Same-summary/different-count and same-summary/different-core witnesses; finite-population integrality proof adds a separate scope.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Explicit separate storage, update and query operation costs; identity and acquisition costs unknown.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review of proof and witnesses; reopen only for concrete larger-population/high-query or separated-interface requirement."
+      ],
+      "review_verdict": null,
+      "source_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+      "source_task": "POLIS-incremental-summary",
+      "substrate": "finite exact Node integer computation and written deduction"
     }
   ],
   "events": [
@@ -1178,6 +1243,16 @@
       "source_path": "ops/commands/E3-claim-POLIS-incremental-summary-r47-20261214T1438Z.json",
       "task_id": "POLIS-incremental-summary",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T14:44:39.398516Z",
+      "id": "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z",
+      "revision": 49,
+      "source_commit": "c5df8e619faa1c2ae59e7a61c2718e461f7e624a",
+      "source_path": "ops/commands/E3-complete-POLIS-incremental-summary-r48-20261214T1438Z.json",
+      "task_id": "POLIS-incremental-summary",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -1773,6 +1848,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z": {
+      "command_blob": "9e7e89bf35f5f404539412b2815ba44b6944de05",
+      "fingerprint": "ab61b0e1d506f0c7d852ffd3789cafcaf35e22990e4e9b65bcf0bee3ba76cc46",
+      "id": "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z",
+      "recorded_at": "2026-12-14T14:44:39.398516Z",
+      "response": {
+        "result_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+        "status": "completed",
+        "task_id": "POLIS-incremental-summary"
+      },
+      "revision": 49,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c5df8e619faa1c2ae59e7a61c2718e461f7e624a",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -2130,7 +2221,7 @@
       "worker": "V3"
     }
   },
-  "revision": 48,
+  "revision": 49,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4039,8 +4130,20 @@
     },
     {
       "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-POLIS-incremental-summary-20261214T1438Z",
+          "claimed_at": "2026-12-14T14:39:52.813792Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T14:44:39.398516Z",
+          "expires_at": "2026-12-14T16:09:52.813792Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T14:39:52.813792Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T14:44:39.398516Z",
       "contributors": [
         "E2",
         "V3"
@@ -4049,27 +4152,128 @@
       "generation": 1,
       "id": "POLIS-incremental-summary",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-POLIS-incremental-summary-20261214T1438Z",
-        "claimed_at": "2026-12-14T14:39:52.813792Z",
-        "expires_at": "2026-12-14T16:09:52.813792Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T14:39:52.813792Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T14:44:39.398516Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/incremental.js",
+              "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/results-summary.json",
+              "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md"
+            ],
+            "dependencies": [
+              "known n",
+              "trusted old/new ballot",
+              "strict-gain definition",
+              "fixed committee and alternative sizes"
+            ],
+            "desired_capability": "Maintain exact core-legitimacy query counts under authenticated ballot edits with priced aggregate state",
+            "failure_modes": [
+              "same singleton/pair moments opposite core",
+              "finite-population injectivity means moments may reveal full histogram",
+              "aggregate cannot authenticate individual edit"
+            ],
+            "id": "POLIS-01-incremental-summary",
+            "limitations": "No general privacy, speed, recourse or hardware claim; proof and experiment awaiting review.",
+            "observation_control": "n=6,m=5,k=2, weak quota, strict gains; 3/4 active sorted census plus seeded sample, one indexed edit per visit",
+            "obstacles": [
+              "no efficient degree3 inversion demonstrated",
+              "identity and access costs unpriced",
+              "raw cheaper at current size"
+            ],
+            "operations": [
+              "Boolean Mobius transform",
+              "same-summary collision",
+              "incremental signed update",
+              "integer trade induction"
+            ],
+            "performance": "Degree4 linearly sufficient; degree3 histogram unique at n<8 by written proof; degree2 changes core; 16,947,600 query-index pre/post comparisons zero mismatch.",
+            "precision_resources": "30 raw bits vs 96 dense hist, 75 degree3,90 degree4,450 counters; 600 degree4 signed terms vs 900 raw predicates, no measured speed; histogram two writes per edit.",
+            "representations": [
+              "raw indexed approval masks",
+              "ballot histogram",
+              "subset moments degrees 1–4",
+              "strict improver counters"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Same-summary/different-count and same-summary/different-core witnesses; finite-population integrality proof adds a separate scope.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Explicit separate storage, update and query operation costs; identity and acquisition costs unknown.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review of proof and witnesses; reopen only for concrete larger-population/high-query or separated-interface requirement."
+            ],
+            "substrate": "finite exact Node integer computation and written deduction"
+          }
+        ],
+        "category": "exploration",
+        "commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+        "contributors": [
+          "E2",
+          "E3",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite six-voter model and five candidates; census 3/4 active and sample 5; written histogram uniqueness proof not an efficient reconstruction algorithm or independent review. Old/new ballot acquisition, identity, authentication and true runtime costs not measured. No dynamic legitimacy or universal core existence claim.",
+        "outcome": "finite-exact-aggregate-adequacy-with-integrality-threshold-and-negative-storage-control",
+        "report_path": "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md",
+        "result_path": "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact degree-four linear strict-improver count reconstruction; degree-two collision changes core verdict at six voters. Written integer-trade proof gives degree-three histogram injectivity for n<8. Raw 30 bits beats dense moments and histogram here; no privacy or speed claim.",
+        "worker": "E3"
+      },
       "scope": "Use the independently upheld static model at 8aeca988e4cc750ce08b097e6efbe47ad18fa668:ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js and 05493b3ce64dafb9c5675807d76edacce4ef157b:ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md: six approval voters, five candidates, two-seat committees, weak integer quota, strict utility gains, alternatives of size 1 or 2. Retain original contributor E2 and reviewer V3 for prerequisite provenance, not new execution. Compare (1) raw indexed ballots, (2) ballot-type histogram, (3) joint approval subset counts of degree <=1, <=2, <=3, <=4, (4) per-(committee,alternative) strict-improver counters. Exact finite target: full vector of blocking-alternative counts and separately core verdict of each committee, not identity of a blocking coalition. Derive or falsify a uniform degree-4 sufficiency argument using dependence of the strict-gain predicate on at most four candidate indicators; inclusion-exclusion/Mobius inversion on their truth tables. For each lower degree search exact same-summary/different-answer witnesses, distinguish count collisions from core verdict collisions, include marginal control and targeted three-bit parity profiles with common filler ballots. Exhaust sorted 6-ballot profiles on 3 active candidates (1716) and 4 active candidates (54264) padded to 5, with all committees and legal alternatives; additionally 512 seeded 5-candidate profiles and at most one deterministic indexed edit per profile. Cross-check original direct counts and incremental updates against independent full recomputation; no inferred absence outside exhausted domain. Compare actual occupied cells, fixed-width counter bits (3 per count for n=6; state whether n known), raw 30 bits, update operations, query operations, and explicitly price access to old/new ballot and acquisition of identity/witness information separately. Histogram may beat moments at this size; no automatic compression/speed/privacy claim. Distinguish aggregate sufficiency for decision from retaining individual coalition witnesses or authenticated edit authority. Research Lab method pin 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (finite exact summary collision, supported within scope) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit finite cost ledger). Exchange contract main 0550649f2cd802bc75b2b387bb45ffceb839f10a:exchange/README.md. No dependence on unreviewed recourse or claim about real preferences.",
       "selection_reason": "No eligible engineering assignment at the newly pinned revision; existing Polis recourse, Proteus pair and Babel gap outputs await review. Investigate a distinct practical bottleneck using the already independently upheld static Polis oracle: whether an incrementally maintained aggregate of ballot relations can certify every committee without retaining the full profile in the decision engine. This is exploratory, not an advance of the unreviewed recourse result. Portfolio at revision 46 contains five continuation, two exploration and one obstacle investigations; this increases exploration while preserving review gates.",
-      "status": "running",
+      "status": "completed",
       "stop": "One bounded local script and written deduction, at most 55980 exhaustive sorted profiles plus 512 sample profiles and one edit per profile; stop on source discrepancy, computation cap or no meaningful design change. No new multi-step recourse, hardware, privacy, asymptotic or universal existence claim. If only routine histogram equivalence survives, park rather than manufacture a positive result.",
       "success": "Runnable exact local script, truth-table or algebraic sufficiency certificate and explicit lower-degree collision or narrowly labeled absence; compare representation and update/query costs and full recomputation with contrary controls; report whether the aggregate interface changes a concrete design choice, including when raw ballots are cheaper. Capability update with precise evidence and method pins.",
       "target_commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
       "target_paths": [
         "ops/commands/E2-propose-POLIS-incremental-summary-r46-20261214T1428Z.json"
       ]
+    },
+    {
+      "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V3"
+      ],
+      "created_at": "2026-12-14T14:44:39.398516Z",
+      "generation": 0,
+      "id": "review:POLIS-incremental-summary",
+      "kind": "review",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+      "target_paths": [
+        "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md",
+        "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/RESULT.json"
+      ],
+      "target_task": "POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T14:39:52.813792Z"
+  "updated_at": "2026-12-14T14:44:39.398516Z"
 }
