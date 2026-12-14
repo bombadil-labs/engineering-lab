@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T09:51:37.893617Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 10
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a186ef14248c4dd1a6ea7933b18fa33f601abc7a/ops/POOL.json)
+Observed: 2026-12-14T10:10:30.917934Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 11
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3048d90235bbaf7f43279b6074fb1e4373aaa306/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| BABEL-baseline-review | ready / 0h | Communicate across unknown deterministic channels without identifying the law. — Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved. |
-| BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
-| synthesis:review:PROTEUS-control | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| BABEL-baseline-review | ready / 1h | Communicate across unknown deterministic channels without identifying the law. — Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved. |
+| BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
+| synthesis:review:PROTEUS-control | running / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:POLIS-control | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -21,7 +21,7 @@ Observed: 2026-12-14T09:51:37.893617Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 5, 'complete': 5}.
+Accepted command counts: {'claim': 6, 'complete': 5}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
