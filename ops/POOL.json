@@ -1387,6 +1387,16 @@
       "task_id": "review:POLIS-one-edit-recourse",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T16:43:29.628420Z",
+      "id": "E3-claim-POLIS-recourse-synthesis-r56-20261214",
+      "revision": 57,
+      "source_commit": "3cfa27c6420a6e5eb84bd264204eaf071e896583",
+      "source_path": "ops/commands/E3-claim-POLIS-recourse-synthesis-r56-20261214.json",
+      "task_id": "synthesis:review:POLIS-one-edit-recourse",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1900,6 +1910,29 @@
       "revision": 52,
       "schema": "engineering-receipt-v1",
       "source_commit": "0733babdce45f5f38a7fd839ae14b28c8bdf6275",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-POLIS-recourse-synthesis-r56-20261214": {
+      "command_blob": "d8d0a09390d94e1173092383e81bbf5ab2704217",
+      "fingerprint": "79abf43bdfc08aafed78ebd3276234863c82c99a7dc393a686bd0bf826728bfe",
+      "id": "E3-claim-POLIS-recourse-synthesis-r56-20261214",
+      "recorded_at": "2026-12-14T16:43:29.628420Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-POLIS-recourse-synthesis-r56-20261214",
+          "claimed_at": "2026-12-14T16:43:29.628420Z",
+          "expires_at": "2026-12-14T18:13:29.628420Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T16:43:29.628420Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:POLIS-one-edit-recourse"
+      },
+      "revision": 57,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3cfa27c6420a6e5eb84bd264204eaf071e896583",
       "status": "accepted",
       "worker": "E3"
     },
@@ -2487,7 +2520,7 @@
       "worker": "V3"
     }
   },
-  "revision": 56,
+  "revision": 57,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4749,15 +4782,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T16:34:19.161604Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:POLIS-one-edit-recourse",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-POLIS-recourse-synthesis-r56-20261214",
+        "claimed_at": "2026-12-14T16:43:29.628420Z",
+        "expires_at": "2026-12-14T18:13:29.628420Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T16:43:29.628420Z",
+        "worker": "E3"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "50fcab8ef3b8afb69fd33b2314cbf8c49e63862e",
@@ -4768,5 +4808,5 @@
       "target_task": "review:POLIS-one-edit-recourse"
     }
   ],
-  "updated_at": "2026-12-14T16:34:19.161604Z"
+  "updated_at": "2026-12-14T16:43:29.628420Z"
 }
