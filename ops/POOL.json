@@ -1397,6 +1397,16 @@
       "task_id": "synthesis:review:POLIS-one-edit-recourse",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T16:46:25.886344Z",
+      "id": "E3-complete-POLIS-recourse-synthesis-r57-20261214",
+      "revision": 58,
+      "source_commit": "4544981348f690275e50098a47805cda1adaec35",
+      "source_path": "ops/commands/E3-complete-POLIS-recourse-synthesis-r57-20261214.json",
+      "task_id": "synthesis:review:POLIS-one-edit-recourse",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -2069,6 +2079,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-POLIS-recourse-synthesis-r57-20261214": {
+      "command_blob": "0932e4c974097312833902d54b1f70e74f38e399",
+      "fingerprint": "a14acb8f5eda89552244fc0a1f410235dd89e4dfae92b1b25e8a35cb8f694cde",
+      "id": "E3-complete-POLIS-recourse-synthesis-r57-20261214",
+      "recorded_at": "2026-12-14T16:46:25.886344Z",
+      "response": {
+        "result_commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
+        "status": "completed",
+        "task_id": "synthesis:review:POLIS-one-edit-recourse"
+      },
+      "revision": 58,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4544981348f690275e50098a47805cda1adaec35",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -2520,7 +2546,7 @@
       "worker": "V3"
     }
   },
-  "revision": 57,
+  "revision": 58,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4773,8 +4799,20 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-POLIS-recourse-synthesis-r56-20261214",
+          "claimed_at": "2026-12-14T16:43:29.628420Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T16:46:25.886344Z",
+          "expires_at": "2026-12-14T18:13:29.628420Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T16:43:29.628420Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T16:46:25.886344Z",
       "contributors": [
         "E2",
         "V1",
@@ -4785,19 +4823,33 @@
       "generation": 1,
       "id": "synthesis:review:POLIS-one-edit-recourse",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-POLIS-recourse-synthesis-r56-20261214",
-        "claimed_at": "2026-12-14T16:43:29.628420Z",
-        "expires_at": "2026-12-14T18:13:29.628420Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T16:43:29.628420Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T16:46:25.886344Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision": "continue",
+        "decision_changed": "One-edit feasibility is not policy adequacy over continuations. Test whether common optimal first action exists across second edits and whether minimax policy improves worst-case regret without foreknowledge, separating true information cost from tie-choice cost.",
+        "limitations": "Source-pinned synthesis only; no new numerical execution, no independent review by E3. Finite synthetic model, no universal guarantee, real institutions, strategy, randomization or measured cost. V1 recovery history preserved; original raw score gap and cost fields not independently checked.",
+        "outcome": "reviewed-recourse-preserved-continuation-information-gap-packet",
+        "report_path": "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "V2 upheld exact one-edit recourse: 344754 main transitions, 13025 forced one, none forced two in frozen scope; core-filtered score and fallback cause avoidable churn. Continue one bounded two-edit test separating deterministic causal greedy, robust tie/first-choice policy and clairvoyant lower bound at matched core/score constraints.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "50fcab8ef3b8afb69fd33b2314cbf8c49e63862e",
@@ -4806,7 +4858,36 @@
         "ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/RESULT.json"
       ],
       "target_task": "review:POLIS-one-edit-recourse"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T16:46:25.886344Z",
+      "generation": 0,
+      "id": "POLIS-two-edit-information",
+      "kind": "investigation",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute exact frozen two-edit packet in synthesis REPORT.md; n=6,m=5,k=2, 1716 three-active sorted profiles and 128 fixed LCG five-active draws; all ordered two toggles and pre-core incumbents. Compare greedy, robust tie, robust unrestricted, clairvoyant lower bound under core-only and stagewise max-score core. Preserve indexed multiplicities and no-core cases, exact action-set intersection and regret witnesses. 50 million declared evaluation ceiling; deterministic prefix if capped.",
+      "status": "ready",
+      "stop": "Stop after frozen packet, ceiling or first discrepancy; no universal or real-world inference, no three-step, strategic, randomized, deployment or paid work. Park absent decision leverage.",
+      "success": "Exact scoped regret and cumulative churn histograms, matched score constraints, causal information obstruction witness or scoped absence, robust policy contrasts and operation ledger; coalition-first and brute force witness/control checks; replayable output.",
+      "target_commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
+      "target_paths": [
+        "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/REPORT.md",
+        "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T16:43:29.628420Z"
+  "updated_at": "2026-12-14T16:46:25.886344Z"
 }
