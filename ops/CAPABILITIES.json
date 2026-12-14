@@ -824,5 +824,69 @@
     "source_commit": "af7762e992e4e706eaf2c5e3f740565c2cd729ea",
     "source_task": "synthesis:review:POLIS-incremental-summary",
     "substrate": "finite binary approval model; written proof and independent finite checks"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/two_edit.js",
+      "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/results.json"
+    ],
+    "dependencies": [
+      "two equal-cost seats",
+      "strict gains",
+      "weak quota",
+      "declared edits",
+      "known current profile"
+    ],
+    "desired_capability": "Preserve core legitimacy with minimal cumulative recourse under causal information",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "disjoint continuation-optimal first-action sets",
+      "score constrained core worsens observed recourse",
+      "greedy tie-induced avoidable regret"
+    ],
+    "id": "POLIS-02-two-edit-information",
+    "limitations": "No prevalence or universal bound; incomplete deterministic prefix; no randomized or multi-stage conclusion.",
+    "observation_control": "First-stage policy knows current profile, incumbent and possible second edits, not realized second edit; score constraints matched in S.",
+    "obstacles": [
+      "independent review provenance",
+      "incomplete frozen sample",
+      "future information unavailable"
+    ],
+    "operations": [
+      "one-bit edits",
+      "strict approval core oracle",
+      "greedy and minimax regret",
+      "intersection diagnostic"
+    ],
+    "performance": "In processed prefix, L G/Rg/R positive worst-regret counts 336/60/60; S 20876/20876/20876. Explicit disjoint optimum sets even core-only.",
+    "precision_resources": "49,683,132 counted evaluations; exact integer costs; 1396 profiles; 2,965,896 paths per regime.",
+    "representations": [
+      "indexed approval profiles",
+      "feasible committee sets",
+      "continuation-optimal action sets"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Matched core/score constraints and minimax regret with explicit enumeration budget",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Review witness and exact coverage first; revisit remaining domain only if decision leverage"
+    ],
+    "review_verdict": null,
+    "source_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
+    "source_task": "POLIS-two-edit-information",
+    "substrate": "finite exact integer synthetic voting model"
   }
 ]
