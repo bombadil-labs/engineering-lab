@@ -1,0 +1,31 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "BABEL-latency-transfer-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "e60911d8ff2ef5cf699879a44b74aa00604fe244",
+  "source_paths": [
+    "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency.js",
+    "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json"
+  ],
+  "contributors": [
+    "E3",
+    "external:original-babel-moving-conversation"
+  ],
+  "motivating_question": "Does a moving receiver's fixed codebook survive a one-tick relocation latency, with deadline and readings separately charged?",
+  "claim_or_observation": "A fixed 26-read left-switch candidate decodes jointly with zero gap, but a single dead tick causes same-rule/different-seed collisions even if deadline extends to preserve all 26 reads.",
+  "assumptions": "Frozen ten seeds, rules 30/45/110, 12-site ring, hidden site/start, prearranged left move after 18, deterministic gap, one shared adversarial flip.",
+  "limitations": "Finite fixed schedule only; no hardware, maximum or adaptive proof; not independent review.",
+  "evidence": [
+    "e60911d8ff2ef5cf699879a44b74aa00604fe244:ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json",
+    "bombadil-labs/research-lab@34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json",
+    "bombadil-labs/research-lab@7b30e89244e0d0218683e790fc74b2c865db7ac8:lab/factory/reviews/CAUSAL26-A2-R-3ee5bbba/W2-CAUSAL26-A2-review-cad887b7-cb26-4ca6-893c-f3a5587c6cc5/REPORT.md"
+  ],
+  "counterevidence": [
+    "Same 26 readings with 1 gap at deadline 27 fails; both explicit seeds use rule110. Other codebooks not excluded."
+  ],
+  "requested_action": "After existing reviews, exact fixed-schedule frontier over g=0,1 and D=26,27,28; keep adaptive policy separate.",
+  "disposition": "demonstrated",
+  "result_ref": "e60911d8ff2ef5cf699879a44b74aa00604fe244:ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json",
+  "retry_condition": "Independent scoped reproduction and existing Babel reviews; no automatic intake."
+}
