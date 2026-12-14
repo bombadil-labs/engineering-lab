@@ -1699,6 +1699,16 @@
       "task_id": "review:POLIS-two-edit-information",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T18:17:11.192324Z",
+      "id": "V1-complete-POLIS-two-edit-r69-20261214T1810Z",
+      "revision": 70,
+      "source_commit": "d4467bd155774f44a8301943af5b4df347e94ded",
+      "source_path": "ops/commands/V1-complete-POLIS-two-edit-r69-20261214T1810Z.json",
+      "task_id": "review:POLIS-two-edit-information",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -2750,6 +2760,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-POLIS-two-edit-r69-20261214T1810Z": {
+      "command_blob": "c990b7f090d68894d1330dc0dd3e1933494ae4a8",
+      "fingerprint": "cb286e012f955eba5d7118a7f5735a1551250e2ac43577933d49670c379a41eb",
+      "id": "V1-complete-POLIS-two-edit-r69-20261214T1810Z",
+      "recorded_at": "2026-12-14T18:17:11.192324Z",
+      "response": {
+        "result_commit": "70383bd597693d96728fbf9cbb00d1e08364b8ab",
+        "status": "completed",
+        "task_id": "review:POLIS-two-edit-information"
+      },
+      "revision": 70,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d4467bd155774f44a8301943af5b4df347e94ded",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-PROTEUS-pair-r61-20261214T1708Z": {
       "command_blob": "e86097b73a390015d85c734da78ff7640cdb60d9",
       "fingerprint": "4ea2defa5c5e3db9e623aceda3aad6a7bb51e2a319f4c3693805a683526382cd",
@@ -3111,7 +3137,7 @@
       "worker": "V3"
     }
   },
-  "revision": 69,
+  "revision": 70,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5582,8 +5608,45 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-POLIS-two-edit-20261214T1810Z",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RECONSTRUCTION.md",
+              "commit": "9e62c834a657ba01c819e81bf566783d59dac559"
+            }
+          ],
+          "claimed_at": "2026-12-14T18:11:47.574298Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T18:17:11.192324Z",
+          "expires_at": "2026-12-14T19:45:19.280837Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:15:19.280837Z",
+          "review_adjudication": {
+            "id": "POLIS-two-edit-claim-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "empty_attempt": {
+                  "attempt_id": "V1-POLIS-recourse-20261214T1208Z",
+                  "head": "de5299bb9b3624a2da5158b007764dea9188d931",
+                  "task_id": "review:POLIS-one-edit-recourse"
+                },
+                "evidence": "de5299bb9b3624a2da5158b007764dea9188d931",
+                "rationale": "Host-verified empty ancestor review inventory, no final or checkpoint; next reviewer explicitly did not adopt V1 work. No target material contribution identified. Verify actual personal context, including unpublished contributions, before claim.",
+                "relationship": "empty-fenced-review"
+              }
+            ],
+            "scope": "New two-edit causal information obstruction and frozen two-edit computation only; independently reconstruct core feasibility and two-stage cost. Do not certify any prior review, incremental-summary theorem, or untested domain.",
+            "target_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c"
+          },
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T18:17:11.192324Z",
       "contributors": [
         "E1",
         "E2",
@@ -5596,18 +5659,28 @@
       "generation": 1,
       "id": "review:POLIS-two-edit-information",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-POLIS-two-edit-20261214T1810Z",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RECONSTRUCTION.md",
-            "commit": "9e62c834a657ba01c819e81bf566783d59dac559"
-          }
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": {
+        "at": "2026-12-14T18:17:11.192324Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "70383bd597693d96728fbf9cbb00d1e08364b8ab",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
         ],
-        "claimed_at": "2026-12-14T18:11:47.574298Z",
-        "expires_at": "2026-12-14T19:45:19.280837Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T18:15:19.280837Z",
+        "decision_changed": "Core-only counterexample distinguishes missing future information from avoidable tie-breaking; use set-valued optimizer intersection instead of scalar-answer collision.",
+        "limitations": "Headline exposed in metadata, not blinded. Exact bounded prefix only; no five-active paths, full raw histograms, score sums, operation ledger or all auxiliary controls independently audited. No prior review or real-world/randomized/universal claim. Scoped claim-level provenance only.",
+        "outcome": "independently-upheld-scoped-causal-information-obstruction",
+        "report_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/REPORT.md",
+        "result_path": "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RESULT.json",
+        "retry_condition": "Park frozen computation unless a concrete remaining-profile or five-active question changes a design decision.",
         "review_adjudication": {
           "id": "POLIS-two-edit-claim-v1",
           "relationships": [
@@ -5627,13 +5700,12 @@
           "scope": "New two-edit causal information obstruction and frozen two-edit computation only; independently reconstruct core feasibility and two-stage cost. Do not certify any prior review, incremental-summary theorem, or untested domain.",
           "target_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c"
         },
+        "summary": "Upheld exact scoped two-edit causal information obstruction. Independent 1396-profile reconstruction matches 164772 prefixes and 2965896 paths per regime, L positive worst regret 336/60/60 and S 20876/20876/20876; disjoint optimal first-action witness and 276 tie improvements, no further unrestricted improvements. 600 coalition-first checks and 54 brute force path checks. Staged checkpoint accepted before target report inspection.",
+        "verdict": "upheld",
         "worker": "V1"
       },
-      "program": "polis",
-      "recovery": [],
-      "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
@@ -5898,7 +5970,38 @@
         "ops/runs/MOSAIC-butterfly-failure-domain/E1-MOSAIC-r65-20261214/RESULT.json"
       ],
       "target_task": "MOSAIC-butterfly-failure-domain"
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T18:17:11.192324Z",
+      "generation": 0,
+      "id": "synthesis:review:POLIS-two-edit-information",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "70383bd597693d96728fbf9cbb00d1e08364b8ab",
+      "target_paths": [
+        "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/REPORT.md",
+        "ops/runs/review:POLIS-two-edit-information/V1-POLIS-two-edit-20261214T1810Z/RESULT.json"
+      ],
+      "target_task": "review:POLIS-two-edit-information"
     }
   ],
-  "updated_at": "2026-12-14T18:15:19.280837Z"
+  "updated_at": "2026-12-14T18:17:11.192324Z"
 }
