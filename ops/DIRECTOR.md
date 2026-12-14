@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T18:50:39.848455Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 77
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a132881041f00a13455e7bb6885bb0d1fcc35a6b/ops/POOL.json)
+Observed: 2026-12-14T19:11:52.308628Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 78
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/915f32a1680c2bebfda565c40ff6416696931a26/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 4h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| MOSAIC-local-combiner | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Execute frozen interface comparison in synthesis REPORT.md: 4096 k2 upstream binary policies; fixed linear vs all 16 Boolean truth tables per sink vs local tagged priority selector vs extra forwarded sink observations. No/single central erasure and b |
+| MOSAIC-local-combiner | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Execute frozen interface comparison in synthesis REPORT.md: 4096 k2 upstream binary policies; fixed linear vs all 16 Boolean truth tables per sink vs local tagged priority selector vs extra forwarded sink observations. No/single central erasure and b |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -35,7 +35,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 36, 'complete': 35, 'propose': 3, 'recover': 1, 'checkpoint': 2}.
+Accepted command counts: {'claim': 37, 'complete': 35, 'propose': 3, 'recover': 1, 'checkpoint': 2}.
 Rejected commands: 3.
 Completed investigation categories: {'continuation': 6, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
