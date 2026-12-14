@@ -1,0 +1,147 @@
+{
+  "task_id": "TRANSFER-BABEL-unknown-gap",
+  "attempt_id": "E1-BABEL-unknown-gap-20261214T1411Z",
+  "worker": "E1",
+  "target_commit": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
+  "contributors": [
+    "E1",
+    "E3",
+    "V1",
+    "V2",
+    "V3",
+    "external:original-babel-moving-conversation"
+  ],
+  "summary": "Exact finite optima 10 and 10 separately known gaps, 9 common cut/book with reliable gap bit, 8 without. Both known gaps attain 10 at k9 right; common book only 9 there. Explicit cross-gap one-flip collision in optimal tagged book; all 200 optima certified.",
+  "limitations": "Finite fixed schedule, 80 rotation representatives, 26 readings, deadline27, one data flip, ideal separate reliable tag, buffered delivery. No adaptive, hardware, asymptotic, or independent approval; historical provenance unresolved. Aggregate fingerprint is not full graph identity; raw CSV regenerated rather than stored.",
+  "outcome": "exact-finite-common-codebook-and-hidden-gap-capacity-loss",
+  "evidence_class": "Executed exact finite enumeration and clique branch-and-bound, independent algorithm controls by same contributor, not independent review",
+  "commands_executed": [
+    "g++ -std=c++17 -O3 -mpopcnt gap.cpp -o gap",
+    "./gap > results.csv 2> log",
+    "python validate.py results.csv",
+    "Compared all ordered source-control graph counts, optima and fingerprints via aggregate FNV-1a64; verified exact script blobs"
+  ],
+  "replay_paths": [
+    "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/gap.cpp",
+    "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/validate.py",
+    "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/results.json"
+  ],
+  "resource_cost": "200 frontier graph solves, 12,759 nodes, max 863/graph, 100 small graph controls, CPU sandbox only; 209,952 explicit receiver instances across four attaining books. No paid compute.",
+  "counterevidence": [
+    "Common maximizing cut exists for separate known channels, but no common ten-seed book on any cut.",
+    "k22 right all four optima 7; uncertainty does not uniformly cost capacity.",
+    "Reliable tag alone cannot recover separately optimized ten-seed capacity."
+  ],
+  "source_pins": {
+    "trusted_main": "0550649f2cd802bc75b2b387bb45ffceb839f10a",
+    "claim_receipt": "2b9cd9e449c5cf10cbd0b277636339b701943c79",
+    "known_controls": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+    "frozen": "34ffa3f9f67b31390e70601eb070db06cfd74c1f",
+    "executed_scripts": "8cdd7af0a94c981d4b407fee6873cc1baf0e438a",
+    "results": "f50d662674557def36f37c4c02b9ea3acc5cd072"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Exact received-word collision of differing joint labels across gaps"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Matched 26 data reads, worst deadline 27, tag separately priced"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+      "relationship": "Trace geometry and decoder metadata explicitly included"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "BABEL-01-unknown-gap",
+      "desired_capability": "Decode joint seed/rule under adversarial unknown movement gap at matched read/deadline budget",
+      "representations": [
+        "balanced ring seed",
+        "ordered trace",
+        "gap side information",
+        "joint label"
+      ],
+      "operations": [
+        "fixed one move",
+        "radius-one collision graph",
+        "common-codebook maximum clique"
+      ],
+      "substrate": "finite ECA simulation",
+      "observation_control": "26 reads, fixed cut/direction, worst deadline27, one adversarial data flip; optional separate reliable gap bit",
+      "performance": "Exact maximum seeds known 10/10, common tagged 9, common hidden 8; 30/27/24 joint labels respectively.",
+      "precision_resources": "200 graph solves; 12,759 nodes; 48 hidden site/start pairs; two gap values",
+      "dependencies": [
+        "known orientation",
+        "buffered delivery",
+        "tag reliability when used"
+      ],
+      "demonstrations": [
+        "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/gap.cpp",
+        "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/validate.py",
+        "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/results.json"
+      ],
+      "failure_modes": [
+        "cross-gap same received word different seed",
+        "common codebook loss even at shared maximizing cut"
+      ],
+      "obstacles": [
+        "priced tag transmission",
+        "adaptive policy at matched cost",
+        "historical contributor attribution"
+      ],
+      "retry_conditions": [
+        "exact independent assessment before new design",
+        "only pursue a priced metadata or adaptive mechanism if decision changes"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact received-word collision of differing joint labels across gaps"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Matched 26 data reads, worst deadline 27, tag separately priced"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+          "relationship": "Trace geometry and decoder metadata explicitly included"
+        }
+      ],
+      "limitations": "Finite fixed observer class only; no hardware, asymptotic or independent approval."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Exact received-word collision of differing joint labels across gaps"
+      },
+      "claim": "Side information changes the observation quotient, while a common codebook adds a distinct restriction even at a shared optimal cut.",
+      "disposition": "Finite engineering lead; no upstream assignment or generalization."
+    }
+  ]
+}
