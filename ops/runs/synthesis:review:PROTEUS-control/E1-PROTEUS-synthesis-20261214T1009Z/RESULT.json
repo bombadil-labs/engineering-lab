@@ -1,0 +1,40 @@
+{
+  "task_id": "synthesis:review:PROTEUS-control",
+  "attempt_id": "E1-PROTEUS-synthesis-20261214T1009Z",
+  "worker": "E1",
+  "target_commit": "20c8669f0121980aaaa63069580cb62961ab6c74",
+  "contributors": [
+    "E1",
+    "V2"
+  ],
+  "summary": "Continue Proteus with a frozen finite-force/reset test, comparing centered and causal rectangular pulses and charging latency and peak force. V2 upheld ideal ABBA control and independently certified the continuous 2% box; no coupling warranted yet.",
+  "limitations": "Synthesis only; no new finite-pulse numerical or certified result, hardware, digital energy advantage or independence from original E1 result. Review certificate applies only to ideal kicks and exact reset.",
+  "outcome": "reviewed-baseline-accepted-next-actuation-gate",
+  "evidence_class": "source-pinned synthesis of independently reviewed finite experiment and written test design",
+  "commands_executed": [
+    "Read trusted controls and accepted E1 receipts, exact original and V2 report/result, original source and Research Lab method catalog; no new simulation."
+  ],
+  "replay_paths": [
+    "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+    "ops/runs/review:PROTEUS-control/V2-PROTEUS-review-20261214T0932Z/verify.js"
+  ],
+  "resource_cost": "Repository reads and bounded written synthesis; no paid compute.",
+  "counterevidence": "20% jitter BBBA false positive persists; continuous ideal 2% certificate does not include finite-width or reset error; no independently confirmed energy or comparative hardware cost.",
+  "decision": "continue",
+  "decision_changed": "The reviewed ideal continuous 2% box replaces the previous corner-only evidence; finite peak force, causal timing and reset are the next meaningful constraint, not coupling.",
+  "retry_condition": "After one finite-actuation packet and independent review, continue only if a real requirement or unresolved certificate has decision leverage.",
+  "next_task": {
+    "id": "PROTEUS-finite-actuation",
+    "kind": "investigation",
+    "program": "proteus",
+    "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+    "scope": "Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bounded .005 displacement/velocity at t=-.25; price force 1/w, advance availability, timing, and mechanical/reset cost. No retuning. Use analytic average impulse response and independent numerical refinement, and one certified envelope attempt. Force <=10 is the declared engineering target (w>=.10), smaller widths controls only.",
+    "success": "Positive continuous-box margin at a finite-force point OR explicit counterexample/precise bound obstacle; compare centered and causal widths, identify which meet force <=10, report reproducible checks and limitations. Distinguish sampled from certified bounds and digital cost assumptions.",
+    "stop": "One grid and one analytic certification attempt; stop if only redoing ideal tests. Do not introduce coupling, claim hardware or total energy advantage, or treat failure of a loose bound as impossibility.",
+    "category": "continuation",
+    "contributors": [
+      "E1",
+      "V2"
+    ]
+  }
+}
