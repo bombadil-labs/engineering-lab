@@ -2037,6 +2037,16 @@
       "task_id": "LATCH-replay-adequacy",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T20:30:15.528221Z",
+      "id": "V2-claim-LOOM-r85-20261214",
+      "revision": 86,
+      "source_commit": "f1564da938d7b45a470d34827dd64912bddcacb4",
+      "source_path": "ops/commands/V2-claim-LOOM-r85-20261214.json",
+      "task_id": "review:LOOM-merge-adequacy",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -3425,6 +3435,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-LOOM-r85-20261214": {
+      "command_blob": "e975ef97929f83ace92783b5c2043f72fa936623",
+      "fingerprint": "2ff22e702a4568a0dc73ba088eb0c5c61a9b710f0fbc7ca6eedee9ad25416c6a",
+      "id": "V2-claim-LOOM-r85-20261214",
+      "recorded_at": "2026-12-14T20:30:15.528221Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-LOOM-review-r85-20261214",
+          "claimed_at": "2026-12-14T20:30:15.528221Z",
+          "expires_at": "2026-12-14T22:00:15.528221Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T20:30:15.528221Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:LOOM-merge-adequacy"
+      },
+      "revision": 86,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f1564da938d7b45a470d34827dd64912bddcacb4",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-MOSAIC-r72-20261214": {
       "command_blob": "92e3116025c4624459ad8eb1ac2112c0dad17bd7",
       "fingerprint": "e3eca12e540c0086bb3905225f71e67ce4344ef169081ef4db7a0f4bb486763a",
@@ -3783,7 +3816,7 @@
       "worker": "V3"
     }
   },
-  "revision": 85,
+  "revision": 86,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7108,15 +7141,22 @@
         "E3"
       ],
       "created_at": "2026-12-14T20:10:03.001809Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LOOM-merge-adequacy",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-LOOM-review-r85-20261214",
+        "claimed_at": "2026-12-14T20:30:15.528221Z",
+        "expires_at": "2026-12-14T22:00:15.528221Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T20:30:15.528221Z",
+        "worker": "V2"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
@@ -7152,5 +7192,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T20:24:54.637163Z"
+  "updated_at": "2026-12-14T20:30:15.528221Z"
 }
