@@ -1130,5 +1130,59 @@
     "source_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
     "source_task": "MOSAIC-local-combiner",
     "substrate": "finite binary butterfly DAG"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/loom.js",
+      "ops/runs/LOOM-merge-adequacy/E1-LOOM-r82-20261214/results.json"
+    ],
+    "dependencies": [
+      "union semilattice",
+      "global removal distributes over union",
+      "fixed vertex labels and terminal pair"
+    ],
+    "desired_capability": "Exact terminal connectivity and single named global edge-removal queries after replicated union, without edge reconstruction",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "marginal answer collisions after merge",
+      "partition loses edge-removal distinctions",
+      "saturation loses deletion-sensitive state"
+    ],
+    "id": "LOOM-01-continuation-quotient",
+    "limitations": "Finite five labeled vertices, two arbitrary overlapping replicas, union and a single global named edge removal query. No dynamic deletes/re-addition, observed-remove CRDT, physical cost, larger domain, or independent review. Dictionary and selector costs explicit; runtime internals not separately metered.",
+    "observation_control": "Q0 and optional one global named deletion, common encoding for arbitrary overlapping replicas",
+    "obstacles": [
+      "dynamic observed-remove semantics untested",
+      "index dictionary may dominate savings"
+    ],
+    "operations": [
+      "union",
+      "partition equivalence closure",
+      "pointwise join",
+      "global removal query"
+    ],
+    "performance": "38/305 exact minimal states, 6/9 ideal fixed bits vs raw 10; 52 ordinary partition states; marginal full vector 42 states insufficient",
+    "precision_resources": "Exact index dictionary and merge implementation needed; selector 4 bits separately; straightforward partition encodings 15/165 bits",
+    "representations": [
+      "terminal-saturated component partition",
+      "pointwise vector of eleven saturated partitions",
+      "exact continuation signature class index"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact summary collision extended to complete continuation signatures over union; minimal quotient proved separately.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review; new explicit bounded query family if warranted"
+    ],
+    "review_verdict": null,
+    "source_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
+    "source_task": "LOOM-merge-adequacy",
+    "substrate": "finite simple undirected labeled 5-vertex graph"
   }
 ]
