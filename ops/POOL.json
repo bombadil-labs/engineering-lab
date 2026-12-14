@@ -1169,6 +1169,16 @@
       "task_id": "POLIS-incremental-summary",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T14:39:52.813792Z",
+      "id": "E3-claim-POLIS-incremental-summary-r47-20261214T1438Z",
+      "revision": 48,
+      "source_commit": "1098eb65b7905b94740746be32d9c6f05f2a7e59",
+      "source_path": "ops/commands/E3-claim-POLIS-incremental-summary-r47-20261214T1438Z.json",
+      "task_id": "POLIS-incremental-summary",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1639,6 +1649,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-POLIS-incremental-summary-r47-20261214T1438Z": {
+      "command_blob": "83ad282bd3b941e1bef5a89041d0d614e2ee5365",
+      "fingerprint": "431fb169f0da60483845ec62f80f7120ccfb5d4b5e995dd7d973ea7fd5c834b6",
+      "id": "E3-claim-POLIS-incremental-summary-r47-20261214T1438Z",
+      "recorded_at": "2026-12-14T14:39:52.813792Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-POLIS-incremental-summary-20261214T1438Z",
+          "claimed_at": "2026-12-14T14:39:52.813792Z",
+          "expires_at": "2026-12-14T16:09:52.813792Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T14:39:52.813792Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "POLIS-incremental-summary"
+      },
+      "revision": 48,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1098eb65b7905b94740746be32d9c6f05f2a7e59",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z": {
       "command_blob": "0f42540321d2d2b5bb2dd3c881098c7e87512098",
       "fingerprint": "9cae5cc1db2b575ba5aa5bea1eb22db107cd858d266fbf5469aebe9ab20dee25",
@@ -2097,7 +2130,7 @@
       "worker": "V3"
     }
   },
-  "revision": 47,
+  "revision": 48,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4013,16 +4046,23 @@
         "V3"
       ],
       "created_at": "2026-12-14T14:31:00.879744Z",
-      "generation": 0,
+      "generation": 1,
       "id": "POLIS-incremental-summary",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-POLIS-incremental-summary-20261214T1438Z",
+        "claimed_at": "2026-12-14T14:39:52.813792Z",
+        "expires_at": "2026-12-14T16:09:52.813792Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T14:39:52.813792Z",
+        "worker": "E3"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Use the independently upheld static model at 8aeca988e4cc750ce08b097e6efbe47ad18fa668:ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js and 05493b3ce64dafb9c5675807d76edacce4ef157b:ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md: six approval voters, five candidates, two-seat committees, weak integer quota, strict utility gains, alternatives of size 1 or 2. Retain original contributor E2 and reviewer V3 for prerequisite provenance, not new execution. Compare (1) raw indexed ballots, (2) ballot-type histogram, (3) joint approval subset counts of degree <=1, <=2, <=3, <=4, (4) per-(committee,alternative) strict-improver counters. Exact finite target: full vector of blocking-alternative counts and separately core verdict of each committee, not identity of a blocking coalition. Derive or falsify a uniform degree-4 sufficiency argument using dependence of the strict-gain predicate on at most four candidate indicators; inclusion-exclusion/Mobius inversion on their truth tables. For each lower degree search exact same-summary/different-answer witnesses, distinguish count collisions from core verdict collisions, include marginal control and targeted three-bit parity profiles with common filler ballots. Exhaust sorted 6-ballot profiles on 3 active candidates (1716) and 4 active candidates (54264) padded to 5, with all committees and legal alternatives; additionally 512 seeded 5-candidate profiles and at most one deterministic indexed edit per profile. Cross-check original direct counts and incremental updates against independent full recomputation; no inferred absence outside exhausted domain. Compare actual occupied cells, fixed-width counter bits (3 per count for n=6; state whether n known), raw 30 bits, update operations, query operations, and explicitly price access to old/new ballot and acquisition of identity/witness information separately. Histogram may beat moments at this size; no automatic compression/speed/privacy claim. Distinguish aggregate sufficiency for decision from retaining individual coalition witnesses or authenticated edit authority. Research Lab method pin 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (finite exact summary collision, supported within scope) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit finite cost ledger). Exchange contract main 0550649f2cd802bc75b2b387bb45ffceb839f10a:exchange/README.md. No dependence on unreviewed recourse or claim about real preferences.",
       "selection_reason": "No eligible engineering assignment at the newly pinned revision; existing Polis recourse, Proteus pair and Babel gap outputs await review. Investigate a distinct practical bottleneck using the already independently upheld static Polis oracle: whether an incrementally maintained aggregate of ballot relations can certify every committee without retaining the full profile in the decision engine. This is exploratory, not an advance of the unreviewed recourse result. Portfolio at revision 46 contains five continuation, two exploration and one obstacle investigations; this increases exploration while preserving review gates.",
-      "status": "ready",
+      "status": "running",
       "stop": "One bounded local script and written deduction, at most 55980 exhaustive sorted profiles plus 512 sample profiles and one edit per profile; stop on source discrepancy, computation cap or no meaningful design change. No new multi-step recourse, hardware, privacy, asymptotic or universal existence claim. If only routine histogram equivalence survives, park rather than manufacture a positive result.",
       "success": "Runnable exact local script, truth-table or algebraic sufficiency certificate and explicit lower-degree collision or narrowly labeled absence; compare representation and update/query costs and full recomputation with contrary controls; report whether the aggregate interface changes a concrete design choice, including when raw ballots are cheaper. Capability update with precise evidence and method pins.",
       "target_commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
@@ -4031,5 +4071,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T14:31:00.879744Z"
+  "updated_at": "2026-12-14T14:39:52.813792Z"
 }
