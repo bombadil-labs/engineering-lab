@@ -1,0 +1,46 @@
+{
+  "task_id": "review:LATCH-replay-adequacy",
+  "attempt_id": "V2-LATCH-review-r94-20261214",
+  "worker": "V2",
+  "target_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+  "reviewed_target_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+  "contributors": [
+    "E2",
+    "V2"
+  ],
+  "summary": "Upheld exact finite window-dependent receiver state bound and crash obstacle: 191 central comparison fields match, 2856 direct bitmap transitions and 271048 cache state/input combinations independently evaluated. All 40 representation adequacy decisions agree.",
+  "limitations": "One authenticated sender, N=8, fixed known admission window, immutable IDs and payloads, atomic primary effect+membership model. General finite count formula proved; cache results limited to frozen domain. Written crash countermodel, not integration test. No response replay, multiwriter, ID reuse, throughput, production semantics or novelty claim. Author representative conflict counts and primitive execution ledger not independently certified. Cooperative retained V2 context, physical run binding unavailable.",
+  "outcome": "upheld-window-dependent-minimal-exact-state-and-separate-crash-obstacle",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "evidence_class": "Executed independent exact finite census and direct update oracle before accepted checkpoint; post-checkpoint exact comparison and mathematical proof audit",
+  "commands_executed": [
+    "Executed verify() in JavaScript runtime, archived source and results; node verify.js is replay command, not separately executed",
+    "Compared 191 central fields from exact archived independent and author JSON in JS runtime",
+    "Inspected pinned author proof and code after accepted pre-comparison checkpoint"
+  ],
+  "replay_paths": [
+    "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/verify.js",
+    "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/verification.json",
+    "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RECONSTRUCTION.md"
+  ],
+  "resource_cost": "2856 direct raw state/input comparisons; 271048 distinct cache state/input combinations; five raw representation groupings and BFS, all within frozen cap; runtime internals unmetered; no paid compute.",
+  "counterevidence": [
+    "W=4 K=4: [1,2,5,6] vs [4,1,2,5,6], retry 4 opposite response; input 3 same NEW but different successor watermark.",
+    "W=8 practical bitmap 11 bits vs raw 8, no unconditional savings.",
+    "Count, maximum, watermark fail W>1; W=2 K=1 and W=3 K=4 pass, not universal cache failure.",
+    "Marker-first/effect-first ambiguous without atomicity or observable effect."
+  ],
+  "decision_changed": "Exact state compression follows restriction of admissible histories, not expiry or age; operation closure and crash semantics are independent constraints.",
+  "retry_condition": "Consider explicit sender liveness and epoch/rollover or effect-side durable idempotency costs only if synthesis supports it.",
+  "source_pins": {
+    "target": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+    "frozen": "fd9b8e843cc8d229276738630c63535931a9ec69",
+    "author_evidence": "429389889dd31e912a9d424532745604e911e848",
+    "checkpoint": "bc5f3bb11edbef6e48b741d913cadf5e06400f1d",
+    "checkpoint_receipt": "192cf3ac250305446f5423efb540ce2c4697bd46",
+    "method_catalog": "34f69a276fae6de7bf5d11108f78b7d4b72eb098"
+  },
+  "invocation_uuid": "862507cf-79d3-4f9d-8fd8-8e4c35022aca",
+  "first_recorded_clock": "2026-12-14T21:30:18Z"
+}
