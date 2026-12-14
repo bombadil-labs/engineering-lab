@@ -1,0 +1,123 @@
+{
+  "task_id": "LATCH-replay-adequacy",
+  "attempt_id": "E2-LATCH-r92-20261214",
+  "worker": "E2",
+  "target_commit": "fd9b8e843cc8d229276738630c63535931a9ec69",
+  "contributors": [
+    "E2"
+  ],
+  "summary": "Exact 559232 census transitions: W=1/2/3/4/8 reachable masks 9/16/28/48/256, all distinct next-output vectors, exact ideal bits 4/4/5/6/8. Raw and watermark+selective bitmap closed; 2856 transitions agree with set oracle and direct bitmap updater. Recent cache K=2 fails at W=3, K=4 fails at W=4; W=3 K=4 passes, K=3 not tested. Fixed bitmap costs 4/5/6/7/11 bits, raw 8. Written independent-write crash ambiguity countermodel.",
+  "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain.",
+  "outcome": "exact-finite-window-dependent-replay-state-bound-and-crash-atomicity-obstacle",
+  "evidence_class": "executed exhaustive finite transition census with separately implemented set oracle and direct bitmap updater; written analytic state-count proof and crash countermodel",
+  "commands_executed": [
+    "Executed experiment() in JavaScript runtime twice (first evidence write failed due to unavailable commit tree field; no partial file writes from that attempt); node latch.js replay command not separately executed",
+    "Read exact pinned proposal, admission, methods and exchange contract"
+  ],
+  "replay_paths": [
+    "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+    "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/results.json"
+  ],
+  "resource_cost": "559232 census transition evaluations per execution; 2856 each additional output-vector probes, oracle and direct bitmap comparisons; below 2M per census and across two executions. Fixed bits and logical operations ledger in report; no paid compute.",
+  "counterevidence": [
+    "Count, maximum, watermark fail for every tested W>1.",
+    "W=4 K=4 cache same h and order but different required decision; W=3 K=4 succeeds.",
+    "W=8 bitmap fixed 11 bits exceeds raw 8; no unconditional compression.",
+    "Independent effect/marker writes yield ambiguous durable marker even with exact membership."
+  ],
+  "decision_changed": "Constrain reachable histories and use an operation-closed selective set, not recent arrival order; exact state lower bound depends on admission window. Atomicity remains separate.",
+  "retry_condition": "Independent review, then costed sender/epoch or effect-side protocol only if synthesis supports; no production changes.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "summary-collision exact output and successor tests"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "finite cost ledger"
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "summary-collision exact output and successor tests"
+      },
+      "claim": "Restricting admissible operation sequences changes exact reachable state cardinality; when immediate output vectors injectively distinguish reachable states, the information lower bound is tight without further future discrimination.",
+      "disposition": "lead only; no cross-lab assignment; exchange contract read"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "LATCH-01-replay-adequacy",
+      "desired_capability": "Exact duplicate-safe command application with bounded durable receiver state under bounded reorder admission",
+      "representations": [
+        "raw mask",
+        "contiguous watermark",
+        "selective bitmap",
+        "recent cache",
+        "ideal quotient index"
+      ],
+      "operations": [
+        "NEW",
+        "DUPLICATE",
+        "DEFER",
+        "atomic effect and membership update"
+      ],
+      "substrate": "finite deterministic protocol model",
+      "observation_control": "N=8 W=1,2,3,4,8, all reachable masks and cache histories",
+      "performance": "Raw and bitmap exact; 2856 raw oracle and direct update matches; lower bound 4/4/5/6/8 bits; cache collision at W4 K4",
+      "precision_resources": "Fixed bitmap 4/5/6/7/11 bits vs raw8; cache 4+4K; no physical timings",
+      "dependencies": [
+        "authenticated immutable IDs",
+        "known admission window",
+        "persistent monotone watermark",
+        "atomic effect/membership or effect-side idempotency"
+      ],
+      "demonstrations": [
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/results.json"
+      ],
+      "failure_modes": [
+        "gaps hide duplicates beneath maximum",
+        "cache eviction loses accepted out-of-order ID",
+        "effect/marker crash ambiguity"
+      ],
+      "obstacles": [
+        "admission window blocks far-ahead commands",
+        "external effect atomicity",
+        "ID epoch and namespace"
+      ],
+      "retry_conditions": [
+        "independent review",
+        "costed distinct continuation if supported"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "summary-collision exact output and successor tests"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "finite cost ledger"
+        }
+      ],
+      "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain."
+    }
+  ]
+}
