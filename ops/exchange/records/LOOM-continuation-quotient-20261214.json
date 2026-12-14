@@ -1,0 +1,40 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "LOOM-continuation-quotient-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
+  "source_paths": [
+    "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md"
+  ],
+  "contributors": [
+    "E1",
+    "E3",
+    "V2"
+  ],
+  "motivating_question": "When can a summary preserve a target under future composition without recovering underlying state?",
+  "claim_or_observation": "Independently upheld finite example: 38 union-continuation classes for connectivity and 305 for one global named removal vs 1024 raw graphs. Current answer equality is too coarse; complete continuation equality is a semilattice congruence.",
+  "assumptions": [
+    "5 labeled vertices",
+    "fixed terminal pair",
+    "arbitrary overlapping union",
+    "one-shot global named removal"
+  ],
+  "limitations": [
+    "Not a causal CRDT, dynamic deletion, physical savings or general graph-size theorem",
+    "Class indices require dictionary/merge compute"
+  ],
+  "evidence": [
+    "E1 9870429fb1a09a68b818f12f58e0743be4778ac1",
+    "V2 independent exact census and proof audit 61319e6b66adf97231e2fd37a9a4cc0cc220e8ec"
+  ],
+  "counterevidence": [
+    "Current vector collisions after union",
+    "Ordinary partition fails removal",
+    "Raw masks 11 and 25 are equivalent under declared continuations"
+  ],
+  "requested_action": "Consider continuation-language and update-closure distinction in summary-collision method; local admission only if useful.",
+  "disposition": "reviewed",
+  "result_ref": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec:ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RESULT.json",
+  "retry_condition": "New deletion-budget and dynamic update test must be executed and independently reviewed before extending claim."
+}
