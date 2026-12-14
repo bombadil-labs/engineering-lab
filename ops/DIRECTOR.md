@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T10:12:57.321554Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 12
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/01028eaabd9d57f48cc09b9a0a908d04a70cb64e/ops/POOL.json)
+Observed: 2026-12-14T10:27:24.526607Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 13
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6e5c19590c6e3afb2ee186d7807381a48ad8477e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | BABEL-baseline-review | ready / 1h | Communicate across unknown deterministic channels without identifying the law. — Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved. |
 | BABEL-moving-review | ready / 1h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
-| synthesis:review:POLIS-control | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:POLIS-control | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
 
@@ -22,7 +22,7 @@ Observed: 2026-12-14T10:12:57.321554Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 6, 'complete': 6}.
+Accepted command counts: {'claim': 7, 'complete': 6}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
