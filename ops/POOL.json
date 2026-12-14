@@ -738,6 +738,16 @@
       "task_id": "review:PROTEUS-finite-actuation",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T11:50:03.462101Z",
+      "id": "V3-proteus-finite-complete-20261214-c",
+      "revision": 30,
+      "source_commit": "c6e4a8b841ee6f5a12c4e28f59c257bd0fc55cfb",
+      "source_path": "ops/commands/V3-proteus-finite-complete-20261214-c.json",
+      "task_id": "review:PROTEUS-finite-actuation",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -1310,9 +1320,25 @@
       "source_commit": "2af170bfd453f3fce7f897ae6ff30bc1be6a232b",
       "status": "accepted",
       "worker": "V3"
+    },
+    "V3-proteus-finite-complete-20261214-c": {
+      "command_blob": "77e7fda2baa012fa605ea4a49abc667b2870cb5a",
+      "fingerprint": "6e30bc2cd69caf9f94b2b0d5f10d77df409b700f65345a1f0124a13b02a53773",
+      "id": "V3-proteus-finite-complete-20261214-c",
+      "recorded_at": "2026-12-14T11:50:03.462101Z",
+      "response": {
+        "result_commit": "362642d9ae43cdf8211b86affe14fda25433b232",
+        "status": "completed",
+        "task_id": "review:PROTEUS-finite-actuation"
+      },
+      "revision": 30,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c6e4a8b841ee6f5a12c4e28f59c257bd0fc55cfb",
+      "status": "accepted",
+      "worker": "V3"
     }
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2376,8 +2402,20 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-proteus-finite-20261214-c",
+          "claimed_at": "2026-12-14T11:47:25.027047Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T11:50:03.462101Z",
+          "expires_at": "2026-12-14T13:17:25.027047Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:47:25.027047Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T11:50:03.462101Z",
       "contributors": [
         "E1",
         "V2"
@@ -2386,19 +2424,31 @@
       "generation": 1,
       "id": "review:PROTEUS-finite-actuation",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-proteus-finite-20261214-c",
-        "claimed_at": "2026-12-14T11:47:25.027047Z",
-        "expires_at": "2026-12-14T13:17:25.027047Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T11:47:25.027047Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T11:50:03.462101Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "362642d9ae43cdf8211b86affe14fda25433b232",
+        "contributors": [
+          "E1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "The original grid already includes a causal force-2.5 solution with imperfect reset. Tighter certification of this point is no longer a blocker for synthesis.",
+        "limitations": "Dimensionless simulation with exactly rectangular force and fixed pulse area, specified uncertainty intervals, linear dynamics, bounded preparation errors and one read. The interval checks rely on mpmath 1.3.0 interval arithmetic. The bound is sufficient, not the minimum achieved. No experimental hardware evidence, total energy comparison or robustness outside the box.",
+        "outcome": "finite-force-control-upheld-and-open-width-certified",
+        "report_path": "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/REPORT.md",
+        "result_path": "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/RESULT.json",
+        "retry_condition": "A stricter actual requirement such as uncertain delivered pulse area, actuator dynamics or a measured readout/reset cost would reopen the engineering question.",
+        "summary": "Upheld for the frozen single-oscillator model. Causal width .20 satisfies the original force ceiling with bounded reset and noise. Review also resolves the previously open causal width .40: two continuous-box enclosures certify raw signed margin above .005 at peak force 2.5, without advance symbol access or retuning.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
@@ -2522,7 +2572,35 @@
         "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/REPORT.md",
         "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T11:50:03.462101Z",
+      "generation": 0,
+      "id": "synthesis:review:PROTEUS-finite-actuation",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "362642d9ae43cdf8211b86affe14fda25433b232",
+      "target_paths": [
+        "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/REPORT.md",
+        "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/RESULT.json"
+      ],
+      "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T11:47:25.027047Z"
+  "updated_at": "2026-12-14T11:50:03.462101Z"
 }
