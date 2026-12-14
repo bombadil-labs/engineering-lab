@@ -1251,6 +1251,66 @@
       "source_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
       "source_task": "LATCH-replay-adequacy",
       "substrate": "finite deterministic protocol model"
+    },
+    {
+      "demonstrations": [
+        "ffe916415197ed4b8a68f102e09860cb8a16dfe3:ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+        "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c:ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/verify.js"
+      ],
+      "dependencies": [
+        "reliable zero fill",
+        "single independent central erasure",
+        "direct side bits intact"
+      ],
+      "desired_capability": "Two-bit multicast despite single central erasure with explicit resource vector",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "both-central loss",
+        "one-fill collision",
+        "arbitrary untagged replacement not covered"
+      ],
+      "id": "MOSAIC-02-reviewed-interface-frontier",
+      "limitations": "Reviewed finite model only, not physical dominance; three-slot majority observation new and unreviewed.",
+      "observation_control": "two reads/sink for Boolean and tagged selector; three for extra forwarding; no sink tag",
+      "obstacles": [
+        "no concrete consumer or physical normalization contract"
+      ],
+      "operations": [
+        "XOR upstream",
+        "OR/NOR local",
+        "tagged selection",
+        "extra forwarding"
+      ],
+      "performance": "V3 upheld 0/24/24/6 robust policies; 10/10/12 slots for feasible families; ideal shared selector tag 1 bit",
+      "precision_resources": "configured logical slots and outputs only; zero-fill reliability not priced",
+      "representations": [
+        "duplicate parity",
+        "zero-filled erased symbols",
+        "direct independent side bits"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Conditional vs pooled disturbance fibers",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price normalization, metadata and slot resources separately",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Concrete consumer or specified stronger fault model with explicit independent-slot failure, tag/normalization contract and comparable resource budget; verify independent reviewer coverage before continuation."
+      ],
+      "review_verdict": null,
+      "source_commit": "14070211b93ea179cb8d6907ed9c02d715437a99",
+      "source_task": "synthesis:review:MOSAIC-local-combiner",
+      "substrate": "finite binary butterfly DAG"
     }
   ],
   "events": [
@@ -2232,6 +2292,16 @@
       "source_path": "ops/commands/E3-claim-MOSAIC-combiner-synthesis-r97-20261214.json",
       "task_id": "synthesis:review:MOSAIC-local-combiner",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T21:47:50.205508Z",
+      "id": "E3-complete-MOSAIC-combiner-synthesis-r98-20261214",
+      "revision": 99,
+      "source_commit": "09e7b27c2a43f2e9d33d743017abc6d99e28c1ca",
+      "source_path": "ops/commands/E3-complete-MOSAIC-combiner-synthesis-r98-20261214.json",
+      "task_id": "synthesis:review:MOSAIC-local-combiner",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -3269,6 +3339,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-MOSAIC-combiner-synthesis-r98-20261214": {
+      "command_blob": "9fe5e868c55a0b2f0bf8d2e4789a4a1d9d4af033",
+      "fingerprint": "9a5590d499023c4cb2278cc089988f6066d71d7c28a3c8bea0195261d4192f3f",
+      "id": "E3-complete-MOSAIC-combiner-synthesis-r98-20261214",
+      "recorded_at": "2026-12-14T21:47:50.205508Z",
+      "response": {
+        "result_commit": "14070211b93ea179cb8d6907ed9c02d715437a99",
+        "status": "completed",
+        "task_id": "synthesis:review:MOSAIC-local-combiner"
+      },
+      "revision": 99,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "09e7b27c2a43f2e9d33d743017abc6d99e28c1ca",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-MOSAIC-synthesis-r76-20261214": {
       "command_blob": "ff67a314ffefa42c27c786f2ba7420cc114ae8bf",
       "fingerprint": "3be339d175e31c91171619cb6cd7f1f43ed8789801f52ee53f334446a1eefdf0",
@@ -4279,7 +4365,7 @@
       "worker": "V3"
     }
   },
-  "revision": 98,
+  "revision": 99,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7895,8 +7981,20 @@
     },
     {
       "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-MOSAIC-combiner-synthesis-r97-20261214",
+          "claimed_at": "2026-12-14T21:45:57.339374Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T21:47:50.205508Z",
+          "expires_at": "2026-12-14T23:15:57.339374Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T21:45:57.339374Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T21:47:50.205508Z",
       "contributors": [
         "E1",
         "E3",
@@ -7907,19 +8005,89 @@
       "generation": 1,
       "id": "synthesis:review:MOSAIC-local-combiner",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-MOSAIC-combiner-synthesis-r97-20261214",
-        "claimed_at": "2026-12-14T21:45:57.339374Z",
-        "expires_at": "2026-12-14T23:15:57.339374Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T21:45:57.339374Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "mosaic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T21:47:50.205508Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ffe916415197ed4b8a68f102e09860cb8a16dfe3:ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+              "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c:ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/verify.js"
+            ],
+            "dependencies": [
+              "reliable zero fill",
+              "single independent central erasure",
+              "direct side bits intact"
+            ],
+            "desired_capability": "Two-bit multicast despite single central erasure with explicit resource vector",
+            "failure_modes": [
+              "both-central loss",
+              "one-fill collision",
+              "arbitrary untagged replacement not covered"
+            ],
+            "id": "MOSAIC-02-reviewed-interface-frontier",
+            "limitations": "Reviewed finite model only, not physical dominance; three-slot majority observation new and unreviewed.",
+            "observation_control": "two reads/sink for Boolean and tagged selector; three for extra forwarding; no sink tag",
+            "obstacles": [
+              "no concrete consumer or physical normalization contract"
+            ],
+            "operations": [
+              "XOR upstream",
+              "OR/NOR local",
+              "tagged selection",
+              "extra forwarding"
+            ],
+            "performance": "V3 upheld 0/24/24/6 robust policies; 10/10/12 slots for feasible families; ideal shared selector tag 1 bit",
+            "precision_resources": "configured logical slots and outputs only; zero-fill reliability not priced",
+            "representations": [
+              "duplicate parity",
+              "zero-filled erased symbols",
+              "direct independent side bits"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Conditional vs pooled disturbance fibers",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price normalization, metadata and slot resources separately",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Concrete consumer or specified stronger fault model with explicit independent-slot failure, tag/normalization contract and comparable resource budget; verify independent reviewer coverage before continuation."
+            ],
+            "substrate": "finite binary butterfly DAG"
+          }
+        ],
+        "category": "continuation",
+        "commit": "14070211b93ea179cb8d6907ed9c02d715437a99",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "Move from 'nonlinearity removes metadata' to 'neutral-element normalization plus idempotent combining removes explicit tag under this fault class'; no new sweep without a consequential requirement.",
+        "limitations": "Synthesis not review; no new census, physical gate/energy/normalization cost, arbitrary corruption review or general network theorem. New Hamming deduction unreviewed. V1 only potential independent reviewer.",
+        "outcome": "reviewed-interface-frontier-preserved-parked-for-concrete-requirement",
+        "report_path": "ops/runs/synthesis:review:MOSAIC-local-combiner/E3-MOSAIC-combiner-synthesis-r97-20261214/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:MOSAIC-local-combiner/E3-MOSAIC-combiner-synthesis-r97-20261214/RESULT.json",
+        "retry_condition": "Concrete consumer or specified stronger fault model with explicit independent-slot failure, tag/normalization contract and comparable resource budget; verify independent reviewer coverage before continuation.",
+        "summary": "Preserve independently upheld zero-filled single-central-erasure frontier: fixed linear 0 robust, Boolean and tagged selector 24 each at 10 slots, extra forwarding 6 at 12. Park pending concrete normalization/fault/resource contract; elementary two-slot arbitrary replacement obstruction and three-duplicate sufficiency distinguished from reviewed evidence.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c",
@@ -8019,5 +8187,5 @@
       "target_task": "review:LATCH-replay-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T21:45:57.339374Z"
+  "updated_at": "2026-12-14T21:47:50.205508Z"
 }
