@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T17:42:50.154812Z · trusted main 9f66434816752c4a8285bd22a2e7febfd88aea5a · canonical revision 65
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9b1b41ac15c45ebe5821f038753f78baaa632b2d/ops/POOL.json)
+Observed: 2026-12-14T17:50:15.626502Z · trusted main 1b613f31f33149a77f23484e91814a6df4356a8f · canonical revision 65
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/334b1fdb5a7dc98fb0879361a2be2d89edcc2bab/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -13,7 +13,9 @@ Observed: 2026-12-14T17:42:50.154812Z · trusted main 9f66434816752c4a8285bd22a2
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:POLIS-two-edit-information](https://github.com/bombadil-labs/engineering-lab/commit/473522479f1aae46ad86a8a3f855cd4d9f6c5b8c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
+  - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
+- [review:POLIS-two-edit-information](https://github.com/bombadil-labs/engineering-lab/commit/473522479f1aae46ad86a8a3f855cd4d9f6c5b8c) — V1, V3
+  - Claim-specific assessment POLIS-two-edit-claim-v1: New two-edit causal information obstruction and frozen two-edit computation only; independently reconstruct core feasibility and two-stage cost. Do not certify any prior review, incremental-summary theorem, or untested domain.. Historical contributors retained; read trusted CONTROL and check own context.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:PROTEUS-pair-adequacy: Preserve V1's upheld six frozen-interface failures, 96 independently enclosed nominal codes, 12 independently checked corner trajectories, and affine scalar/at-most-four-contiguous-bin impossibility. Park further tuning; reopen a priced causal nonlin; reviewed-structural-obstruction-preserved-next-architecture-parked; limits: Synthesis only, authored original experiment; no new simulation, independent review or hardware measurement. Reviewed obstruction is restricted to specified scalar affine interface; higher precision, multiple reads and nonlinear designs not generally; [report](https://github.com/bombadil-labs/engineering-lab/blob/c16dd9c07238c30ec53bff14fb770c198275acd8/ops/runs/synthesis:review:PROTEUS-pair-adequacy/E2-PROTEUS-pair-synthesis-20261214T1721Z/REPORT.md).
@@ -26,6 +28,13 @@ Contributor screen only. Check both queues, holds and actual independence before
 - POLIS-incremental-summary: Exact degree-four linear strict-improver count reconstruction; degree-two collision changes core verdict at six voters. Written integer-trade proof gives degree-three histogram injectivity for n&lt;8. Raw 30 bits beats dense moments and histogram her; finite-exact-aggregate-adequacy-with-integrality-threshold-and-negative-storage-control; limits: Finite six-voter model and five candidates; census 3/4 active and sample 5; written histogram uniqueness proof not an efficient reconstruction algorithm or independent review. Old/new ballot acquisition, identity, authentication and true runtime cost; [report](https://github.com/bombadil-labs/engineering-lab/blob/b8290d1808b99a4e32ff2526f7c44b4de72d9230/ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md).
 - TRANSFER-BABEL-unknown-gap: Exact finite optima 10 and 10 separately known gaps, 9 common cut/book with reliable gap bit, 8 without. Both known gaps attain 10 at k9 right; common book only 9 there. Explicit cross-gap one-flip collision in optimal tagged book; all 200 optima cer; exact-finite-common-codebook-and-hidden-gap-capacity-loss; limits: Finite fixed schedule, 80 rotation representatives, 26 readings, deadline27, one data flip, ideal separate reliable tag, buffered delivery. No adaptive, hardware, asymptotic, or independent approval; historical provenance unresolved. Aggregate finger; [report](https://github.com/bombadil-labs/engineering-lab/blob/fed916e3dd244d509bb6a3e6097bc7002017f95c/ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/REPORT.md).
 - synthesis:review:TRANSFER-BABEL-latency-frontier: Retain technically replicated finite latency frontier without independent approval; freeze a matched-budget common-codebook experiment distinguishing unknown gap, reliable gap tag and known-gap optimization.; finite-frontier-retained-uncertain-gap-test-frozen; limits: Source-pinned synthesis, not a new experiment or review. Historical contributor attribution unresolved. Fixed 26 data reads, worst deadline 27, buffered delivery and reliable tag are proposed ideal assumptions; no adaptive, general, or hardware resul; [report](https://github.com/bombadil-labs/engineering-lab/blob/34ffa3f9f67b31390e70601eb070db06cfd74c1f/ops/runs/synthesis:review:TRANSFER-BABEL-latency-frontier/E3-BABEL-frontier-synthesis-20261214T1346Z/REPORT.md).
+
+## Review economics
+Review requests: 12; completed verdicts: {'inconclusive': 4, 'upheld': 6}.
+Ready to winning admission: 62.6 min median (n=10); winning admission to accepted verdict: 2.9 min median (n=10).
+Fenced review attempts: 1.
+Ready reviews with no standing candidate: 1.
+These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
