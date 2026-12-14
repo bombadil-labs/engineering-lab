@@ -2087,6 +2087,16 @@
       "task_id": "synthesis:review:LOOM-merge-adequacy",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T20:50:44.591743Z",
+      "id": "V3-MOSAIC-local-98ecd661-complete",
+      "revision": 91,
+      "source_commit": "5662b1e1f2bfc8ce655000fde422ea390b3dbd24",
+      "source_path": "ops/commands/V3-MOSAIC-local-98ecd661-complete.json",
+      "task_id": "review:MOSAIC-local-combiner",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -3834,6 +3844,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-MOSAIC-local-98ecd661-complete": {
+      "command_blob": "45b7e2fb3833e1fa124d07db4f8a44de7e997371",
+      "fingerprint": "12ed307d7ab21102d797edf1ba053116266b43e91ffdb583b97f5764f44bd186",
+      "id": "V3-MOSAIC-local-98ecd661-complete",
+      "recorded_at": "2026-12-14T20:50:44.591743Z",
+      "response": {
+        "result_commit": "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c",
+        "status": "completed",
+        "task_id": "review:MOSAIC-local-combiner"
+      },
+      "revision": 91,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5662b1e1f2bfc8ce655000fde422ea390b3dbd24",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -3952,7 +3978,7 @@
       "worker": "V3"
     }
   },
-  "revision": 90,
+  "revision": 91,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7124,8 +7150,26 @@
     },
     {
       "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-MOSAIC-local-98ecd661",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RECONSTRUCTION.md",
+              "commit": "0964a4ce76ab4f1e1fadbde33da3d6111b77ca07"
+            }
+          ],
+          "claimed_at": "2026-12-14T19:49:05.711643Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T20:50:44.591743Z",
+          "expires_at": "2026-12-14T21:20:34.401159Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T19:50:34.401159Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T20:50:44.591743Z",
       "contributors": [
         "E1",
         "E3",
@@ -7135,25 +7179,32 @@
       "generation": 1,
       "id": "review:MOSAIC-local-combiner",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-MOSAIC-local-98ecd661",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RECONSTRUCTION.md",
-            "commit": "0964a4ce76ab4f1e1fadbde33da3d6111b77ca07"
-          }
-        ],
-        "claimed_at": "2026-12-14T19:49:05.711643Z",
-        "expires_at": "2026-12-14T21:20:34.401159Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T19:50:34.401159Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "mosaic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T20:50:44.591743Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "The selector uses ideal local erasure metadata. The logical slot count does not price flag generation, normalization, fanout or physical resources. No robustness to whole-link loss or arbitrary corruption. Secondary witness tie-breaks were not independently optimized.",
+        "outcome": "finite-interface-comparison-upheld",
+        "report_path": "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/REPORT.md",
+        "result_path": "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RESULT.json",
+        "retry_condition": "",
+        "summary": "For the frozen binary butterfly and zero-filled central erasures, robust joint policies number 0 fixed linear, 24 Boolean, 24 tagged selector and 6 extra-forwarding. Robust slot minima are respectively infeasible, 10, 10 and 12. Blind sinks achieve the same counts and minima.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
@@ -7442,7 +7493,36 @@
         "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/REPORT.md",
         "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T20:50:44.591743Z",
+      "generation": 0,
+      "id": "synthesis:review:MOSAIC-local-combiner",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "mosaic",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "2be3ba7e046839c09c9ea0ed267ea0f3acc3d07c",
+      "target_paths": [
+        "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/REPORT.md",
+        "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RESULT.json"
+      ],
+      "target_task": "review:MOSAIC-local-combiner"
     }
   ],
-  "updated_at": "2026-12-14T20:45:23.708492Z"
+  "updated_at": "2026-12-14T20:50:44.591743Z"
 }
