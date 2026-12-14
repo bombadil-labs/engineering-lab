@@ -1802,6 +1802,16 @@
       "task_id": "review:MOSAIC-butterfly-failure-domain",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T18:31:38.322376Z",
+      "id": "V2-checkpoint-MOSAIC-r72-20261214-v2",
+      "revision": 74,
+      "source_commit": "ca6b06be476bda3e902e5885286cd05313d790f0",
+      "source_path": "ops/commands/V2-checkpoint-MOSAIC-r72-20261214-v2.json",
+      "task_id": "review:MOSAIC-butterfly-failure-domain",
+      "type": "checkpoint",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -2968,6 +2978,35 @@
       "status": "rejected",
       "worker": "V2"
     },
+    "V2-checkpoint-MOSAIC-r72-20261214-v2": {
+      "command_blob": "eb4d2a9e6a44b1f7e8f673df361913e260915e9e",
+      "fingerprint": "1218f5741a7c8884a1fc899cc1c68b879d30a3dc202c12fb274dadbb91d59473",
+      "id": "V2-checkpoint-MOSAIC-r72-20261214-v2",
+      "recorded_at": "2026-12-14T18:31:38.322376Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-MOSAIC-review-r72-20261214",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RECONSTRUCTION.md",
+              "commit": "e13d319c0c149dffe74be3c83382cee6ab9b5e77"
+            }
+          ],
+          "claimed_at": "2026-12-14T18:28:36.964992Z",
+          "expires_at": "2026-12-14T20:01:38.322376Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:31:38.322376Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:MOSAIC-butterfly-failure-domain"
+      },
+      "revision": 74,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ca6b06be476bda3e902e5885286cd05313d790f0",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-BABEL-baseline-20261214T1033Z": {
       "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
       "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
@@ -3304,7 +3343,7 @@
       "worker": "V3"
     }
   },
-  "revision": 73,
+  "revision": 74,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6125,10 +6164,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V2-MOSAIC-review-r72-20261214",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RECONSTRUCTION.md",
+            "commit": "e13d319c0c149dffe74be3c83382cee6ab9b5e77"
+          }
+        ],
         "claimed_at": "2026-12-14T18:28:36.964992Z",
-        "expires_at": "2026-12-14T19:58:36.964992Z",
+        "expires_at": "2026-12-14T20:01:38.322376Z",
         "generation": 1,
-        "progress_at": "2026-12-14T18:28:36.964992Z",
+        "progress_at": "2026-12-14T18:31:38.322376Z",
         "worker": "V2"
       },
       "program": "mosaic",
@@ -6271,5 +6316,5 @@
       "target_task": "review:POLIS-two-edit-information"
     }
   ],
-  "updated_at": "2026-12-14T18:28:36.964992Z"
+  "updated_at": "2026-12-14T18:31:38.322376Z"
 }
