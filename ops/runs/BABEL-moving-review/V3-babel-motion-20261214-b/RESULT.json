@@ -1,0 +1,34 @@
+{
+  "task_id": "BABEL-moving-review",
+  "attempt_id": "V3-babel-motion-20261214-b",
+  "worker": "V3",
+  "target_commit": "55eca82f2cc3a61d3c14037fd040f388439c98bf",
+  "reviewed_target_commit": "55eca82f2cc3a61d3c14037fd040f388439c98bf",
+  "contributors": [
+    "V3"
+  ],
+  "summary": "All five finite joint-decoding codebooks replayed without conflicts. Exact all-cuts searches yield maxima 9 at 25 readings and 10 at 32. Each of 58 fixed schedules at length 28 already confuses two seed/rule labels in the original nine. The minimum lengths for ten messages with a free codebook and a book retaining the original nine are 26 and 29 respectively.",
+  "limitations": "The original assistant contributor is identified only as ChatGPT. Personal and repository history show no V3 Babel design, but direct original-session attribution remains unavailable. Formal independent approval is unresolved. The measurements concern predetermined adjacent movements, known orientation, no missed tick and at most one corrupted bit.",
+  "outcome": "finite-claims-reproduced-provenance-unresolved",
+  "verdict": "inconclusive",
+  "independence": "limited-original-contributor-attribution",
+  "evidence_class": "independently written exact finite enumeration and coloring-bounded exhaustive clique search",
+  "commands_executed": [
+    "python3 verify.py",
+    "python3 conflicts.py",
+    "Compared clique solver with exhaustive subset enumeration on 120 deterministic small graphs."
+  ],
+  "replay_paths": [
+    "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/verify.py",
+    "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/conflicts.py",
+    "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/output.txt",
+    "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/conflicts.txt"
+  ],
+  "resource_cost": "Local CPU; 5 exhaustive witness replays covering 344,880 reception cases in total; 176 schedule graph builds (lengths 25, 28 and 32); no paid compute.",
+  "counterevidence": [
+    "Every original-nine 28-reading schedule has at least one explicit clean-word pair at distance <=2.",
+    "A fixed switch earns no evidence of adaptive selection; the separate two-site experiment consumes 64 readings."
+  ],
+  "decision_changed": "Treat moving-observation feasibility and the two length thresholds as computationally reproduced. Keep formal independence unresolved pending source attribution.",
+  "retry_condition": "Establish original contributor identity against the V3 roster, or secure a documented independent reviewer. Adaptive observation needs a separately admitted, equal-cost corrupted-prefix comparison."
+}
