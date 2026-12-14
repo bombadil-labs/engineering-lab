@@ -1933,6 +1933,16 @@
       "task_id": "LOOM-merge-adequacy",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T19:49:05.711643Z",
+      "id": "V3-MOSAIC-local-98ecd661-claim",
+      "revision": 81,
+      "source_commit": "48d9b050c04770d58716448498a11e3eed645411",
+      "source_path": "ops/commands/V3-MOSAIC-local-98ecd661-claim.json",
+      "task_id": "review:MOSAIC-local-combiner",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -3455,6 +3465,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V3-MOSAIC-local-98ecd661-claim": {
+      "command_blob": "cfcdc23c06f6bf7d426c4e308fbf816ce5cd948c",
+      "fingerprint": "5b510d8849b1592608dcdf59e17782df6851799655065d4bcff910a2284d1b05",
+      "id": "V3-MOSAIC-local-98ecd661-claim",
+      "recorded_at": "2026-12-14T19:49:05.711643Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-MOSAIC-local-98ecd661",
+          "claimed_at": "2026-12-14T19:49:05.711643Z",
+          "expires_at": "2026-12-14T21:19:05.711643Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T19:49:05.711643Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:MOSAIC-local-combiner"
+      },
+      "revision": 81,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "48d9b050c04770d58716448498a11e3eed645411",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -3573,7 +3606,7 @@
       "worker": "V3"
     }
   },
-  "revision": 80,
+  "revision": 81,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6753,15 +6786,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T19:15:03.276812Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:MOSAIC-local-combiner",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-MOSAIC-local-98ecd661",
+        "claimed_at": "2026-12-14T19:49:05.711643Z",
+        "expires_at": "2026-12-14T21:19:05.711643Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T19:49:05.711643Z",
+        "worker": "V3"
+      },
       "program": "mosaic",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
@@ -6797,5 +6837,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T19:46:45.919107Z"
+  "updated_at": "2026-12-14T19:49:05.711643Z"
 }
