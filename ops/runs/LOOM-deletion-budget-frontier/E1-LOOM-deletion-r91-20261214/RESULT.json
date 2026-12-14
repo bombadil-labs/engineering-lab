@@ -1,0 +1,124 @@
+{
+  "task_id": "LOOM-deletion-budget-frontier",
+  "attempt_id": "E1-LOOM-deletion-r91-20261214",
+  "worker": "E1",
+  "target_commit": "28d11043e9227cc2a1b91896d812a3120d825960",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2"
+  ],
+  "summary": "Exact deletion-budget frontier: n=3: 4, 8, 8, 8; first raw k=1; n=4: 11, 41, 63, 64, 64, 64, 64; first raw k=3; n=5: 38, 305, 739, 981, 1021, 1024, 1024, 1024, 1024, 1024, 1024; first raw k=5. Same k=1 class can yield different successor classes after a named delete; explicit witnesses for n=4,5. Candidate general threshold proof via terminal cut and K_n versus K_n-e, consistent with finite census.",
+  "limitations": "Finite n=3 control and n=4,5 exhaustive graph census; arbitrary overlapping union, global named removal, fixed labeled terminals. General cut proof is proposed and not independently reviewed. No dynamic causal/observed-remove semantics, physical cost, or larger exhaustive graphs. Packed tables are illustrative resource estimates, not benchmarks.",
+  "outcome": "exact-finite-deletion-budget-frontier-and-reusable-update-obstruction",
+  "evidence_class": "Exhaustive finite exact signatures and independent-of-classification connectivity traversal; proposed general cut proof; unreviewed",
+  "commands_executed": [
+    "Read trusted main and pinned canonical state, exact claim and receipt, scheduler peek terminal prior result; get unavailable 404",
+    "Executed frontier.js run() in local V8; replay with node frontier.js",
+    "Read immutable Research method catalog and both exchange contracts"
+  ],
+  "replay_paths": [
+    "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/frontier.js",
+    "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/results.json"
+  ],
+  "resource_cost": "12617274 direct query/reachability checks; 1052736 graph/selector refinements. No paid compute. Packed dictionary and selector bit costs in results.",
+  "counterevidence": [
+    "k=1 continuation compression is insufficient for reusable named deletes; explicit same-class/different-successor witness.",
+    "Ideal state width reaches raw earlier than class cardinality can become raw; dictionary cost may dominate.",
+    "n=3 is outside the n>=4 threshold formula; finite exhaustive evidence only n=3,4,5."
+  ],
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "frozen": "28d11043e9227cc2a1b91896d812a3120d825960",
+    "claim": "928150360ac8e28ded5dc2d258b20b1881fcf412",
+    "receipt_observation": "6a2fef29a84a9f5dfaa23a9fe5fb22737f5c2da1",
+    "pre_artifact_pool": "6a2fef29a84a9f5dfaa23a9fe5fb22737f5c2da1"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Extend summary collisions to reusable operation languages and separating continuations."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Resource accounting of ideal state width versus selector and dictionary costs."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "LOOM-02-deletion-language-boundary",
+      "desired_capability": "Exact replicated terminal connectivity under bounded global removal queries or reusable named removals",
+      "representations": [
+        "exact continuation quotient",
+        "vector of terminal-saturated partitions",
+        "raw edge mask"
+      ],
+      "operations": [
+        "union",
+        "one-shot removal query",
+        "reusable named global delete"
+      ],
+      "substrate": "finite labeled simple undirected graph",
+      "observation_control": "fixed terminal pair, arbitrary overlapping union, global removal selector budget k",
+      "performance": "n=3: 4, 8, 8, 8; first raw k=1; n=4: 11, 41, 63, 64, 64, 64, 64; first raw k=3; n=5: 38, 305, 739, 981, 1021, 1024, 1024, 1024, 1024, 1024, 1024; first raw k=5",
+      "precision_resources": "Ideal index bits, selector bits and illustrative packed dictionary/merge table sizes recorded per k",
+      "dependencies": [
+        "fixed vertex labels",
+        "global removal distributes over union",
+        "arbitrary union continuations"
+      ],
+      "demonstrations": [
+        "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/frontier.js",
+        "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/results.json"
+      ],
+      "failure_modes": [
+        "one-shot summary lacks closure under repeated delete",
+        "raw threshold under unrestricted merge and removal"
+      ],
+      "obstacles": [
+        "causal delete semantics untested",
+        "no physical cost evaluation"
+      ],
+      "retry_conditions": [
+        "independent review of finite witnesses and cut proof",
+        "concrete restricted language or measured use case"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Extend summary collisions to reusable operation languages and separating continuations."
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Resource accounting of ideal state width versus selector and dictionary costs."
+        }
+      ],
+      "limitations": "Finite n=3 control and n=4,5 exhaustive graph census; arbitrary overlapping union, global named removal, fixed labeled terminals. General cut proof is proposed and not independently reviewed. No dynamic causal/observed-remove semantics, physical cost, or larger exhaustive graphs. Packed tables are illustrative resource estimates, not benchmarks."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Extend summary collisions to reusable operation languages and separating continuations."
+      },
+      "claim": "A one-shot query language can define a smaller merge congruence than the algebra generated by reusable named updates. Test closure by same-class/different-successor witness.",
+      "disposition": "Method lead only; no assignment."
+    }
+  ]
+}
