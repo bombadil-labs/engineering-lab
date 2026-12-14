@@ -1425,5 +1425,58 @@
     "source_commit": "480c74a6afe612c7174aefa49e46ea30b873e3d4",
     "source_task": "synthesis:review:LATCH-replay-adequacy",
     "substrate": "finite deterministic protocol"
+  },
+  {
+    "demonstrations": [
+      "0e4cd638d1a09a8f738a44291e875cea3316bb46:ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/checks.json"
+    ],
+    "dependencies": [
+      "atomicity",
+      "trusted rollover",
+      "nonreuse or guaranteed retirement for progress"
+    ],
+    "desired_capability": "Duplicate-safe effects across identity reuse with conditional progress",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "first-wrap observational collision",
+      "missing prefix",
+      "stop before wrap"
+    ],
+    "id": "LATCH-02-epoch-reuse",
+    "limitations": "Finite first-wrap model; no production guarantees.",
+    "observation_control": "same payload, arbitrary delayed copies, exact current window",
+    "obstacles": [
+      "actual retirement mechanism and cost",
+      "crash semantics"
+    ],
+    "operations": [
+      "admit",
+      "atomic effect+membership",
+      "authorized rollover",
+      "retirement"
+    ],
+    "performance": "32 cases, 2830 transitions, 42 unsafe modulo edges; 8 stop blocks",
+    "precision_resources": "finite tag+N membership bits; retirement cost unknown; no throughput claim",
+    "representations": [
+      "nonreused wire generation",
+      "modulo generation with retirement",
+      "modulo generation with stop"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Same observable with different required effect",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review; concrete transport contract and cost model"
+    ],
+    "review_verdict": null,
+    "source_commit": "c607c21352104a552f6d47df44e27b67db6c5b00",
+    "source_task": "LATCH-epoch-reuse",
+    "substrate": "finite authenticated command protocol"
   }
 ]
