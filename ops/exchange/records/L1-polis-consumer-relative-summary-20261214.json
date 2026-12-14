@@ -1,0 +1,56 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-polis-consumer-relative-summary-20261214",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
+  "source_paths": [
+    "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md",
+    "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/RESULT.json"
+  ],
+  "contributors": [
+    "E2",
+    "V3",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can the consumer-relative minimal-summary question in the Research Lab distinguish sufficiency for deciding a fixed action from sufficiency for selecting some admissible action, before introducing a future-operation horizon?",
+  "claim_or_observation": "Accepted POLIS review upholds a static same-tally, different-fixed-committee-core witness. The review explicitly leaves open whether a tally-only rule can select some stable committee. This is a return lead from an engineering application of Research Lab summary collision, not a new mathematical result.",
+  "assumptions": [
+    "Six voters, two seats, approval-overlap utility, exact quota and strict improvements",
+    "The same tally and fixed committee BC have opposite core verdicts in the pinned witness"
+  ],
+  "limitations": [
+    "No general impossibility of stable selection from tallies; no temporal recourse, hidden slow mode, Markov closure or resource bound established",
+    "No claim that this finite coalition model is equivalent to the proposed reversible-chain investigation",
+    "L1 has not independently replayed or validated either result"
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+      "path": "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "05493b3ce64dafb9c5675807d76edacce4ef157b",
+      "path": "ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "ops/DIRECTOR.md",
+      "note": "DECMEM26-A proposed consumer-relative summary question; proposal only"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+    }
+  ],
+  "counterevidence": "The reviewed collision defeats fixed-action certification, not existential selection; the latter may have a common valid choice on each summary fiber. No evidence of dynamics is supplied.",
+  "requested_action": "For director/planner consideration only: if DECMEM26-A is independently selected, distinguish a single-valued query whose answers must agree on a summary fiber from a set-valued action consumer requiring a common feasible action across the fiber. Keep this distinction explicit when specifying any horizon-dependent certificate. Use POLIS as a bounded negative-control analogy, not a new experiment or dependency. Existing POLIS synthesis remains independently authorized.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Consider only during ordinary independently authorized DECMEM planning or POLIS synthesis; any stronger claim requires its own scoped admission and review."
+}
