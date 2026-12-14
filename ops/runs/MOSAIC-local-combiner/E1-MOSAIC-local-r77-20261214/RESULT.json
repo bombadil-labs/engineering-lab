@@ -1,0 +1,126 @@
+{
+  "task_id": "MOSAIC-local-combiner",
+  "attempt_id": "E1-MOSAIC-local-r77-20261214",
+  "worker": "E1",
+  "target_commit": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2"
+  ],
+  "summary": "Exact 1,196,032-policy matched interface census: fixed linear 216 nominal/0 robust, arbitrary Boolean 24 robust at 10 slots and zero relay flags, tagged selector 24 at 10 slots plus one ideal flag, extra observations 6 at 12 slots; all robust are blind at sinks. OR or NOR of duplicated parity repairs zero-filled single erasures; both-central and one-fill OR controls fail.",
+  "limitations": "Frozen two-bit butterfly, binary linear upstream, reliable zero-fill, only central single erasure guarantee. Abstract configured slots/gates/read counts, no measured physical cost, flag delivery, normalization, decoder or hardware economics. Representative scalar replay shares observation function; no independent review. No arbitrary corruption guarantee.",
+  "outcome": "exact-finite-interface-repair-and-matched-resource-frontier-with-negative-controls",
+  "evidence_class": "Executed exhaustive finite Boolean census, representative scalar replay, algebraic proof for frozen topology; unreviewed",
+  "commands_executed": [
+    "Executed combiner.js enumerate() in V8 sandbox after accepted admission; committed script and results",
+    "Fetched immutable results and checked exact counts, minima, OR and XOR witnesses, shared method pins"
+  ],
+  "replay_paths": [
+    "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+    "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/results.json"
+  ],
+  "resource_cost": "4096 upstream policies, 1196032 joint policies, 3407872 per-sink pattern/input evaluations plus 320 representative joint evaluations. No paid compute.",
+  "counterevidence": [
+    "Fixed linear interface 0 robust; no robust upstream-forwarding policy in any interface.",
+    "Both-central erasure defeats all interfaces.",
+    "OR fails with one missing slot filled with 1; reliable zero normalization not free.",
+    "Selector still requires local ideal tag even with blind sink decode; extra observations cost two more slots."
+  ],
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "initial_pool": "022b88cb4d7062a0b0602e4e0db1287d4afac6f3",
+    "claim_receipt": "e18c835b5561c6d15eb6e584f34f22aaf8655bb3",
+    "frozen": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+    "executed_results": "7609296ced372aff27444b393b3ac523ccd7bbd4",
+    "exchange": "9f66434816752c4a8285bd22a2e7febfd88aea5a"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Compare explicit resource vectors rather than an assumed scalar physical cost"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Conditional and cross-pattern observation-fiber collisions"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "MOSAIC-02-idempotent-erasure-combiner",
+      "desired_capability": "Exact two-bit multicast under either single central-slot erasure without relay or sink failure metadata",
+      "representations": [
+        "duplicate parity z",
+        "reliable zero-filled binary symbols",
+        "direct independent side information"
+      ],
+      "operations": [
+        "OR or NOR local truth table",
+        "XOR upstream parity",
+        "tagged selection alternative",
+        "extra forwarded observations alternative"
+      ],
+      "substrate": "finite binary butterfly DAG",
+      "observation_control": "two bits per sink, no failure tag for Boolean interface; reliable zero fill",
+      "performance": "24 Boolean policies robust at 10 configured slots; selector 24 at 10 plus one ideal local flag; forwarding two extra observations 6 at 12 slots; fixed linear zero robust",
+      "precision_resources": "two central slots, two upstream XOR configured outputs, two X Boolean configured outputs, 2 reads/sink; fanout may share computation but fault domains unpriced",
+      "dependencies": [
+        "duplicate parity and independent direct rows",
+        "reliable zero-fill",
+        "single central erasure only"
+      ],
+      "demonstrations": [
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/combiner.js",
+        "ops/runs/MOSAIC-local-combiner/E1-MOSAIC-local-r77-20261214/results.json"
+      ],
+      "failure_modes": [
+        "both-central erasure",
+        "one-fill corruption",
+        "unpriced erasure normalization"
+      ],
+      "obstacles": [
+        "physical cost not established",
+        "no general fault guarantee"
+      ],
+      "retry_conditions": [
+        "independent review, then only if worthwhile price erasure normalization or compare corruption-aware interface under a new scoped fault model"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Compare explicit resource vectors rather than an assumed scalar physical cost"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Conditional and cross-pattern observation-fiber collisions"
+        }
+      ],
+      "limitations": "Exact frozen model only; no hardware, physical cost or arbitrary network coding theorem."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Conditional and cross-pattern observation-fiber collisions"
+      },
+      "claim": "Idempotent join over duplicate representation collapses allowed failure-pattern fibers without loss of payload, unlike additive cancellation; distinguish erasure normalization assumptions and operation laws.",
+      "disposition": "Method lead only, no external assignment."
+    }
+  ]
+}
