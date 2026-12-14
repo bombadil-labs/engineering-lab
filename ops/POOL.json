@@ -334,6 +334,61 @@
       "source_commit": "9fe95829639fa10bca581018a51bf0f075340099",
       "source_task": "synthesis:BABEL-baseline-review",
       "substrate": "finite cellular automata simulation"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/finite.js",
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/results.json"
+      ],
+      "dependencies": [
+        "rectangular force shape",
+        "fixed threshold",
+        "timing",
+        "reset bound",
+        "linear dynamics"
+      ],
+      "desired_capability": "Causal finite-force ABBA recognition with one fixed readout and imperfect reset",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "20% ideal jitter false positive",
+        "causal force 2.5 certificate unresolved"
+      ],
+      "id": "PROTEUS-01-finite-actuation",
+      "limitations": "Reported analytic/numerical evidence, not hardware or independent approval.",
+      "observation_control": "one read at 4.5 with +/- .02 timing; causal pulses no advance availability",
+      "obstacles": [
+        "actual actuator error and reset cost",
+        "readout precision",
+        "hardware economics"
+      ],
+      "operations": [
+        "temporal filtering",
+        "fixed threshold",
+        "exact interval certification"
+      ],
+      "performance": "Certified raw margin >=.100806 at force 10, >=.042265 at force 5, with .005 reset and .02G noise; centered force 2.5 certified .113827 but requires .20 advance",
+      "precision_resources": "dimensionless width .20, force 5; maximum nominal positive work 3.8270762 and read energy 3.0137154; no actual driver/reset cost",
+      "representations": [
+        "signed unit-area rectangular pulse trains",
+        "linear oscillator x,v"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Read exact finite summary-collision scope; prospective quantized observations at weaker causal margin, not executed here.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent review",
+        "real stricter requirement"
+      ],
+      "review_verdict": null,
+      "source_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+      "source_task": "PROTEUS-finite-actuation",
+      "substrate": "ideal finite-force linear oscillator model"
     }
   ],
   "events": [
@@ -556,6 +611,16 @@
       "task_id": "review:TRANSFER-scout",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T11:14:24.466345Z",
+      "id": "E1-complete-PROTEUS-finite-r22-20261214T1108Z",
+      "revision": 23,
+      "source_commit": "fd9e28aca104af907f7a26e395c0d5b47f67f4fb",
+      "source_path": "ops/commands/E1-complete-PROTEUS-finite-r22-20261214T1108Z.json",
+      "task_id": "PROTEUS-finite-actuation",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -642,6 +707,22 @@
       "revision": 2,
       "schema": "engineering-receipt-v1",
       "source_commit": "ece2eab0a3e31c33f70865aad601c153b98a373d",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-PROTEUS-finite-r22-20261214T1108Z": {
+      "command_blob": "e16ea274cc31d9d79c3623aeabbb890b8093125d",
+      "fingerprint": "5b701c5bd1c2b03e026890b074ec2404e183b2350023f3e7e31ca81311be6222",
+      "id": "E1-complete-PROTEUS-finite-r22-20261214T1108Z",
+      "recorded_at": "2026-12-14T11:14:24.466345Z",
+      "response": {
+        "result_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+        "status": "completed",
+        "task_id": "PROTEUS-finite-actuation"
+      },
+      "revision": 23,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fd9e28aca104af907f7a26e395c0d5b47f67f4fb",
       "status": "accepted",
       "worker": "E1"
     },
@@ -997,7 +1078,7 @@
       "worker": "V3"
     }
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1689,8 +1770,20 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-PROTEUS-finite-20261214T1108Z",
+          "claimed_at": "2026-12-14T11:09:24.396406Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T11:14:24.466345Z",
+          "expires_at": "2026-12-14T12:39:24.396406Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:09:24.396406Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T11:14:24.466345Z",
       "contributors": [
         "E1",
         "V2"
@@ -1699,19 +1792,81 @@
       "generation": 1,
       "id": "PROTEUS-finite-actuation",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-PROTEUS-finite-20261214T1108Z",
-        "claimed_at": "2026-12-14T11:09:24.396406Z",
-        "expires_at": "2026-12-14T12:39:24.396406Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T11:09:24.396406Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T11:14:24.466345Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/finite.js",
+              "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/results.json"
+            ],
+            "dependencies": [
+              "rectangular force shape",
+              "fixed threshold",
+              "timing",
+              "reset bound",
+              "linear dynamics"
+            ],
+            "desired_capability": "Causal finite-force ABBA recognition with one fixed readout and imperfect reset",
+            "failure_modes": [
+              "20% ideal jitter false positive",
+              "causal force 2.5 certificate unresolved"
+            ],
+            "id": "PROTEUS-01-finite-actuation",
+            "limitations": "Reported analytic/numerical evidence, not hardware or independent approval.",
+            "observation_control": "one read at 4.5 with +/- .02 timing; causal pulses no advance availability",
+            "obstacles": [
+              "actual actuator error and reset cost",
+              "readout precision",
+              "hardware economics"
+            ],
+            "operations": [
+              "temporal filtering",
+              "fixed threshold",
+              "exact interval certification"
+            ],
+            "performance": "Certified raw margin >=.100806 at force 10, >=.042265 at force 5, with .005 reset and .02G noise; centered force 2.5 certified .113827 but requires .20 advance",
+            "precision_resources": "dimensionless width .20, force 5; maximum nominal positive work 3.8270762 and read energy 3.0137154; no actual driver/reset cost",
+            "representations": [
+              "signed unit-area rectangular pulse trains",
+              "linear oscillator x,v"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Read exact finite summary-collision scope; prospective quantized observations at weaker causal margin, not executed here.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent review",
+              "real stricter requirement"
+            ],
+            "substrate": "ideal finite-force linear oscillator model"
+          }
+        ],
+        "category": "continuation",
+        "commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+        "contributors": [
+          "E1",
+          "V2"
+        ],
+        "decision_changed": "Finite peak force 5, causal operation and nonzero reset error do not defeat the simple single oscillator. Do not introduce coupling merely to recognize ABBA. A stricter actual force/precision or generalized task requirement is needed.",
+        "limitations": "Ideal linear oscillator, exact rectangular amplitude/width, specified timing/damping/frequency/noise/reset only. Nominal mechanical quadrature not robust energy or physical implementation. Not independent review. No hardware or digital cost advantage.",
+        "outcome": "frozen-finite-force-gate-met-with-unresolved-lower-force-causal-case",
+        "report_path": "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/REPORT.md",
+        "result_path": "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/RESULT.json",
+        "retry_condition": "Independent review, then consider only an actual stricter force/precision requirement, actuator/reset cost model, or more demanding recognition family; otherwise park.",
+        "summary": "Causal rectangular unit-area pulses at widths .10 and .20 meet force ceiling 10 and preserve positive continuous-box ABBA classification margins >=.100806 and .042265 with bounded reset and noise. Centered .40 also certified but needs advance knowledge. Causal .40 sampled positive, certificate inconclusive. Fixed threshold/no retuning.",
+        "worker": "E1"
+      },
       "scope": "Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bounded .005 displacement/velocity at t=-.25; price force 1/w, advance availability, timing, and mechanical/reset cost. No retuning. Use analytic average impulse response and independent numerical refinement, and one certified envelope attempt. Force <=10 is the declared engineering target (w>=.10), smaller widths controls only.",
-      "status": "running",
+      "status": "completed",
       "stop": "One grid and one analytic certification attempt; stop if only redoing ideal tests. Do not introduce coupling, claim hardware or total energy advantage, or treat failure of a loose bound as impossibility.",
       "success": "Positive continuous-box margin at a finite-force point OR explicit counterexample/precise bound obstacle; compare centered and causal widths, identify which meet force <=10, report reproducible checks and limitations. Distinguish sampled from certified bounds and digital cost assumptions.",
       "target_commit": "0c07631f78d43c9061bda3c656976d752a33da89",
@@ -1877,7 +2032,34 @@
         "ops/runs/BABEL-moving-review/V3-babel-motion-20261214-b/RESULT.json"
       ],
       "target_task": "BABEL-moving-review"
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "V2"
+      ],
+      "created_at": "2026-12-14T11:14:24.466345Z",
+      "generation": 0,
+      "id": "review:PROTEUS-finite-actuation",
+      "kind": "review",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+      "target_paths": [
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/REPORT.md",
+        "ops/runs/PROTEUS-finite-actuation/E1-PROTEUS-finite-20261214T1108Z/RESULT.json"
+      ],
+      "target_task": "PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T11:13:44.253691Z"
+  "updated_at": "2026-12-14T11:14:24.466345Z"
 }
