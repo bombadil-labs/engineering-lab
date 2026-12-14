@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T16:34:24.676223Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 56
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e78460cdca4197ba36ac0e447bac21392a58bc71/ops/POOL.json)
+Observed: 2026-12-14T16:43:35.221655Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 57
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9b1522bfb59473765a1bc8591f026f4fab7a5806/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:PROTEUS-pair-adequacy | ready / 3h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 2h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:POLIS-one-edit-recourse | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - review:POLIS-one-edit-recourse: Independent exact reconstruction matches 210 selected fields across exhaustive, sampled and five named strata; 344754 main eligible transitions, 13025 force one, zero force two; all score/tie excess histograms reproduced. 2820 coalition-first committ; upheld; limits: Finite sorted three-active n=6,m=5,k=2 census and deterministic five-active sample only; no general one-seat or core-existence theorem, no multi-edit, strategic, variable-cost, hardware or population inference. Original source inspected but not liter; [report](https://github.com/bombadil-labs/engineering-lab/blob/50fcab8ef3b8afb69fd33b2314cbf8c49e63862e/ops/runs/review:POLIS-one-edit-recourse/V2-POLIS-recourse-review-r54-20261214/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T16:34:24.676223Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 27, 'complete': 26, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 28, 'complete': 26, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
