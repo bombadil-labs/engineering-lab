@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T09:25:14.190199Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 4
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b6a94ed2c41dc9fe237d51a8a4f9e05ffb45bcd9/ops/POOL.json)
+Observed: 2026-12-14T09:33:23.838997Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 5
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/55cdeceffb624abfb31bfdefa366d80f140ad9ac/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-14T09:25:14.190199Z · trusted main d4184520e5616814a5af6fbb2a
 | BABEL-baseline-review | ready / 0h | Communicate across unknown deterministic channels without identifying the law. — Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved. |
 | BABEL-moving-review | ready / 0h | Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice. — Reconstruct the candidate one-move decoder at its frozen issue-derived packet. Separate feasible codebook from upper bound; replay stationary collision and finite cases; no adaptive-policy claim from fixed movement. |
 | TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Read a pinned Research Lab method graph and recent independently reviewed findings. Match at least one exact method and limitation to a previously blocked engineering capability or distant new opportunity; no unsupported truth promotion. |
-| review:PROTEUS-control | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PROTEUS-control | running / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:POLIS-control | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Recent evidence, decisions and negative results
@@ -18,7 +18,7 @@ Observed: 2026-12-14T09:25:14.190199Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 2, 'complete': 2}.
+Accepted command counts: {'claim': 3, 'complete': 2}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
