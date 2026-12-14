@@ -762,6 +762,69 @@
       "source_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
       "source_task": "POLIS-incremental-summary",
       "substrate": "finite exact Node integer computation and written deduction"
+    },
+    {
+      "demonstrations": [
+        "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md",
+        "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/verify.js",
+        "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/checks.json"
+      ],
+      "dependencies": [
+        "known n",
+        "trusted old/new ballot",
+        "fixed target and quota",
+        "authentication external to aggregate"
+      ],
+      "desired_capability": "Exact two-seat approval-core decision under authenticated ballot updates with target-specific sufficient aggregate",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "degree-two core collision",
+        "degree-three full-count collision",
+        "payload ignores identity/authentication and packed alternatives"
+      ],
+      "id": "POLIS-01-reviewed-decision-closure",
+      "limitations": "Review-linked theorem in specified two-seat model; synthesis not independent validation, no general k, privacy, speed or hardware claim.",
+      "observation_control": "Equal-cost two seats, strict gains, weak quota 2N>=n|A|, all positive n; finite checks m=5",
+      "obstacles": [
+        "no concrete consumer or end-to-end budget",
+        "no identity or witness recovery"
+      ],
+      "operations": [
+        "singleton strict-improver count",
+        "pair unanimity by zero nonnegative violations",
+        "incremental moment update"
+      ],
+      "performance": "V2 upheld degree-three direct decision sufficiency all n>0; degree-two fails at n=6; degree-three full-count/histogram fails at n=8; 279000 independent row-decision checks passed.",
+      "precision_resources": "m=5 fixed width 25 ceil(log2(n+1)) bits vs 5n raw, ties n25 and smaller n>=26 under this ledger only; n6 75 vs30; no actual latency/storage measurement.",
+      "representations": [
+        "raw approval masks",
+        "degree-three subset moments",
+        "degree-four full-count moments",
+        "ballot histogram"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Decision adequacy persists even when a stronger reconstruction target collides.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate payload arithmetic from end-to-end update/query/authentication costs.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Reopen with explicit consumer and matched end-to-end cost benchmark"
+      ],
+      "review_verdict": null,
+      "source_commit": "af7762e992e4e706eaf2c5e3f740565c2cd729ea",
+      "source_task": "synthesis:review:POLIS-incremental-summary",
+      "substrate": "finite binary approval model; written proof and independent finite checks"
     }
   ],
   "events": [
@@ -1283,6 +1346,16 @@
       "source_path": "ops/commands/E3-claim-POLIS-incremental-synthesis-r51-20261214.json",
       "task_id": "synthesis:review:POLIS-incremental-summary",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T15:41:34.460964Z",
+      "id": "E3-complete-POLIS-incremental-synthesis-r52-20261214",
+      "revision": 53,
+      "source_commit": "065b3f7bbbb23399475df5c0ffd8aa7c928063e4",
+      "source_path": "ops/commands/E3-complete-POLIS-incremental-synthesis-r52-20261214.json",
+      "task_id": "synthesis:review:POLIS-incremental-summary",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -1917,6 +1990,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-POLIS-incremental-synthesis-r52-20261214": {
+      "command_blob": "291a2bc274b217b3d3e96535807e51fec1acfe05",
+      "fingerprint": "f18c8ea1067bd378ba3afe6b47dd2022a2435c95933719630c5e3d9594dfc86c",
+      "id": "E3-complete-POLIS-incremental-synthesis-r52-20261214",
+      "recorded_at": "2026-12-14T15:41:34.460964Z",
+      "response": {
+        "result_commit": "af7762e992e4e706eaf2c5e3f740565c2cd729ea",
+        "status": "completed",
+        "task_id": "synthesis:review:POLIS-incremental-summary"
+      },
+      "revision": 53,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "065b3f7bbbb23399475df5c0ffd8aa7c928063e4",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -2313,7 +2402,7 @@
       "worker": "V3"
     }
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4400,8 +4489,20 @@
     },
     {
       "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-POLIS-incremental-synthesis-r51-20261214",
+          "claimed_at": "2026-12-14T15:38:49.047325Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T15:41:34.460964Z",
+          "expires_at": "2026-12-14T17:08:49.047325Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T15:38:49.047325Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T15:41:34.460964Z",
       "contributors": [
         "E2",
         "E3",
@@ -4412,19 +4513,92 @@
       "generation": 1,
       "id": "synthesis:review:POLIS-incremental-summary",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-POLIS-incremental-synthesis-r51-20261214",
-        "claimed_at": "2026-12-14T15:38:49.047325Z",
-        "expires_at": "2026-12-14T17:08:49.047325Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T15:38:49.047325Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T15:41:34.460964Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md",
+              "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/verify.js",
+              "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf:ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/checks.json"
+            ],
+            "dependencies": [
+              "known n",
+              "trusted old/new ballot",
+              "fixed target and quota",
+              "authentication external to aggregate"
+            ],
+            "desired_capability": "Exact two-seat approval-core decision under authenticated ballot updates with target-specific sufficient aggregate",
+            "failure_modes": [
+              "degree-two core collision",
+              "degree-three full-count collision",
+              "payload ignores identity/authentication and packed alternatives"
+            ],
+            "id": "POLIS-01-reviewed-decision-closure",
+            "limitations": "Review-linked theorem in specified two-seat model; synthesis not independent validation, no general k, privacy, speed or hardware claim.",
+            "observation_control": "Equal-cost two seats, strict gains, weak quota 2N>=n|A|, all positive n; finite checks m=5",
+            "obstacles": [
+              "no concrete consumer or end-to-end budget",
+              "no identity or witness recovery"
+            ],
+            "operations": [
+              "singleton strict-improver count",
+              "pair unanimity by zero nonnegative violations",
+              "incremental moment update"
+            ],
+            "performance": "V2 upheld degree-three direct decision sufficiency all n>0; degree-two fails at n=6; degree-three full-count/histogram fails at n=8; 279000 independent row-decision checks passed.",
+            "precision_resources": "m=5 fixed width 25 ceil(log2(n+1)) bits vs 5n raw, ties n25 and smaller n>=26 under this ledger only; n6 75 vs30; no actual latency/storage measurement.",
+            "representations": [
+              "raw approval masks",
+              "degree-three subset moments",
+              "degree-four full-count moments",
+              "ballot histogram"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Decision adequacy persists even when a stronger reconstruction target collides.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate payload arithmetic from end-to-end update/query/authentication costs.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Reopen with explicit consumer and matched end-to-end cost benchmark"
+            ],
+            "substrate": "finite binary approval model; written proof and independent finite checks"
+          }
+        ],
+        "category": "exploration",
+        "commit": "af7762e992e4e706eaf2c5e3f740565c2cd729ea",
+        "contributors": [
+          "E2",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "Separate the decision target from full gain counts and histogram identity. V2 direct degree-three decision formula eliminates nonlinear inversion and fourth-order counters for that target; no current concrete consumer warrants an optimization run.",
+        "limitations": "Synthesis, not independent review or new replay. Equal costs, two seats, strict gains and weak quota, positive population. Original full census and occupancy/write totals not independently repeated. No general k, privacy, hardware or measured cost crossover.",
+        "outcome": "reviewed-decision-only-closure-preserved-implementation-parked",
+        "report_path": "ops/runs/synthesis:review:POLIS-incremental-summary/E3-POLIS-incremental-synthesis-r51-20261214/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:POLIS-incremental-summary/E3-POLIS-incremental-synthesis-r51-20261214/RESULT.json",
+        "retry_condition": "Concrete decision-only high-query or larger-population/communication consumer, or full-count/margin/witness requirement; freeze matched raw, packed histogram and moment comparators including acquisition/authenticated updates and throughput. Payload arithmetic alone is insufficient.",
+        "summary": "Preserve V2's upheld stronger theorem: degree-three moments directly decide equal-cost two-seat strict-approval core for all n>0, while degree-four full-count closure and degree-three histogram injectivity n<8 are distinct targets. Park routine optimization; raw reference at n=6, optional decision-only aggregate architecture for real consumer.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
@@ -4435,5 +4609,5 @@
       "target_task": "review:POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T15:38:49.047325Z"
+  "updated_at": "2026-12-14T15:41:34.460964Z"
 }
