@@ -1832,6 +1832,16 @@
       "task_id": "synthesis:review:MOSAIC-butterfly-failure-domain",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T18:50:30.424145Z",
+      "id": "E3-complete-MOSAIC-synthesis-r76-20261214",
+      "revision": 77,
+      "source_commit": "c7fd5b4d94dc311653713c6cf7da74fb067b5288",
+      "source_path": "ops/commands/E3-complete-MOSAIC-synthesis-r76-20261214.json",
+      "task_id": "synthesis:review:MOSAIC-butterfly-failure-domain",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -2651,6 +2661,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-MOSAIC-synthesis-r76-20261214": {
+      "command_blob": "ff67a314ffefa42c27c786f2ba7420cc114ae8bf",
+      "fingerprint": "3be339d175e31c91171619cb6cd7f1f43ed8789801f52ee53f334446a1eefdf0",
+      "id": "E3-complete-MOSAIC-synthesis-r76-20261214",
+      "recorded_at": "2026-12-14T18:50:30.424145Z",
+      "response": {
+        "result_commit": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+        "status": "completed",
+        "task_id": "synthesis:review:MOSAIC-butterfly-failure-domain"
+      },
+      "revision": 77,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c7fd5b4d94dc311653713c6cf7da74fb067b5288",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z": {
       "command_blob": "9e7e89bf35f5f404539412b2815ba44b6944de05",
       "fingerprint": "ab61b0e1d506f0c7d852ffd3789cafcaf35e22990e4e9b65bcf0bee3ba76cc46",
@@ -3402,7 +3428,7 @@
       "worker": "V3"
     }
   },
-  "revision": 76,
+  "revision": 77,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -6400,8 +6426,20 @@
     },
     {
       "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-MOSAIC-synthesis-r75-20261214",
+          "claimed_at": "2026-12-14T18:47:44.240044Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T18:50:30.424145Z",
+          "expires_at": "2026-12-14T20:17:44.240044Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:47:44.240044Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T18:50:30.424145Z",
       "contributors": [
         "E1",
         "E3",
@@ -6411,19 +6449,31 @@
       "generation": 1,
       "id": "synthesis:review:MOSAIC-butterfly-failure-domain",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-MOSAIC-synthesis-r75-20261214",
-        "claimed_at": "2026-12-14T18:47:44.240044Z",
-        "expires_at": "2026-12-14T20:17:44.240044Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T18:47:44.240044Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "mosaic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T18:50:30.424145Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2"
+        ],
+        "decision": "continue",
+        "decision_changed": "Reviewed negative result concerns combining operation rather than parallel slots alone. An untagged idempotent operation is a distinct candidate from tagged local selection or extra observations; price the differences before generalizing.",
+        "limitations": "Synthesis only; no new numerical run. OR is a proposed local algebraic repair under zero-fill, not established network optimality; common-mode remains a cut; no physical resource equivalence, hardware, larger alphabet or arbitrary corruption guarantee. V1/V3 potential review only.",
+        "outcome": "reviewed-fixed-combiner-obstruction-preserved-next-interface-test-frozen",
+        "report_path": "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve independently upheld fixed binary central-erasure obstruction; 69,632 policies, 827,392 distinct cases. Continue matched local combiner interface test: untagged Boolean (OR duplicate hypothesis), tagged priority selection, extra sink observations and fixed-linear controls, with blind vs tagged decoder and distinct resource ledger.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "c41ceb648f14f54a596912abb29560f4559917b0",
@@ -6432,7 +6482,34 @@
         "ops/runs/review:MOSAIC-butterfly-failure-domain/V2-MOSAIC-review-r72-20261214/RESULT.json"
       ],
       "target_task": "review:MOSAIC-butterfly-failure-domain"
+    },
+    {
+      "ambition": "Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-14T18:50:30.424145Z",
+      "generation": 0,
+      "id": "MOSAIC-local-combiner",
+      "kind": "investigation",
+      "owner": null,
+      "program": "mosaic",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute frozen interface comparison in synthesis REPORT.md: 4096 k2 upstream binary policies; fixed linear vs all 16 Boolean truth tables per sink vs local tagged priority selector vs extra forwarded sink observations. No/single central erasure and both-central control, conditional and blind injectivity over four inputs. Count configured slots, site/gate outputs, metadata and observations separately; upstream forwarding subset; compare exact robust and nominal minima, representative collision checks and OR construction.",
+      "status": "ready",
+      "stop": "One finite script, <=1.25M joint policies and <=20M joint policy-pattern-input evaluations or explicit bounded prefix; stop on mismatch/cap or no resource distinction. No hardware, larger alphabet, adaptive routing, general corruption, paid compute or deployment.",
+      "success": "Replayable exact matched interface frontier; verify fixed-linear 216 nominal successes and zero robust; prove or refute OR repair and compare resource vector with charged selector and extra observations; common-mode negative and blind/tag distinction; preserve counterevidence.",
+      "target_commit": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+      "target_paths": [
+        "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/REPORT.md",
+        "ops/runs/synthesis:review:MOSAIC-butterfly-failure-domain/E3-MOSAIC-synthesis-r75-20261214/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T18:47:44.240044Z"
+  "updated_at": "2026-12-14T18:50:30.424145Z"
 }
