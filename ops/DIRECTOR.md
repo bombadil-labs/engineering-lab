@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T17:12:19.408261Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 62
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/aaa8a9bb3dd7db3328cddbcf950d25d95b8c3c65/ops/POOL.json)
+Observed: 2026-12-14T17:22:26.609110Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 63
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/60b912483f5225d357097b4fb05284d1644f8c67/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 2h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:PROTEUS-pair-adequacy | ready / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PROTEUS-pair-adequacy | running / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - review:PROTEUS-pair-adequacy: Independent interval reconstruction confirms all 96 nominal word-interface codes and all 12 selected admissible corner trajectories; every frozen interface has exact same-code/different-pair-answer witnesses. Independent midpoint/pigeonhole argument ; upheld; limits: Dimensionless linear oscillator, exact causal rectangular pulses, frozen readout times and budgets, deterministic decoder, selected point witnesses. Independent mpmath.iv intervals, not proof-assistant verification; did not rerun all 4096 corner conf; [report](https://github.com/bombadil-labs/engineering-lab/blob/732825fb115a605792d9c9ca3b0cb973b0eb76da/ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T17:12:19.408261Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 30, 'complete': 29, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 31, 'complete': 29, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 6, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
