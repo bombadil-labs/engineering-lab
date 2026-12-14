@@ -626,5 +626,75 @@
     "source_commit": "3a127a9a5e6045251d87a32015b345847b656a19",
     "source_task": "PROTEUS-pair-adequacy",
     "substrate": "ideal dimensionless rectangular-pulse damped oscillator vs exact digital comparator"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/gap.cpp",
+      "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/validate.py",
+      "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/results.json"
+    ],
+    "dependencies": [
+      "known orientation",
+      "buffered delivery",
+      "tag reliability when used"
+    ],
+    "desired_capability": "Decode joint seed/rule under adversarial unknown movement gap at matched read/deadline budget",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "cross-gap same received word different seed",
+      "common codebook loss even at shared maximizing cut"
+    ],
+    "id": "BABEL-01-unknown-gap",
+    "limitations": "Finite fixed observer class only; no hardware, asymptotic or independent approval.",
+    "observation_control": "26 reads, fixed cut/direction, worst deadline27, one adversarial data flip; optional separate reliable gap bit",
+    "obstacles": [
+      "priced tag transmission",
+      "adaptive policy at matched cost",
+      "historical contributor attribution"
+    ],
+    "operations": [
+      "fixed one move",
+      "radius-one collision graph",
+      "common-codebook maximum clique"
+    ],
+    "performance": "Exact maximum seeds known 10/10, common tagged 9, common hidden 8; 30/27/24 joint labels respectively.",
+    "precision_resources": "200 graph solves; 12,759 nodes; 48 hidden site/start pairs; two gap values",
+    "representations": [
+      "balanced ring seed",
+      "ordered trace",
+      "gap side information",
+      "joint label"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact received-word collision of differing joint labels across gaps",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Matched 26 data reads, worst deadline 27, tag separately priced",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Trace geometry and decoder metadata explicitly included",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "exact independent assessment before new design",
+      "only pursue a priced metadata or adaptive mechanism if decision changes"
+    ],
+    "review_verdict": null,
+    "source_commit": "fed916e3dd244d509bb6a3e6097bc7002017f95c",
+    "source_task": "TRANSFER-BABEL-unknown-gap",
+    "substrate": "finite ECA simulation"
   }
 ]
