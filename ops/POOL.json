@@ -889,6 +889,63 @@
       "source_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
       "source_task": "POLIS-two-edit-information",
       "substrate": "finite exact integer synthetic voting model"
+    },
+    {
+      "demonstrations": [
+        "3a127a9a5e6045251d87a32015b345847b656a19:ops/runs/PROTEUS-pair-adequacy/E2-PROTEUS-pair-20261214T1325Z/REPORT.md",
+        "732825fb115a605792d9c9ca3b0cb973b0eb76da:ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/REPORT.md",
+        "732825fb115a605792d9c9ca3b0cb973b0eb76da:ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/verify.py"
+      ],
+      "dependencies": [
+        "bipolar input",
+        "four nonempty target classes",
+        "disjoint contiguous bins for theorem",
+        "exact causal pulse and reset for finite model"
+      ],
+      "desired_capability": "Recover joint temporal equality bits from four causal bipolar inputs with priced observations and explicit interactions",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "nominal cross-label collisions",
+        "complement symmetry and shared midpoint",
+        "hidden relational computation in proposed nonlinear encoder"
+      ],
+      "id": "PROTEUS-01-reviewed-pair-obstruction",
+      "limitations": "Review-linked synthesis, not new proof or experiment. The theorem excludes one affine scalar and at most four contiguous bins only; higher-bit and multi-read failures are frozen-instance-specific. No hardware or nonlinear impossibility.",
+      "observation_control": "Frozen 1 or 2 observations, 2/4/6 total bits; arbitrary deterministic decoder",
+      "obstacles": [
+        "no explicit physical interaction model or matched acquisition/resource costs",
+        "all registered reviewers inherited by any direct continuation"
+      ],
+      "operations": [
+        "causal pulse integration",
+        "interval-certified same-code collision",
+        "midpoint/pigeonhole proof",
+        "digital equality reference"
+      ],
+      "performance": "V1 independently confirms 96/96 nominal codes and 12/12 selected corner points; all six interfaces fail nominally; exact digital reference 16/16; restricted four-bin theorem upheld.",
+      "precision_resources": "Frozen width .40, peak 2.5, read 1.5/4.5; original 4096 corner rows per word, selected points independently enclosed at 50-digit precision; no measured hardware costs.",
+      "representations": [
+        "affine scalar and contiguous bins",
+        "two-read finite code",
+        "joint complement-invariant labels",
+        "candidate pair-product scalar (unimplemented)"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Certified same-observation/different-answer witnesses establish finite interface failure; symmetry proof gives a restricted family obstruction.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Reopen when (1) director supplies a provenance-valid independent reviewer for the inherited chain, or a trusted claim-specific provenance policy establishes eligibility without dropping historical credit, and (2) one explicit causal nonlinear/coupled mechanism is specified with charged preparation/reset, four pulse acquisitions, routing, internal storage, interactions and readout, and a matched digital baseline. Freeze exact nominal and nuisance-box adequacy gates before execution. Do not repeat fixed oscillator tuning or treat evaluating the answer formula as a physical mechanism."
+      ],
+      "review_verdict": null,
+      "source_commit": "c16dd9c07238c30ec53bff14fb770c198275acd8",
+      "source_task": "synthesis:review:PROTEUS-pair-adequacy",
+      "substrate": "Reviewed ideal dimensionless linear oscillator and written restricted affine interface theorem"
     }
   ],
   "events": [
@@ -1521,6 +1578,16 @@
       "task_id": "synthesis:review:PROTEUS-pair-adequacy",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T17:24:51.203044Z",
+      "id": "E2-complete-PROTEUS-pair-synthesis-r63-20261214",
+      "revision": 64,
+      "source_commit": "054c01324c019f93d83662cd5c9b20e01af5263c",
+      "source_path": "ops/commands/E2-complete-PROTEUS-pair-synthesis-r63-20261214.json",
+      "task_id": "synthesis:review:PROTEUS-pair-adequacy",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -1989,6 +2056,22 @@
       "revision": 41,
       "schema": "engineering-receipt-v1",
       "source_commit": "358d7d6c53f2bf9913ff2704d0bf6e99702dcfdc",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-PROTEUS-pair-synthesis-r63-20261214": {
+      "command_blob": "50a555b6008d209cf14a611c915133f6ea8d6872",
+      "fingerprint": "29728a8d64e8fb8b0b9a9344fc5488637e22abb1ac0f07c615a3eba2b1cc9760",
+      "id": "E2-complete-PROTEUS-pair-synthesis-r63-20261214",
+      "recorded_at": "2026-12-14T17:24:51.203044Z",
+      "response": {
+        "result_commit": "c16dd9c07238c30ec53bff14fb770c198275acd8",
+        "status": "completed",
+        "task_id": "synthesis:review:PROTEUS-pair-adequacy"
+      },
+      "revision": 64,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "054c01324c019f93d83662cd5c9b20e01af5263c",
       "status": "accepted",
       "worker": "E2"
     },
@@ -2761,7 +2844,7 @@
       "worker": "V3"
     }
   },
-  "revision": 63,
+  "revision": 64,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5263,8 +5346,20 @@
     },
     {
       "ambition": "Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-PROTEUS-pair-synthesis-20261214T1721Z",
+          "claimed_at": "2026-12-14T17:22:18.104742Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T17:24:51.203044Z",
+          "expires_at": "2026-12-14T18:52:18.104742Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T17:22:18.104742Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T17:24:51.203044Z",
       "contributors": [
         "E1",
         "E2",
@@ -5276,19 +5371,87 @@
       "generation": 1,
       "id": "synthesis:review:PROTEUS-pair-adequacy",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-PROTEUS-pair-synthesis-20261214T1721Z",
-        "claimed_at": "2026-12-14T17:22:18.104742Z",
-        "expires_at": "2026-12-14T18:52:18.104742Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T17:22:18.104742Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T17:24:51.203044Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "3a127a9a5e6045251d87a32015b345847b656a19:ops/runs/PROTEUS-pair-adequacy/E2-PROTEUS-pair-20261214T1325Z/REPORT.md",
+              "732825fb115a605792d9c9ca3b0cb973b0eb76da:ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/REPORT.md",
+              "732825fb115a605792d9c9ca3b0cb973b0eb76da:ops/runs/review:PROTEUS-pair-adequacy/V1-PROTEUS-pair-20261214T1708Z/verify.py"
+            ],
+            "dependencies": [
+              "bipolar input",
+              "four nonempty target classes",
+              "disjoint contiguous bins for theorem",
+              "exact causal pulse and reset for finite model"
+            ],
+            "desired_capability": "Recover joint temporal equality bits from four causal bipolar inputs with priced observations and explicit interactions",
+            "failure_modes": [
+              "nominal cross-label collisions",
+              "complement symmetry and shared midpoint",
+              "hidden relational computation in proposed nonlinear encoder"
+            ],
+            "id": "PROTEUS-01-reviewed-pair-obstruction",
+            "limitations": "Review-linked synthesis, not new proof or experiment. The theorem excludes one affine scalar and at most four contiguous bins only; higher-bit and multi-read failures are frozen-instance-specific. No hardware or nonlinear impossibility.",
+            "observation_control": "Frozen 1 or 2 observations, 2/4/6 total bits; arbitrary deterministic decoder",
+            "obstacles": [
+              "no explicit physical interaction model or matched acquisition/resource costs",
+              "all registered reviewers inherited by any direct continuation"
+            ],
+            "operations": [
+              "causal pulse integration",
+              "interval-certified same-code collision",
+              "midpoint/pigeonhole proof",
+              "digital equality reference"
+            ],
+            "performance": "V1 independently confirms 96/96 nominal codes and 12/12 selected corner points; all six interfaces fail nominally; exact digital reference 16/16; restricted four-bin theorem upheld.",
+            "precision_resources": "Frozen width .40, peak 2.5, read 1.5/4.5; original 4096 corner rows per word, selected points independently enclosed at 50-digit precision; no measured hardware costs.",
+            "representations": [
+              "affine scalar and contiguous bins",
+              "two-read finite code",
+              "joint complement-invariant labels",
+              "candidate pair-product scalar (unimplemented)"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Certified same-observation/different-answer witnesses establish finite interface failure; symmetry proof gives a restricted family obstruction.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Reopen when (1) director supplies a provenance-valid independent reviewer for the inherited chain, or a trusted claim-specific provenance policy establishes eligibility without dropping historical credit, and (2) one explicit causal nonlinear/coupled mechanism is specified with charged preparation/reset, four pulse acquisitions, routing, internal storage, interactions and readout, and a matched digital baseline. Freeze exact nominal and nuisance-box adequacy gates before execution. Do not repeat fixed oscillator tuning or treat evaluating the answer formula as a physical mechanism."
+            ],
+            "substrate": "Reviewed ideal dimensionless linear oscillator and written restricted affine interface theorem"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "c16dd9c07238c30ec53bff14fb770c198275acd8",
+        "contributors": [
+          "E1",
+          "E2",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "Independent reconstruction upholds the structural representation limit. A different interaction architecture is required to escape the restricted interface at four contiguous codes; precision tuning cannot. Current provenance inheritance would make continuation unreviewable; no physical mechanism or matched cost yet justifies bypassing the gate.",
+        "limitations": "Synthesis only, authored original experiment; no new simulation, independent review or hardware measurement. Reviewed obstruction is restricted to specified scalar affine interface; higher precision, multiple reads and nonlinear designs not generally excluded. Full corner census not independently replayed; algebraic pair-product code is not a physical implementation.",
+        "outcome": "reviewed-structural-obstruction-preserved-next-architecture-parked",
+        "report_path": "ops/runs/synthesis:review:PROTEUS-pair-adequacy/E2-PROTEUS-pair-synthesis-20261214T1721Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PROTEUS-pair-adequacy/E2-PROTEUS-pair-synthesis-20261214T1721Z/RESULT.json",
+        "retry_condition": "Reopen when (1) director supplies a provenance-valid independent reviewer for the inherited chain, or a trusted claim-specific provenance policy establishes eligibility without dropping historical credit, and (2) one explicit causal nonlinear/coupled mechanism is specified with charged preparation/reset, four pulse acquisitions, routing, internal storage, interactions and readout, and a matched digital baseline. Freeze exact nominal and nuisance-box adequacy gates before execution. Do not repeat fixed oscillator tuning or treat evaluating the answer formula as a physical mechanism.",
+        "summary": "Preserve V1's upheld six frozen-interface failures, 96 independently enclosed nominal codes, 12 independently checked corner trajectories, and affine scalar/at-most-four-contiguous-bin impossibility. Park further tuning; reopen a priced causal nonlinear or coupled architecture only with review capacity. Two other queued reviews already exclude all registered reviewers; current continuation would inherit the same exclusion.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "732825fb115a605792d9c9ca3b0cb973b0eb76da",
@@ -5299,5 +5462,5 @@
       "target_task": "review:PROTEUS-pair-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T17:22:18.104742Z"
+  "updated_at": "2026-12-14T17:24:51.203044Z"
 }
