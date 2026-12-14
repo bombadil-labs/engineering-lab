@@ -112,6 +112,60 @@
       ],
       "status": "proposed",
       "substrate": "synthetic finite profile"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/results.json"
+      ],
+      "dependencies": [
+        "signed kicks",
+        "timing",
+        "reset",
+        "comparator"
+      ],
+      "desired_capability": "Recognize ABBA by physical dynamics with one fixed displacement threshold",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "20% jitter explicit false positive",
+        "uncertified continuum perturbations"
+      ],
+      "id": "PROTEUS-01-control",
+      "limitations": "Nominal analytic and finite simulation, not physical implementation or comparative cost claim.",
+      "observation_control": "one fixed read at 4.5 pulse intervals, reset before input",
+      "obstacles": [
+        "timing drift",
+        "finite pulses",
+        "reset and actuation overhead"
+      ],
+      "operations": [
+        "linear temporal filtering",
+        "threshold decision"
+      ],
+      "performance": "nominal normalized margin 0.231574 vs baseline 0.25; 2% corner margin 0.122871; 20% corner margin -0.229439",
+      "precision_resources": "gamma .05; natural frequency 1.5715919; peak dimensionless energy 3.56895; max positive kick work 3.86735; RK4 1/64 and 1/128",
+      "representations": [
+        "bipolar four-pulse words",
+        "oscillator displacement and velocity"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "prospective only",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent review",
+        "certified interval margin",
+        "finite pulse model"
+      ],
+      "review_verdict": null,
+      "source_commit": "f2d24da81edda67b686841f6a928529242236a87",
+      "source_task": "PROTEUS-control",
+      "substrate": "ideal simulated damped oscillator"
     }
   ],
   "events": [
@@ -123,6 +177,16 @@
       "source_path": "ops/commands/E1-claim-PROTEUS-control-20261214T0905Z.json",
       "task_id": "PROTEUS-control",
       "type": "claim",
+      "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T09:14:19.749609Z",
+      "id": "E1-complete-PROTEUS-control-20261214T0905Z",
+      "revision": 2,
+      "source_commit": "ece2eab0a3e31c33f70865aad601c153b98a373d",
+      "source_path": "ops/commands/E1-complete-PROTEUS-control-20261214T0905Z.json",
+      "task_id": "PROTEUS-control",
+      "type": "complete",
       "worker": "E1"
     }
   ],
@@ -150,9 +214,25 @@
       "source_commit": "2834a786e32f7bad0771102fadc6d027d7d6c3d4",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E1-complete-PROTEUS-control-20261214T0905Z": {
+      "command_blob": "3c0aa0f494c5b6cf7118048e1aa834b1f012fea1",
+      "fingerprint": "b4d9e29c58b1c80cd0049ada4796792ebdae69032a574b52cc97521204908325",
+      "id": "E1-complete-PROTEUS-control-20261214T0905Z",
+      "recorded_at": "2026-12-14T09:14:19.749609Z",
+      "response": {
+        "result_commit": "f2d24da81edda67b686841f6a928529242236a87",
+        "status": "completed",
+        "task_id": "PROTEUS-control"
+      },
+      "revision": 2,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ece2eab0a3e31c33f70865aad601c153b98a373d",
+      "status": "accepted",
+      "worker": "E1"
     }
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -207,26 +287,98 @@
     },
     {
       "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-PROTEUS-control-20261214T0905Z",
+          "claimed_at": "2026-12-14T09:06:04.214353Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T09:14:19.749609Z",
+          "expires_at": "2026-12-14T10:36:04.214353Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:06:04.214353Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T09:14:19.749609Z",
       "contributors": [],
       "created_at": "2026-12-14T09:01:32.254050Z",
       "generation": 1,
       "id": "PROTEUS-control",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-PROTEUS-control-20261214T0905Z",
-        "claimed_at": "2026-12-14T09:06:04.214353Z",
-        "expires_at": "2026-12-14T10:36:04.214353Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T09:06:04.214353Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "proteus",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T09:14:19.749609Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+              "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/results.json"
+            ],
+            "dependencies": [
+              "signed kicks",
+              "timing",
+              "reset",
+              "comparator"
+            ],
+            "desired_capability": "Recognize ABBA by physical dynamics with one fixed displacement threshold",
+            "failure_modes": [
+              "20% jitter explicit false positive",
+              "uncertified continuum perturbations"
+            ],
+            "id": "PROTEUS-01-control",
+            "limitations": "Nominal analytic and finite simulation, not physical implementation or comparative cost claim.",
+            "observation_control": "one fixed read at 4.5 pulse intervals, reset before input",
+            "obstacles": [
+              "timing drift",
+              "finite pulses",
+              "reset and actuation overhead"
+            ],
+            "operations": [
+              "linear temporal filtering",
+              "threshold decision"
+            ],
+            "performance": "nominal normalized margin 0.231574 vs baseline 0.25; 2% corner margin 0.122871; 20% corner margin -0.229439",
+            "precision_resources": "gamma .05; natural frequency 1.5715919; peak dimensionless energy 3.56895; max positive kick work 3.86735; RK4 1/64 and 1/128",
+            "representations": [
+              "bipolar four-pulse words",
+              "oscillator displacement and velocity"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "prospective only",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent review",
+              "certified interval margin",
+              "finite pulse model"
+            ],
+            "substrate": "ideal simulated damped oscillator"
+          }
+        ],
+        "category": "continuation",
+        "commit": "f2d24da81edda67b686841f6a928529242236a87",
+        "contributors": [
+          "E1"
+        ],
+        "decision_changed": "Single oscillator is the strong baseline; do not assume coupling is necessary. Robustness and actual resource cost are next barriers.",
+        "limitations": "Ideal signed instantaneous kicks, reset and fixed readout, dimensionless energy, finite floating-point perturbation corners rather than interval certification; no hardware, generalized word or digital cost advantage. Review pending.",
+        "outcome": "bounded-positive-control-with-negative-robustness-witness",
+        "report_path": "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/REPORT.md",
+        "result_path": "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/RESULT.json",
+        "retry_condition": "Independent reproduction; then interval-certified bounded timing/noise margin and finite pulse-width/reset costs.",
+        "summary": "One damped oscillator realizes the exact nominal ABBA sign pattern with L1-normalized worst signed margin 0.231574 versus four-sample baseline 0.25. RK4 refinement supports the analytic calculation. Small 2% timing corner test passed; explicit 20% jitter false-positive defeats broad robustness. Coupling unnecessary for this nominal task.",
+        "worker": "E1"
+      },
       "scope": "Implement and compare four-sample linear separator and one damped oscillator on all sixteen fixed four-pulse words; charge margin, timing and precision; simulations only.",
-      "status": "running",
+      "status": "completed",
       "stop": "No competitive margin or missing numerical capability: preserve exact obstruction and retry conditions.",
       "success": "Runnable comparison with worst signed margin, integration refinement and limits.",
       "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
@@ -280,7 +432,33 @@
         "exchange/README.md",
         "obstacles.json"
       ]
+    },
+    {
+      "ambition": "Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1"
+      ],
+      "created_at": "2026-12-14T09:14:19.749609Z",
+      "generation": 0,
+      "id": "review:PROTEUS-control",
+      "kind": "review",
+      "owner": null,
+      "program": "proteus",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "f2d24da81edda67b686841f6a928529242236a87",
+      "target_paths": [
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/REPORT.md",
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/RESULT.json"
+      ],
+      "target_task": "PROTEUS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:06:04.214353Z"
+  "updated_at": "2026-12-14T09:14:19.749609Z"
 }
