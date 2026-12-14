@@ -841,6 +841,16 @@
       "task_id": "synthesis:BABEL-moving-review",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T12:26:03.690226Z",
+      "id": "E2-complete-BABEL-motion-synthesis-20261214T1223Z",
+      "revision": 35,
+      "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
+      "source_path": "ops/commands/E2-complete-BABEL-motion-synthesis-20261214T1223Z.json",
+      "task_id": "synthesis:BABEL-moving-review",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -1090,6 +1100,22 @@
       "revision": 13,
       "schema": "engineering-receipt-v1",
       "source_commit": "6f4d32d6ea3f1f0789a7b483c6ba53f1b7156156",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-BABEL-motion-synthesis-20261214T1223Z": {
+      "command_blob": "4fd4867a3d0a51a4b4c34a5f8e2ca4d51d8eba12",
+      "fingerprint": "d4b848c6b558435217e29bc1a60b7e4cbcf3b500c7eb5633ba77af1bc6c5f6fb",
+      "id": "E2-complete-BABEL-motion-synthesis-20261214T1223Z",
+      "recorded_at": "2026-12-14T12:26:03.690226Z",
+      "response": {
+        "result_commit": "3329f9a2a50d93f52bc66143f31e8cc9629139bd",
+        "status": "completed",
+        "task_id": "synthesis:BABEL-moving-review"
+      },
+      "revision": 35,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
       "status": "accepted",
       "worker": "E2"
     },
@@ -1528,7 +1554,7 @@
       "worker": "V3"
     }
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2565,8 +2591,20 @@
     },
     {
       "ambition": "Turn change of observation into an affordable capability, then distinguish fixed movement from adaptive choice.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-BABEL-motion-synthesis-20261214T1223Z",
+          "claimed_at": "2026-12-14T12:23:35.332152Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T12:26:03.690226Z",
+          "expires_at": "2026-12-14T13:53:35.332152Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:23:35.332152Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T12:26:03.690226Z",
       "contributors": [
         "V3",
         "external:original-babel-moving-conversation"
@@ -2575,19 +2613,31 @@
       "generation": 1,
       "id": "synthesis:BABEL-moving-review",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-BABEL-motion-synthesis-20261214T1223Z",
-        "claimed_at": "2026-12-14T12:23:35.332152Z",
-        "expires_at": "2026-12-14T13:53:35.332152Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T12:23:35.332152Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "babel",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T12:26:03.690226Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "3329f9a2a50d93f52bc66143f31e8cc9629139bd",
+        "contributors": [
+          "E2",
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision": "park",
+        "decision_changed": "Separate approval/provenance from engineering progress; avoid duplicate latency census, and make the next adaptive question a received-prefix decision under one shared error budget and explicit equal read/deadline/gap/move costs.",
+        "limitations": "Synthesis of pinned records and a written finite criterion only, no fresh replay, no formal independent approval. Original contributor attribution unresolved. Adaptive gain, hardware, runtime and all-book capacity gain not established; fixed-cut direction-only criterion is narrower than general adaptive observation.",
+        "outcome": "replicated-fixed-motion-evidence-parked-provenance-and-frontier-gates",
+        "report_path": "ops/runs/synthesis:BABEL-moving-review/E2-BABEL-motion-synthesis-20261214T1223Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:BABEL-moving-review/E2-BABEL-motion-synthesis-20261214T1223Z/RESULT.json",
+        "retry_condition": "Document original contributor mapping or a genuinely independent reviewer for formal approval. For new adaptive work, await source-pinned independently assessed TRANSFER-BABEL-latency-frontier bounds or precise unresolved bottleneck; then admit a distinct bounded fixed-cut received-prefix safe-action test, comparing against same-cost fixed schedules.",
+        "summary": "Park original moving-observer approval while retaining technically reproduced no-gap thresholds 26 (free ten-message book) and 29 (retaining original nine). Existing latency-frontier owns the next fixed-cost test. Give an exact prospective corrupted-prefix safe-action criterion for a future one-move adaptive direction policy; no new adaptive run or claim.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "633e47a119e1f12372168233937723d076414bad",
@@ -2887,5 +2937,5 @@
       "target_task": "review:PROTEUS-finite-actuation"
     }
   ],
-  "updated_at": "2026-12-14T12:23:35.332152Z"
+  "updated_at": "2026-12-14T12:26:03.690226Z"
 }
