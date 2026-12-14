@@ -1,0 +1,85 @@
+{
+  "task_id": "PROTEUS-control",
+  "attempt_id": "E1-PROTEUS-control-20261214T0905Z",
+  "worker": "E1",
+  "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
+  "contributors": [
+    "E1"
+  ],
+  "summary": "One damped oscillator realizes the exact nominal ABBA sign pattern with L1-normalized worst signed margin 0.231574 versus four-sample baseline 0.25. RK4 refinement supports the analytic calculation. Small 2% timing corner test passed; explicit 20% jitter false-positive defeats broad robustness. Coupling unnecessary for this nominal task.",
+  "limitations": "Ideal signed instantaneous kicks, reset and fixed readout, dimensionless energy, finite floating-point perturbation corners rather than interval certification; no hardware, generalized word or digital cost advantage. Review pending.",
+  "outcome": "bounded-positive-control-with-negative-robustness-witness",
+  "evidence_class": "analytic nominal construction; executed finite word census and numerical RK4/refinement/corner diagnostics",
+  "commands_executed": [
+    "proteus() in local V8 isolate twice; all assertions passed"
+  ],
+  "replay_paths": [
+    "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+    "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/results.json"
+  ],
+  "resource_cost": "per execution 13824 RK4 steps, 6144 stress scores; no paid compute",
+  "counterevidence": "BBBA at 20% independent timing corners yields x=1.5178831636 > threshold 1.1927829054 even without noise.",
+  "decision_changed": "Single oscillator is the strong baseline; do not assume coupling is necessary. Robustness and actual resource cost are next barriers.",
+  "retry_condition": "Independent reproduction; then interval-certified bounded timing/noise margin and finite pulse-width/reset costs.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "read scoped method; prospective quantized output collision, not executed transfer"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "PROTEUS-01-control",
+      "desired_capability": "Recognize ABBA by physical dynamics with one fixed displacement threshold",
+      "representations": [
+        "bipolar four-pulse words",
+        "oscillator displacement and velocity"
+      ],
+      "operations": [
+        "linear temporal filtering",
+        "threshold decision"
+      ],
+      "substrate": "ideal simulated damped oscillator",
+      "observation_control": "one fixed read at 4.5 pulse intervals, reset before input",
+      "performance": "nominal normalized margin 0.231574 vs baseline 0.25; 2% corner margin 0.122871; 20% corner margin -0.229439",
+      "precision_resources": "gamma .05; natural frequency 1.5715919; peak dimensionless energy 3.56895; max positive kick work 3.86735; RK4 1/64 and 1/128",
+      "dependencies": [
+        "signed kicks",
+        "timing",
+        "reset",
+        "comparator"
+      ],
+      "demonstrations": [
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+        "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/results.json"
+      ],
+      "failure_modes": [
+        "20% jitter explicit false positive",
+        "uncertified continuum perturbations"
+      ],
+      "obstacles": [
+        "timing drift",
+        "finite pulses",
+        "reset and actuation overhead"
+      ],
+      "retry_conditions": [
+        "independent review",
+        "certified interval margin",
+        "finite pulse model"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "prospective only"
+        }
+      ],
+      "limitations": "Nominal analytic and finite simulation, not physical implementation or comparative cost claim."
+    }
+  ]
+}
