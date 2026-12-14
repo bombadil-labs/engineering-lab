@@ -1049,6 +1049,16 @@
       "task_id": "review:TRANSFER-BABEL-latency-frontier",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T13:47:21.835316Z",
+      "id": "E3-claim-BABEL-frontier-synthesis-r42-20261214T1346Z",
+      "revision": 43,
+      "source_commit": "9f55f7ade7f68c64593012a19957b3ebc62ce850",
+      "source_path": "ops/commands/E3-claim-BABEL-frontier-synthesis-r42-20261214T1346Z.json",
+      "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1439,6 +1449,29 @@
       "revision": 17,
       "schema": "engineering-receipt-v1",
       "source_commit": "ec8dd45b12021b586ff90bc35e78f5377cccafd1",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-BABEL-frontier-synthesis-r42-20261214T1346Z": {
+      "command_blob": "bd7a8dc0d00d416472b30a105bc986d71cf52fb4",
+      "fingerprint": "8f6eae6910aa2cb4dc7350afa35d541bd291be207fd099be6e729b5fde2f32a7",
+      "id": "E3-claim-BABEL-frontier-synthesis-r42-20261214T1346Z",
+      "recorded_at": "2026-12-14T13:47:21.835316Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-BABEL-frontier-synthesis-20261214T1346Z",
+          "claimed_at": "2026-12-14T13:47:21.835316Z",
+          "expires_at": "2026-12-14T15:17:21.835316Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T13:47:21.835316Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 43,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9f55f7ade7f68c64593012a19957b3ebc62ce850",
       "status": "accepted",
       "worker": "E3"
     },
@@ -1884,7 +1917,7 @@
       "worker": "V3"
     }
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3580,15 +3613,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T13:33:33.613732Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-BABEL-frontier-synthesis-20261214T1346Z",
+        "claimed_at": "2026-12-14T13:47:21.835316Z",
+        "expires_at": "2026-12-14T15:17:21.835316Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T13:47:21.835316Z",
+        "worker": "E3"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2e4ac09857e3c76180100bd9b8206683866329fe",
@@ -3599,5 +3639,5 @@
       "target_task": "review:TRANSFER-BABEL-latency-frontier"
     }
   ],
-  "updated_at": "2026-12-14T13:33:33.613732Z"
+  "updated_at": "2026-12-14T13:47:21.835316Z"
 }
