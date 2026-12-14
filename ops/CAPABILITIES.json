@@ -111,5 +111,59 @@
     ],
     "status": "proposed",
     "substrate": "synthetic finite profile"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/proteus.js",
+      "ops/runs/PROTEUS-control/E1-PROTEUS-control-20261214T0905Z/results.json"
+    ],
+    "dependencies": [
+      "signed kicks",
+      "timing",
+      "reset",
+      "comparator"
+    ],
+    "desired_capability": "Recognize ABBA by physical dynamics with one fixed displacement threshold",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "20% jitter explicit false positive",
+      "uncertified continuum perturbations"
+    ],
+    "id": "PROTEUS-01-control",
+    "limitations": "Nominal analytic and finite simulation, not physical implementation or comparative cost claim.",
+    "observation_control": "one fixed read at 4.5 pulse intervals, reset before input",
+    "obstacles": [
+      "timing drift",
+      "finite pulses",
+      "reset and actuation overhead"
+    ],
+    "operations": [
+      "linear temporal filtering",
+      "threshold decision"
+    ],
+    "performance": "nominal normalized margin 0.231574 vs baseline 0.25; 2% corner margin 0.122871; 20% corner margin -0.229439",
+    "precision_resources": "gamma .05; natural frequency 1.5715919; peak dimensionless energy 3.56895; max positive kick work 3.86735; RK4 1/64 and 1/128",
+    "representations": [
+      "bipolar four-pulse words",
+      "oscillator displacement and velocity"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "prospective only",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent review",
+      "certified interval margin",
+      "finite pulse model"
+    ],
+    "review_verdict": null,
+    "source_commit": "f2d24da81edda67b686841f6a928529242236a87",
+    "source_task": "PROTEUS-control",
+    "substrate": "ideal simulated damped oscillator"
   }
 ]
