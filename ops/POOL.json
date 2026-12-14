@@ -2203,6 +2203,16 @@
       "task_id": "review:LATCH-replay-adequacy",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T21:33:33.753773Z",
+      "id": "V2-checkpoint-LATCH-r95-corrected-20261214",
+      "revision": 96,
+      "source_commit": "0ae59f4345064e5f1fafcd2ca7f08623c84454d6",
+      "source_path": "ops/commands/V2-checkpoint-LATCH-r95-corrected-20261214.json",
+      "task_id": "review:LATCH-replay-adequacy",
+      "type": "checkpoint",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -3617,6 +3627,35 @@
       "status": "rejected",
       "worker": "V2"
     },
+    "V2-checkpoint-LATCH-r95-corrected-20261214": {
+      "command_blob": "2d281bac27f56c2658eb99a44ae5d250dfb6a9ab",
+      "fingerprint": "1ed6ed82930209e3ebcec36563741989114da878de2ccd8d4b889ea091ba4d6d",
+      "id": "V2-checkpoint-LATCH-r95-corrected-20261214",
+      "recorded_at": "2026-12-14T21:33:33.753773Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-LATCH-review-r94-20261214",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RECONSTRUCTION.md",
+              "commit": "bc5f3bb11edbef6e48b741d913cadf5e06400f1d"
+            }
+          ],
+          "claimed_at": "2026-12-14T21:30:49.068677Z",
+          "expires_at": "2026-12-14T23:03:33.753773Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T21:33:33.753773Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:LATCH-replay-adequacy"
+      },
+      "revision": 96,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0ae59f4345064e5f1fafcd2ca7f08623c84454d6",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-checkpoint-LOOM-r86-20261214": {
       "command_blob": "f6650580fcc2300f6b03dfdf527c0319456ad681",
       "fingerprint": "c94bc45af58238fc07173d57146b100d8e1af8427f15cd57c056cf9d39d3f66d",
@@ -4181,7 +4220,7 @@
       "worker": "V3"
     }
   },
-  "revision": 95,
+  "revision": 96,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7837,10 +7876,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V2-LATCH-review-r94-20261214",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RECONSTRUCTION.md",
+            "commit": "bc5f3bb11edbef6e48b741d913cadf5e06400f1d"
+          }
+        ],
         "claimed_at": "2026-12-14T21:30:49.068677Z",
-        "expires_at": "2026-12-14T23:00:49.068677Z",
+        "expires_at": "2026-12-14T23:03:33.753773Z",
         "generation": 1,
-        "progress_at": "2026-12-14T21:30:49.068677Z",
+        "progress_at": "2026-12-14T21:33:33.753773Z",
         "worker": "V2"
       },
       "program": "latch",
@@ -7858,5 +7903,5 @@
       "target_task": "LATCH-replay-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T21:30:49.068677Z"
+  "updated_at": "2026-12-14T21:33:33.753773Z"
 }
