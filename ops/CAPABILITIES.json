@@ -165,5 +165,60 @@
     "source_commit": "f2d24da81edda67b686841f6a928529242236a87",
     "source_task": "PROTEUS-control",
     "substrate": "ideal simulated damped oscillator"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js",
+      "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/results.json"
+    ],
+    "dependencies": [
+      "full ballot co-approval structure",
+      "strict utility gain",
+      "weak quota equality"
+    ],
+    "desired_capability": "Certify coalitional stability before minimizing temporal recourse",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "tally-only certification",
+      "singleton-only alternative restriction",
+      "strict instead of weak quota"
+    ],
+    "id": "POLIS-01-static-control",
+    "limitations": "Finite synthetic static experiment; not independent review or full domain enumeration.",
+    "observation_control": "synthetic static six-voter, five-project, two-seat profiles",
+    "obstacles": [
+      "temporal recourse not yet tested",
+      "no universal sufficiency for compressed summaries"
+    ],
+    "operations": [
+      "coalition enumeration",
+      "alternative-first counting",
+      "blocking witness",
+      "summary collision"
+    ],
+    "performance": "22,330 dual checks, zero disagreement; 3,343 strict-quota mutant differences; exact alternative-first equivalence",
+    "precision_resources": "exact bitmask and integer quota; <=63*15 vs 15 candidate checks per committee, no runtime advantage measured",
+    "representations": [
+      "approval ballot masks",
+      "fixed committee",
+      "strict-improver sets"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "applied exact summary/answer collision grouping to tally plus committee; independent review pending",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent reproduction",
+      "reviewed synthesis before one-edit recourse"
+    ],
+    "review_verdict": null,
+    "source_commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+    "source_task": "POLIS-control",
+    "substrate": "exact finite JavaScript integer computation"
   }
 ]
