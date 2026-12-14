@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T15:41:41.506059Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 53
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5027593562ce99ead15517951d5be4379b321f69/ops/POOL.json)
+Observed: 2026-12-14T16:16:30.130890Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 54
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f80f9d37db2d6967a25513a42035c17ba493e825/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:POLIS-one-edit-recourse | running / 4h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:POLIS-one-edit-recourse | ready / 4h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PROTEUS-pair-adequacy | ready / 2h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 1h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -24,7 +24,7 @@ Observed: 2026-12-14T15:41:41.506059Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 26, 'complete': 25, 'propose': 2}.
+Accepted command counts: {'claim': 26, 'complete': 25, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
