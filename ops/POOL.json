@@ -1039,6 +1039,16 @@
       "task_id": "PROTEUS-pair-adequacy",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T13:33:33.613732Z",
+      "id": "V2-complete-BABEL-latency-frontier-20261214T1327Z",
+      "revision": 42,
+      "source_commit": "f6ec04d12a453937b4c761d29818f5b9bb269abe",
+      "source_path": "ops/commands/V2-complete-BABEL-latency-frontier-20261214T1327Z.json",
+      "task_id": "review:TRANSFER-BABEL-latency-frontier",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -1724,6 +1734,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-BABEL-latency-frontier-20261214T1327Z": {
+      "command_blob": "3969f832a7956be4134e6661404c0c1614f0d13d",
+      "fingerprint": "9a66eb82eb8b0fd1a81ee3e8082e0b848d72f7a54e9386154583e878bf030a52",
+      "id": "V2-complete-BABEL-latency-frontier-20261214T1327Z",
+      "recorded_at": "2026-12-14T13:33:33.613732Z",
+      "response": {
+        "result_commit": "2e4ac09857e3c76180100bd9b8206683866329fe",
+        "status": "completed",
+        "task_id": "review:TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 42,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f6ec04d12a453937b4c761d29818f5b9bb269abe",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-PROTEUS-review-20261214T0932Z": {
       "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
       "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
@@ -1858,7 +1884,7 @@
       "worker": "V3"
     }
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3340,8 +3366,20 @@
     },
     {
       "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-BABEL-latency-frontier-20261214T1327Z",
+          "claimed_at": "2026-12-14T13:29:10.396561Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T13:33:33.613732Z",
+          "expires_at": "2026-12-14T14:59:10.396561Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T13:29:10.396561Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T13:33:33.613732Z",
       "contributors": [
         "E3",
         "V1",
@@ -3352,19 +3390,33 @@
       "generation": 1,
       "id": "review:TRANSFER-BABEL-latency-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-BABEL-latency-frontier-20261214T1327Z",
-        "claimed_at": "2026-12-14T13:29:10.396561Z",
-        "expires_at": "2026-12-14T14:59:10.396561Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T13:29:10.396561Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "cross-lab",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T13:33:33.613732Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "2e4ac09857e3c76180100bd9b8206683866329fe",
+        "contributors": [
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision_changed": "Preserve local frontier as technically replicated: choice of schedule can recover joint capacity, and pricing elapsed versus reads changes interpretation. No approval or historical provenance promotion.",
+        "limitations": "Finite declared fixed known-gap/orientation model; source JS inspected, not executed; summary fingerprints not full graph identity. No adaptive/asymptotic/hardware or independently approved claim.",
+        "outcome": "exact finite technical replication; independence inconclusive",
+        "report_path": "ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/REPORT.md",
+        "result_path": "ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/RESULT.json",
+        "retry_condition": "Durable contributor attribution or demonstrably independent reviewer of exact claim; avoid duplicate replay alone.",
+        "summary": "Independent direct Hamming C++ replay matches all 309 schedule maxima and graph-count fingerprints; one-gap ten-message joint witness independently verified, old fixed cut optimum nine. Original moving provenance unresolved; technical replication only.",
+        "verdict": "inconclusive",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
@@ -3515,7 +3567,37 @@
         "ops/runs/PROTEUS-pair-adequacy/E2-PROTEUS-pair-20261214T1325Z/RESULT.json"
       ],
       "target_task": "PROTEUS-pair-adequacy"
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T13:33:33.613732Z",
+      "generation": 0,
+      "id": "synthesis:review:TRANSFER-BABEL-latency-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "2e4ac09857e3c76180100bd9b8206683866329fe",
+      "target_paths": [
+        "ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/REPORT.md",
+        "ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/RESULT.json"
+      ],
+      "target_task": "review:TRANSFER-BABEL-latency-frontier"
     }
   ],
-  "updated_at": "2026-12-14T13:29:54.632417Z"
+  "updated_at": "2026-12-14T13:33:33.613732Z"
 }
