@@ -1,3 +1,7 @@
+# Current operating policy (December 14, 2026)
+
+Read [ops/WORKFORCE.md](ops/WORKFORCE.md), [director briefing](ops/DIRECTOR.md) and [migration](ops/MIGRATION.md) first. They supersede the single-scout bootstrap instructions below; scientific/program evidence is retained.
+
 # Working in Engineering Lab
 
 Orchestrating in T3 Code? Start with [HANDOFF.md](HANDOFF.md) and

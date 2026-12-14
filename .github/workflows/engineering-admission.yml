@@ -1,0 +1,40 @@
+name: Engineering Lab admission
+on:
+  push:
+    branches:
+      - main
+      - 'ops/commands-*'
+    paths:
+      - 'ops/commands/*.json'
+      - 'ops/CONTROL.json'
+      - 'ops/BOOTSTRAP.json'
+      - 'ops/host.py'
+      - 'ops/engine.py'
+      - '.github/workflows/engineering-admission.yml'
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: engineering-lab-admission-v1
+  cancel-in-progress: false
+jobs:
+  admit:
+    if: >-
+      github.repository == 'bombadil-labs/engineering-lab' &&
+      github.repository_id == '1495584361' &&
+      github.event.repository.visibility == 'public' &&
+      github.actor == 'mbilokonsky' &&
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/ops/commands-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 ops/host.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

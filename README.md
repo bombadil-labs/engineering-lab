@@ -10,10 +10,7 @@ can do under real constraints.
 
 ## Taking over in T3 Code?
 
-Start with the [orchestrator handoff](HANDOFF.md), [operator log](ops/STATE.md)
-and [worker notes](ops/CHAT.md). T3 Code directs the lab. Scheduled ChatGPT
-jobs execute worker assignments. The [idea-worker design](https://github.com/bombadil-labs/engineering-lab/issues/3)
-is the first T3 task. For a draft brief run `python3 lab.py brief babel-review`.
+Start with the [director briefing](ops/DIRECTOR.md), [workforce policy](ops/WORKFORCE.md), [orchestrator handoff](HANDOFF.md) and [migration checkpoint](ops/MIGRATION.md). T3 Code directs the lab. The trusted local gateway and immutable receipts govern scheduled worker assignments. The older idea-worker design is historical context. For a draft brief run `python3 lab.py brief babel-review`.
 This prints a draft without dispatching a worker.
 
 ## Try the first prototype
@@ -46,5 +43,4 @@ invitation to retry a particular test, never an automatic promotion.
 
 Start with [a brief](CONTRIBUTING.md), bring a prototype, or try breaking one.
 Use the [exchange](exchange/README.md) to locate a method or draft a research
-question. Each lab owns its evidence and its decisions. This scaffold runs
-locally. It schedules no workers, writes no upstream state and requires no hosted services.
+question. Each lab owns its evidence and its decisions. Local prototypes and tests need no hosted services. The public repository's separate trusted-main gateway coordinates the new workforce; actual scheduler execution is verified separately.

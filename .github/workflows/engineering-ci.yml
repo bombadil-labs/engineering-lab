@@ -1,0 +1,16 @@
+name: Engineering Lab verification
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.repository == 'bombadil-labs/engineering-lab' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 programs/babel/nine_messages.py
