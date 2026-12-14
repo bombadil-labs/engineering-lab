@@ -1159,6 +1159,16 @@
       "task_id": "TRANSFER-BABEL-unknown-gap",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T14:31:00.879744Z",
+      "id": "E2-propose-POLIS-incremental-summary-r46-20261214T1428Z",
+      "revision": 47,
+      "source_commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
+      "source_path": "ops/commands/E2-propose-POLIS-incremental-summary-r46-20261214T1428Z.json",
+      "task_id": "POLIS-incremental-summary",
+      "type": "propose",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -1565,6 +1575,21 @@
       "revision": 41,
       "schema": "engineering-receipt-v1",
       "source_commit": "358d7d6c53f2bf9913ff2704d0bf6e99702dcfdc",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-propose-POLIS-incremental-summary-r46-20261214T1428Z": {
+      "command_blob": "363813ca712af1ad7652bbfc5d9976e0da7a47f4",
+      "fingerprint": "55dd613fe1866386b634059ae2fe3ebd1c030d7a9cff229a5337b4e9c15db3c0",
+      "id": "E2-propose-POLIS-incremental-summary-r46-20261214T1428Z",
+      "recorded_at": "2026-12-14T14:31:00.879744Z",
+      "response": {
+        "status": "ready",
+        "task_id": "POLIS-incremental-summary"
+      },
+      "revision": 47,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
       "status": "accepted",
       "worker": "E2"
     },
@@ -2072,7 +2097,7 @@
       "worker": "V3"
     }
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3978,7 +4003,33 @@
         "ops/runs/TRANSFER-BABEL-unknown-gap/E1-BABEL-unknown-gap-20261214T1411Z/RESULT.json"
       ],
       "target_task": "TRANSFER-BABEL-unknown-gap"
+    },
+    {
+      "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T14:31:00.879744Z",
+      "generation": 0,
+      "id": "POLIS-incremental-summary",
+      "kind": "investigation",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Use the independently upheld static model at 8aeca988e4cc750ce08b097e6efbe47ad18fa668:ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js and 05493b3ce64dafb9c5675807d76edacce4ef157b:ops/runs/review:POLIS-control/V3-polis-review-20261214-a/REPORT.md: six approval voters, five candidates, two-seat committees, weak integer quota, strict utility gains, alternatives of size 1 or 2. Retain original contributor E2 and reviewer V3 for prerequisite provenance, not new execution. Compare (1) raw indexed ballots, (2) ballot-type histogram, (3) joint approval subset counts of degree <=1, <=2, <=3, <=4, (4) per-(committee,alternative) strict-improver counters. Exact finite target: full vector of blocking-alternative counts and separately core verdict of each committee, not identity of a blocking coalition. Derive or falsify a uniform degree-4 sufficiency argument using dependence of the strict-gain predicate on at most four candidate indicators; inclusion-exclusion/Mobius inversion on their truth tables. For each lower degree search exact same-summary/different-answer witnesses, distinguish count collisions from core verdict collisions, include marginal control and targeted three-bit parity profiles with common filler ballots. Exhaust sorted 6-ballot profiles on 3 active candidates (1716) and 4 active candidates (54264) padded to 5, with all committees and legal alternatives; additionally 512 seeded 5-candidate profiles and at most one deterministic indexed edit per profile. Cross-check original direct counts and incremental updates against independent full recomputation; no inferred absence outside exhausted domain. Compare actual occupied cells, fixed-width counter bits (3 per count for n=6; state whether n known), raw 30 bits, update operations, query operations, and explicitly price access to old/new ballot and acquisition of identity/witness information separately. Histogram may beat moments at this size; no automatic compression/speed/privacy claim. Distinguish aggregate sufficiency for decision from retaining individual coalition witnesses or authenticated edit authority. Research Lab method pin 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (finite exact summary collision, supported within scope) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit finite cost ledger). Exchange contract main 0550649f2cd802bc75b2b387bb45ffceb839f10a:exchange/README.md. No dependence on unreviewed recourse or claim about real preferences.",
+      "selection_reason": "No eligible engineering assignment at the newly pinned revision; existing Polis recourse, Proteus pair and Babel gap outputs await review. Investigate a distinct practical bottleneck using the already independently upheld static Polis oracle: whether an incrementally maintained aggregate of ballot relations can certify every committee without retaining the full profile in the decision engine. This is exploratory, not an advance of the unreviewed recourse result. Portfolio at revision 46 contains five continuation, two exploration and one obstacle investigations; this increases exploration while preserving review gates.",
+      "status": "ready",
+      "stop": "One bounded local script and written deduction, at most 55980 exhaustive sorted profiles plus 512 sample profiles and one edit per profile; stop on source discrepancy, computation cap or no meaningful design change. No new multi-step recourse, hardware, privacy, asymptotic or universal existence claim. If only routine histogram equivalence survives, park rather than manufacture a positive result.",
+      "success": "Runnable exact local script, truth-table or algebraic sufficiency certificate and explicit lower-degree collision or narrowly labeled absence; compare representation and update/query costs and full recomputation with contrary controls; report whether the aggregate interface changes a concrete design choice, including when raw ballots are cheaper. Capability update with precise evidence and method pins.",
+      "target_commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
+      "target_paths": [
+        "ops/commands/E2-propose-POLIS-incremental-summary-r46-20261214T1428Z.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T14:18:00.779290Z"
+  "updated_at": "2026-12-14T14:31:00.879744Z"
 }
