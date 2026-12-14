@@ -27,13 +27,15 @@ def dt(s):
 def iso(d): return d.astimezone(timezone.utc).isoformat().replace('+00:00','Z')
 def exactid(s): return isinstance(s,str) and ID.fullmatch(s) is not None
 
-def reviewer_candidates(registry, contributors):
-    """Only the contributor filter. Ownership and independence still need checks."""
+def reviewer_candidates(registry, contributors, *, state=None, task=None, policy=None):
+    """Contributor screen, not ownership, runtime or independence certification."""
+    from review_provenance import cleared_record
     excluded = set(contributors)
     return sorted(worker for worker, record in registry.items()
                   if record['role'] == 'reviewer'
-                  and worker not in excluded
-                  and excluded.isdisjoint(record.get('legacy_aliases', [])))
+                  and ((worker not in excluded and excluded.isdisjoint(record.get('legacy_aliases', [])))
+                       or (state is not None and task is not None
+                           and cleared_record(state,task,policy,worker,registry))))
 
 def fresh_task(packet, now):
     require(exactid(packet.get('id')) and packet.get('kind') in KINDS,'Invalid task identity/kind')
@@ -109,6 +111,12 @@ def finish(s,t,o,a,now):
         require(body.get('independence')=='independent-reconstruction' or body['verdict'] in {'inconclusive','blocked'},
                 'Unverified independence cannot approve')
         require(body.get('reviewed_target_commit')==t['target_commit'],'Review exact target changed')
+        adjudication=o.get('review_adjudication')
+        if adjudication:
+            require(body.get('adjudication_id')==adjudication['id']
+                    and body.get('independence_scope')==adjudication['scope'],
+                    'Preserve exact scoped independence adjudication in result')
+            r['review_adjudication']=deepcopy(adjudication)
         r['verdict']=body['verdict']
     t.update(status='completed',owner=None,result=r,completed_at=now)
     t['attempts'].append({**deepcopy(o),'disposition':'completed','ended_at':now})
@@ -193,14 +201,22 @@ def apply(old,c,w,control,now,facts=None):
             count=sum(x['status']=='running' and (x['kind']=='review')==(role=='reviewer') for x in s['tasks'])
             require(count<budget['max_reviews' if role=='reviewer' else 'max_investigations'],'Admission capacity')
             if role=='reviewer':
-                require(w in reviewer_candidates(registry, t['contributors']),
+                require(w in reviewer_candidates(registry, t['contributors'], state=s, task=t,
+                                                  policy=control.get('claim_provenance')),
                         'Actual contributor conflict')
+                from review_provenance import cleared_record
+                adjudication=cleared_record(s,t,control.get('claim_provenance'),w,registry)
                 ind=d.get('independence') or {}
                 require(ind.get('checked') is True and ind.get('target_commit')==t['target_commit']
                         and isinstance(ind.get('basis'),str) and len(ind['basis'])>=20,'Exact independence assessment required')
             t['generation']+=1
             t['owner']={'worker':w,'attempt_id':c['attempt_id'],'generation':t['generation'],
                         'claimed_at':now,'progress_at':now,'expires_at':iso(dt(now)+timedelta(minutes=budget['lease_minutes']))}
+            if role=='reviewer' and adjudication:
+                require(ind.get('adjudication_id')==adjudication['id']
+                        and ind.get('no_material_contribution') is True,
+                        'Exact claim-level adjudication and personal conflict disclosure required')
+                t['owner']['review_adjudication']=adjudication
             t['status']='running';response={'task_id':t['id'],'status':'running','owner':deepcopy(t['owner'])}
         elif typ in {'heartbeat','checkpoint'}:
             o=owned(t,w,c,now)
@@ -211,7 +227,14 @@ def apply(old,c,w,control,now,facts=None):
             o['expires_at']=iso(dt(now)+timedelta(minutes=budget['lease_minutes']))
             response={'task_id':t['id'],'status':'running','owner':deepcopy(o)}
         elif typ=='complete':
-            o=owned(t,w,c,now);response=finish(s,t,o,facts.get('artifact'),now)
+            o=owned(t,w,c,now)
+            if o.get('review_adjudication'):
+                from review_provenance import cleared_record
+                current=cleared_record(s,t,control.get('claim_provenance'),w,registry)
+                require(current==o['review_adjudication'] or
+                        (facts.get('artifact') or {}).get('result',{}).get('verdict') in {'inconclusive','blocked'},
+                        'Changed provenance requires non-approval or fresh assessment')
+            response=finish(s,t,o,facts.get('artifact'),now)
         elif typ in {'recover','recover_complete'}:
             o=t.get('owner') or {}
             require(t['status']=='running' and o.get('attempt_id')==c.get('attempt_id')
@@ -219,6 +242,12 @@ def apply(old,c,w,control,now,facts=None):
             require(dt(o['expires_at'])<=dt(now) and (dt(now)-dt(o['progress_at'])).total_seconds()>=budget['stalled_minutes']*60,
                     'Recovery not due; expiry is not process death')
             if typ=='recover_complete':
+                if o.get('review_adjudication'):
+                    from review_provenance import cleared_record
+                    current=cleared_record(s,t,control.get('claim_provenance'),o['worker'],registry)
+                    require(current==o['review_adjudication'] or
+                            (facts.get('artifact') or {}).get('result',{}).get('verdict') in {'inconclusive','blocked'},
+                            'Changed provenance requires non-approval or fresh assessment')
                 response=finish(s,t,o,facts.get('artifact'),now);response['recovered_by']=w
             else:
                 observation=facts.get('inventory') or {}
