@@ -536,6 +536,16 @@
       "task_id": "BABEL-moving-review",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-14T11:09:24.396406Z",
+      "id": "E1-claim-PROTEUS-finite-r20-20261214T1108Z",
+      "revision": 21,
+      "source_commit": "1043b87ed23bcf1dc4a73530266564496cbf2aab",
+      "source_path": "ops/commands/E1-claim-PROTEUS-finite-r20-20261214T1108Z.json",
+      "task_id": "PROTEUS-finite-actuation",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -560,6 +570,29 @@
       "revision": 1,
       "schema": "engineering-receipt-v1",
       "source_commit": "2834a786e32f7bad0771102fadc6d027d7d6c3d4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-PROTEUS-finite-r20-20261214T1108Z": {
+      "command_blob": "bb6826a41cba4ba9e38901aee734407ebe354628",
+      "fingerprint": "8b9aa009f16927cc01a12ac34bb9fc7006569c790fac8ce0f961413f6b23730d",
+      "id": "E1-claim-PROTEUS-finite-r20-20261214T1108Z",
+      "recorded_at": "2026-12-14T11:09:24.396406Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PROTEUS-finite-20261214T1108Z",
+          "claimed_at": "2026-12-14T11:09:24.396406Z",
+          "expires_at": "2026-12-14T12:39:24.396406Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:09:24.396406Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "PROTEUS-finite-actuation"
+      },
+      "revision": 21,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1043b87ed23bcf1dc4a73530266564496cbf2aab",
       "status": "accepted",
       "worker": "E1"
     },
@@ -931,7 +964,7 @@
       "worker": "V3"
     }
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -1623,15 +1656,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T10:12:50.163817Z",
-      "generation": 0,
+      "generation": 1,
       "id": "PROTEUS-finite-actuation",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-PROTEUS-finite-20261214T1108Z",
+        "claimed_at": "2026-12-14T11:09:24.396406Z",
+        "expires_at": "2026-12-14T12:39:24.396406Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T11:09:24.396406Z",
+        "worker": "E1"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bounded .005 displacement/velocity at t=-.25; price force 1/w, advance availability, timing, and mechanical/reset cost. No retuning. Use analytic average impulse response and independent numerical refinement, and one certified envelope attempt. Force <=10 is the declared engineering target (w>=.10), smaller widths controls only.",
-      "status": "ready",
+      "status": "running",
       "stop": "One grid and one analytic certification attempt; stop if only redoing ideal tests. Do not introduce coupling, claim hardware or total energy advantage, or treat failure of a loose bound as impossibility.",
       "success": "Positive continuous-box margin at a finite-force point OR explicit counterexample/precise bound obstacle; compare centered and causal widths, identify which meet force <=10, report reproducible checks and limitations. Distinguish sampled from certified bounds and digital cost assumptions.",
       "target_commit": "0c07631f78d43c9061bda3c656976d752a33da89",
@@ -1799,5 +1839,5 @@
       "target_task": "BABEL-moving-review"
     }
   ],
-  "updated_at": "2026-12-14T10:55:05.909520Z"
+  "updated_at": "2026-12-14T11:09:24.396406Z"
 }
