@@ -2213,6 +2213,16 @@
       "task_id": "review:LATCH-replay-adequacy",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T21:35:13.193904Z",
+      "id": "V2-complete-LATCH-r96-20261214",
+      "revision": 97,
+      "source_commit": "7a303f4497b050b7306a890999c1e6a0f3aea6da",
+      "source_path": "ops/commands/V2-complete-LATCH-r96-20261214.json",
+      "task_id": "review:LATCH-replay-adequacy",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -3954,6 +3964,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-LATCH-r96-20261214": {
+      "command_blob": "56d221e2a7dab582e4fecde4e6e60e28baf12cf7",
+      "fingerprint": "8b60db70cf4f282f4b84dde7bddb5c23fb7ff980c7071c88dbca38025871ef35",
+      "id": "V2-complete-LATCH-r96-20261214",
+      "recorded_at": "2026-12-14T21:35:13.193904Z",
+      "response": {
+        "result_commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+        "status": "completed",
+        "task_id": "review:LATCH-replay-adequacy"
+      },
+      "revision": 97,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7a303f4497b050b7306a890999c1e6a0f3aea6da",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-LOOM-r87-20261214": {
       "command_blob": "6c35444a4ff387b315d345d57207c50b68677946",
       "fingerprint": "37557d7c067bda5447a89fe853fe87e80b6fed6e3b5cb20d43217ffbd7a0d07a",
@@ -4220,7 +4246,7 @@
       "worker": "V3"
     }
   },
-  "revision": 96,
+  "revision": 97,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7865,8 +7891,26 @@
     },
     {
       "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-LATCH-review-r94-20261214",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RECONSTRUCTION.md",
+              "commit": "bc5f3bb11edbef6e48b741d913cadf5e06400f1d"
+            }
+          ],
+          "claimed_at": "2026-12-14T21:30:49.068677Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T21:35:13.193904Z",
+          "expires_at": "2026-12-14T23:03:33.753773Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T21:33:33.753773Z",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T21:35:13.193904Z",
       "contributors": [
         "E2"
       ],
@@ -7874,25 +7918,30 @@
       "generation": 1,
       "id": "review:LATCH-replay-adequacy",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-LATCH-review-r94-20261214",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RECONSTRUCTION.md",
-            "commit": "bc5f3bb11edbef6e48b741d913cadf5e06400f1d"
-          }
-        ],
-        "claimed_at": "2026-12-14T21:30:49.068677Z",
-        "expires_at": "2026-12-14T23:03:33.753773Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T21:33:33.753773Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "latch",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T21:35:13.193904Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+        "contributors": [
+          "E2",
+          "V2"
+        ],
+        "decision_changed": "Exact state compression follows restriction of admissible histories, not expiry or age; operation closure and crash semantics are independent constraints.",
+        "limitations": "One authenticated sender, N=8, fixed known admission window, immutable IDs and payloads, atomic primary effect+membership model. General finite count formula proved; cache results limited to frozen domain. Written crash countermodel, not integration test. No response replay, multiwriter, ID reuse, throughput, production semantics or novelty claim. Author representative conflict counts and primitive execution ledger not independently certified. Cooperative retained V2 context, physical run binding unavailable.",
+        "outcome": "upheld-window-dependent-minimal-exact-state-and-separate-crash-obstacle",
+        "report_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/REPORT.md",
+        "result_path": "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RESULT.json",
+        "retry_condition": "Consider explicit sender liveness and epoch/rollover or effect-side durable idempotency costs only if synthesis supports it.",
+        "summary": "Upheld exact finite window-dependent receiver state bound and crash obstacle: 191 central comparison fields match, 2856 direct bitmap transitions and 271048 cache state/input combinations independently evaluated. All 40 representation adequacy decisions agree.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
@@ -7901,7 +7950,34 @@
         "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/RESULT.json"
       ],
       "target_task": "LATCH-replay-adequacy"
+    },
+    {
+      "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "V2"
+      ],
+      "created_at": "2026-12-14T21:35:13.193904Z",
+      "generation": 0,
+      "id": "synthesis:review:LATCH-replay-adequacy",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "latch",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "91b09ba15a0bea547adf701e0baf08841334f55d",
+      "target_paths": [
+        "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/REPORT.md",
+        "ops/runs/review:LATCH-replay-adequacy/V2-LATCH-review-r94-20261214/RESULT.json"
+      ],
+      "target_task": "review:LATCH-replay-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T21:33:33.753773Z"
+  "updated_at": "2026-12-14T21:35:13.193904Z"
 }
