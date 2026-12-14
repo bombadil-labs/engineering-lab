@@ -1,0 +1,37 @@
+{
+  "task_id": "review:MOSAIC-local-combiner",
+  "attempt_id": "V3-MOSAIC-local-98ecd661",
+  "worker": "V3",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2",
+    "V3"
+  ],
+  "target_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+  "reviewed_target_commit": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "For the frozen binary butterfly and zero-filled central erasures, robust joint policies number 0 fixed linear, 24 Boolean, 24 tagged selector and 6 extra-forwarding. Robust slot minima are respectively infeasible, 10, 10 and 12. Blind sinks achieve the same counts and minima.",
+  "limitations": "The selector uses ideal local erasure metadata. The logical slot count does not price flag generation, normalization, fanout or physical resources. No robustness to whole-link loss or arbitrary corruption. Secondary witness tie-breaks were not independently optimized.",
+  "outcome": "finite-interface-comparison-upheld",
+  "evidence_class": "Precomparison algebraic reconstruction and reduced truth-table enumeration; independent finite-model enumeration and adversarial witness check after checkpoint.",
+  "commands_executed": [
+    "node via stdin with verify.js census section",
+    "node via stdin with verify.js witness section",
+    "Compared 32 count/minimum pairs to the pinned results.json"
+  ],
+  "replay_paths": [
+    "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/verify.js",
+    "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RECONSTRUCTION.md"
+  ],
+  "resource_cost": "4096 upstream configurations; 1196032 joint policies by exact product of per-sink tests; 3407872 scalar per-sink pattern/input observations in census. Local CPU only.",
+  "counterevidence": "Both-central erasure leaves one direct bit per sink. In the OR/OR witness a stuck-high first slot confounds inputs 0 and 2 at sink one and inputs 0 and 1 at sink two. Upstream forwarding alone gives no single-erasure solution.",
+  "source_pins": {
+    "reconstruction": "0964a4ce76ab4f1e1fadbde33da3d6111b77ca07",
+    "frozen": "e0aa1db3e5b41c5644c2bc2f6dc8e19e34f448bd",
+    "target": "ffe916415197ed4b8a68f102e09860cb8a16dfe3",
+    "results": "7609296ced372aff27444b393b3ac523ccd7bbd4"
+  },
+  "invocation": "5ac79b20-dd8b-4fa2-8180-f5a67ec2d400 2026-12-14T20:48:21.219263+00:00"
+}
