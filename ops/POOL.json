@@ -1709,6 +1709,16 @@
       "task_id": "review:POLIS-two-edit-information",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-14T18:20:55.589125Z",
+      "id": "E2-claim-POLIS-two-edit-synthesis-r70-20261214",
+      "revision": 71,
+      "source_commit": "a38bcdb15e261120765a34dc4839fbb87653ea67",
+      "source_path": "ops/commands/E2-claim-POLIS-two-edit-synthesis-r70-20261214.json",
+      "task_id": "synthesis:review:POLIS-two-edit-information",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -2090,6 +2100,29 @@
       "revision": 13,
       "schema": "engineering-receipt-v1",
       "source_commit": "6f4d32d6ea3f1f0789a7b483c6ba53f1b7156156",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-POLIS-two-edit-synthesis-r70-20261214": {
+      "command_blob": "740f6344f584f64d74f6149403458a9471d3bf08",
+      "fingerprint": "4dcf4970ee2097c81059e431a1a318dca56f4dcc2e231f9f85c1c9ca691871bc",
+      "id": "E2-claim-POLIS-two-edit-synthesis-r70-20261214",
+      "recorded_at": "2026-12-14T18:20:55.589125Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-POLIS-two-edit-synthesis-r70-20261214",
+          "claimed_at": "2026-12-14T18:20:55.589125Z",
+          "expires_at": "2026-12-14T19:50:55.589125Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T18:20:55.589125Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:POLIS-two-edit-information"
+      },
+      "revision": 71,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a38bcdb15e261120765a34dc4839fbb87653ea67",
       "status": "accepted",
       "worker": "E2"
     },
@@ -3137,7 +3170,7 @@
       "worker": "V3"
     }
   },
-  "revision": 70,
+  "revision": 71,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -5984,15 +6017,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T18:17:11.192324Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:POLIS-two-edit-information",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-POLIS-two-edit-synthesis-r70-20261214",
+        "claimed_at": "2026-12-14T18:20:55.589125Z",
+        "expires_at": "2026-12-14T19:50:55.589125Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T18:20:55.589125Z",
+        "worker": "E2"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "70383bd597693d96728fbf9cbb00d1e08364b8ab",
@@ -6003,5 +6043,5 @@
       "target_task": "review:POLIS-two-edit-information"
     }
   ],
-  "updated_at": "2026-12-14T18:17:11.192324Z"
+  "updated_at": "2026-12-14T18:20:55.589125Z"
 }
