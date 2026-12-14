@@ -718,6 +718,16 @@
       "task_id": "synthesis:review:TRANSFER-scout",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T11:41:30.314855Z",
+      "id": "E3-complete-TRANSFER-synthesis-r27-20261214T1137Z",
+      "revision": 28,
+      "source_commit": "20a6322e116990a65eb0d642788715f3bafff64a",
+      "source_path": "ops/commands/E3-complete-TRANSFER-synthesis-r27-20261214T1137Z.json",
+      "task_id": "synthesis:review:TRANSFER-scout",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1057,6 +1067,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-TRANSFER-synthesis-r27-20261214T1137Z": {
+      "command_blob": "51eb10e563be06d46e9d6b348256abae99afc6d6",
+      "fingerprint": "94d5c1c973a78d6ce2ffbe9dbdf2df9f87823091f2c9df6cbe6f87636b5d0fa0",
+      "id": "E3-complete-TRANSFER-synthesis-r27-20261214T1137Z",
+      "recorded_at": "2026-12-14T11:41:30.314855Z",
+      "response": {
+        "result_commit": "7ccf266f1bd0619c37bd6c2bf9257d52a2710914",
+        "status": "completed",
+        "task_id": "synthesis:review:TRANSFER-scout"
+      },
+      "revision": 28,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "20a6322e116990a65eb0d642788715f3bafff64a",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "V1-claim-TRANSFER-20261214T1112Z": {
       "command_blob": "046ee0eba2a600660de71b4358944738fe04f2b4",
       "fingerprint": "c60df37fe49173b05a95d613e81e9a77e9ac0fe0ec321fd9152848b51455999d",
@@ -1253,7 +1279,7 @@
       "worker": "V3"
     }
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2344,8 +2370,20 @@
     },
     {
       "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-TRANSFER-synthesis-20261214T1137Z",
+          "claimed_at": "2026-12-14T11:38:45.580034Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T11:41:30.314855Z",
+          "expires_at": "2026-12-14T13:08:45.580034Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T11:38:45.580034Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T11:41:30.314855Z",
       "contributors": [
         "E3",
         "V1",
@@ -2355,19 +2393,32 @@
       "generation": 1,
       "id": "synthesis:review:TRANSFER-scout",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-TRANSFER-synthesis-20261214T1137Z",
-        "claimed_at": "2026-12-14T11:38:45.580034Z",
-        "expires_at": "2026-12-14T13:08:45.580034Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T11:38:45.580034Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "cross-lab",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T11:41:30.314855Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "7ccf266f1bd0619c37bd6c2bf9257d52a2710914",
+        "contributors": [
+          "E3",
+          "V1",
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision": "continue",
+        "decision_changed": "Test the achievable capacity frontier, not another replay of the selected codebook. Preserve formal provenance blocker separately. Equal read count does not establish equal observation capability.",
+        "limitations": "Source-pinned synthesis only; no new search or approval. V1 and V3 original-contributor independence unresolved. Finite known orientation, gap, fixed move and one flip only; no adaptive or physical/asymptotic claim.",
+        "outcome": "replicated-latency-witness-retained-new-priced-frontier-frozen",
+        "report_path": "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/RESULT.json",
+        "retry_condition": "Original contributor attribution required for formal approval of prior claims. New frontier requires exact admission and local independent review; no adaptive work unless decisive finite evidence warrants it.",
+        "summary": "Retain technically replicated fixed-codebook latency failure, with no formal independent approval; freeze a new exhaustive one-move schedule/codebook frontier with separately charged gap, reads and deadline.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "a26faf3aabd0978ebffa20a2233806330ae04f7e",
@@ -2403,7 +2454,35 @@
         "ops/runs/POLIS-one-edit-recourse/E2-POLIS-recourse-20261214T1126Z/RESULT.json"
       ],
       "target_task": "POLIS-one-edit-recourse"
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E3",
+        "V1",
+        "V3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T11:41:30.314855Z",
+      "generation": 0,
+      "id": "TRANSFER-BABEL-latency-frontier",
+      "kind": "investigation",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certified clique bounds, exact controls and witnesses. 309 graph/30M node ceiling; no adaptive policy.",
+      "status": "ready",
+      "stop": "Stop at control discrepancy, one frozen grid or resource ceiling; do not report an optimum without bound, change scope, or promote earlier inconclusive provenance.",
+      "success": "For each D,g report max certified or interval, witness book and schedule, exact graph controls; test existence of ten-message joint codebook for g=1 at D=27 or 28, distinguish all-codebook vs fixed-book failure and matched read vs elapsed comparisons.",
+      "target_commit": "7ccf266f1bd0619c37bd6c2bf9257d52a2710914",
+      "target_paths": [
+        "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/REPORT.md",
+        "ops/runs/synthesis:review:TRANSFER-scout/E3-TRANSFER-synthesis-20261214T1137Z/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T11:38:45.580034Z"
+  "updated_at": "2026-12-14T11:41:30.314855Z"
 }
