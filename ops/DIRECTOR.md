@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T21:35:17.761830Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 97
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1495231968fece9174cda530bdba44d92c9ba3bb/ops/POOL.json)
+Observed: 2026-12-14T21:46:04.076106Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 98
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/969ea03497a8afb12ed4600845cf8d0220148419/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 7h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LOOM-deletion-budget-frontier | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size &lt;=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verif |
-| synthesis:review:MOSAIC-local-combiner | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| LOOM-deletion-budget-frontier | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size &lt;=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verif |
+| synthesis:review:MOSAIC-local-combiner | running / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:LATCH-replay-adequacy | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 44, 'complete': 42, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
+Accepted command counts: {'claim': 45, 'complete': 42, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 7, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
