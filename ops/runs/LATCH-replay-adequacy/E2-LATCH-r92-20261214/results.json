@@ -1,0 +1,1737 @@
+{
+  "N": 8,
+  "checks": 559232,
+  "independent": 2856,
+  "bitmapChecks": 2856,
+  "rows": [
+    {
+      "W": 1,
+      "reachableMasks": 9,
+      "formula": 9,
+      "distinctNextOutputVectors": 9,
+      "lowerBoundBits": 4,
+      "fixedBitmapBits": 4,
+      "results": [
+        {
+          "name": "raw",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "count",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "maximum",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+bitmap",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache1",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache2",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache4",
+          "states": 9,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        }
+      ]
+    },
+    {
+      "W": 2,
+      "reachableMasks": 16,
+      "formula": 16,
+      "distinctNextOutputVectors": 16,
+      "lowerBoundBits": 4,
+      "fixedBitmapBits": 5,
+      "results": [
+        {
+          "name": "raw",
+          "states": 16,
+          "distinctSummaries": 16,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "count",
+          "states": 16,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 7,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 1,
+            "left": {
+              "s": 1,
+              "path": [
+                1
+              ]
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "DUPLICATE",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "maximum",
+          "states": 16,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 7,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 2,
+            "left": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "right": {
+              "s": 3,
+              "path": [
+                1,
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              2
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "watermark",
+          "states": 16,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 7,
+          "successorConflicts": 7,
+          "outputWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              0
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              0
+            ]
+          },
+          "successorWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          }
+        },
+        {
+          "name": "watermark+bitmap",
+          "states": 16,
+          "distinctSummaries": 16,
+          "idealBits": 4,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache1",
+          "states": 23,
+          "distinctSummaries": 23,
+          "idealBits": 5,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache2",
+          "states": 34,
+          "distinctSummaries": 34,
+          "idealBits": 6,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache4",
+          "states": 66,
+          "distinctSummaries": 66,
+          "idealBits": 7,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        }
+      ]
+    },
+    {
+      "W": 3,
+      "reachableMasks": 28,
+      "formula": 28,
+      "distinctNextOutputVectors": 28,
+      "lowerBoundBits": 5,
+      "fixedBitmapBits": 6,
+      "results": [
+        {
+          "name": "raw",
+          "states": 28,
+          "distinctSummaries": 28,
+          "idealBits": 5,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "count",
+          "states": 28,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 19,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 1,
+            "left": {
+              "s": 1,
+              "path": [
+                1
+              ]
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "DUPLICATE",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "maximum",
+          "states": 28,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 19,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 2,
+            "left": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "right": {
+              "s": 3,
+              "path": [
+                1,
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              2
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "watermark",
+          "states": 28,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 19,
+          "successorConflicts": 13,
+          "outputWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              0
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              0
+            ]
+          },
+          "successorWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          }
+        },
+        {
+          "name": "watermark+bitmap",
+          "states": 28,
+          "distinctSummaries": 28,
+          "idealBits": 5,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache1",
+          "states": 53,
+          "distinctSummaries": 35,
+          "idealBits": 6,
+          "adequate": false,
+          "outputConflicts": 18,
+          "successorConflicts": 18,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                3,
+                [
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache2",
+          "states": 97,
+          "distinctSummaries": 92,
+          "idealBits": 7,
+          "adequate": false,
+          "outputConflicts": 5,
+          "successorConflicts": 5,
+          "outputWitness": {
+            "summary": [
+              1,
+              [
+                1,
+                4
+              ]
+            ],
+            "left": {
+              "s": 9,
+              "c": [
+                1,
+                4
+              ],
+              "path": [
+                1,
+                4
+              ]
+            },
+            "right": {
+              "s": 13,
+              "c": [
+                1,
+                4
+              ],
+              "path": [
+                3,
+                1,
+                4
+              ]
+            },
+            "next": 3,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  4,
+                  3
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                1,
+                [
+                  1,
+                  4
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              1,
+              [
+                1,
+                4
+              ]
+            ],
+            "left": {
+              "s": 9,
+              "c": [
+                1,
+                4
+              ],
+              "path": [
+                1,
+                4
+              ]
+            },
+            "right": {
+              "s": 13,
+              "c": [
+                1,
+                4
+              ],
+              "path": [
+                3,
+                1,
+                4
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                2,
+                [
+                  4,
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                4,
+                [
+                  4,
+                  2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache4",
+          "states": 308,
+          "distinctSummaries": 308,
+          "idealBits": 9,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        }
+      ]
+    },
+    {
+      "W": 4,
+      "reachableMasks": 48,
+      "formula": 48,
+      "distinctNextOutputVectors": 48,
+      "lowerBoundBits": 6,
+      "fixedBitmapBits": 7,
+      "results": [
+        {
+          "name": "raw",
+          "states": 48,
+          "distinctSummaries": 48,
+          "idealBits": 6,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "count",
+          "states": 48,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 39,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 1,
+            "left": {
+              "s": 1,
+              "path": [
+                1
+              ]
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "DUPLICATE",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "maximum",
+          "states": 48,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 39,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 2,
+            "left": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "right": {
+              "s": 3,
+              "path": [
+                1,
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              2
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "watermark",
+          "states": 48,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 39,
+          "successorConflicts": 23,
+          "outputWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              0
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              0
+            ]
+          },
+          "successorWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          }
+        },
+        {
+          "name": "watermark+bitmap",
+          "states": 48,
+          "distinctSummaries": 48,
+          "idealBits": 6,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache1",
+          "states": 113,
+          "distinctSummaries": 45,
+          "idealBits": 6,
+          "adequate": false,
+          "outputConflicts": 68,
+          "successorConflicts": 48,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                3,
+                [
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache2",
+          "states": 246,
+          "distinctSummaries": 167,
+          "idealBits": 8,
+          "adequate": false,
+          "outputConflicts": 79,
+          "successorConflicts": 75,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4
+              ]
+            ],
+            "left": {
+              "s": 12,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                3,
+                4
+              ]
+            },
+            "right": {
+              "s": 14,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                2,
+                3,
+                4
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  4,
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3,
+                  4
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4
+              ]
+            ],
+            "left": {
+              "s": 12,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                3,
+                4
+              ]
+            },
+            "right": {
+              "s": 14,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                2,
+                3,
+                4
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  4,
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                4,
+                [
+                  4,
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache4",
+          "states": 1015,
+          "distinctSummaries": 1000,
+          "idealBits": 10,
+          "adequate": false,
+          "outputConflicts": 15,
+          "successorConflicts": 15,
+          "outputWitness": {
+            "summary": [
+              2,
+              [
+                1,
+                2,
+                5,
+                6
+              ]
+            ],
+            "left": {
+              "s": 51,
+              "c": [
+                1,
+                2,
+                5,
+                6
+              ],
+              "path": [
+                1,
+                2,
+                5,
+                6
+              ]
+            },
+            "right": {
+              "s": 59,
+              "c": [
+                1,
+                2,
+                5,
+                6
+              ],
+              "path": [
+                4,
+                1,
+                2,
+                5,
+                6
+              ]
+            },
+            "next": 4,
+            "leftTransition": [
+              "NEW",
+              [
+                2,
+                [
+                  2,
+                  5,
+                  6,
+                  4
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                2,
+                [
+                  1,
+                  2,
+                  5,
+                  6
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              2,
+              [
+                1,
+                2,
+                5,
+                6
+              ]
+            ],
+            "left": {
+              "s": 51,
+              "c": [
+                1,
+                2,
+                5,
+                6
+              ],
+              "path": [
+                1,
+                2,
+                5,
+                6
+              ]
+            },
+            "right": {
+              "s": 59,
+              "c": [
+                1,
+                2,
+                5,
+                6
+              ],
+              "path": [
+                4,
+                1,
+                2,
+                5,
+                6
+              ]
+            },
+            "next": 3,
+            "leftTransition": [
+              "NEW",
+              [
+                3,
+                [
+                  2,
+                  5,
+                  6,
+                  3
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                6,
+                [
+                  2,
+                  5,
+                  6,
+                  3
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "W": 8,
+      "reachableMasks": 256,
+      "formula": 256,
+      "distinctNextOutputVectors": 256,
+      "lowerBoundBits": 8,
+      "fixedBitmapBits": 11,
+      "results": [
+        {
+          "name": "raw",
+          "states": 256,
+          "distinctSummaries": 256,
+          "idealBits": 8,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "count",
+          "states": 256,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 247,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 1,
+            "left": {
+              "s": 1,
+              "path": [
+                1
+              ]
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "DUPLICATE",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "maximum",
+          "states": 256,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 247,
+          "successorConflicts": 0,
+          "outputWitness": {
+            "summary": 2,
+            "left": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "right": {
+              "s": 3,
+              "path": [
+                1,
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              2
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              2
+            ]
+          },
+          "successorWitness": null
+        },
+        {
+          "name": "watermark",
+          "states": 256,
+          "distinctSummaries": 9,
+          "idealBits": 4,
+          "adequate": false,
+          "outputConflicts": 247,
+          "successorConflicts": 127,
+          "outputWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              0
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              0
+            ]
+          },
+          "successorWitness": {
+            "summary": 0,
+            "left": {
+              "s": 0,
+              "path": []
+            },
+            "right": {
+              "s": 2,
+              "path": [
+                2
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              1
+            ],
+            "rightTransition": [
+              "NEW",
+              2
+            ]
+          }
+        },
+        {
+          "name": "watermark+bitmap",
+          "states": 256,
+          "distinctSummaries": 256,
+          "idealBits": 8,
+          "adequate": true,
+          "outputConflicts": 0,
+          "successorConflicts": 0,
+          "outputWitness": null,
+          "successorWitness": null
+        },
+        {
+          "name": "watermark+cache1",
+          "states": 1025,
+          "distinctSummaries": 65,
+          "idealBits": 7,
+          "adequate": false,
+          "outputConflicts": 960,
+          "successorConflicts": 504,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3
+              ]
+            ],
+            "left": {
+              "s": 4,
+              "c": [
+                3
+              ],
+              "path": [
+                3
+              ]
+            },
+            "right": {
+              "s": 6,
+              "c": [
+                3
+              ],
+              "path": [
+                2,
+                3
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                3,
+                [
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache2",
+          "states": 3593,
+          "distinctSummaries": 401,
+          "idealBits": 9,
+          "adequate": false,
+          "outputConflicts": 3192,
+          "successorConflicts": 1736,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4
+              ]
+            ],
+            "left": {
+              "s": 12,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                3,
+                4
+              ]
+            },
+            "right": {
+              "s": 14,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                2,
+                3,
+                4
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  4,
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3,
+                  4
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4
+              ]
+            ],
+            "left": {
+              "s": 12,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                3,
+                4
+              ]
+            },
+            "right": {
+              "s": 14,
+              "c": [
+                3,
+                4
+              ],
+              "path": [
+                2,
+                3,
+                4
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  4,
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                4,
+                [
+                  4,
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "name": "watermark+cache4",
+          "states": 27281,
+          "distinctSummaries": 8801,
+          "idealBits": 14,
+          "adequate": false,
+          "outputConflicts": 18480,
+          "successorConflicts": 11760,
+          "outputWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4,
+                5,
+                6
+              ]
+            ],
+            "left": {
+              "s": 60,
+              "c": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "right": {
+              "s": 62,
+              "c": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "next": 2,
+            "leftTransition": [
+              "NEW",
+              [
+                0,
+                [
+                  4,
+                  5,
+                  6,
+                  2
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "DUPLICATE",
+              [
+                0,
+                [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              ]
+            ]
+          },
+          "successorWitness": {
+            "summary": [
+              0,
+              [
+                3,
+                4,
+                5,
+                6
+              ]
+            ],
+            "left": {
+              "s": 60,
+              "c": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "right": {
+              "s": 62,
+              "c": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "next": 1,
+            "leftTransition": [
+              "NEW",
+              [
+                1,
+                [
+                  4,
+                  5,
+                  6,
+                  1
+                ]
+              ]
+            ],
+            "rightTransition": [
+              "NEW",
+              [
+                6,
+                [
+                  4,
+                  5,
+                  6,
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "crash": {
+    "effectFirst": {
+      "marker": 0,
+      "possibleEffects": [
+        0,
+        1
+      ],
+      "retryDecisions": [
+        "apply",
+        "skip"
+      ]
+    },
+    "markerFirst": {
+      "marker": 1,
+      "possibleEffects": [
+        0,
+        1
+      ],
+      "retryDecisions": [
+        "apply",
+        "skip"
+      ]
+    },
+    "atomic": {
+      "durablePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "effectSideKey": "atomic effect plus effect-side durable key; retries may ask effect side to deduplicate"
+  }
+}
