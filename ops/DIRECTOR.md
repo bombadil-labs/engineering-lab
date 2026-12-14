@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T10:38:48.526442Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 16
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0d2d8853245363c5539693bfd533e2aeb498aab0/ops/POOL.json)
+Observed: 2026-12-14T10:39:58.444109Z · trusted main d4184520e5616814a5af6fbb2a787c64e704b414 · canonical revision 17
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fe2b87f2e25deb66e87b9176376d9814906488e1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-14T10:38:48.526442Z · trusted main d4184520e5616814a5af6fbb2a
 | review:TRANSFER-scout | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PROTEUS-finite-actuation | ready / 0h | Compile temporal recognition into physical dynamics, with a fixed readout rather than digital hidden memory. — Execute the exact frozen finite-actuation packet in this synthesis REPORT.md. Original fixed oscillator/threshold and continuous 2% uncertainty box; centered vs causal unit-area rectangular pulses at widths .02,.04,.08,.10,.20,.40; exact reset vs bou |
 | POLIS-one-edit-recourse | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Execute frozen packet in this synthesis REPORT.md: n=6,m=5,k=2; all 1716 sorted three-candidate profiles and 18 indexed one-bit edits (D/E eligible unapproved); original 512 deterministic five-candidate samples and 30 edits, named controls separate.  |
-| synthesis:BABEL-baseline-review | ready / 0h | Communicate across unknown deterministic channels without identifying the law. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:BABEL-baseline-review | running / 0h | Communicate across unknown deterministic channels without identifying the law. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - BABEL-baseline-review: Direct-distance compatibility and exact coloring-bound clique reconstruction reproduces all ten stationary Babel maxima and nine-message decoder, but original contributor provenance remains unresolved; replication only, no approval.; inconclusive; limits: Original assistant identity not established; literal Python source was inspected, not executed. Finite balanced 12-site rings, fixed unknown rules/sites/start, at most one error; no moving, adaptive, asymptotic or hardware claim.; [report](https://github.com/bombadil-labs/engineering-lab/blob/2221e7bf0acd495a38812ae2517e35d8b07fc135/ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T10:38:48.526442Z · trusted main d4184520e5616814a5af6fbb2a
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 8, 'complete': 8}.
+Accepted command counts: {'claim': 9, 'complete': 8}.
 Rejected commands: 0.
 Completed investigation categories: {'continuation': 2, 'exploration': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
