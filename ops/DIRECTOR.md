@@ -1,0 +1,3 @@
+# Engineering Lab director briefing
+
+Live projection: [ops/coordination:ops/DIRECTOR.md](https://github.com/bombadil-labs/engineering-lab/blob/ops/coordination/ops/DIRECTOR.md). At the migration observation (December 14, 2026 UTC), the prior main was bafe103badc5ade45a24af8baf4482edd935f952; no existing remote gateway or scheduled assignments. [Bootstrap portfolio](BOOTSTRAP.json): Babel baseline and moving-observer independent assessments, Proteus, Polis, and transfer scouting. [Capability index](CAPABILITIES.json) distinguishes proposed from reviewed. [Workforce](WORKFORCE.md), [rollback](MIGRATION.md), [Research director](https://github.com/bombadil-labs/research-lab/blob/main/ops/DIRECTOR.md). A staged schedule is not a verified scheduled execution.

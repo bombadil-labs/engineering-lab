@@ -1,3 +1,7 @@
+# Current T3 director handoff (December 14, 2026)
+
+Start with [ops/DIRECTOR.md](ops/DIRECTOR.md), then current trusted [WORKFORCE.md](ops/WORKFORCE.md), CONTROL, ROSTER and [migration checkpoint](ops/MIGRATION.md). This is the new production design; actual scheduled behavior must be verified. The older scaffold handoff below is historical and remains useful for intellectual context, not assignment authority.
+
 # Engineering Lab · T3 Code handoff
 
 **Myk directs the lab through T3 Code. You are the orchestrating model there.**
