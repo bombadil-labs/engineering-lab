@@ -1,3 +1,7 @@
+# Operating state — historical bootstrap below
+
+Read [DIRECTOR.md](DIRECTOR.md) for the live briefing pointer, [WORKFORCE.md](WORKFORCE.md) for current authority and [MIGRATION.md](MIGRATION.md) for rollback. The original single-scout scaffold below is historical, not an instruction to restart the retired system.
+
 # Engineering Lab · operator log
 
 **Bootstrap snapshot · 2026-12-13.** Update this page when operational state

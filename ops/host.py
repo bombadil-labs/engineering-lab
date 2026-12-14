@@ -65,7 +65,14 @@ class API:
         items=[{'path':p,'mode':'100644','type':'blob','content':v} for p,v in files.items()]
         newtree=self.request('POST','git/trees',{'base_tree':tree,'tree':items})['sha']
         commit=self.request('POST','git/commits',{'message':message,'tree':newtree,'parents':[head]})['sha']
-        self.request('PATCH','git/refs/heads/'+quote(COORD,safe='/'),{'sha':commit,'force':False})
+        if self.head('main')!=main or self.head(COORD)!=head:
+            raise RuntimeError('Publication source moved; retry from fresh state')
+        moved=self.request('PATCH','git/refs/heads/'+quote(COORD,safe='/'),{'sha':commit,'force':False})
+        if (moved or {}).get('object',{}).get('sha')!=commit:
+            raise RuntimeError('Publication outcome unconfirmed; inspect durable state')
+        for path,content in files.items():
+            if self.read(commit,path)!=content:
+                raise RuntimeError('Published immutable readback differs')
         return commit
 
 def j(x):return json.dumps(x,indent=2,sort_keys=True,ensure_ascii=False)+'\n'
