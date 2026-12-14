@@ -1,0 +1,37 @@
+{
+  "task_id": "review:PROTEUS-finite-actuation",
+  "attempt_id": "V3-proteus-finite-20261214-c",
+  "worker": "V3",
+  "contributors": [
+    "V3"
+  ],
+  "target_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+  "reviewed_target_commit": "491323f9e4e5657fe953e51257af2a942dffdd64",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Upheld for the frozen single-oscillator model. Causal width .20 satisfies the original force ceiling with bounded reset and noise. Review also resolves the previously open causal width .40: two continuous-box enclosures certify raw signed margin above .005 at peak force 2.5, without advance symbol access or retuning.",
+  "limitations": "Dimensionless simulation with exactly rectangular force and fixed pulse area, specified uncertainty intervals, linear dynamics, bounded preparation errors and one read. The interval checks rely on mpmath 1.3.0 interval arithmetic. The bound is sufficient, not the minimum achieved. No experimental hardware evidence, total energy comparison or robustness outside the box.",
+  "outcome": "finite-force-control-upheld-and-open-width-certified",
+  "evidence_class": "exact-rational source certificate replay; independent continuous interval enclosures; finite numerical diagnostics",
+  "commands_executed": [
+    "python3 envelope.py",
+    "python3 tight.py",
+    "python3 direct.py",
+    "node finite.js > replay.json",
+    "Compared parsed replay and target results recursively in Python."
+  ],
+  "replay_paths": [
+    "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/envelope.py",
+    "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/tight.py",
+    "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/direct.py",
+    "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/checks.txt"
+  ],
+  "resource_cost": "Local CPU; six widths and both conventions at 16 initial parameter boxes per mode, then 55 and 69 boxes including internal nodes for the two adaptive width-.40 enclosures. No paid compute.",
+  "counterevidence": [
+    "The coarse independent lower bound and original rational lower bound for causal .40 are negative; alone they cannot determine classification.",
+    "Corners and nominal work values cannot certify robustness or real energy cost.",
+    "53 floating output fields varied on replay, maximum absolute difference 1.51e-14; all rational certificate records matched."
+  ],
+  "decision_changed": "The original grid already includes a causal force-2.5 solution with imperfect reset. Tighter certification of this point is no longer a blocker for synthesis.",
+  "retry_condition": "A stricter actual requirement such as uncertain delivered pulse area, actuator dynamics or a measured readout/reset cost would reopen the engineering question."
+}
