@@ -1,0 +1,43 @@
+{
+  "task_id": "review:POLIS-incremental-summary",
+  "attempt_id": "V2-POLIS-incremental-summary-review-r49-20261214",
+  "worker": "V2",
+  "target_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+  "reviewed_target_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+  "contributors": [
+    "E2",
+    "V3",
+    "E3",
+    "V2"
+  ],
+  "summary": "Upheld degree-four linear count closure, n<8 degree-three histogram injectivity, and six-voter degree-two core collision. Stronger exact result: degree-three moments directly decide the two-seat approval core at every positive population size; disjoint two-seat blocking reduces to zero count of pairwise violations (unanimity), not exact degree-four gain counts. Independent 4,800 truth checks, 5,280 parity pairs and 279,000 decision checks passed.",
+  "limitations": "Equal cost, two seats, strict approval gains, weak integer quota, nonempty population. Full counts still may need degree four; no inversion efficiency, hardware, cost crossover, privacy or general k claim. Original full census and occupancy/write totals not independently replayed.",
+  "outcome": "Independent written proof and exact finite reconstruction; preserve target-specific distinction for synthesis.",
+  "evidence_class": "exact-deduction-and-finite-computation",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "commands_executed": [
+    "Independent direct subset coefficient, parity and decision checks evaluated as JavaScript in tool runtime; archived identical function body in verify.js. No separate Node execution or author census replay."
+  ],
+  "replay_paths": [
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/verify.js",
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/checks.json",
+    "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md"
+  ],
+  "resource_cost": "Bounded local JS evaluation, ordinary GitHub connector reads and own-lane artifact writes; no paid compute",
+  "counterevidence": "Degree-two equal summaries can yield opposite core decisions; degree-three equal summaries at n=8 yield disjoint-pair counts 1 versus 4 but equal core verdicts. Degree-four not necessary for decision-only target.",
+  "source_pins": [
+    {
+      "commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
+      "path": "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/REPORT.md"
+    },
+    {
+      "commit": "b068dbab451419eaf851062b5d2259c138cacc3a",
+      "path": "ops/commands/E2-propose-POLIS-incremental-summary-r46-20261214T1428Z.json"
+    },
+    {
+      "commit": "8aeca988e4cc750ce08b097e6efbe47ad18fa668",
+      "path": "ops/runs/POLIS-control/E2-POLIS-control-20261214T0921Z/polis.js"
+    }
+  ]
+}
