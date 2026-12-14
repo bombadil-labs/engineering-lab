@@ -426,6 +426,16 @@
       "task_id": "synthesis:review:POLIS-control",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T10:35:32.064004Z",
+      "id": "V2-claim-BABEL-baseline-20261214T1033Z",
+      "revision": 15,
+      "source_commit": "1f66fae1b14f933a2bb1006f879a66c63a6deca1",
+      "source_path": "ops/commands/V2-claim-BABEL-baseline-20261214T1033Z.json",
+      "task_id": "BABEL-baseline-review",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -625,6 +635,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "V2-claim-BABEL-baseline-20261214T1033Z": {
+      "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
+      "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
+      "id": "V2-claim-BABEL-baseline-20261214T1033Z",
+      "recorded_at": "2026-12-14T10:35:32.064004Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-BABEL-baseline-20261214T1033Z",
+          "claimed_at": "2026-12-14T10:35:32.064004Z",
+          "expires_at": "2026-12-14T12:05:32.064004Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:35:32.064004Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "BABEL-baseline-review"
+      },
+      "revision": 15,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1f66fae1b14f933a2bb1006f879a66c63a6deca1",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -704,7 +737,7 @@
       "worker": "V3"
     }
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -715,16 +748,23 @@
         "external:original-babel-conversation"
       ],
       "created_at": "2026-12-14T09:01:32.254050Z",
-      "generation": 0,
+      "generation": 1,
       "id": "BABEL-baseline-review",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-BABEL-baseline-20261214T1033Z",
+        "claimed_at": "2026-12-14T10:35:32.064004Z",
+        "expires_at": "2026-12-14T12:05:32.064004Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T10:35:32.064004Z",
+        "worker": "V2"
+      },
       "program": "babel",
       "recovery": [],
       "result": null,
       "scope": "Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved.",
       "source_note": "Original Myk/ChatGPT exploration; exact original context must be checked by reviewer.",
-      "status": "ready",
+      "status": "running",
       "stop": "No verified source or unknown independence: record blocker; do not approve.",
       "success": "Scoped verdict, reproducible decisive check and limitations.",
       "target_commit": "b1e898f221345bf00ea91517a48af955950af683",
@@ -1380,5 +1420,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T10:29:34.376163Z"
+  "updated_at": "2026-12-14T10:35:32.064004Z"
 }
