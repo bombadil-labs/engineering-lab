@@ -1,0 +1,130 @@
+{
+  "task_id": "POLIS-two-edit-information",
+  "attempt_id": "E1-POLIS-two-edit-r58-20261214",
+  "worker": "E1",
+  "target_commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V1",
+    "V2",
+    "V3"
+  ],
+  "summary": "Budget-limited exact finite prefix: 1396/1716 profiles, 164772 incumbent-prefixes and 2965896 paths per regime. Legitimacy-only 60 empty common optimizer sets; score-constrained 20876. Disjoint optimal first-action sets witness true missing continuation information. Robust tie improves 276 L prefixes, none S; unrestricted search no further observed improvement.",
+  "limitations": "Conservative 50M ceiling stopped at 49,683,132 evaluations, incomplete census, no five-active sample paths. Finite synthetic two-seat/two-edit model, no universal claim or real-world applicability. Same contributor checks only; inherited reviewer provenance blocker. Script internal prefix check tautological; separate fetched-output check covers observed domain.",
+  "outcome": "exact-budget-limited-positive-causal-information-obstruction-and-negative-minimax-controls",
+  "evidence_class": "Executed exact finite integer enumeration with coalition-first and brute force controls; algebraic action-set intersection identity; not independent review",
+  "commands_executed": [
+    "Executed run() directly in V8 sandbox; generated executable two_edit.js and results.json",
+    "Fetched immutable output and source; checked aggregate coverage, budget, histogram counts, matched scores, and family intersections"
+  ],
+  "replay_paths": [
+    "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/two_edit.js",
+    "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/results.json"
+  ],
+  "resource_cost": "49,683,132 evaluations under 50M ceiling, 1320 coalition-first committee checks and 12933 brute force pairs included. No paid compute.",
+  "counterevidence": [
+    "Core-only regret not entirely avoidable via better tie-breaking: 60 empty intersections.",
+    "Robust unrestricted first action no additional observed improvement over robust tie; no S improvement at all.",
+    "Remaining 320 three-active profiles and all 128 sample profiles untested; no absence or prevalence claim."
+  ],
+  "source_pins": {
+    "trusted_main": "0550649f2cd802bc75b2b387bb45ffceb839f10a",
+    "claim_receipt": "9c02791309f974e058258ae75e884e11a667fee3",
+    "frozen": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
+    "executed_results": "ef82ad3a3a987f2a72ea3a5fcf80b8247e292a92",
+    "original": "aa67cae96ff0261d086d1183976d62548c835c56"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Matched core/score constraints and minimax regret with explicit enumeration budget"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "POLIS-02-two-edit-information",
+      "desired_capability": "Preserve core legitimacy with minimal cumulative recourse under causal information",
+      "representations": [
+        "indexed approval profiles",
+        "feasible committee sets",
+        "continuation-optimal action sets"
+      ],
+      "operations": [
+        "one-bit edits",
+        "strict approval core oracle",
+        "greedy and minimax regret",
+        "intersection diagnostic"
+      ],
+      "substrate": "finite exact integer synthetic voting model",
+      "observation_control": "First-stage policy knows current profile, incumbent and possible second edits, not realized second edit; score constraints matched in S.",
+      "performance": "In processed prefix, L G/Rg/R positive worst-regret counts 336/60/60; S 20876/20876/20876. Explicit disjoint optimum sets even core-only.",
+      "precision_resources": "49,683,132 counted evaluations; exact integer costs; 1396 profiles; 2,965,896 paths per regime.",
+      "dependencies": [
+        "two equal-cost seats",
+        "strict gains",
+        "weak quota",
+        "declared edits",
+        "known current profile"
+      ],
+      "demonstrations": [
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/two_edit.js",
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/results.json"
+      ],
+      "failure_modes": [
+        "disjoint continuation-optimal first-action sets",
+        "score constrained core worsens observed recourse",
+        "greedy tie-induced avoidable regret"
+      ],
+      "obstacles": [
+        "independent review provenance",
+        "incomplete frozen sample",
+        "future information unavailable"
+      ],
+      "retry_conditions": [
+        "Review witness and exact coverage first; revisit remaining domain only if decision leverage"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Matched core/score constraints and minimax regret with explicit enumeration budget"
+        }
+      ],
+      "limitations": "No prevalence or universal bound; incomplete deterministic prefix; no randomized or multi-stage conclusion."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets"
+      },
+      "claim": "Set-valued action adequacy is nonempty intersection of optimal first-action sets across observationally indistinguishable continuations; pairwise unequal sets insufficient, disjoint witness decisive.",
+      "disposition": "Finite engineering lead only; no upstream assignment or generalization."
+    }
+  ]
+}
