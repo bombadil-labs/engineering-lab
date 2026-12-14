@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T17:09:21.298620Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 60
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c29cc85dfbb937cdee7955555ef10abdcdcf9469/ops/POOL.json)
+Observed: 2026-12-14T17:10:00.369638Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 61
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8564bbc71fb0a015400a501a9f93783c7ba868bf/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:PROTEUS-pair-adequacy | ready / 3h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PROTEUS-pair-adequacy | running / 3h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRANSFER-BABEL-unknown-gap | ready / 2h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -24,7 +24,7 @@ Observed: 2026-12-14T17:09:21.298620Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 29, 'complete': 28, 'propose': 2, 'recover': 1}.
+Accepted command counts: {'claim': 30, 'complete': 28, 'propose': 2, 'recover': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 6, 'exploration': 3, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
