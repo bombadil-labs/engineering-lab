@@ -1,13 +1,14 @@
 """Concise director projection. No private prompts or fencing credentials."""
 from collections import Counter
 from datetime import datetime
+from engine import reviewer_candidates
 
 def clean(x,n=250):return ' '.join(str(x or '').split()).replace('|','/').replace('<','&lt;').replace('>','&gt;')[:n]
 def age(now,then):
     try:return str(max(0,int((datetime.fromisoformat(now.replace('Z','+00:00'))-datetime.fromisoformat(then.replace('Z','+00:00'))).total_seconds()/3600)))+'h'
     except (ValueError,TypeError,AttributeError):return 'unknown'
 
-def render(s,coord,main,now):
+def render(s,coord,main,now,registry):
     active=[t for t in s['tasks'] if t['status']!='completed']
     reviews=[t for t in active if t['kind']=='review']
     lines=['# Engineering Lab · director briefing','',
@@ -17,6 +18,17 @@ def render(s,coord,main,now):
            '| Task | Status / age | Ambition / next checkpoint |','|---|---|---|']
     for t in active[:24]:
         lines.append('| '+clean(t['id'])+' | '+t['status']+' / '+age(now,t['created_at'])+' | '+clean(t['ambition'])+' — '+clean(t['scope'])+' |')
+    ready = [t for t in reviews if t['status'] == 'ready']
+    if ready:
+        lines += ['', '## Review routing',
+                  'Contributor screen only. Check both queues, holds and actual independence before claiming.']
+        for t in ready:
+            candidates = reviewer_candidates(registry, t['contributors'])
+            routing = ', '.join(candidates) if candidates else (
+                '**No standing candidate** — director referral for independent review. '
+                'Preserve exclusions and continue unrelated work.')
+            target = 'https://github.com/bombadil-labs/engineering-lab/commit/' + t['target_commit']
+            lines.append('- [' + clean(t['id']) + '](' + target + ') — ' + routing)
     lines+=['','## Recent evidence, decisions and negative results']
     for t in sorted((t for t in s['tasks'] if t['result']),key=lambda t:t['result']['at'],reverse=True)[:10]:
         r=t['result'];lines.append('- '+clean(t['id'])+': '+clean(r['summary'])+'; '+clean(r.get('verdict') or r['outcome'])+'; limits: '+clean(r['limitations'])+'; [report](https://github.com/bombadil-labs/engineering-lab/blob/'+r['commit']+'/'+r['report_path']+').')

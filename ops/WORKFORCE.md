@@ -21,3 +21,22 @@ Record useful capability updates in result capability_updates (up to four record
 
 ## Director and economics
 Automatic per-repository gateway refresh of coordination ops/DIRECTOR.md and CAPABILITIES.json. Canonical receipts and events give accepted claims, completions, recovery, review age, category and rejected counts. Actual scheduled wakes, idle/blocked wakes and cost proxies must be separately observed, not inferred. Record what changed in belief, not merely positive count. Both labs can be paused separately by a reviewed change of local CONTROL.enabled; disable only relevant schedules if necessary, preserving pending work. No new job requires the Librarian. If cross-lab access fails, continue eligible local work. 
+
+## When the standing pool has no independent candidate
+
+Before choosing a continuation, compare the contributors it will inherit
+(including the current reviewer and any adopted work) with all registered
+reviewers and legacy aliases. When the last eligible reviewer has contributed,
+park that line at synthesis with the exact retry condition of independent
+coverage. Prefer another question with a genuine review path. Never relabel
+a continuation as a new proposal to evade provenance checks.
+
+For an existing ready review, the live director briefing links its immutable
+target and flags an empty contributor screen. Treat that flag as a referral
+for a separately authorized independent reviewer. Keep the original obligation
+open. Do not submit conflicted claims, certify the work, strip contributors
+or block unrelated work in either lab. A listed candidate must still check
+actual design overlap, availability, ownership and admission.
+
+At revision 64 the unknown-gap Babel and two-edit Polis reviews both excluded
+V1, V2 and V3. No external admission or change to either verdict is implied.

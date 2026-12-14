@@ -27,6 +27,14 @@ def dt(s):
 def iso(d): return d.astimezone(timezone.utc).isoformat().replace('+00:00','Z')
 def exactid(s): return isinstance(s,str) and ID.fullmatch(s) is not None
 
+def reviewer_candidates(registry, contributors):
+    """Only the contributor filter. Ownership and independence still need checks."""
+    excluded = set(contributors)
+    return sorted(worker for worker, record in registry.items()
+                  if record['role'] == 'reviewer'
+                  and worker not in excluded
+                  and excluded.isdisjoint(record.get('legacy_aliases', [])))
+
 def fresh_task(packet, now):
     require(exactid(packet.get('id')) and packet.get('kind') in KINDS,'Invalid task identity/kind')
     require(packet.get('category') in CATEGORIES,'Selection category required')
@@ -185,7 +193,7 @@ def apply(old,c,w,control,now,facts=None):
             count=sum(x['status']=='running' and (x['kind']=='review')==(role=='reviewer') for x in s['tasks'])
             require(count<budget['max_reviews' if role=='reviewer' else 'max_investigations'],'Admission capacity')
             if role=='reviewer':
-                require(not ({w}|set(registry[w].get('legacy_aliases',[])))&set(t['contributors']),
+                require(w in reviewer_candidates(registry, t['contributors']),
                         'Actual contributor conflict')
                 ind=d.get('independence') or {}
                 require(ind.get('checked') is True and ind.get('target_commit')==t['target_commit']
