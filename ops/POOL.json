@@ -1185,6 +1185,72 @@
       "source_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
       "source_task": "LOOM-merge-adequacy",
       "substrate": "finite simple undirected labeled 5-vertex graph"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/results.json"
+      ],
+      "dependencies": [
+        "authenticated immutable IDs",
+        "known admission window",
+        "persistent monotone watermark",
+        "atomic effect/membership or effect-side idempotency"
+      ],
+      "desired_capability": "Exact duplicate-safe command application with bounded durable receiver state under bounded reorder admission",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "gaps hide duplicates beneath maximum",
+        "cache eviction loses accepted out-of-order ID",
+        "effect/marker crash ambiguity"
+      ],
+      "id": "LATCH-01-replay-adequacy",
+      "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain.",
+      "observation_control": "N=8 W=1,2,3,4,8, all reachable masks and cache histories",
+      "obstacles": [
+        "admission window blocks far-ahead commands",
+        "external effect atomicity",
+        "ID epoch and namespace"
+      ],
+      "operations": [
+        "NEW",
+        "DUPLICATE",
+        "DEFER",
+        "atomic effect and membership update"
+      ],
+      "performance": "Raw and bitmap exact; 2856 raw oracle and direct update matches; lower bound 4/4/5/6/8 bits; cache collision at W4 K4",
+      "precision_resources": "Fixed bitmap 4/5/6/7/11 bits vs raw8; cache 4+4K; no physical timings",
+      "representations": [
+        "raw mask",
+        "contiguous watermark",
+        "selective bitmap",
+        "recent cache",
+        "ideal quotient index"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "summary-collision exact output and successor tests",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "finite cost ledger",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "independent review",
+        "costed distinct continuation if supported"
+      ],
+      "review_verdict": null,
+      "source_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+      "source_task": "LATCH-replay-adequacy",
+      "substrate": "finite deterministic protocol model"
     }
   ],
   "events": [
@@ -2117,6 +2183,16 @@
       "task_id": "LATCH-replay-adequacy",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T21:25:30.886441Z",
+      "id": "E2-complete-LATCH-r93-20261214",
+      "revision": 94,
+      "source_commit": "e693e7ed69b9a9de8aaa3ceadb39d361122bc3af",
+      "source_path": "ops/commands/E2-complete-LATCH-r93-20261214.json",
+      "task_id": "LATCH-replay-adequacy",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -2707,6 +2783,22 @@
       "revision": 35,
       "schema": "engineering-receipt-v1",
       "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-LATCH-r93-20261214": {
+      "command_blob": "460f4aab289bdd841cf1f45a3ba28595067e8d06",
+      "fingerprint": "f6f7e158280952ea3e081f22327098f35e4dd3ad976accbc9b5915d550d48404",
+      "id": "E2-complete-LATCH-r93-20261214",
+      "recorded_at": "2026-12-14T21:25:30.886441Z",
+      "response": {
+        "result_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+        "status": "completed",
+        "task_id": "LATCH-replay-adequacy"
+      },
+      "revision": 94,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e693e7ed69b9a9de8aaa3ceadb39d361122bc3af",
       "status": "accepted",
       "worker": "E2"
     },
@@ -4044,7 +4136,7 @@
       "worker": "V3"
     }
   },
-  "revision": 93,
+  "revision": 94,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7451,8 +7543,20 @@
     },
     {
       "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-LATCH-r92-20261214",
+          "claimed_at": "2026-12-14T21:23:04.045860Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T21:25:30.886441Z",
+          "expires_at": "2026-12-14T22:53:04.045860Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T21:23:04.045860Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T21:25:30.886441Z",
       "contributors": [
         "E2"
       ],
@@ -7460,20 +7564,92 @@
       "generation": 1,
       "id": "LATCH-replay-adequacy",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-LATCH-r92-20261214",
-        "claimed_at": "2026-12-14T21:23:04.045860Z",
-        "expires_at": "2026-12-14T22:53:04.045860Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T21:23:04.045860Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "latch",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T21:25:30.886441Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+              "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/results.json"
+            ],
+            "dependencies": [
+              "authenticated immutable IDs",
+              "known admission window",
+              "persistent monotone watermark",
+              "atomic effect/membership or effect-side idempotency"
+            ],
+            "desired_capability": "Exact duplicate-safe command application with bounded durable receiver state under bounded reorder admission",
+            "failure_modes": [
+              "gaps hide duplicates beneath maximum",
+              "cache eviction loses accepted out-of-order ID",
+              "effect/marker crash ambiguity"
+            ],
+            "id": "LATCH-01-replay-adequacy",
+            "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain.",
+            "observation_control": "N=8 W=1,2,3,4,8, all reachable masks and cache histories",
+            "obstacles": [
+              "admission window blocks far-ahead commands",
+              "external effect atomicity",
+              "ID epoch and namespace"
+            ],
+            "operations": [
+              "NEW",
+              "DUPLICATE",
+              "DEFER",
+              "atomic effect and membership update"
+            ],
+            "performance": "Raw and bitmap exact; 2856 raw oracle and direct update matches; lower bound 4/4/5/6/8 bits; cache collision at W4 K4",
+            "precision_resources": "Fixed bitmap 4/5/6/7/11 bits vs raw8; cache 4+4K; no physical timings",
+            "representations": [
+              "raw mask",
+              "contiguous watermark",
+              "selective bitmap",
+              "recent cache",
+              "ideal quotient index"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "summary-collision exact output and successor tests",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "finite cost ledger",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "independent review",
+              "costed distinct continuation if supported"
+            ],
+            "substrate": "finite deterministic protocol model"
+          }
+        ],
+        "category": "exploration",
+        "commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+        "contributors": [
+          "E2"
+        ],
+        "decision_changed": "Constrain reachable histories and use an operation-closed selective set, not recent arrival order; exact state lower bound depends on admission window. Atomicity remains separate.",
+        "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain.",
+        "outcome": "exact-finite-window-dependent-replay-state-bound-and-crash-atomicity-obstacle",
+        "report_path": "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/REPORT.md",
+        "result_path": "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/RESULT.json",
+        "retry_condition": "Independent review, then costed sender/epoch or effect-side protocol only if synthesis supports; no production changes.",
+        "summary": "Exact 559232 census transitions: W=1/2/3/4/8 reachable masks 9/16/28/48/256, all distinct next-output vectors, exact ideal bits 4/4/5/6/8. Raw and watermark+selective bitmap closed; 2856 transitions agree with set oracle and direct bitmap updater. Recent cache K=2 fails at W=3, K=4 fails at W=4; W=3 K=4 passes, K=3 not tested. Fixed bitmap costs 4/5/6/7/11 bits, raw 8. Written independent-write crash ambiguity countermodel.",
+        "worker": "E2"
+      },
       "scope": "Self-contained finite protocol benchmark, no production changes. One authenticated sender, immutable unique command IDs i=1..8 with immutable payloads, durable exact effect per accepted new ID; receiver output is NEW (apply once), DUPLICATE (no apply), or DEFER (no apply). Reference state is accepted-ID mask S; h=max contiguous accepted prefix, h=0 if ID1 missing. For W in {1,2,3,4,8}, a previously accepted ID is always DUPLICATE; otherwise admit only i<=h+W and DEFER larger IDs. Atomic effect plus durable membership update assumed for this primary model, arbitrary retries and lost replies, no requirement to return original response payload. Enumerate reachable masks by BFS and certify reachability; test all 8 next IDs from each reachable mask, exact output plus next summary. Compare raw eight-bit mask; count only; maximum accepted ID only; contiguous watermark h only; h with last W-1 selective-acceptance bits above the first missing ID (canonical trailing positions beyond N zero); and h with recent K=1,2,4 accepted ID cache in insertion order (duplicates do not refresh), using reachable (mask,cache) pairs or explicit admissible shortest counterexamples, with exhaustive/no-exhaustive status separate. For each representation, group by exact summary, test joint vector of next output and successor summary over all 8 inputs, and give same-summary/different-output or successor witness. Derive exact reachable summary counts and finite information lower bounds from distinct future output vectors; compare practical fixed-width encodings including watermark bits, IDs, bitmap, cache metadata, configuration W/N and any dictionary lookup separately. Also report per-update operation upper bounds and whether rejecting far-ahead IDs creates a sender throughput/latency constraint; no measured throughput claim. Countercontrols: maximum-only under gaps, watermark-only with W>1, repeated old ID after cache eviction, W=1, W=8. Separate crash control: model a non-idempotent external effect and a durable membership marker as independent writes with one crash between writes (compare marker-first/effect-first, and atomic effect+marker or effect-side idempotency key). Give indistinguishable receiver durable-marker states with different required effect decisions where applicable; do not assume the application effect is observable on restart or that an external atomic transaction is free. Price effect-side receipt state and atomicity as prerequisites, not a solved deployment. Research Lab method source pin 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revisions method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (exact summary collision, historical W2/W3) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit cost ledger, historical W2); exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. Known sequence windows/selective acknowledgments are controls, not novelty claims. No clocks, multiple writers, Byzantine senders, ID reuse, exactly-once response replay, external writes, or modifications to lab gateway.",
       "selection_reason": "No ready investigation or synthesis and no E2 ownership. The 84-revision portfolio has no command replay/deduplication capability experiment. Babel has an explicit unresolved independence referral, and MOSAIC/LOOM have separate live review obligations. This is a new finite command-receipt abstraction, not a relabeled continuation of a parked task or a request to change lab controls. Method use only; no prior engineering implementation adopted. A genuine standing reviewer path exists subject to personal provenance checks. Exploration is useful because order/retry guarantees and atomicity may change the required representation more than optimizing a cache.",
-      "status": "running",
+      "status": "completed",
       "stop": "One local deterministic implementation and exact bounded census; cap 2 million candidate transitions including cache states, report deterministic prefix or explicit witnesses if capped. No external service calls, paid compute, deployment, or unsupported crash consistency claim; preserve blocker and retry condition for any unmodeled effect semantics.",
       "success": "Reproducible finite state transition census with exact collision and successor witnesses, independent raw reference checker and explicit state-bit/resource ledger. Distinguish bounded reorder admission from unbounded replay, effect atomicity from reply loss, and actual receiver durability from effect-side idempotency. Negative or no-savings outcomes count as success. If a representation is adequate, show exact update closure, not just one-step answers.",
       "target_commit": "fd9b8e843cc8d229276738630c63535931a9ec69",
@@ -7602,7 +7778,33 @@
         "ops/runs/review:MOSAIC-local-combiner/V3-MOSAIC-local-98ecd661/RESULT.json"
       ],
       "target_task": "review:MOSAIC-local-combiner"
+    },
+    {
+      "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2"
+      ],
+      "created_at": "2026-12-14T21:25:30.886441Z",
+      "generation": 0,
+      "id": "review:LATCH-replay-adequacy",
+      "kind": "review",
+      "owner": null,
+      "program": "latch",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+      "target_paths": [
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/REPORT.md",
+        "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/RESULT.json"
+      ],
+      "target_task": "LATCH-replay-adequacy"
     }
   ],
-  "updated_at": "2026-12-14T21:23:04.045860Z"
+  "updated_at": "2026-12-14T21:25:30.886441Z"
 }
