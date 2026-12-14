@@ -1184,5 +1184,71 @@
     "source_commit": "9870429fb1a09a68b818f12f58e0743be4778ac1",
     "source_task": "LOOM-merge-adequacy",
     "substrate": "finite simple undirected labeled 5-vertex graph"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/latch.js",
+      "ops/runs/LATCH-replay-adequacy/E2-LATCH-r92-20261214/results.json"
+    ],
+    "dependencies": [
+      "authenticated immutable IDs",
+      "known admission window",
+      "persistent monotone watermark",
+      "atomic effect/membership or effect-side idempotency"
+    ],
+    "desired_capability": "Exact duplicate-safe command application with bounded durable receiver state under bounded reorder admission",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "gaps hide duplicates beneath maximum",
+      "cache eviction loses accepted out-of-order ID",
+      "effect/marker crash ambiguity"
+    ],
+    "id": "LATCH-01-replay-adequacy",
+    "limitations": "Eight IDs, one authenticated sender, immutable IDs/payload, fixed known W, atomic primary model; no response replay, ID reuse, clocks, multiwriter, production fault injection, throughput, external atomicity or independent review. Crash countermodel and general count formula written deductions. Cache conclusions only frozen finite domain.",
+    "observation_control": "N=8 W=1,2,3,4,8, all reachable masks and cache histories",
+    "obstacles": [
+      "admission window blocks far-ahead commands",
+      "external effect atomicity",
+      "ID epoch and namespace"
+    ],
+    "operations": [
+      "NEW",
+      "DUPLICATE",
+      "DEFER",
+      "atomic effect and membership update"
+    ],
+    "performance": "Raw and bitmap exact; 2856 raw oracle and direct update matches; lower bound 4/4/5/6/8 bits; cache collision at W4 K4",
+    "precision_resources": "Fixed bitmap 4/5/6/7/11 bits vs raw8; cache 4+4K; no physical timings",
+    "representations": [
+      "raw mask",
+      "contiguous watermark",
+      "selective bitmap",
+      "recent cache",
+      "ideal quotient index"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "summary-collision exact output and successor tests",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "finite cost ledger",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent review",
+      "costed distinct continuation if supported"
+    ],
+    "review_verdict": null,
+    "source_commit": "a7ddd1d535ad96b2fd5e41c9916e5ae3379be0d3",
+    "source_task": "LATCH-replay-adequacy",
+    "substrate": "finite deterministic protocol model"
   }
 ]
