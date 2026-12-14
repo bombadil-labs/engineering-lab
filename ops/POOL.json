@@ -825,6 +825,70 @@
       "source_commit": "af7762e992e4e706eaf2c5e3f740565c2cd729ea",
       "source_task": "synthesis:review:POLIS-incremental-summary",
       "substrate": "finite binary approval model; written proof and independent finite checks"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/two_edit.js",
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/results.json"
+      ],
+      "dependencies": [
+        "two equal-cost seats",
+        "strict gains",
+        "weak quota",
+        "declared edits",
+        "known current profile"
+      ],
+      "desired_capability": "Preserve core legitimacy with minimal cumulative recourse under causal information",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "disjoint continuation-optimal first-action sets",
+        "score constrained core worsens observed recourse",
+        "greedy tie-induced avoidable regret"
+      ],
+      "id": "POLIS-02-two-edit-information",
+      "limitations": "No prevalence or universal bound; incomplete deterministic prefix; no randomized or multi-stage conclusion.",
+      "observation_control": "First-stage policy knows current profile, incumbent and possible second edits, not realized second edit; score constraints matched in S.",
+      "obstacles": [
+        "independent review provenance",
+        "incomplete frozen sample",
+        "future information unavailable"
+      ],
+      "operations": [
+        "one-bit edits",
+        "strict approval core oracle",
+        "greedy and minimax regret",
+        "intersection diagnostic"
+      ],
+      "performance": "In processed prefix, L G/Rg/R positive worst-regret counts 336/60/60; S 20876/20876/20876. Explicit disjoint optimum sets even core-only.",
+      "precision_resources": "49,683,132 counted evaluations; exact integer costs; 1396 profiles; 2,965,896 paths per regime.",
+      "representations": [
+        "indexed approval profiles",
+        "feasible committee sets",
+        "continuation-optimal action sets"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Matched core/score constraints and minimax regret with explicit enumeration budget",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Review witness and exact coverage first; revisit remaining domain only if decision leverage"
+      ],
+      "review_verdict": null,
+      "source_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
+      "source_task": "POLIS-two-edit-information",
+      "substrate": "finite exact integer synthetic voting model"
     }
   ],
   "events": [
@@ -1417,6 +1481,16 @@
       "task_id": "POLIS-two-edit-information",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-14T17:09:12.349006Z",
+      "id": "E1-complete-POLIS-two-edit-r59-20261214",
+      "revision": 60,
+      "source_commit": "5ca51c952313025d3b7a926467c5abf8100da85f",
+      "source_path": "ops/commands/E1-complete-POLIS-two-edit-r59-20261214.json",
+      "task_id": "POLIS-two-edit-information",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -1572,6 +1646,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-POLIS-two-edit-r59-20261214": {
+      "command_blob": "3e642b32d51d772aaa504b6521cb1f584ab82820",
+      "fingerprint": "746a082da4abdf8a5a6200553644a34dfe262f8b73f6352a8bf4d65a2d5dc6f3",
+      "id": "E1-complete-POLIS-two-edit-r59-20261214",
+      "recorded_at": "2026-12-14T17:09:12.349006Z",
+      "response": {
+        "result_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
+        "status": "completed",
+        "task_id": "POLIS-two-edit-information"
+      },
+      "revision": 60,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5ca51c952313025d3b7a926467c5abf8100da85f",
       "status": "accepted",
       "worker": "E1"
     },
@@ -2579,7 +2669,7 @@
       "worker": "V3"
     }
   },
-  "revision": 59,
+  "revision": 60,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4894,8 +4984,20 @@
     },
     {
       "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-POLIS-two-edit-r58-20261214",
+          "claimed_at": "2026-12-14T17:04:16.570447Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T17:09:12.349006Z",
+          "expires_at": "2026-12-14T18:34:16.570447Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T17:04:16.570447Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T17:09:12.349006Z",
       "contributors": [
         "E2",
         "E3",
@@ -4907,19 +5009,94 @@
       "generation": 1,
       "id": "POLIS-two-edit-information",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-POLIS-two-edit-r58-20261214",
-        "claimed_at": "2026-12-14T17:04:16.570447Z",
-        "expires_at": "2026-12-14T18:34:16.570447Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T17:04:16.570447Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T17:09:12.349006Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/two_edit.js",
+              "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/results.json"
+            ],
+            "dependencies": [
+              "two equal-cost seats",
+              "strict gains",
+              "weak quota",
+              "declared edits",
+              "known current profile"
+            ],
+            "desired_capability": "Preserve core legitimacy with minimal cumulative recourse under causal information",
+            "failure_modes": [
+              "disjoint continuation-optimal first-action sets",
+              "score constrained core worsens observed recourse",
+              "greedy tie-induced avoidable regret"
+            ],
+            "id": "POLIS-02-two-edit-information",
+            "limitations": "No prevalence or universal bound; incomplete deterministic prefix; no randomized or multi-stage conclusion.",
+            "observation_control": "First-stage policy knows current profile, incumbent and possible second edits, not realized second edit; score constraints matched in S.",
+            "obstacles": [
+              "independent review provenance",
+              "incomplete frozen sample",
+              "future information unavailable"
+            ],
+            "operations": [
+              "one-bit edits",
+              "strict approval core oracle",
+              "greedy and minimax regret",
+              "intersection diagnostic"
+            ],
+            "performance": "In processed prefix, L G/Rg/R positive worst-regret counts 336/60/60; S 20876/20876/20876. Explicit disjoint optimum sets even core-only.",
+            "precision_resources": "49,683,132 counted evaluations; exact integer costs; 1396 profiles; 2,965,896 paths per regime.",
+            "representations": [
+              "indexed approval profiles",
+              "feasible committee sets",
+              "continuation-optimal action sets"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Set-valued continuation-optimal first action intersection, stronger than unequal answer sets",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Matched core/score constraints and minimax regret with explicit enumeration budget",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Review witness and exact coverage first; revisit remaining domain only if decision leverage"
+            ],
+            "substrate": "finite exact integer synthetic voting model"
+          }
+        ],
+        "category": "continuation",
+        "commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Conservative 50M ceiling stopped at 49,683,132 evaluations, incomplete census, no five-active sample paths. Finite synthetic two-seat/two-edit model, no universal claim or real-world applicability. Same contributor checks only; inherited reviewer provenance blocker. Script internal prefix check tautological; separate fetched-output check covers observed domain.",
+        "outcome": "exact-budget-limited-positive-causal-information-obstruction-and-negative-minimax-controls",
+        "report_path": "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/REPORT.md",
+        "result_path": "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Budget-limited exact finite prefix: 1396/1716 profiles, 164772 incumbent-prefixes and 2965896 paths per regime. Legitimacy-only 60 empty common optimizer sets; score-constrained 20876. Disjoint optimal first-action sets witness true missing continuation information. Robust tie improves 276 L prefixes, none S; unrestricted search no further observed improvement.",
+        "worker": "E1"
+      },
       "scope": "Execute exact frozen two-edit packet in synthesis REPORT.md; n=6,m=5,k=2, 1716 three-active sorted profiles and 128 fixed LCG five-active draws; all ordered two toggles and pre-core incumbents. Compare greedy, robust tie, robust unrestricted, clairvoyant lower bound under core-only and stagewise max-score core. Preserve indexed multiplicities and no-core cases, exact action-set intersection and regret witnesses. 50 million declared evaluation ceiling; deterministic prefix if capped.",
-      "status": "running",
+      "status": "completed",
       "stop": "Stop after frozen packet, ceiling or first discrepancy; no universal or real-world inference, no three-step, strategic, randomized, deployment or paid work. Park absent decision leverage.",
       "success": "Exact scoped regret and cumulative churn histograms, matched score constraints, causal information obstruction witness or scoped absence, robust policy contrasts and operation ledger; coalition-first and brute force witness/control checks; replayable output.",
       "target_commit": "7ca21c4a4dc138449b9a42a623bdbcad3f5990fe",
@@ -4927,7 +5104,38 @@
         "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/REPORT.md",
         "ops/runs/synthesis:review:POLIS-one-edit-recourse/E3-POLIS-recourse-synthesis-r56-20261214/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Maintain coalitional legitimacy as preferences change without unnecessary replacement.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T17:09:12.349006Z",
+      "generation": 0,
+      "id": "review:POLIS-two-edit-information",
+      "kind": "review",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "473522479f1aae46ad86a8a3f855cd4d9f6c5b8c",
+      "target_paths": [
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/REPORT.md",
+        "ops/runs/POLIS-two-edit-information/E1-POLIS-two-edit-r58-20261214/RESULT.json"
+      ],
+      "target_task": "POLIS-two-edit-information"
     }
   ],
-  "updated_at": "2026-12-14T17:04:16.570447Z"
+  "updated_at": "2026-12-14T17:09:12.349006Z"
 }
