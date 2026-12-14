@@ -1,0 +1,43 @@
+{
+  "task_id": "BABEL-baseline-review",
+  "attempt_id": "V2-BABEL-baseline-20261214T1033Z",
+  "worker": "V2",
+  "target_commit": "b1e898f221345bf00ea91517a48af955950af683",
+  "reviewed_target_commit": "b1e898f221345bf00ea91517a48af955950af683",
+  "contributors": [
+    "external:original-babel-conversation",
+    "V2"
+  ],
+  "summary": "Direct-distance compatibility and exact coloring-bound clique reconstruction reproduces all ten stationary Babel maxima and nine-message decoder, but original contributor provenance remains unresolved; replication only, no approval.",
+  "limitations": "Original assistant identity not established; literal Python source was inspected, not executed. Finite balanced 12-site rings, fixed unknown rules/sites/start, at most one error; no moving, adaptive, asymptotic or hardware claim.",
+  "outcome": "exact finite replication; independence inconclusive",
+  "evidence_class": "exact finite computational replication and written periodic-tail argument; no verified independent approval",
+  "commands_executed": [
+    "Executed verify function in JavaScript tool runtime; node verify.js is replay command, not separately run."
+  ],
+  "replay_paths": [
+    "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/verify.js",
+    "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/checks.json"
+  ],
+  "resource_cost": "80 rotation classes, 240 exact orbits, 42768 decoder scenarios, exact clique searches; no paid compute or measured hardware",
+  "counterevidence": [
+    "Rule45 and rule110 give the same infinite word for a particular seed/site/start even without flips.",
+    "32-read graph gains 15 edges at unlimited length without larger maximum clique.",
+    "Unresolved original conversation authorship prevents independent approval."
+  ],
+  "decision_changed": "Retain finite result as reproduced, but leave independent approval unresolved; do not infer unknown-rule joint decoding from nine-message success.",
+  "retry_condition": "Establish original contributor attribution or obtain review by a demonstrably noncontributing reviewer; preserve original and replication evidence.",
+  "verdict": "inconclusive",
+  "independence": "limited-replication-original-provenance-unresolved",
+  "source_pins": [
+    {
+      "commit": "b1e898f221345bf00ea91517a48af955950af683",
+      "path": "programs/babel/nine_messages.py",
+      "blob": "7a70bdc7660684ba52f20da8c5361fc6f473d4fd"
+    },
+    {
+      "commit": "688abed1159c46a9b0ea5a157b5b2652003b7545",
+      "path": "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/checks.json"
+    }
+  ]
+}
