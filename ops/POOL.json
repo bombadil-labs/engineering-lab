@@ -499,6 +499,76 @@
       "source_commit": "483b1041b3ac41e078a8c8db34f0b1a6f7434fd2",
       "source_task": "synthesis:review:PROTEUS-finite-actuation",
       "substrate": "dimensionless ideal linear oscillator simulation"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/frontier.js",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-0.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-1.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-0.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-1.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-0.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-1.json",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/stationary.json"
+      ],
+      "dependencies": [
+        "known orientation, fixed schedule, rules30/45/110, 12 sites and starts1–4"
+      ],
+      "desired_capability": "Ten joint seed/rule messages with priced fixed observer movement",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "fixed cut can lose one message even after codebook change",
+        "same-rule distinct-seed collision",
+        "count-only latency inference"
+      ],
+      "id": "BABEL-01-latency-frontier",
+      "limitations": "No hardware or general capacity claim; finite new result not independently reviewed.",
+      "observation_control": "D26–28, gap 0/1, every cut and both directions, stationary controls",
+      "obstacles": [
+        "unknown gap and adaptive observation not tested",
+        "historical provenance of prior result unresolved"
+      ],
+      "operations": [
+        "one fixed adjacent move",
+        "exact maximum clique"
+      ],
+      "performance": "Exact optima zero gap 10/10/10; one gap 9/10/10; stationary 7/7/8. D27 gap 1: k9 right, 14 right, 17 left achieve 10; old k18 left achieves 9.",
+      "precision_resources": "one shared adversarial flip, known gap, 309 graphs, 22105 frontier clique nodes",
+      "representations": [
+        "80 balanced rotation classes",
+        "joint answer labels",
+        "radius-one collision graph"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact collision fibers for joint answer and clique compatibility",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate elapsed, reads and gap; optimize finite declared class",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Actual spacetime support; retains historical C/E3 contributor",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+        }
+      ],
+      "retry_conditions": [
+        "After exact local review, decide if uncertainty or adaptive policy adds leverage at matched costs."
+      ],
+      "review_verdict": null,
+      "source_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+      "source_task": "TRANSFER-BABEL-latency-frontier",
+      "substrate": "finite ECA simulation"
     }
   ],
   "events": [
@@ -860,6 +930,16 @@
       "source_path": "ops/commands/E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z.json",
       "task_id": "TRANSFER-BABEL-latency-frontier",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T12:46:36.487921Z",
+      "id": "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z",
+      "revision": 37,
+      "source_commit": "554e3994cba7a3bc8c9e852a2ee7cc0888a9b68d",
+      "source_path": "ops/commands/E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z.json",
+      "task_id": "TRANSFER-BABEL-latency-frontier",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -1285,6 +1365,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
+      "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
+      "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
+      "id": "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z",
+      "recorded_at": "2026-12-14T12:46:36.487921Z",
+      "response": {
+        "result_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+        "status": "completed",
+        "task_id": "TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 37,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "554e3994cba7a3bc8c9e852a2ee7cc0888a9b68d",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-scout-r9-20261214T0946Z": {
       "command_blob": "0054b111c3b19afee111ea0b0df743078102d5a7",
       "fingerprint": "d110027c630c2955ecbdfe11711b5a32d65d93ecdbae6e218be3525d88280f7d",
@@ -1587,7 +1683,7 @@
       "worker": "V3"
     }
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -2834,8 +2930,20 @@
     },
     {
       "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-BABEL-latency-frontier-20261214T1240Z",
+          "claimed_at": "2026-12-14T12:41:04.225989Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T12:46:36.487921Z",
+          "expires_at": "2026-12-14T14:11:04.225989Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T12:41:04.225989Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T12:46:36.487921Z",
       "contributors": [
         "E3",
         "V1",
@@ -2846,19 +2954,98 @@
       "generation": 1,
       "id": "TRANSFER-BABEL-latency-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-BABEL-latency-frontier-20261214T1240Z",
-        "claimed_at": "2026-12-14T12:41:04.225989Z",
-        "expires_at": "2026-12-14T14:11:04.225989Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T12:41:04.225989Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "cross-lab",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T12:46:36.487921Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/frontier.js",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-0.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-1.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-0.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-1.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-0.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-1.json",
+              "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/stationary.json"
+            ],
+            "dependencies": [
+              "known orientation, fixed schedule, rules30/45/110, 12 sites and starts1–4"
+            ],
+            "desired_capability": "Ten joint seed/rule messages with priced fixed observer movement",
+            "failure_modes": [
+              "fixed cut can lose one message even after codebook change",
+              "same-rule distinct-seed collision",
+              "count-only latency inference"
+            ],
+            "id": "BABEL-01-latency-frontier",
+            "limitations": "No hardware or general capacity claim; finite new result not independently reviewed.",
+            "observation_control": "D26–28, gap 0/1, every cut and both directions, stationary controls",
+            "obstacles": [
+              "unknown gap and adaptive observation not tested",
+              "historical provenance of prior result unresolved"
+            ],
+            "operations": [
+              "one fixed adjacent move",
+              "exact maximum clique"
+            ],
+            "performance": "Exact optima zero gap 10/10/10; one gap 9/10/10; stationary 7/7/8. D27 gap 1: k9 right, 14 right, 17 left achieve 10; old k18 left achieves 9.",
+            "precision_resources": "one shared adversarial flip, known gap, 309 graphs, 22105 frontier clique nodes",
+            "representations": [
+              "80 balanced rotation classes",
+              "joint answer labels",
+              "radius-one collision graph"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact collision fibers for joint answer and clique compatibility",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate elapsed, reads and gap; optimize finite declared class",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Actual spacetime support; retains historical C/E3 contributor",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+              }
+            ],
+            "retry_conditions": [
+              "After exact local review, decide if uncertainty or adaptive policy adds leverage at matched costs."
+            ],
+            "substrate": "finite ECA simulation"
+          }
+        ],
+        "category": "continuation",
+        "commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+        "contributors": [
+          "E3",
+          "V1",
+          "V3",
+          "external:original-babel-moving-conversation"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite balanced 12-bit rings, 3 rules, known orientation and deterministic gap, fixed one move and one flip. No adaptive, hardware or asymptotic claim. No independent review yet; historical attribution blocker on prior claims unchanged.",
+        "outcome": "finite-recovery-hypothesis-met-certified-schedule-frontier",
+        "report_path": "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/REPORT.md",
+        "result_path": "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact finite frontier: moving joint capacities D26/27/28 are 10/10/10 at zero gap and 9/10/10 at one gap. All 309 optima closed; ten messages feasible at D27 with changed cut and book. Stationary 7/7/8.",
+        "worker": "E3"
+      },
       "scope": "Execute frozen packet in synthesis REPORT.md: all 306 actual adjacent one-move schedules with D=26,27,28 and known g=0,1, plus three stationary comparators; 80 rotation classes, joint seed/rule target, one shared flip. Radius-one compatibility, certified clique bounds, exact controls and witnesses. 309 graph/30M node ceiling; no adaptive policy.",
-      "status": "running",
+      "status": "completed",
       "stop": "Stop at control discrepancy, one frozen grid or resource ceiling; do not report an optimum without bound, change scope, or promote earlier inconclusive provenance.",
       "success": "For each D,g report max certified or interval, witness book and schedule, exact graph controls; test existence of ten-message joint codebook for g=1 at D=27 or 28, distinguish all-codebook vs fixed-book failure and matched read vs elapsed comparisons.",
       "target_commit": "7ccf266f1bd0619c37bd6c2bf9257d52a2710914",
@@ -2975,7 +3162,36 @@
         "ops/runs/review:PROTEUS-finite-actuation/V3-proteus-finite-20261214-c/RESULT.json"
       ],
       "target_task": "review:PROTEUS-finite-actuation"
+    },
+    {
+      "ambition": "Identify which mathematical findings make previously expensive capabilities realizable.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E3",
+        "V1",
+        "V3",
+        "external:original-babel-moving-conversation"
+      ],
+      "created_at": "2026-12-14T12:46:36.487921Z",
+      "generation": 0,
+      "id": "review:TRANSFER-BABEL-latency-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "cross-lab",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+      "target_paths": [
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/REPORT.md",
+        "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/RESULT.json"
+      ],
+      "target_task": "TRANSFER-BABEL-latency-frontier"
     }
   ],
-  "updated_at": "2026-12-14T12:41:04.225989Z"
+  "updated_at": "2026-12-14T12:46:36.487921Z"
 }
