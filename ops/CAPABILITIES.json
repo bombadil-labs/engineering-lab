@@ -498,5 +498,75 @@
     "source_commit": "483b1041b3ac41e078a8c8db34f0b1a6f7434fd2",
     "source_task": "synthesis:review:PROTEUS-finite-actuation",
     "substrate": "dimensionless ideal linear oscillator simulation"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/frontier.js",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-0.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/26-1.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-0.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/27-1.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-0.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/28-1.json",
+      "ops/runs/TRANSFER-BABEL-latency-frontier/E3-BABEL-latency-frontier-20261214T1240Z/stationary.json"
+    ],
+    "dependencies": [
+      "known orientation, fixed schedule, rules30/45/110, 12 sites and starts1–4"
+    ],
+    "desired_capability": "Ten joint seed/rule messages with priced fixed observer movement",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "fixed cut can lose one message even after codebook change",
+      "same-rule distinct-seed collision",
+      "count-only latency inference"
+    ],
+    "id": "BABEL-01-latency-frontier",
+    "limitations": "No hardware or general capacity claim; finite new result not independently reviewed.",
+    "observation_control": "D26–28, gap 0/1, every cut and both directions, stationary controls",
+    "obstacles": [
+      "unknown gap and adaptive observation not tested",
+      "historical provenance of prior result unresolved"
+    ],
+    "operations": [
+      "one fixed adjacent move",
+      "exact maximum clique"
+    ],
+    "performance": "Exact optima zero gap 10/10/10; one gap 9/10/10; stationary 7/7/8. D27 gap 1: k9 right, 14 right, 17 left achieve 10; old k18 left achieves 9.",
+    "precision_resources": "one shared adversarial flip, known gap, 309 graphs, 22105 frontier clique nodes",
+    "representations": [
+      "80 balanced rotation classes",
+      "joint answer labels",
+      "radius-one collision graph"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact collision fibers for joint answer and clique compatibility",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate elapsed, reads and gap; optimize finite declared class",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Actual spacetime support; retains historical C/E3 contributor",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "After exact local review, decide if uncertainty or adaptive policy adds leverage at matched costs."
+    ],
+    "review_verdict": null,
+    "source_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
+    "source_task": "TRANSFER-BABEL-latency-frontier",
+    "substrate": "finite ECA simulation"
   }
 ]
