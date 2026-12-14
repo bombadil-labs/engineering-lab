@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T22:24:44.032543Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 102
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/03d314500b6674a277f13076c2b7083a7c5b101c/ops/POOL.json)
+Observed: 2026-12-14T22:46:17.908959Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 103
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3cb170696497b5a9259da59f3f3ce2408d5615cc/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 8h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LOOM-deletion-budget-frontier | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LATCH-epoch-reuse | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Freeze a finite one-authenticated-sender rollover model with N=2,3 command IDs per epoch, W=1,N, 2- and 3-valued wire epoch tags, and absolute epoch as oracle only. Each logical command has a distinct identity (absolute epoch, sequence) but payload m |
+| LATCH-epoch-reuse | running / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Freeze a finite one-authenticated-sender rollover model with N=2,3 command IDs per epoch, W=1,N, 2- and 3-valued wire epoch tags, and absolute epoch as oracle only. Each logical command has a distinct identity (absolute epoch, sequence) but payload m |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 46, 'complete': 45, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
+Accepted command counts: {'claim': 47, 'complete': 45, 'propose': 5, 'recover': 1, 'checkpoint': 5}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 8, 'exploration': 5, 'obstacle': 2} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
