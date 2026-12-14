@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T18:17:17.275657Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 70
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/85b823c4fd6ccc9a72ca62915dbcba92595b271c/ops/POOL.json)
+Observed: 2026-12-14T18:21:01.524534Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 71
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/14d20fec762c35058d259962eca0a6fd0e4f0d0d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 3h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 4h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MOSAIC-butterfly-failure-domain | ready / 0h | Determine when simple distributed linear computation can realize an exact shared multicast capability under explicit link and failure-domain costs rather than forwarding alone. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:POLIS-two-edit-information | ready / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:POLIS-two-edit-information | running / 0h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 33, 'complete': 32, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
+Accepted command counts: {'claim': 34, 'complete': 32, 'propose': 3, 'recover': 1, 'checkpoint': 1}.
 Rejected commands: 2.
 Completed investigation categories: {'continuation': 6, 'exploration': 4, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
