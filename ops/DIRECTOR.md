@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-14T13:33:39.518558Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 42
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/84ebbd6943a6182fb25fbee865c2bb773133f7af/ops/POOL.json)
+Observed: 2026-12-14T13:47:30.430054Z · trusted main 0550649f2cd802bc75b2b387bb45ffceb839f10a · canonical revision 43
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/44881b1ddeea9f736f8fbe70b979db958bf59287/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:POLIS-one-edit-recourse | running / 2h | Maintain coalitional legitimacy as preferences change without unnecessary replacement. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PROTEUS-pair-adequacy | ready / 0h | Compile temporal behavior into physical dynamics; determine when a constrained observation loses information needed for a richer temporal operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:TRANSFER-BABEL-latency-frontier | ready / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:TRANSFER-BABEL-latency-frontier | running / 0h | Identify which mathematical findings make previously expensive capabilities realizable. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Recent evidence, decisions and negative results
 - review:TRANSFER-BABEL-latency-frontier: Independent direct Hamming C++ replay matches all 309 schedule maxima and graph-count fingerprints; one-gap ten-message joint witness independently verified, old fixed cut optimum nine. Original moving provenance unresolved; technical replication onl; inconclusive; limits: Finite declared fixed known-gap/orientation model; source JS inspected, not executed; summary fingerprints not full graph identity. No adaptive/asymptotic/hardware or independently approved claim.; [report](https://github.com/bombadil-labs/engineering-lab/blob/2e4ac09857e3c76180100bd9b8206683866329fe/ops/runs/review:TRANSFER-BABEL-latency-frontier/V2-BABEL-latency-frontier-20261214T1327Z/REPORT.md).
@@ -24,7 +24,7 @@ Observed: 2026-12-14T13:33:39.518558Z · trusted main 0550649f2cd802bc75b2b387bb
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 21, 'complete': 20, 'propose': 1}.
+Accepted command counts: {'claim': 22, 'complete': 20, 'propose': 1}.
 Rejected commands: 1.
 Completed investigation categories: {'continuation': 5, 'exploration': 1, 'obstacle': 1} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
