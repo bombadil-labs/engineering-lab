@@ -2077,6 +2077,16 @@
       "task_id": "synthesis:review:LOOM-merge-adequacy",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-14T20:45:23.708492Z",
+      "id": "E3-complete-LOOM-synthesis-r89-20261214",
+      "revision": 90,
+      "source_commit": "9f45cad47815e1eb77e138abdecfa142d849940b",
+      "source_path": "ops/commands/E3-complete-LOOM-synthesis-r89-20261214.json",
+      "task_id": "synthesis:review:LOOM-merge-adequacy",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -3012,6 +3022,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-LOOM-synthesis-r89-20261214": {
+      "command_blob": "32fac71e337284fe2493fa0eeaedf420736d19f4",
+      "fingerprint": "174ece933d90142d72c23849770388e661ff5d6ac3828845691c0eee11326eaa",
+      "id": "E3-complete-LOOM-synthesis-r89-20261214",
+      "recorded_at": "2026-12-14T20:45:23.708492Z",
+      "response": {
+        "result_commit": "28d11043e9227cc2a1b91896d812a3120d825960",
+        "status": "completed",
+        "task_id": "synthesis:review:LOOM-merge-adequacy"
+      },
+      "revision": 90,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9f45cad47815e1eb77e138abdecfa142d849940b",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-MOSAIC-synthesis-r76-20261214": {
       "command_blob": "ff67a314ffefa42c27c786f2ba7420cc114ae8bf",
       "fingerprint": "3be339d175e31c91171619cb6cd7f1f43ed8789801f52ee53f334446a1eefdf0",
@@ -3926,7 +3952,7 @@
       "worker": "V3"
     }
   },
-  "revision": 89,
+  "revision": 90,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -7333,8 +7359,20 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-LOOM-synthesis-r88-20261214",
+          "claimed_at": "2026-12-14T20:43:16.555633Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T20:45:23.708492Z",
+          "expires_at": "2026-12-14T22:13:16.555633Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T20:43:16.555633Z",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-14T20:45:23.708492Z",
       "contributors": [
         "E1",
         "E3",
@@ -7344,19 +7382,31 @@
       "generation": 1,
       "id": "synthesis:review:LOOM-merge-adequacy",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-LOOM-synthesis-r88-20261214",
-        "claimed_at": "2026-12-14T20:43:16.555633Z",
-        "expires_at": "2026-12-14T22:13:16.555633Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T20:43:16.555633Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T20:45:23.708492Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "28d11043e9227cc2a1b91896d812a3120d825960",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2"
+        ],
+        "decision": "continue",
+        "decision_changed": "Reviewed quotient enlarges with future operation language; test exact deletion-budget boundary and contrast one-shot query with reusable update rather than optimizing a one-bit theoretical gain.",
+        "limitations": "Source-pinned synthesis only; no new numerical experiment. Finite one-shot global removal results, no observed-remove or causal semantics, dictionary costs not measured. Threshold argument is a candidate proof and not reviewed; V1/V3 potential only.",
+        "outcome": "reviewed-operation-relative-quotient-preserved-deletion-budget-boundary-frozen",
+        "report_path": "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve V2-upheld 38/305 exact minimal continuation classes (6/9 ideal bits vs 10 raw); freeze deletion-budget frontier and reusable-update closure discriminator. Hypothesis raw threshold 2(n-2)-1 for n>=4; untested.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "61319e6b66adf97231e2fd37a9a4cc0cc220e8ec",
@@ -7365,7 +7415,34 @@
         "ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/RESULT.json"
       ],
       "target_task": "review:LOOM-merge-adequacy"
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-14T20:45:23.708492Z",
+      "generation": 0,
+      "id": "LOOM-deletion-budget-frontier",
+      "kind": "investigation",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Frozen synthesis REPORT.md: all n=4,5 labeled graphs and arbitrary union continuations; for k=0..m enumerate exact quotient for all global removal sets D of size <=k using exact Q0 signatures and incremental pair refinement on Q0(G minus D). Verify direct signatures k=0,1 and small control; count classes, ideal bits, selector/dictionary cost. Test candidate raw threshold 2(n-2)-1 via finite census and cut argument K_n versus K_n-e; seek same-k=1-summary/different successor class under reusable named delete and explain arbitrary histories vs static query. No causal or observed-remove claims.",
+      "status": "ready",
+      "stop": "One local deterministic script, <=2M graph/selector refinements plus <=15M direct query checks, stop on mismatch/cap with exact blocker. No larger exhaustive graph, physical benchmarks, CRDT deployment, arbitrary causality, paid compute or novelty claim.",
+      "success": "Exact replayable class frontier, minimality/congruence argument, last nonraw pair and separating H,D, explicit reusable-update collision or refutation; compare raw and quotient resource costs, preserve contrary evidence and separate finite evidence from proposed general proof.",
+      "target_commit": "28d11043e9227cc2a1b91896d812a3120d825960",
+      "target_paths": [
+        "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/REPORT.md",
+        "ops/runs/synthesis:review:LOOM-merge-adequacy/E3-LOOM-synthesis-r88-20261214/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-14T20:43:16.555633Z"
+  "updated_at": "2026-12-14T20:45:23.708492Z"
 }
