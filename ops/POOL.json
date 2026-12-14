@@ -263,6 +263,16 @@
       "task_id": "POLIS-control",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T09:33:18.743640Z",
+      "id": "V2-claim-PROTEUS-review-r4-20261214T0932Z",
+      "revision": 5,
+      "source_commit": "1c633d4f338e2744d660b73b94dbaa809bf0a5a8",
+      "source_path": "ops/commands/V2-claim-PROTEUS-review-r4-20261214T0932Z.json",
+      "task_id": "review:PROTEUS-control",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -344,9 +354,32 @@
       "source_commit": "4f1cae855c904939caf5d4ddb05b7143b678385a",
       "status": "accepted",
       "worker": "E2"
+    },
+    "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
+      "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
+      "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
+      "id": "V2-claim-PROTEUS-review-r4-20261214T0932Z",
+      "recorded_at": "2026-12-14T09:33:18.743640Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-PROTEUS-review-20261214T0932Z",
+          "claimed_at": "2026-12-14T09:33:18.743640Z",
+          "expires_at": "2026-12-14T11:03:18.743640Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T09:33:18.743640Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:PROTEUS-control"
+      },
+      "revision": 5,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1c633d4f338e2744d660b73b94dbaa809bf0a5a8",
+      "status": "accepted",
+      "worker": "V2"
     }
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -635,15 +668,22 @@
         "E1"
       ],
       "created_at": "2026-12-14T09:14:19.749609Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PROTEUS-control",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-PROTEUS-review-20261214T0932Z",
+        "claimed_at": "2026-12-14T09:33:18.743640Z",
+        "expires_at": "2026-12-14T11:03:18.743640Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T09:33:18.743640Z",
+        "worker": "V2"
+      },
       "program": "proteus",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "f2d24da81edda67b686841f6a928529242236a87",
@@ -680,5 +720,5 @@
       "target_task": "POLIS-control"
     }
   ],
-  "updated_at": "2026-12-14T09:25:07.260268Z"
+  "updated_at": "2026-12-14T09:33:18.743640Z"
 }
