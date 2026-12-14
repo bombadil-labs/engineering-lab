@@ -1264,6 +1264,16 @@
       "task_id": "review:POLIS-incremental-summary",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T15:31:17.296042Z",
+      "id": "V2-complete-POLIS-incremental-summary-r49-20261214",
+      "revision": 51,
+      "source_commit": "63aebf76183f6e5f440da22275f5fd6694b68e91",
+      "source_path": "ops/commands/V2-complete-POLIS-incremental-summary-r49-20261214.json",
+      "task_id": "review:POLIS-incremental-summary",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -2120,6 +2130,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-POLIS-incremental-summary-r49-20261214": {
+      "command_blob": "e19bc62aea9385c2659970e88b1b7dc676a086a4",
+      "fingerprint": "97868452f8cb6b2093b8a93ea488f0a10fb4d66e67d7888a40d274aa0f6505f2",
+      "id": "V2-complete-POLIS-incremental-summary-r49-20261214",
+      "recorded_at": "2026-12-14T15:31:17.296042Z",
+      "response": {
+        "result_commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
+        "status": "completed",
+        "task_id": "review:POLIS-incremental-summary"
+      },
+      "revision": 51,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "63aebf76183f6e5f440da22275f5fd6694b68e91",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-PROTEUS-review-20261214T0932Z": {
       "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
       "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
@@ -2254,7 +2280,7 @@
       "worker": "V3"
     }
   },
-  "revision": 50,
+  "revision": 51,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4281,8 +4307,20 @@
     },
     {
       "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-POLIS-incremental-summary-review-r49-20261214",
+          "claimed_at": "2026-12-14T15:27:41.778691Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T15:31:17.296042Z",
+          "expires_at": "2026-12-14T16:57:41.778691Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T15:27:41.778691Z",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-14T15:31:17.296042Z",
       "contributors": [
         "E2",
         "E3",
@@ -4292,19 +4330,32 @@
       "generation": 1,
       "id": "review:POLIS-incremental-summary",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-POLIS-incremental-summary-review-r49-20261214",
-        "claimed_at": "2026-12-14T15:27:41.778691Z",
-        "expires_at": "2026-12-14T16:57:41.778691Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T15:27:41.778691Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "polis",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T15:31:17.296042Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
+        "contributors": [
+          "E2",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Equal cost, two seats, strict approval gains, weak integer quota, nonempty population. Full counts still may need degree four; no inversion efficiency, hardware, cost crossover, privacy or general k claim. Original full census and occupancy/write totals not independently replayed.",
+        "outcome": "Independent written proof and exact finite reconstruction; preserve target-specific distinction for synthesis.",
+        "report_path": "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md",
+        "result_path": "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld degree-four linear count closure, n<8 degree-three histogram injectivity, and six-voter degree-two core collision. Stronger exact result: degree-three moments directly decide the two-seat approval core at every positive population size; disjoint two-seat blocking reduces to zero count of pairwise violations (unanimity), not exact degree-four gain counts. Independent 4,800 truth checks, 5,280 parity pairs and 279,000 decision checks passed.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b8290d1808b99a4e32ff2526f7c44b4de72d9230",
@@ -4313,7 +4364,36 @@
         "ops/runs/POLIS-incremental-summary/E3-POLIS-incremental-summary-20261214T1438Z/RESULT.json"
       ],
       "target_task": "POLIS-incremental-summary"
+    },
+    {
+      "ambition": "Maintain exact coalitional legitimacy under ballot updates with explicitly priced, sufficient relational state instead of rescanning all voters for each candidate committee.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-14T15:31:17.296042Z",
+      "generation": 0,
+      "id": "synthesis:review:POLIS-incremental-summary",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "polis",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
+      "target_paths": [
+        "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/REPORT.md",
+        "ops/runs/review:POLIS-incremental-summary/V2-POLIS-incremental-summary-review-r49-20261214/RESULT.json"
+      ],
+      "target_task": "review:POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T15:27:41.778691Z"
+  "updated_at": "2026-12-14T15:31:17.296042Z"
 }
