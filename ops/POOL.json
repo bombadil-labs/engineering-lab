@@ -436,6 +436,16 @@
       "task_id": "BABEL-baseline-review",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T10:38:43.499948Z",
+      "id": "V2-complete-BABEL-baseline-20261214T1033Z",
+      "revision": 16,
+      "source_commit": "ab837b6e5d906043c0e41580695939b2ebf66af9",
+      "source_path": "ops/commands/V2-complete-BABEL-baseline-20261214T1033Z.json",
+      "task_id": "BABEL-baseline-review",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -681,6 +691,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-BABEL-baseline-20261214T1033Z": {
+      "command_blob": "492cfef4a1ba7eca0490218d5e5205dc484ed19b",
+      "fingerprint": "b8a8e7e515c0e3030e3391230932e73404534fc15aad2220b4490d53861d6a35",
+      "id": "V2-complete-BABEL-baseline-20261214T1033Z",
+      "recorded_at": "2026-12-14T10:38:43.499948Z",
+      "response": {
+        "result_commit": "2221e7bf0acd495a38812ae2517e35d8b07fc135",
+        "status": "completed",
+        "task_id": "BABEL-baseline-review"
+      },
+      "revision": 16,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ab837b6e5d906043c0e41580695939b2ebf66af9",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-PROTEUS-review-20261214T0932Z": {
       "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
       "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
@@ -737,13 +763,25 @@
       "worker": "V3"
     }
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
       "ambition": "Communicate across unknown deterministic channels without identifying the law.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-BABEL-baseline-20261214T1033Z",
+          "claimed_at": "2026-12-14T10:35:32.064004Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-14T10:38:43.499948Z",
+          "expires_at": "2026-12-14T12:05:32.064004Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T10:35:32.064004Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-14T10:38:43.499948Z",
       "contributors": [
         "external:original-babel-conversation"
       ],
@@ -751,20 +789,31 @@
       "generation": 1,
       "id": "BABEL-baseline-review",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-BABEL-baseline-20261214T1033Z",
-        "claimed_at": "2026-12-14T10:35:32.064004Z",
-        "expires_at": "2026-12-14T12:05:32.064004Z",
-        "generation": 1,
-        "progress_at": "2026-12-14T10:35:32.064004Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "babel",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-14T10:38:43.499948Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "2221e7bf0acd495a38812ae2517e35d8b07fc135",
+        "contributors": [
+          "V2",
+          "external:original-babel-conversation"
+        ],
+        "decision_changed": "Retain finite result as reproduced, but leave independent approval unresolved; do not infer unknown-rule joint decoding from nine-message success.",
+        "limitations": "Original assistant identity not established; literal Python source was inspected, not executed. Finite balanced 12-site rings, fixed unknown rules/sites/start, at most one error; no moving, adaptive, asymptotic or hardware claim.",
+        "outcome": "exact finite replication; independence inconclusive",
+        "report_path": "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/REPORT.md",
+        "result_path": "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/RESULT.json",
+        "retry_condition": "Establish original contributor attribution or obtain review by a demonstrably noncontributing reviewer; preserve original and replication evidence.",
+        "summary": "Direct-distance compatibility and exact coloring-bound clique reconstruction reproduces all ten stationary Babel maxima and nine-message decoder, but original contributor provenance remains unresolved; replication only, no approval.",
+        "verdict": "inconclusive",
+        "worker": "V2"
+      },
       "scope": "Replay the original finite nine-message baseline without modifying it; independently reconstruct a collision and assess exact maximum-clique/periodic-tail reasoning. Verify contributor independence or label replication and leave approval unresolved.",
       "source_note": "Original Myk/ChatGPT exploration; exact original context must be checked by reviewer.",
-      "status": "running",
+      "status": "completed",
       "stop": "No verified source or unknown independence: record blocker; do not approve.",
       "success": "Scoped verdict, reproducible decisive check and limitations.",
       "target_commit": "b1e898f221345bf00ea91517a48af955950af683",
@@ -1418,7 +1467,34 @@
         "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/REPORT.md",
         "ops/runs/synthesis:review:POLIS-control/E2-POLIS-synthesis-20261214T1026Z/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Communicate across unknown deterministic channels without identifying the law.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "V2",
+        "external:original-babel-conversation"
+      ],
+      "created_at": "2026-12-14T10:38:43.499948Z",
+      "generation": 0,
+      "id": "synthesis:BABEL-baseline-review",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "babel",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "2221e7bf0acd495a38812ae2517e35d8b07fc135",
+      "target_paths": [
+        "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/REPORT.md",
+        "ops/runs/BABEL-baseline-review/V2-BABEL-baseline-20261214T1033Z/RESULT.json"
+      ],
+      "target_task": "BABEL-baseline-review"
     }
   ],
-  "updated_at": "2026-12-14T10:35:32.064004Z"
+  "updated_at": "2026-12-14T10:38:43.499948Z"
 }
