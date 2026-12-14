@@ -961,6 +961,16 @@
       "task_id": "PROTEUS-pair-adequacy",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T13:29:10.396561Z",
+      "id": "V2-claim-BABEL-latency-frontier-r39-20261214T1327Z",
+      "revision": 40,
+      "source_commit": "426f77873d177ebb957627f171b024a72611e532",
+      "source_path": "ops/commands/V2-claim-BABEL-latency-frontier-r39-20261214T1327Z.json",
+      "task_id": "review:TRANSFER-BABEL-latency-frontier",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -1568,6 +1578,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-BABEL-latency-frontier-r39-20261214T1327Z": {
+      "command_blob": "2e35e9a7398907e24d3fee204b8e900affebc2f5",
+      "fingerprint": "a8a098f356dd2ddf88616bc5e00d63bf747829ece7600d241f4bd889211ba26f",
+      "id": "V2-claim-BABEL-latency-frontier-r39-20261214T1327Z",
+      "recorded_at": "2026-12-14T13:29:10.396561Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-BABEL-latency-frontier-20261214T1327Z",
+          "claimed_at": "2026-12-14T13:29:10.396561Z",
+          "expires_at": "2026-12-14T14:59:10.396561Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T13:29:10.396561Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:TRANSFER-BABEL-latency-frontier"
+      },
+      "revision": 40,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "426f77873d177ebb957627f171b024a72611e532",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -1741,7 +1774,7 @@
       "worker": "V3"
     }
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -3232,15 +3265,22 @@
         "external:original-babel-moving-conversation"
       ],
       "created_at": "2026-12-14T12:46:36.487921Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:TRANSFER-BABEL-latency-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-BABEL-latency-frontier-20261214T1327Z",
+        "claimed_at": "2026-12-14T13:29:10.396561Z",
+        "expires_at": "2026-12-14T14:59:10.396561Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T13:29:10.396561Z",
+        "worker": "V2"
+      },
       "program": "cross-lab",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "313f7631a42223ecfe3a0d5153a3a5655cdce5c0",
@@ -3285,5 +3325,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T13:26:05.660335Z"
+  "updated_at": "2026-12-14T13:29:10.396561Z"
 }
