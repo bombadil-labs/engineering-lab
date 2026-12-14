@@ -2448,6 +2448,16 @@
       "task_id": "synthesis:review:LATCH-replay-adequacy",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-14T22:46:09.332534Z",
+      "id": "E3-claim-LATCH-epoch-r102-20261214",
+      "revision": 103,
+      "source_commit": "dc2997c09836b4d52a3a6f5c97984e4e857b37a2",
+      "source_path": "ops/commands/E3-claim-LATCH-epoch-r102-20261214.json",
+      "task_id": "LATCH-epoch-reuse",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -3281,6 +3291,29 @@
       "revision": 43,
       "schema": "engineering-receipt-v1",
       "source_commit": "9f55f7ade7f68c64593012a19957b3ebc62ce850",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-LATCH-epoch-r102-20261214": {
+      "command_blob": "00eb01130cfa65aa0d3c280d3c3a9ab400faaf7c",
+      "fingerprint": "3be6937101756319e828f8705b4fc2cbc6d1d13dca17c14ef1dd3eaf44b4b642",
+      "id": "E3-claim-LATCH-epoch-r102-20261214",
+      "recorded_at": "2026-12-14T22:46:09.332534Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-LATCH-epoch-r102-20261214",
+          "claimed_at": "2026-12-14T22:46:09.332534Z",
+          "expires_at": "2026-12-15T00:16:09.332534Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T22:46:09.332534Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "LATCH-epoch-reuse"
+      },
+      "revision": 103,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dc2997c09836b4d52a3a6f5c97984e4e857b37a2",
       "status": "accepted",
       "worker": "E3"
     },
@@ -4565,7 +4598,7 @@
       "worker": "V3"
     }
   },
-  "revision": 102,
+  "revision": 103,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -8585,15 +8618,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T22:24:38.228120Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LATCH-epoch-reuse",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-LATCH-epoch-r102-20261214",
+        "claimed_at": "2026-12-14T22:46:09.332534Z",
+        "expires_at": "2026-12-15T00:16:09.332534Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T22:46:09.332534Z",
+        "worker": "E3"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Freeze a finite one-authenticated-sender rollover model with N=2,3 command IDs per epoch, W=1,N, 2- and 3-valued wire epoch tags, and absolute epoch as oracle only. Each logical command has a distinct identity (absolute epoch, sequence) but payload may repeat identically. One atomic receiver effect+membership update, all IDs in epoch must be accepted before authorized rollover; trusted rollover notification, no implicit drain. Explore up to M+1 absolute epochs for M tags; model arbitrary delayed replay of any previously transmitted packet and current deliveries, with replayable sets retained by environment, not free receiver state. Compare monotone never-reused wire epoch, wrapping modulo tag with no drain, wrapping with explicit guaranteed retirement of old packets before reuse, and fail-closed stop before reuse. Model retirement as stated channel contract, not obtainable by ordinary ACK alone; separately show lost/never-delivered prefix can block progress under W=1. Use same payload countercontrol. Enumerate reachable finite states or all shortest separating traces with <=2000000 transitions; record exact horizon and coverage. Check safety (at most one effect per absolute identity), acceptance of legitimate current admissible commands and progress conditional on delivery/retirement fairness. Price wire tag width, persistent epoch+membership bits, retirement witness and control messages, blocked rollover; do not count oracle epoch or global retired sets as free implementation. No production integration or real transport lifetime assumption.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop at frozen transition cap or missing channel contract; report incomplete coverage and exact obstacle. No claim of general finite-bit ID impossibility outside indistinguishability assumptions, deployed exactly-once, multiple writers, response replay, or effect-side atomicity. No paid compute.",
       "success": "Reproducible finite oracle versus each of four policies; explicit same observable stale/current packet collision or proof of scoped safety, and conditional liveness/stop distinction. Include concrete first-wrap witness, monotone positive control, drain assumption removal and no-delivery negative controls; compare resource vectors without invented latency or throughput.",
       "target_commit": "480c74a6afe612c7174aefa49e46ea30b873e3d4",
@@ -8603,5 +8643,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T22:24:38.228120Z"
+  "updated_at": "2026-12-14T22:46:09.332534Z"
 }
