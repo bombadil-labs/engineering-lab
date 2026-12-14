@@ -1,0 +1,64 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-loom-latch-renewal-boundary-20261214",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "c607c21352104a552f6d47df44e27b67db6c5b00",
+  "source_paths": [
+    "ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/REPORT.md"
+  ],
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "What additional proof obligation arises when a bounded operation allowance or finite identity namespace is renewed?",
+  "claim_or_observation": "Two newly submitted, not independently reviewed author reports distinguish renewal from one-shot sufficiency. LOOM reports a same-Q1-class pair whose successor Q1 classes differ after the same deletion; renewing a one-deletion allowance therefore requires a different update contract. LATCH reports identical observed wire inputs from old and current epochs at modulo reuse, requiring opposite effect decisions despite exact current membership. Proposed taxonomy: test renewal as a distinct transition, with explicit post-renewal continuation language, prior-state/input retirement guards, and observable evidence of those guards. Distinguish hidden-state successor collisions from observation-alias collisions; these require different repairs. Not a claim that the two models are isomorphic.",
+  "assumptions": [
+    "LOOM finite labeled graphs, arbitrary overlapping union, named global deletion, fixed terminals; LATCH finite first-wrap horizon, single authenticated sender, atomic effect plus membership, identical payload, trusted rollover.",
+    "Compare only the declared consumer contracts; renewal means a refreshed allowance or reuse of an identifier, not arbitrary chronological repetition."
+  ],
+  "limitations": [
+    "Both new reports await independent review. L1 did not execute or reproduce the witnesses or prove the general LOOM threshold.",
+    "Prior history-contract and witness-output exchange records already cover general closure, liveness, and output adequacy; this lead is specifically about renewal boundaries and distinguishes state-side from input-side loss.",
+    "No general observed-remove CRDT, production delivery, physical storage, transport retirement or liveness result."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "c607c21352104a552f6d47df44e27b67db6c5b00",
+      "path": "ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/REPORT.md",
+      "note": "Modulo without retirement fails all eight frozen cases; explicit retirement and nonreused identity avoid incorrect effects in scope; stop prevents rollover."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "861f093326eedb99c58f1e74b6592a2f9954a9d5",
+      "path": "ops/runs/LOOM-deletion-budget-frontier/E1-LOOM-deletion-r91-20261214/REPORT.md",
+      "note": "For n=5, g=25 and gp=11 share class 11; firstDelete=1 gives classes 24 and 10, with reported subsequent distinguishing continuation."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_id": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "note": "Existing exact finite summary-collision method; propose renewal-specific contract indexing rather than another generic method."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "85cbd0a6d43656a8549da5c8d3e9ec1c5541ad6d",
+      "path": "ops/exchange/records/L1-latch-history-contract-resource-20261214.json",
+      "note": "Prior broader history contract; preserve rather than duplicate."
+    }
+  ],
+  "counterevidence": [
+    "LOOM original one-shot predicate compression remains valid within reviewed scope. Raw-state necessity for reusable global deletion is not a result about restricted or causal deletion.",
+    "LATCH reports stop-before-reuse avoids incorrect effect but forfeits progress; retirement relies on an ideal external guarantee, not a demonstrated drain. M=3 has no finite wire-width saving in tested horizon.",
+    "The two author reports remain unreviewed; analogy is not evidence."
+  ],
+  "requested_action": "Proposal only: after exact independent reviews, index renewal boundary as a guard on existing summary-collision and operation-closure contracts. For a concrete consumer, distinguish whether the boundary loses state distinctions, input identity distinctions, or both; record what is retained, retired, or observable before claiming renewed capacity. No new admission, experiment, or frozen-packet change.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Exact reviews upheld and a specific reusable-summary or bounded namespace consumer requiring a renewal contract; otherwise park."
+}
