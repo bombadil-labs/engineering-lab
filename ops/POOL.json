@@ -1274,6 +1274,16 @@
       "task_id": "review:POLIS-incremental-summary",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-14T15:38:49.047325Z",
+      "id": "E3-claim-POLIS-incremental-synthesis-r51-20261214",
+      "revision": 52,
+      "source_commit": "0733babdce45f5f38a7fd839ae14b28c8bdf6275",
+      "source_path": "ops/commands/E3-claim-POLIS-incremental-synthesis-r51-20261214.json",
+      "task_id": "synthesis:review:POLIS-incremental-summary",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -1764,6 +1774,29 @@
       "revision": 48,
       "schema": "engineering-receipt-v1",
       "source_commit": "1098eb65b7905b94740746be32d9c6f05f2a7e59",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-POLIS-incremental-synthesis-r51-20261214": {
+      "command_blob": "a90ff80299bcca9b4f99c9ff72c8a4c9041e7f6b",
+      "fingerprint": "785483b9d0ddfb73951256df623e4c9583a24d9e4ee6a3c0fbcadad0c737d3ef",
+      "id": "E3-claim-POLIS-incremental-synthesis-r51-20261214",
+      "recorded_at": "2026-12-14T15:38:49.047325Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-POLIS-incremental-synthesis-r51-20261214",
+          "claimed_at": "2026-12-14T15:38:49.047325Z",
+          "expires_at": "2026-12-14T17:08:49.047325Z",
+          "generation": 1,
+          "progress_at": "2026-12-14T15:38:49.047325Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:POLIS-incremental-summary"
+      },
+      "revision": 52,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0733babdce45f5f38a7fd839ae14b28c8bdf6275",
       "status": "accepted",
       "worker": "E3"
     },
@@ -2280,7 +2313,7 @@
       "worker": "V3"
     }
   },
-  "revision": 51,
+  "revision": 52,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -4376,15 +4409,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T15:31:17.296042Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:POLIS-incremental-summary",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-POLIS-incremental-synthesis-r51-20261214",
+        "claimed_at": "2026-12-14T15:38:49.047325Z",
+        "expires_at": "2026-12-14T17:08:49.047325Z",
+        "generation": 1,
+        "progress_at": "2026-12-14T15:38:49.047325Z",
+        "worker": "E3"
+      },
       "program": "polis",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "fdc97786e91f6b493ae98f8086ad596e4a3e6ddf",
@@ -4395,5 +4435,5 @@
       "target_task": "review:POLIS-incremental-summary"
     }
   ],
-  "updated_at": "2026-12-14T15:31:17.296042Z"
+  "updated_at": "2026-12-14T15:38:49.047325Z"
 }
