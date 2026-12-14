@@ -1,0 +1,124 @@
+{
+  "task_id": "TRANSFER-scout",
+  "attempt_id": "E3-TRANSFER-scout-20261214T0946Z",
+  "worker": "E3",
+  "target_commit": "bafe103badc5ade45a24af8baf4482edd935f952",
+  "contributors": [
+    "E3",
+    "external:original-babel-moving-conversation"
+  ],
+  "summary": "Cross-lab transfer of explicit cost/observer accounting and summary collision yields an exact negative result for the fixed Babel ten-seed left-move candidate: one dead tick breaks even message decoding, including when deadline extends to retain all 26 readings. Zero-gap control passes all 38,880 scenarios.",
+  "limitations": "Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review.",
+  "outcome": "source-pinned-transfer-with-exact-negative-latency-witness",
+  "evidence_class": "exact finite deterministic enumeration; source-pinned reviewed-method transfer; not independent review",
+  "commands_executed": [
+    "Executed exact latency.js function body in JavaScript tool runtime; node latency.js is replay command, not separately executed"
+  ],
+  "replay_paths": [
+    "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency.js",
+    "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json"
+  ],
+  "resource_cost": "152640 scenario evaluations across four schedules, exact strings; no paid compute; no measured wall-clock or hardware",
+  "counterevidence": [
+    "At fixed deadline 26 the one-gap 25-read schedule fails; even deadline 27 with all 26 reads fails. Same-rule message collision; not a universal no-go."
+  ],
+  "decision_changed": "Replace reading-count-only capability with explicit observation schedule, elapsed time, gap and decoder adequacy; do not infer latency resilience from fixed-move control.",
+  "retry_condition": "After existing Babel reviews, independently replay and enumerate fixed one-move schedule/codebook frontier at g=0,1 and D=26,27,28; separate adaptivity, charge elapsed and readings.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "exact received-word versus joint-answer grouping"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "charge elapsed ticks separately from readings; no optimizer claim"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+      "relationship": "retrospective contributor C/E3; include actual spatiotemporal observations, no statistical independence claim"
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+        "relationship": "charge elapsed ticks separately from readings; no optimizer claim"
+      },
+      "claim": "One dead tick can destroy joint and message decoding even at equal reading count.",
+      "disposition": "local demonstration awaiting review; no new assignment"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "BABEL-01-latency-control",
+      "desired_capability": "Joint seed/rule decoding with priced movement latency",
+      "representations": [
+        "balanced 12-bit ring",
+        "fixed received-word schedule"
+      ],
+      "operations": [
+        "exact summary collision",
+        "one-step sensor relocation"
+      ],
+      "substrate": "finite cellular automata simulation",
+      "observation_control": "18 origin reads then left step; gap 0 or 1; 25 or 26 total reads",
+      "performance": "zero gap 38,880 scenarios no conflict; one gap at equal count 38,880 scenarios with 12 conflicts vs first, all message conflicts",
+      "precision_resources": "one adversarial bit flip, elapsed 25–27 ticks, no hardware claim",
+      "dependencies": [
+        "known deterministic gap",
+        "fixed schedule",
+        "shared error budget"
+      ],
+      "demonstrations": [
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency.js",
+        "ops/runs/TRANSFER-scout/E3-TRANSFER-scout-20261214T0946Z/latency-results.json"
+      ],
+      "failure_modes": [
+        "count-only latency inference",
+        "same-rule different-seed collision"
+      ],
+      "obstacles": [
+        "latency-resilient codebook or schedule unknown"
+      ],
+      "retry_conditions": [
+        "After existing Babel reviews, independently replay and enumerate fixed one-move schedule/codebook frontier at g=0,1 and D=26,27,28; separate adaptivity, charge elapsed and readings."
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "exact received-word versus joint-answer grouping"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "charge elapsed ticks separately from readings; no optimizer claim"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+          "relationship": "retrospective contributor C/E3; include actual spatiotemporal observations, no statistical independence claim"
+        }
+      ],
+      "limitations": "Only fixed ten seeds and four deterministic schedules, no all-codebook maximum, hardware, adaptive or general rate claim. Original moving result still requires independent review; E3 transfer scout is not that review."
+    }
+  ]
+}
