@@ -2391,6 +2391,61 @@
       "source_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
       "source_task": "synthesis:review:SPLICE-guarded-kernel",
       "substrate": "Synthetic odd-ring binary stochastic CA"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/replay.js",
+        "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json"
+      ],
+      "dependencies": [
+        "fixed topology",
+        "prescribed face intervals",
+        "explicit label map if permuted"
+      ],
+      "desired_capability": "Exact labelled binary fan boundary under interval XOR edits",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "full materialization linear",
+        "fragmentation shifts",
+        "point-read prefix cost"
+      ],
+      "id": "SEAM-01-boundary-readout",
+      "limitations": "Logical counts only; shared full scan for schedule aggregation, no separate timed runs, no measured RSS, no physical bit packing; sorted endpoint array uses explicit shifting; no dynamic topology or lift solver. Changed output is count/lookup cost only, not sorted stream benchmark. Random noncontiguous mask decomposition scanned, no general sparse solver. Stopped at {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}}; partial workload excluded from ledger, executed counter retained.",
+      "observation_control": "shared deterministic edits and queries; canonical and permuted external labels; scan every 1/16 edits",
+      "obstacles": [
+        "physical latency and memory unmeasured",
+        "no general lift selection"
+      ],
+      "operations": [
+        "interval XOR",
+        "point read",
+        "full readout",
+        "label translation"
+      ],
+      "performance": "360 complete schedule/representation/order rows, 2950824 exact comparisons, 361098 reference incidences, 10000000 candidate counted events. {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}} Full interval update requires n+2 eager coordinate flips versus two endpoints (runs) or two Fenwick updates, but full output emits 2n+1 labels regardless. Point-heavy singleton and fragmentation costs can favor eager.",
+      "precision_resources": "logical bit/word reads and writes, comparisons, output labels, map entries, state entry insertions; no scalar exchange rate",
+      "representations": [
+        "eager edge bits",
+        "Fenwick difference plus raw differences",
+        "sorted run endpoints"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "adaptation: include label-map, branch and materialization reads; no geometric locality claim",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+        }
+      ],
+      "retry_conditions": [
+        "independent review",
+        "concrete downstream consumer"
+      ],
+      "review_verdict": null,
+      "source_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+      "source_task": "SEAM-boundary-readout",
+      "substrate": "finite fixed triangular fan over F2"
     }
   ],
   "events": [
@@ -4163,6 +4218,16 @@
       "task_id": "SEAM-boundary-readout",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T09:29:35.770039Z",
+      "id": "E2-complete-SEAM-r177-20261215",
+      "revision": 178,
+      "source_commit": "231fac8e8bbf0978b7c02b98251086c16a29acbe",
+      "source_path": "ops/commands/E2-complete-SEAM-r177-20261215.json",
+      "task_id": "SEAM-boundary-readout",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -5433,6 +5498,22 @@
       "revision": 64,
       "schema": "engineering-receipt-v1",
       "source_commit": "054c01324c019f93d83662cd5c9b20e01af5263c",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-SEAM-r177-20261215": {
+      "command_blob": "696cb279dec711fef4f77ca3e19cdf3b11b593f4",
+      "fingerprint": "83507a78e05acef6d022418fb2d31b5a6c7af36d39b79df8eba140d1bb871b0b",
+      "id": "E2-complete-SEAM-r177-20261215",
+      "recorded_at": "2026-12-15T09:29:35.770039Z",
+      "response": {
+        "result_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+        "status": "completed",
+        "task_id": "SEAM-boundary-readout"
+      },
+      "revision": 178,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "231fac8e8bbf0978b7c02b98251086c16a29acbe",
       "status": "accepted",
       "worker": "E2"
     },
@@ -7916,7 +7997,7 @@
       "worker": "V3"
     }
   },
-  "revision": 177,
+  "revision": 178,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14288,8 +14369,20 @@
     },
     {
       "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-SEAM-readout-r176-20261215",
+          "claimed_at": "2026-12-15T09:27:14.288805Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T09:29:35.770039Z",
+          "expires_at": "2026-12-15T10:57:14.288805Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T09:27:14.288805Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T09:29:35.770039Z",
       "contributors": [
         "E2",
         "V2",
@@ -14301,20 +14394,85 @@
       "generation": 1,
       "id": "SEAM-boundary-readout",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-SEAM-readout-r176-20261215",
-        "claimed_at": "2026-12-15T09:27:14.288805Z",
-        "expires_at": "2026-12-15T10:57:14.288805Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T09:27:14.288805Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "seam",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T09:29:35.770039Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/replay.js",
+              "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json"
+            ],
+            "dependencies": [
+              "fixed topology",
+              "prescribed face intervals",
+              "explicit label map if permuted"
+            ],
+            "desired_capability": "Exact labelled binary fan boundary under interval XOR edits",
+            "failure_modes": [
+              "full materialization linear",
+              "fragmentation shifts",
+              "point-read prefix cost"
+            ],
+            "id": "SEAM-01-boundary-readout",
+            "limitations": "Logical counts only; shared full scan for schedule aggregation, no separate timed runs, no measured RSS, no physical bit packing; sorted endpoint array uses explicit shifting; no dynamic topology or lift solver. Changed output is count/lookup cost only, not sorted stream benchmark. Random noncontiguous mask decomposition scanned, no general sparse solver. Stopped at {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}}; partial workload excluded from ledger, executed counter retained.",
+            "observation_control": "shared deterministic edits and queries; canonical and permuted external labels; scan every 1/16 edits",
+            "obstacles": [
+              "physical latency and memory unmeasured",
+              "no general lift selection"
+            ],
+            "operations": [
+              "interval XOR",
+              "point read",
+              "full readout",
+              "label translation"
+            ],
+            "performance": "360 complete schedule/representation/order rows, 2950824 exact comparisons, 361098 reference incidences, 10000000 candidate counted events. {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}} Full interval update requires n+2 eager coordinate flips versus two endpoints (runs) or two Fenwick updates, but full output emits 2n+1 labels regardless. Point-heavy singleton and fragmentation costs can favor eager.",
+            "precision_resources": "logical bit/word reads and writes, comparisons, output labels, map entries, state entry insertions; no scalar exchange rate",
+            "representations": [
+              "eager edge bits",
+              "Fenwick difference plus raw differences",
+              "sorted run endpoints"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "adaptation: include label-map, branch and materialization reads; no geometric locality claim",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+              }
+            ],
+            "retry_conditions": [
+              "independent review",
+              "concrete downstream consumer"
+            ],
+            "substrate": "finite fixed triangular fan over F2"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+        "contributors": [
+          "E2",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "Compact update and exact explicit observation are distinct service contracts. An endpoint representation may avoid extensive writes without eliminating full output, and a consumer's point-read pattern and label namespace must be priced.",
+        "limitations": "Logical counts only; shared full scan for schedule aggregation, no separate timed runs, no measured RSS, no physical bit packing; sorted endpoint array uses explicit shifting; no dynamic topology or lift solver. Changed output is count/lookup cost only, not sorted stream benchmark. Random noncontiguous mask decomposition scanned, no general sparse solver. Stopped at {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}}; partial workload excluded from ledger, executed counter retained.",
+        "outcome": "bounded-prefix",
+        "report_path": "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/REPORT.md",
+        "result_path": "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/RESULT.json",
+        "retry_condition": "Independent replay, then only if useful test a real consumer with measured memory/latency or mixed update/read schedule; no automatic continuation.",
+        "summary": "360 complete schedule/representation/order rows, 2950824 exact comparisons, 361098 reference incidences, 10000000 candidate counted events. {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}} Full interval update requires n+2 eager coordinate flips versus two endpoints (runs) or two Fenwick updates, but full output emits 2n+1 labels regardless. Point-heavy singleton and fragmentation costs can favor eager.",
+        "worker": "E2"
+      },
       "scope": "Source pins: research-lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md and independent review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md (correct-with-scope; source-native alternate lift is zero-recourse; explicit output bound is not a certificate-operation bound). Exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. Do not claim a new zigzag persistence algorithm or optimal repair. New consumer receives prescribed contiguous face interval XOR updates in a fixed n-face fan over F2 (not searching for a lift). Maintain exact boundary readout: n private outer edges with coefficient a_i; n+1 spokes with coefficient a_i xor a_(i-1), padded by zero. Compare (A) eagerly maintained edge bits using interval update with boundary endpoint toggles, (B) range-XOR difference/Fenwick representation supporting point prefix queries and O(n) scan materialization, (C) sorted disjoint run representation or balanced indexed equivalent with explicit operation counts. Freeze sizes n=16,64,256; 256 update epochs per size per workload; deterministic seed 0x51EA2026; interval workloads full fan, singleton, alternating nested intervals, and seeded uniformly chosen endpoints; after each edit compare 0,1,8 point reads plus full scan every 16 edits or every edit as separate consumer schedules (same edit streams and same query schedules per representation). Include arbitrary external edge-label permutation vs canonical ordering; count lookup index construction, entries and access; no free remapping, no claim arbitrary permutation destroys coordinate-level compression. Full readout must emit all 2n+1 labelled bits in common requested order. Add optional changed-label output as separate contract (exact symmetric difference since last edit, not a full readout); account enumeration cost at least interval length plus two endpoints. Independently derive reference boundary by XOR of individual triangle edge lists for every epoch, replay all point and full outputs, include duplicate interval cancellation, empty initial state, full fan, endpoint and singleton controls, and a seeded noncontiguous update decomposed into singleton runs (charge decomposition; no general sparse solver). Record logical bit/word touches, comparisons, entries allocated, worst/mean observed operations, readout labels emitted and explicit indexing metadata separately; no claims of physical timing, memory bytes, arbitrary topology or homology-class maintenance. Compare total cost under named schedules without assigning exchange rate between different primitives; report cases where eager wins and deferred work merely relocates cost. Frozen parameters before execution; permit smaller exact checkpoint only with explicit bounds if local budget exceeded.",
       "selection_reason": "At exact canonical e7b46453d608a05b0660577bdee1a7943d27d118 r166 no E2 owner or ready engineer task, one running investigation and one running synthesis, no explicit hold in active task records, category counts 11/8/4. New readout-service consumer of scoped ZIGCERT result: not a continuation of HEM's optimizer, LOOM's merge quotient, or SPLICE's stochastic kernel. Obstacle category tests where a compact repair certificate actually ceases to save readout work. W1/W2/W3 and V2 source contributions conservatively retained; V1/V3 preliminary candidates subject to actual provenance screening. E2 scheduler enabled and exact lane commands reconciled (29 accepted, one rejected).",
-      "status": "running",
+      "status": "completed",
       "stop": "One bounded local investigation, maximum 2 million reference triangle incidences and 10 million candidate logical operations; if cap reached report completed prefix and exact replay coordinates. No production deployment, external compute, dynamic topology, minimum-cut optimization, or general zigzag claims. Park if no consumer-relevant advantage or no independent coverage.",
       "success": "Deterministic replay program and complete results with zero unexplained mismatches or preserved exact failure, separate logical-resource ledgers per workload and representation; demonstrate whether any advantage survives identical point/full readout contracts including label map. Report counterevidence, changed belief, next test or precise blocker, source attribution and capability evidence; do not treat a compact certificate as a speedup by itself.",
       "target_commit": "45ba85058e437501053c029e122da70a83986b91",
@@ -14679,7 +14837,37 @@
         "ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/REPORT.md",
         "ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T09:29:35.770039Z",
+      "generation": 0,
+      "id": "review:SEAM-boundary-readout",
+      "kind": "review",
+      "owner": null,
+      "program": "seam",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+      "target_paths": [
+        "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/REPORT.md",
+        "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/RESULT.json"
+      ],
+      "target_task": "SEAM-boundary-readout"
     }
   ],
-  "updated_at": "2026-12-15T09:27:14.288805Z"
+  "updated_at": "2026-12-15T09:29:35.770039Z"
 }
