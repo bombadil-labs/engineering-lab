@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T08:29:35.217082Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 172
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/84bc5c7a4ffe05a79decb1942a99acff11e8d9ae/ops/POOL.json)
+Observed: 2026-12-15T09:06:19.455916Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 173
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/caacdd5d486fe14e414dcff49d6059e20a4c19ef/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-15T08:29:35.217082Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | synthesis:review:PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | SEAM-boundary-readout | ready / 1h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Source pins: research-lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md and independent review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ce |
 | review:HEM-signed-gauge | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:SPLICE-guarded-kernel | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:SPLICE-guarded-kernel | running / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | TRUSS-chord-density-radius | ready / 0h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Test whether the reviewed sparse-versus-dense repair radius gap grows with ring size or can be removed by distributing a fixed number of odd cycles. New frozen consumer: arbitrary signed unit residual at endpoints of each erased edge, hence a guarant |
 
 ## Review routing
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 73, 'complete': 70, 'propose': 11, 'recover': 2, 'checkpoint': 16}.
+Accepted command counts: {'claim': 74, 'complete': 70, 'propose': 11, 'recover': 2, 'checkpoint': 16}.
 Rejected commands: 10.
 Completed investigation categories: {'continuation': 11, 'exploration': 8, 'obstacle': 5} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
