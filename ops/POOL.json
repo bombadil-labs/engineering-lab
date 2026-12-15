@@ -3668,6 +3668,16 @@
       "task_id": "TRUSS-reciprocal-fault",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T05:53:12.679109Z",
+      "id": "V3-HEM-d40f9711-complete",
+      "revision": 153,
+      "source_commit": "1694cfdf0e484f9372beeabd0f20d46bb0ff35d1",
+      "source_path": "ops/commands/V3-HEM-d40f9711-complete.json",
+      "task_id": "review:HEM-parity-repair",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -6542,6 +6552,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-HEM-d40f9711-complete": {
+      "command_blob": "a77bb2aebe73355da9c43f013056d9dc1636dd0e",
+      "fingerprint": "54437515908955aeccecf61f8c4cce4509d605ee7af7dfb98911f724dd303cf0",
+      "id": "V3-HEM-d40f9711-complete",
+      "recorded_at": "2026-12-15T05:53:12.679109Z",
+      "response": {
+        "result_commit": "ede2200b8e3f23595f76ee693b940c2f84e9f287",
+        "status": "completed",
+        "task_id": "review:HEM-parity-repair"
+      },
+      "revision": 153,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1694cfdf0e484f9372beeabd0f20d46bb0ff35d1",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-LATCH-epoch-76aff1ab-checkpoint": {
       "command_blob": "21555cc391e6eb9dba2dc23716f95841e5c06968",
       "fingerprint": "d642dfd907c12eba80493b322692242cba9293bfd4ac690ed8798f5aa6ca68ab",
@@ -6864,7 +6890,7 @@
       "worker": "V3"
     }
   },
-  "revision": 152,
+  "revision": 153,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12258,8 +12284,26 @@
     },
     {
       "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-HEM-d40f9711",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RECONSTRUCTION.md",
+              "commit": "98c1185fd2d3395b044488255845312c01b5e95d"
+            }
+          ],
+          "claimed_at": "2026-12-15T04:46:57.380551Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T05:53:12.679109Z",
+          "expires_at": "2026-12-15T06:18:35.545784Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:48:35.545784Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T05:53:12.679109Z",
       "contributors": [
         "E1",
         "E3",
@@ -12272,25 +12316,35 @@
       "generation": 1,
       "id": "review:HEM-parity-repair",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-HEM-d40f9711",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RECONSTRUCTION.md",
-            "commit": "98c1185fd2d3395b044488255845312c01b5e95d"
-          }
-        ],
-        "claimed_at": "2026-12-15T04:46:57.380551Z",
-        "expires_at": "2026-12-15T06:18:35.545784Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T04:48:35.545784Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "hem",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T05:53:12.679109Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "ede2200b8e3f23595f76ee693b940c2f84e9f287",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Synthetic n=4,6,8,10,12 path fixtures with one mandatory source flip, parity rows of arity at most three, fixed protection modes and nonnegative weights. The path-DP reconstruction exploits the fixture topology. Scan counts depend on the submitted graph construction and traversal order. No timing or general selector ranking.",
+        "outcome": "finite-conditional-cut-and-scan-tradeoff-upheld",
+        "report_path": "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md",
+        "result_path": "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RESULT.json",
+        "retry_condition": "",
+        "summary": "Across 125 frozen parity-view fixtures the two boundary selectors recovered the exact feasible optimum in 95 cases and correctly identified 30 infeasible cases. Direct comparison with an independent parity oracle verified all 305 published feasible witnesses, including their output-write counts.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
@@ -12718,7 +12772,39 @@
         "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/RESULT.json"
       ],
       "target_task": "TRUSS-reciprocal-fault"
+    },
+    {
+      "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T05:53:12.679109Z",
+      "generation": 0,
+      "id": "synthesis:review:HEM-parity-repair",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "hem",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "ede2200b8e3f23595f76ee693b940c2f84e9f287",
+      "target_paths": [
+        "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md",
+        "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RESULT.json"
+      ],
+      "target_task": "review:HEM-parity-repair"
     }
   ],
-  "updated_at": "2026-12-15T05:44:39.039441Z"
+  "updated_at": "2026-12-15T05:53:12.679109Z"
 }
