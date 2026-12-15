@@ -1538,5 +1538,65 @@
     "source_commit": "672ab558f70e86b9dee12be77d523ee7e7346e09",
     "source_task": "synthesis:review:LOOM-deletion-budget-frontier",
     "substrate": "Labeled simple undirected graph; proposed fixed-dot observed-remove fixture"
+  },
+  {
+    "demonstrations": [
+      "3d286dc3aa9d55a9f51276f3075a7c232a8a8b2b:ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/checks.json"
+    ],
+    "dependencies": [
+      "fixed order",
+      "known capacity/start",
+      "unit signed events"
+    ],
+    "desired_capability": "Decide safe concurrent bounded-resource interleaving with task-specific messages",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "same extrema/runs/local feasibility, opposite existential decisions",
+      "decision-only summary cannot promise constructive schedule"
+    ],
+    "id": "BRAID-01-interleaving-adequacy",
+    "limitations": "Finite decision target only; no general or constructive guarantee.",
+    "observation_control": "all ordered length<=6 words, C=2..4 and every initial occupancy",
+    "obstacles": [
+      "actual coordinator construction interface",
+      "no ideal bit savings for E"
+    ],
+    "operations": [
+      "grid reachability",
+      "universal extrema test",
+      "exact partner-response collision grouping"
+    ],
+    "performance": "E 75 classes/7 bits, A 16 classes/4 bits; 193548 cases; local feasibility 75 keys but inadequate E",
+    "precision_resources": "ideal enumerative widths; separate capacity/start metadata and lookup/encoder costs",
+    "representations": [
+      "raw words",
+      "prefix extrema",
+      "run-augmented",
+      "local feasibility",
+      "exact target quotient"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact partner response signature and collision; cardinality alone is insufficient.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate ideal label width, metadata and lookup cost.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent review and concrete constructive or compositional consumer"
+    ],
+    "review_verdict": null,
+    "source_commit": "2125a96d2109163d36bccc88b09673e2d773cc37",
+    "source_task": "BRAID-buffer-interleaving",
+    "substrate": "finite integer shared buffer with two ordered actors"
   }
 ]
