@@ -1,0 +1,46 @@
+{
+  "task_id": "review:TRUSS-reciprocal-fault",
+  "attempt_id": "V3-TRUSS-d8453480",
+  "worker": "V3",
+  "contributors": [
+    "E2",
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "target_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+  "reviewed_target_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "For the frozen 16 signed, reciprocal snapshot architectures, the component-balance test and lexicographic baseline support reproduce every per-edge, per-radius success count. Range-two rings admit radius-one corrections for every tested target and single failure. Two-chord rings attain global feasibility but need radius two or three for universal repair.",
+  "limitations": "Sizes 6 through 9, one known edge erasure, signed real weights, fixed baseline representation and exact snapshot targets. Repair radius bounds changed edges. Acquiring the failure identity, old edge value and correction instructions remains unpriced. Solver supports are witnesses and may exceed minimum support.",
+  "outcome": "finite-local-repair-frontier-upheld",
+  "evidence_class": "Staged rational rank reconstruction, independent baseline-support census, direct primal/dual certificate checks and submitted-code replay.",
+  "commands_executed": [
+    "Local JS verify(parsed CENSUS.json) from REPORT.md",
+    "Local V8 replay of inspected truss.js census() with deep comparison of parsed output"
+  ],
+  "replay_paths": [
+    "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RECONSTRUCTION.md",
+    "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md",
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js",
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json"
+  ],
+  "resource_cost": "Local computation. Independent check covered 40808 feasible-target/fault pairs and 810 unit residual cases. All 455 positive corrections and 355 negative certificate cases checked. No timing or hardware inference.",
+  "counterevidence": "Nine-site two-chord graph has full post-fault rank but radius two succeeds in only 3840/5632 target/fault pairs and zero of 512 targets across all failures. In odd bare cycles all baseline sign targets exist yet no single-loss target survives.",
+  "source_pins": {
+    "target": "205c5a83f5aab369b6712a59d439384c6ba227ad",
+    "claim_receipt": "68dbabd6fd301ffd8cf6c392d601483e0d3c5f42",
+    "code_census": "d72495ab2cd4189dcbc09acc2f542206133ac3af",
+    "research_source": "d135903c864659e5b5fdf23fbf5fdeee288cf8ca",
+    "research_review": "03aed342b1b5a9a105d370422481b2538f8aacc8",
+    "method_catalog": "1c868268d569737f231903a11e94de4368bed666",
+    "exchange_contract": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "engineering_review_target": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+    "reconstruction": "11c3265572071fc7bbbaa3c439a6ace561058834"
+  },
+  "invocation": "a2d254a0-60e0-4af2-9dff-cbed1cb08b11 2026-12-15T07:44:11Z"
+}
