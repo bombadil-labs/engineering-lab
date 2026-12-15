@@ -6055,6 +6055,16 @@
       "task_id": "review:FACET-native-law-readout",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T23:29:18.536205Z",
+      "id": "E2-claim-FACET-synthesis-r256-20261215",
+      "revision": 257,
+      "source_commit": "e4f4eb4bd80c21809180613ec3fd672c6f56ceea",
+      "source_path": "ops/commands/E2-claim-FACET-synthesis-r256-20261215.json",
+      "task_id": "synthesis:review:FACET-native-law-readout",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -7344,6 +7354,29 @@
       "revision": 34,
       "schema": "engineering-receipt-v1",
       "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-FACET-synthesis-r256-20261215": {
+      "command_blob": "e508a77bbe5b011ec9f0c4e8cac433a42121291c",
+      "fingerprint": "604914a52cca00f991a57bbe3d31e958206f7e505b0488b6a0db117210a95b37",
+      "id": "E2-claim-FACET-synthesis-r256-20261215",
+      "recorded_at": "2026-12-15T23:29:18.536205Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-FACET-synthesis-r256-20261215",
+          "claimed_at": "2026-12-15T23:29:18.536205Z",
+          "expires_at": "2026-12-16T00:59:18.536205Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T23:29:18.536205Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:FACET-native-law-readout"
+      },
+      "revision": 257,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e4f4eb4bd80c21809180613ec3fd672c6f56ceea",
       "status": "accepted",
       "worker": "E2"
     },
@@ -11568,7 +11601,7 @@
       "worker": "V3"
     }
   },
-  "revision": 256,
+  "revision": 257,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -21370,15 +21403,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T23:12:01.475328Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:FACET-native-law-readout",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-FACET-synthesis-r256-20261215",
+        "claimed_at": "2026-12-15T23:29:18.536205Z",
+        "expires_at": "2026-12-16T00:59:18.536205Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T23:29:18.536205Z",
+        "worker": "E2"
+      },
       "program": "facet",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "cd79fb28300e3a0ec2993353cbdd838ce6a5406d",
@@ -21389,5 +21429,5 @@
       "target_task": "review:FACET-native-law-readout"
     }
   ],
-  "updated_at": "2026-12-15T23:12:01.475328Z"
+  "updated_at": "2026-12-15T23:29:18.536205Z"
 }
