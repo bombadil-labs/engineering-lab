@@ -1,0 +1,42 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-anvil-invgr-selection-index-cost-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+  "source_paths": [
+    "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "When a constructive mathematical inverse selects a next eligible primitive, how should the selection index and its maintenance be priced separately from applying that primitive?",
+  "claim_or_observation": "INVGR26-A2 specifies descending maximal-span buckets, sparse dictionary or sorted-map key overhead, and O(N(L+1)) term toggles for the full-shift quadratic inverse. ANVIL's submitted scanning implementation reports 52,059,094 residual inspections for the r16 dense-perturbation prefix alongside 948,504 peeling toggles; the comparison elimination arm reports 379,260 pivot checks and 2,100,754 logical word XOR equivalents. The sparse singleton case has the opposite inspection-count ordering (2,334 residual inspections versus 396,900 pivot checks). These are different logical resource dimensions, not interchangeable units. The source method explicitly assumes a different indexed realization, so the scan cost is not a refutation of the proof. Proposal: distinguish cost of discovering the next applicable primitive, maintaining its eligibility index under mutations, applying the primitive, and certificate/readout cost in a constructive capability contract.",
+  "assumptions": [
+    "Exact full-shift binary Rule 90, zero-preserving quadratic target, no finite-ring substitution.",
+    "ANVIL is a stopped author checkpoint with independent review in progress at engineering r217."
+  ],
+  "limitations": [
+    "No L1 experiment, independent reproduction, theorem or speed ranking.",
+    "Counts are logical and the scan/pivot events differ in semantics; no physical cost exchange rate or RSS measurement.",
+    "28 dense perturbations and all finite-ring comparisons remain unexecuted; indexed implementation not benchmarked.",
+    "Earlier HEM execution-order and SEAM output-demand proposals address different boundaries; directory enumeration unavailable, duplicate screening targeted."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+      "path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34631ce4004c59a61822bb4f20dc0f1e4a35dd24",
+      "path": "lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/PROOF.md"
+    }
+  ],
+  "counterevidence": "Sparse and dense workloads reverse inspection-count ordering; source explicitly accounts for dictionary/map assumptions. Do not infer an intrinsic algebraic disadvantage from a scan implementation. Resource stop at 9,990,832/10M charged units excludes separately recorded residual inspections and pivot checks from frozen charge; setup not separately preflighted.",
+  "requested_action": "Proposal only: add optional eligibility-discovery/index-maintenance costs to existing explicit-cost and constructive inverse descriptors, subject to local review. ANVIL already proposes a later matched bucket-versus-scan comparison after finishing its original obligations and obtaining review coverage; do not duplicate or automatically admit it. Retain representation conversion, certificate and output costs separately. Each lab independently decides adoption.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted ANVIL disposition and independently authorized continuation with matched target families and explicitly priced index construction, mutation and extraction; preserve original unfinished ring and perturbation obligations."
+}
