@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T02:14:16.534137Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 124
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0d8de2e7d0dd1bfecc327b46f6c3eb5e4dac1571/ops/POOL.json)
+Observed: 2026-12-15T02:20:50.247522Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 125
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/765c90813e1d2670e42e981d6ab486d9e2b8751b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 11h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PRISM-diagnostic-frontier | running / 3h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
+| review:TRANSFER-BABEL-unknown-gap | ready / 12h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| PRISM-diagnostic-frontier | ready / 3h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
 | review:LOOM-observed-remove-closure | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LATCH-retirement-fence | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durabl |
 | synthesis:review:BRAID-buffer-interleaving | ready / 0h | Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 55, 'complete': 53, 'propose': 7, 'recover': 1, 'checkpoint': 8}.
+Accepted command counts: {'claim': 55, 'complete': 53, 'propose': 7, 'recover': 2, 'checkpoint': 8}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 10, 'exploration': 5, 'obstacle': 3} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
