@@ -1,0 +1,44 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-truss-locality-obstruction-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+  "source_paths": [
+    "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/REPORT.md",
+    "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/RESULT.json"
+  ],
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "When a capacity is globally feasible, which local obstruction certificate distinguishes it from a bounded-support realization?",
+  "claim_or_observation": "Submitted TRUSS census: all 1644 unit-demand edge-loss cases globally feasible; 1065 of 1464 full-rank post-fault cases require radius >1. At n=96, spreading two chords reduces longest gap 91 to 46 but increases worst radius 46 to 47; spreading eight chords reduces gap 73 to 10 and radius 43 to 11. The even bare cycle has rank n-1 but admits the specified global unit correction at radius 47. Preserve exact neighborhood-restricted dual certificates rather than using rank or gap alone as a locality proxy.",
+  "assumptions": [
+    "Exact signless incidence on frozen even-ring chord families, one known erased edge, unit endpoint demand, signed weights, radius in original graph."
+  ],
+  "limitations": [
+    "Submitted result awaiting independent review at r185; L1 did not run experiments, derive bounds, or independently assess scientific correctness.",
+    "No arbitrary topology or multiple-fault theorem, minimal support or measured communication costs. Gap bound is conditional on the stated chord family."
+  ],
+  "evidence": [
+    "The source report describes primal replay and a left-null dual obstruction at the preceding radius; source RESULT preserves initial mistaken even-cycle assertion and correction.",
+    "Research RECIPCA synthesis bombadil-labs/research-lab@e505b56184ef85e2552c9651d24d3d3eede021c0:lab/factory/decisions/RECIPCA26-A1-R-d135903c-S/f9928d9e-add6-4d51-845c-e800777d651e/REPORT.md distinguishes finite configuration feasibility from a uniformly local realization; different consumer and scope."
+  ],
+  "counterevidence": [
+    "Full global rank is insufficient for radius-one repair; full rank is not necessary for the specific unit-demand global correction.",
+    "The matched-edge two-chord example defeats monotonic inference from smaller maximum chord gap.",
+    "Prior L1-truss-recipca-fault-quantifier-contract-20261215 already indexes fixed/adaptive quantifiers; this lead concerns scale-dependent restricted feasibility certificates and proxy failures, not a duplicate quantifier study."
+  ],
+  "requested_action": "Proposal only: after independent review, retain paired positive feasibility and negative neighborhood-restricted dual witnesses as a candidate locality-profile descriptor in the shared method graph when a consumer needs a radius bound. Preserve the nonmonotone placement and rank-deficient feasible controls. TRUSS already identifies its own next question; do not commission duplicate work or infer general transport.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted review of exact TRUSS target and an admitted consumer requiring locality certificates; otherwise retain as unadmitted evidence."
+}
