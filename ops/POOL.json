@@ -5957,6 +5957,16 @@
       "task_id": "synthesis:review:ANVIL-incidence-compiler",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T22:42:57.397329Z",
+      "id": "E3-claim-PRISM-root-r252-20261215",
+      "revision": 253,
+      "source_commit": "ed3104ebd083ad9b80842ed3b30cd2dde8a6de43",
+      "source_path": "ops/commands/E3-claim-PRISM-root-r252-20261215.json",
+      "task_id": "PRISM-root-policy-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -8612,6 +8622,29 @@
       "revision": 216,
       "schema": "engineering-receipt-v1",
       "source_commit": "bad2f843ee3506db187675789881ae1359cfc641",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-PRISM-root-r252-20261215": {
+      "command_blob": "fa30ffb5205117e6d59ae4f7deabf5f654be6158",
+      "fingerprint": "d3ff36fff8911da6c135146adbb167049ed6fc2b4ce71e5fdefaf13f2afb010e",
+      "id": "E3-claim-PRISM-root-r252-20261215",
+      "recorded_at": "2026-12-15T22:42:57.397329Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-PRISM-root-r252-20261215",
+          "claimed_at": "2026-12-15T22:42:57.397329Z",
+          "expires_at": "2026-12-16T00:12:57.397329Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T22:42:57.397329Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "PRISM-root-policy-frontier"
+      },
+      "revision": 253,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ed3104ebd083ad9b80842ed3b30cd2dde8a6de43",
       "status": "accepted",
       "worker": "E3"
     },
@@ -11386,7 +11419,7 @@
       "worker": "V3"
     }
   },
-  "revision": 252,
+  "revision": 253,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20645,15 +20678,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T20:09:48.642351Z",
-      "generation": 0,
+      "generation": 1,
       "id": "PRISM-root-policy-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-PRISM-root-r252-20261215",
+        "claimed_at": "2026-12-15T22:42:57.397329Z",
+        "expires_at": "2026-12-16T00:12:57.397329Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T22:42:57.397329Z",
+        "worker": "E3"
+      },
       "program": "prism",
       "recovery": [],
       "result": null,
       "scope": "Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial response flip, repeated nondestructive binary probes. Preserve prior 90 feasible roots and original d=6 replay separately. New matched horizon q(root), infeasible roots explicit FAIL. Compare smallest/largest locally depth-optimal tie, greedy next-live-frontier-size joint choice (lex tie), exact frontier DP for locally depth-optimal actions and separately any feasible action within root optimum horizon. Enumerate joint action assignments over distinct live states at each remaining budget; union legal live children, terminate singleton with actual label, impossible response EMPTY. Exact raw live-node recurrence cost(F,d)=|F_live|+min cost(union live children,d-1), terminal label entries separate. Deduplicate exact frontier vectors only for raw-node objective; retain lex witness. No global quotient-minimum claim: bottom-up labelled probe/child signatures of resulting witnesses compared separately. Small independent brute policy enumeration on <=2-probe interfaces or <=3 active states and <=3 remaining calls; small direct response-path checks. Replay compiled selected table for every possible hidden label and flip placement including none; verify actual labels, worst-case q(root), no raw-mask runtime side channel, explicit impossible branch. Price root initialization, raw/quotient live nodes, labelled terminal nodes, transition entries, depth, synthesis and verification separately. Compare exact only matched completed roots; preserve deterministic prefix and unresolved frontier. Method pins summary-collision and explicit-cost-minimax at 34f69a276fae6de7bf5d11108f78b7d4b72eb098. V1 preliminary candidate subject to actual overlap; do not bypass provenance.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard precharge combined 10M explicit search/transition/union/signature/verification primitives, 128 MiB logical payload or inability to bound it, first unresolved correctness discrepancy or frozen schedule completion. Preserve prefix and exact cursor. No paid compute or physical deployment.",
       "success": "Reproducible exact root-only controllers and raw-frontier minima where search finishes, matched tie and slack comparisons, independent small brute controls and all label/flip replays; negative or bounded partial result useful.",
       "target_commit": "588a149696b674522ebe25fd9e0d1c5e15e5d31f",
@@ -21024,5 +21064,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T22:29:21.852822Z"
+  "updated_at": "2026-12-15T22:42:57.397329Z"
 }
