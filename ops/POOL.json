@@ -5709,6 +5709,16 @@
       "task_id": "synthesis:review:LINT-integer-reachability",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T20:30:11.059111Z",
+      "id": "V2-claim-ANVIL-incidence-r239-20261215",
+      "revision": 240,
+      "source_commit": "968199ebe6c8f22258cfe127d9dee09ac1cf893e",
+      "source_path": "ops/commands/V2-claim-ANVIL-incidence-r239-20261215.json",
+      "task_id": "review:ANVIL-incidence-compiler",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -9830,6 +9840,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-ANVIL-incidence-r239-20261215": {
+      "command_blob": "5be429f93fb0f8e8a97539731a7e3f234f382b2b",
+      "fingerprint": "d401a13472e14756880947151f134667e57206163fcb564407ef17e5a9da09b9",
+      "id": "V2-claim-ANVIL-incidence-r239-20261215",
+      "recorded_at": "2026-12-15T20:30:11.059111Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-ANVIL-incidence-review-r239-20261215",
+          "claimed_at": "2026-12-15T20:30:11.059111Z",
+          "expires_at": "2026-12-15T22:00:11.059111Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:30:11.059111Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:ANVIL-incidence-compiler"
+      },
+      "revision": 240,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "968199ebe6c8f22258cfe127d9dee09ac1cf893e",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-BABEL-baseline-20261214T1033Z": {
       "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
       "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
@@ -10826,7 +10859,7 @@
       "worker": "V3"
     }
   },
-  "revision": 239,
+  "revision": 240,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19768,15 +19801,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T19:27:06.007770Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:ANVIL-incidence-compiler",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-ANVIL-incidence-review-r239-20261215",
+        "claimed_at": "2026-12-15T20:30:11.059111Z",
+        "expires_at": "2026-12-15T22:00:11.059111Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T20:30:11.059111Z",
+        "worker": "V2"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "2721be1cbef700ec83c70ef647c6af4673c9848a",
@@ -20111,5 +20151,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T20:28:04.561208Z"
+  "updated_at": "2026-12-15T20:30:11.059111Z"
 }
