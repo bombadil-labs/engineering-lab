@@ -1,21 +1,20 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T13:25:59.701721Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 200
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9ae6584085bc0b8ddaa2e71ec7edb00e999b618f/ops/POOL.json)
+Observed: 2026-12-15T13:36:47.231343Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 201
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/44d5953eaaacbdf15a48cb300a80f9fc8ef688fa/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 23h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:PRISM-diagnostic-frontier | running / 6h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:SEAM-workload-coverage | running / 1h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:SPLICE-reentry-economics | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:PRISM-diagnostic-frontier | running / 7h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:SEAM-workload-coverage | running / 2h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPLICE-reentry-economics | running / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:SPLICE-reentry-economics](https://github.com/bombadil-labs/engineering-lab/commit/bec86ff5ae0ab7ac2e66182a485e1be474c5754f) — V2
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:TRUSS-chord-density-radius: Independent parity-cover reconstruction upheld all 28 architectures and 1644 exact radii/ranks, including 3288 primal/dual replays. Two dispersed chords worsen worst-case radius by one at each n despite shrinking gaps. Fixed-k gap lower bound grows w; reviewed-density-obstruction-and-parity-accessibility-frontier-parked; limits: Synthesis only; no new computation or independent verdict. Finite even rings, known single erasure and unit residual, original graph metric, signed exact weights. No optimal topology, arbitrary demands, multi-fault, minimal support, physical communic; [report](https://github.com/bombadil-labs/engineering-lab/blob/6da32ddd8cc69186030b61dbd57185e67b19464d/ops/runs/synthesis:review:TRUSS-chord-density-radius/E2-TRUSS-density-synthesis-r198-20261215/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 85, 'complete': 81, 'propose': 11, 'recover': 2, 'checkpoint': 21}.
+Accepted command counts: {'claim': 86, 'complete': 81, 'propose': 11, 'recover': 2, 'checkpoint': 21}.
 Rejected commands: 13.
 Completed investigation categories: {'continuation': 13, 'exploration': 8, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
