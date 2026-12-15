@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T04:48:40.175532Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 144
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7e7f1180517fbb5c65427d440342a6836d985d28/ops/POOL.json)
+Observed: 2026-12-15T05:02:26.364590Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 145
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/2ee1b5f3c6589280b3d5ae2672ae73239923a93a/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-15T04:48:40.175532Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | ready / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:HEM-parity-repair | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| SPLICE-guarded-kernel | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Transfer the reviewed stride-two interval closure only (research-lab a35fc12f47db75ee5d713ed2a722f41997b6bee1:lab/factory/work/ODDRUIN26-A1/W3-ODDRUIN26-A1-20261215T0234Z-91c2e0f4/REPORT.md; independent V3 assessment 1d73feb31b96faa361cb35f4297de2482 |
+| SPLICE-guarded-kernel | running / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Transfer the reviewed stride-two interval closure only (research-lab a35fc12f47db75ee5d713ed2a722f41997b6bee1:lab/factory/work/ODDRUIN26-A1/W3-ODDRUIN26-A1-20261215T0234Z-91c2e0f4/REPORT.md; independent V3 assessment 1d73feb31b96faa361cb35f4297de2482 |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 63, 'complete': 59, 'propose': 9, 'recover': 2, 'checkpoint': 11}.
+Accepted command counts: {'claim': 64, 'complete': 59, 'propose': 9, 'recover': 2, 'checkpoint': 11}.
 Rejected commands: 6.
 Completed investigation categories: {'continuation': 11, 'exploration': 6, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
