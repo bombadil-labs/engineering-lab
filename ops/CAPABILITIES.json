@@ -1783,5 +1783,66 @@
     "source_commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
     "source_task": "synthesis:review:BRAID-buffer-interleaving",
     "substrate": "finite two-actor unit-event buffer"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+      "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/results.json"
+    ],
+    "dependencies": [
+      "known response matrix",
+      "state unchanged",
+      "bounded adversarial errors"
+    ],
+    "desired_capability": "Exact bounded diagnostic identification under at most one adversarial response flip",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "union-only remaining feasibility collision",
+      "some distinct rows exceed both budgets",
+      "duplicate rows cannot identify"
+    ],
+    "id": "PRISM-01-adaptive-fault-diagnosis",
+    "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending.",
+    "observation_control": "nondestructive probes with repeats, one adversarial flip across path",
+    "obstacles": [
+      "controller realization cost unmeasured",
+      "general quotient and higher error budgets untested"
+    ],
+    "operations": [
+      "fixed multiset",
+      "adaptive binary probe selection",
+      "mask transition"
+    ],
+    "performance": "All 65536 matrices; 16128 noiseless and 36960 noisy strict gains; 16128 noisy fixed >6 but adaptive 5",
+    "precision_resources": "1 unit per probe call; four probes; witness policy node counts and fixed codebook size separately, exact logical working bounds",
+    "representations": [
+      "fixed response codebook",
+      "disjoint zero/spent-error hypothesis masks",
+      "support-only negative control"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Same hypothesis support, different remaining feasibility",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact worst-case call minimax with separate controller costs",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "test policy-preserving controller quotient"
+    ],
+    "review_verdict": null,
+    "source_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+    "source_task": "PRISM-diagnostic-frontier",
+    "substrate": "four-state four-probe Boolean response matrix"
   }
 ]
