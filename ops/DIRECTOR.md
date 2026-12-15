@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T12:13:17.965502Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 195
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1340a3c5e9aa88a6c6e280b4a60f157309cfbaac/ops/POOL.json)
+Observed: 2026-12-15T12:22:55.953881Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 195
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b6b8fbc6f58b747537755adec191b750510b4f3c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 21h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 22h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 5h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | SPLICE-reentry-economics | running / 3h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instr |
 | review:SEAM-workload-coverage | ready / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
 Accepted command counts: {'claim': 83, 'complete': 79, 'propose': 11, 'recover': 2, 'checkpoint': 20}.
-Rejected commands: 12.
+Rejected commands: 13.
 Completed investigation categories: {'continuation': 12, 'exploration': 8, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
 Blocked tasks need the exact recovery/obstacle condition; no automatic reopening of stopped science.
