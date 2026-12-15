@@ -1,0 +1,41 @@
+{
+  "task_id": "review:SEAM-workload-coverage",
+  "attempt_id": "V1-SEAM-coverage-r196-20261215T1312Z",
+  "worker": "V1",
+  "target_commit": "431ae3780a6601349ec1241685942415b6129c70",
+  "reviewed_target_commit": "431ae3780a6601349ec1241685942415b6129c70",
+  "contributors": [
+    "E1",
+    "E2",
+    "V1",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "Upheld within finite scope. Prior independent exact labelled reconstruction followed by independent cost-formula audit matches all 324 revised rows, 9 structural coverage summaries, 3 control ledgers and global counts. Supplied original baseline replay exactly matches 360 stored rows and stop. Different order of identical interval multiset changes run endpoint cost; Fenwick and eager counts invariant.",
+  "limitations": "Finite synthetic fan; no IID, physical cost, timing or memory claim. Baseline supplied-code replay only; revised schedule-generation diagnostic arithmetic not independently audited. Formula-count events are not measured executed physical operations. No physical invocation ID inferred.",
+  "outcome": "review-completed",
+  "evidence_class": "independent reconstruction and independent cost-formula comparison plus supplied baseline replay",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "commands_executed": [
+    "Read exact trusted policy, canonical states and accepted claim/checkpoint receipts, verified scheduler fallback and prior terminal status.",
+    "Replayed original pinned replay.js via V8 Function, replacing terminal print with return, exact JSON comparison against original stored results.",
+    "Executed independent compare.cjs audit function against pinned revised results; 324/324 exact full ledger rows, 351180 incidences, 3360380 checks, 11860149 logical candidate count, zero discrepancies."
+  ],
+  "replay_paths": [
+    "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/reconstruct.cjs",
+    "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/compare.cjs"
+  ],
+  "resource_cost": "One supplied original baseline replay (10M logical counted events); independent formula audit of nine 256-epoch traces and 324 counterfactual ledger rows; V8 bounded local execution, RSS not measured, no paid compute.",
+  "counterevidence": [
+    "Greater marginal coverage does not monotonically increase endpoint fragmentation.",
+    "n16 reordered point reads increase despite reduced occupancy.",
+    "Full explicit output requires all labels; no scalar exchange rate for bit/word/index costs.",
+    "Independent initial Fenwick omitted difference-array writes; matched contract adds 512 writes."
+  ],
+  "decision_changed": "Order and workload trajectory are separate resource-bearing distinctions from final state and algebraic operation commutativity.",
+  "retry_condition": "Named consumer with frozen workload, separately measured resource contract and explicit output costs."
+}
