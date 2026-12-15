@@ -3940,6 +3940,16 @@
       "task_id": "SEAM-boundary-readout",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T07:46:10.436505Z",
+      "id": "V3-TRUSS-d8453480-complete",
+      "revision": 168,
+      "source_commit": "8697ae3555b203d9a9afc1a6930e5491640217dc",
+      "source_path": "ops/commands/V3-TRUSS-d8453480-complete.json",
+      "task_id": "review:TRUSS-reciprocal-fault",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -7362,6 +7372,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-TRUSS-d8453480-complete": {
+      "command_blob": "5bd2fa235e61e06928f01f17c90c86a7c740d73e",
+      "fingerprint": "5e7e7de977693f54b8f924485fb856a115e3cfa674144723e40b46434aafb695",
+      "id": "V3-TRUSS-d8453480-complete",
+      "recorded_at": "2026-12-15T07:46:10.436505Z",
+      "response": {
+        "result_commit": "f97af966174df27f6febead01a9846a2f51b05c4",
+        "status": "completed",
+        "task_id": "review:TRUSS-reciprocal-fault"
+      },
+      "revision": 168,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8697ae3555b203d9a9afc1a6930e5491640217dc",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -7480,7 +7506,7 @@
       "worker": "V3"
     }
   },
-  "revision": 167,
+  "revision": 168,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13398,8 +13424,26 @@
     },
     {
       "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-TRUSS-d8453480",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RECONSTRUCTION.md",
+              "commit": "11c3265572071fc7bbbaa3c439a6ace561058834"
+            }
+          ],
+          "claimed_at": "2026-12-15T06:52:44.511952Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T07:46:10.436505Z",
+          "expires_at": "2026-12-15T08:24:07.323906Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:54:07.323906Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T07:46:10.436505Z",
       "contributors": [
         "E2",
         "E3",
@@ -13412,25 +13456,35 @@
       "generation": 1,
       "id": "review:TRUSS-reciprocal-fault",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-TRUSS-d8453480",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RECONSTRUCTION.md",
-            "commit": "11c3265572071fc7bbbaa3c439a6ace561058834"
-          }
-        ],
-        "claimed_at": "2026-12-15T06:52:44.511952Z",
-        "expires_at": "2026-12-15T08:24:07.323906Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T06:54:07.323906Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "truss",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T07:46:10.436505Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "f97af966174df27f6febead01a9846a2f51b05c4",
+        "contributors": [
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Sizes 6 through 9, one known edge erasure, signed real weights, fixed baseline representation and exact snapshot targets. Repair radius bounds changed edges. Acquiring the failure identity, old edge value and correction instructions remains unpriced. Solver supports are witnesses and may exceed minimum support.",
+        "outcome": "finite-local-repair-frontier-upheld",
+        "report_path": "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md",
+        "result_path": "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RESULT.json",
+        "retry_condition": "",
+        "summary": "For the frozen 16 signed, reciprocal snapshot architectures, the component-balance test and lexicographic baseline support reproduce every per-edge, per-radius success count. Range-two rings admit radius-one corrections for every tested target and single failure. Two-chord rings attain global feasibility but need radius two or three for universal repair.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
@@ -13795,7 +13849,39 @@
       "target_paths": [
         "ops/commands/E2-propose-SEAM-boundary-readout-r166-20261215.json"
       ]
+    },
+    {
+      "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T07:46:10.436505Z",
+      "generation": 0,
+      "id": "synthesis:review:TRUSS-reciprocal-fault",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "truss",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "f97af966174df27f6febead01a9846a2f51b05c4",
+      "target_paths": [
+        "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md",
+        "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RESULT.json"
+      ],
+      "target_task": "review:TRUSS-reciprocal-fault"
     }
   ],
-  "updated_at": "2026-12-15T07:25:55.974692Z"
+  "updated_at": "2026-12-15T07:46:10.436505Z"
 }
