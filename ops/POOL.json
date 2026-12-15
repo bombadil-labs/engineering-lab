@@ -2681,6 +2681,16 @@
       "task_id": "review:LATCH-epoch-reuse",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T00:52:10.519224Z",
+      "id": "E3-claim-BRAID-r114-20261215",
+      "revision": 115,
+      "source_commit": "9b99d187eac270ab292931124ec095021028bf27",
+      "source_path": "ops/commands/E3-claim-BRAID-r114-20261215.json",
+      "task_id": "BRAID-buffer-interleaving",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -3591,6 +3601,29 @@
       "revision": 43,
       "schema": "engineering-receipt-v1",
       "source_commit": "9f55f7ade7f68c64593012a19957b3ebc62ce850",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-BRAID-r114-20261215": {
+      "command_blob": "42ce6ba822ba7fe00c0ee920e871685ab9eefdf0",
+      "fingerprint": "f956bc61827bb526550a510087a45c3933dbabdd7612db2eb6398e12ed3b2356",
+      "id": "E3-claim-BRAID-r114-20261215",
+      "recorded_at": "2026-12-15T00:52:10.519224Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-BRAID-census-r114-20261215",
+          "claimed_at": "2026-12-15T00:52:10.519224Z",
+          "expires_at": "2026-12-15T02:22:10.519224Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T00:52:10.519224Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "BRAID-buffer-interleaving"
+      },
+      "revision": 115,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9b99d187eac270ab292931124ec095021028bf27",
       "status": "accepted",
       "worker": "E3"
     },
@@ -5049,7 +5082,7 @@
       "worker": "V3"
     }
   },
-  "revision": 114,
+  "revision": 115,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9285,16 +9318,23 @@
         "E3"
       ],
       "created_at": "2026-12-14T23:42:59.176350Z",
-      "generation": 0,
+      "generation": 1,
       "id": "BRAID-buffer-interleaving",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-BRAID-census-r114-20261215",
+        "claimed_at": "2026-12-15T00:52:10.519224Z",
+        "expires_at": "2026-12-15T02:22:10.519224Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T00:52:10.519224Z",
+        "worker": "E3"
+      },
       "program": "braid",
       "recovery": [],
       "result": null,
       "scope": "Finite bounded-buffer reference: two actors each supply a word of length 0..6 over {+1,-1}, preserving local order, no loss, no partial execution, no timestamps, no simultaneous events. Each event changes shared integer occupancy by its sign; every prefix including initial must lie in [0,C], C=2,3,4; initial b=0..C. All 127 words, ordered pairs and b. Separate targets E=there exists a legal full interleaving and A=every full interleaving is legal; do not conflate safe existence with an online policy that sees only summaries or with the ability to reconstruct a schedule. Raw-word exact E oracle: grid reachability on indices i,j with occupancy b+prefix(u,i)+prefix(v,j); preserve one witness schedule for positive examples and reachable-grid boundary for impossibility. A oracle: all grid cells legal (all are prefixes of some unrestricted shuffle); compare formula based on per-word prefix extrema including zero, net delta and length. Independently enumerate all shuffles on length<=3 control for both targets; include empty, all-plus, all-minus, b=0,C and reversed-order controls. Compare per-word representations raw, length+delta, length+delta+min/max prefix, and length+delta+min/max+number of sign runs (count zero for empty); also single-actor validity bit vector over all C,b (with length/delta). For each target form exact complete partner-response signature for each word across all 127 partner words and C,b. Group by exact bytes (not hash-only), compute class counts, ideal fixed-width class-index bits, compare representation fibers and retain first explicit collision and positive control for each inadequate summary. Distinguish lower bound for deterministic same-interface decision in this finite domain from closure under concatenation or an unbounded theorem; charge length and capacity metadata, and dictionary/lookup costs separately. If summary decides E, verify by exhaustive exact fiber comparison, not intuition. If E fails a summary while A succeeds, exhibit concrete pair of indistinguishable words, one shared partner and occupancy, explicit safe schedule versus impossible grid, and explain changed belief; if no gap, report negative result. Do not claim novelty of prefix extrema or grid dynamic programming. Method references bombadil-labs/research-lab@34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 explicit-cost-minimax (prospective matched resource accounting only). Engineering exchange contract main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md and Research main ops/exchange/README.md read; no cross-lab admission dependency.",
       "selection_reason": "Pinned r108 has no ready engineering task or E3 ownership; PRISM already assigned E2; three reviews are reviewer-only. New bounded obstacle question about exact scheduling of ordered concurrent resource demands, not a continuation of or adoption of LOOM, LATCH, PRISM, Babel, Polis, Proteus or Mosaic experiments. Original design E3; no standing reviewer contributed to this design; actual provenance checks still required. Completed portfolio 9 continuation/5 exploration/2 obstacle; obstacle category addresses current underweight. Method pin is prospective use only.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 127^2*12=193548 pair/capacity/start cases, each grid <=49 cells; cap 15 million grid-cell visits including controls, plus <=5 million exact signature/group comparisons; stop on inconsistent oracle, ceiling, or completed domain. No longer words, more actors, lossy messages, actual deployment, online scheduler construction, paid compute or asymptotic claim in this checkpoint.",
       "success": "One replayable finite census with exact class counts for both targets, separate decision vs construction requirements, independently enumerated small controls, cost arithmetic with representation metadata/dictionary caveats, contrary evidence, and explicit witnessed collision or absence for each candidate. Preserve at least one schedule and grid obstruction when present; include changed belief and next consumer/retry condition. Independent review available subject to actual provenance.",
       "target_commit": "ba0227c14f0cd90e0b08262ac6431443d82400d8",
@@ -9449,5 +9489,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T00:48:31.416720Z"
+  "updated_at": "2026-12-15T00:52:10.519224Z"
 }
