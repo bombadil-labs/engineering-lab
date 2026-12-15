@@ -2089,6 +2089,63 @@
       "source_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
       "source_task": "SPLICE-guarded-kernel",
       "substrate": "odd-ring synthetic stochastic binary cellular automaton"
+    },
+    {
+      "demonstrations": [
+        "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json",
+        "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js"
+      ],
+      "dependencies": [
+        "known lost edge and old weight",
+        "fixed graph and precomputed correction",
+        "exact arithmetic"
+      ],
+      "desired_capability": "Exact reciprocal snapshot fields with bounded support additive single-edge fault repair",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "bipartite signed balance obstruction",
+        "local support misses relevant components",
+        "zero-weight-only frozen successes"
+      ],
+      "id": "TRUSS-01-reciprocal-fault-repair",
+      "limitations": "Finite exact model; no production or physical guarantee.",
+      "observation_control": "Exhaust all binary fields and edge losses; independent structural checker and per-target exact row replay",
+      "obstacles": [
+        "fault detection and dissemination not implemented",
+        "support locality not full read locality",
+        "no minimum edge count"
+      ],
+      "operations": [
+        "incidence solve",
+        "known edge loss",
+        "bounded-radius additive correction",
+        "global recomputation"
+      ],
+      "performance": "Two chords globally universal at radius 2,2,3,3; range-two universally repairs at r1 with 2n edges. Sparse n9 r2 fails 1792/5632 cases; no universal target.",
+      "precision_resources": "Half-integer exact, |x|<=6; charge graph edges, max degree, changed-edge counts, label bits and output separately",
+      "representations": [
+        "cycle",
+        "one chord",
+        "two disjoint chords",
+        "range-two ring",
+        "component signed-balance certificate"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "1c868268d569737f231903a11e94de4368bed666",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate geometric actuation support from complete acquisition footprint.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+        }
+      ],
+      "retry_conditions": [
+        "independent V1/V3 review subject to actual provenance; concrete communication/observation consumer or justified scaling question"
+      ],
+      "review_verdict": null,
+      "source_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+      "source_task": "TRUSS-reciprocal-fault",
+      "substrate": "labeled finite ring graphs n6..9, signed reciprocal edge weights"
     }
   ],
   "events": [
@@ -3600,6 +3657,16 @@
       "source_path": "ops/commands/E3-claim-TRUSS-r150-20261215.json",
       "task_id": "TRUSS-reciprocal-fault",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T05:44:39.039441Z",
+      "id": "E3-complete-TRUSS-r151-20261215",
+      "revision": 152,
+      "source_commit": "d4d7e99fdf1c8deb36e4e89ed929b92827514626",
+      "source_path": "ops/commands/E3-complete-TRUSS-r151-20261215.json",
+      "task_id": "TRUSS-reciprocal-fault",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -5353,6 +5420,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-TRUSS-r151-20261215": {
+      "command_blob": "da4a710d1efbc9af167b81e5744169100151d16a",
+      "fingerprint": "25ca7fc2e7c03a340d9a968361491f38b2754cbd435da0b44c29216ccbe8b218",
+      "id": "E3-complete-TRUSS-r151-20261215",
+      "recorded_at": "2026-12-15T05:44:39.039441Z",
+      "response": {
+        "result_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+        "status": "completed",
+        "task_id": "TRUSS-reciprocal-fault"
+      },
+      "revision": 152,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d4d7e99fdf1c8deb36e4e89ed929b92827514626",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-propose-BRAID-buffer-interleaving-r108-20261214": {
       "command_blob": "b9ee579e1878f3888efeea4d4cd4156569454d28",
       "fingerprint": "12dd1576d461e38a4c6dad5864dd0923eb6d6a4ee2b209981e3d657742d7a517",
@@ -6781,7 +6864,7 @@
       "worker": "V3"
     }
   },
-  "revision": 151,
+  "revision": 152,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12491,8 +12574,20 @@
     },
     {
       "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-TRUSS-r150-20261215",
+          "claimed_at": "2026-12-15T05:42:13.411671Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T05:44:39.039441Z",
+          "expires_at": "2026-12-15T07:12:13.411671Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T05:42:13.411671Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T05:44:39.039441Z",
       "contributors": [
         "E2",
         "V2",
@@ -12504,27 +12599,126 @@
       "generation": 1,
       "id": "TRUSS-reciprocal-fault",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-TRUSS-r150-20261215",
-        "claimed_at": "2026-12-15T05:42:13.411671Z",
-        "expires_at": "2026-12-15T07:12:13.411671Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T05:42:13.411671Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "truss",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T05:44:39.039441Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json",
+              "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js"
+            ],
+            "dependencies": [
+              "known lost edge and old weight",
+              "fixed graph and precomputed correction",
+              "exact arithmetic"
+            ],
+            "desired_capability": "Exact reciprocal snapshot fields with bounded support additive single-edge fault repair",
+            "failure_modes": [
+              "bipartite signed balance obstruction",
+              "local support misses relevant components",
+              "zero-weight-only frozen successes"
+            ],
+            "id": "TRUSS-01-reciprocal-fault-repair",
+            "limitations": "Finite exact model; no production or physical guarantee.",
+            "observation_control": "Exhaust all binary fields and edge losses; independent structural checker and per-target exact row replay",
+            "obstacles": [
+              "fault detection and dissemination not implemented",
+              "support locality not full read locality",
+              "no minimum edge count"
+            ],
+            "operations": [
+              "incidence solve",
+              "known edge loss",
+              "bounded-radius additive correction",
+              "global recomputation"
+            ],
+            "performance": "Two chords globally universal at radius 2,2,3,3; range-two universally repairs at r1 with 2n edges. Sparse n9 r2 fails 1792/5632 cases; no universal target.",
+            "precision_resources": "Half-integer exact, |x|<=6; charge graph edges, max degree, changed-edge counts, label bits and output separately",
+            "representations": [
+              "cycle",
+              "one chord",
+              "two disjoint chords",
+              "range-two ring",
+              "component signed-balance certificate"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "1c868268d569737f231903a11e94de4368bed666",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate geometric actuation support from complete acquisition footprint.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+              }
+            ],
+            "retry_conditions": [
+              "independent V1/V3 review subject to actual provenance; concrete communication/observation consumer or justified scaling question"
+            ],
+            "substrate": "labeled finite ring graphs n6..9, signed reciprocal edge weights"
+          }
+        ],
+        "category": "exploration",
+        "commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+        "contributors": [
+          "E2",
+          "E3",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite binary targets, n6..9 frozen graph families, arbitrary exact signed half-integer reciprocal weights, one known edge loss and available old weight. No fault discovery, read/communication implementation, minimal support, scaling, hardware, dynamics, measured time/RSS, or independent engineering review.",
+        "outcome": "finite-reciprocal-repair-topology-locality-frontier",
+        "report_path": "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/REPORT.md",
+        "result_path": "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact finite reciprocal incidence repair frontier: 16 topology/size cases, 40808 feasible target/fault pairs, 204040 radius evaluations. Two disjoint chords restore universal global repair at n6..9, require radius 2,2,3,3; full range two restores all targets/faults at radius 1 (15872 cases). One chord fails universal single-fault feasibility. n9 two-chord r2 succeeds 3840/5632 but no target survives every fault at r2. Rank and independent constructive component checker agree; full additive repair equals global. Frozen nonzero fields cannot survive all single losses.",
+        "worker": "E3"
+      },
       "scope": "Source transfer: research-lab d135903c864659e5b5fdf23fbf5fdeee288cf8ca:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/REPORT.md (state-dependent reciprocal bond via x_i=J_i s_i s_{i+1}, odd triangle cancellation, nearest-neighbor exact-field obstruction), independent review 03aed342b1b5a9a105d370422481b2538f8aacc8:lab/factory/reviews/RECIPCA26-A1-R-d135903c/V2-RECIPCA26-A1-review-r2105-20261214/REPORT.md (review recorded correct-with-scope; read full before use), exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. New consumer is snapshot exact field, not finite-local sign realizability or a claim of source novelty. For n=6,7,8,9, take labelled ring vertices 0..n-1 and compare cycle C_n, C_n plus chord (0,2), C_n plus chords (0,2),(3,5), and C_n plus all distance-two edges (deduplicate undirected edges). All edges reciprocal, arbitrary signed real coupling, no self/bias; transformed edge variables x_uv yield field g_v=sum_{e incident v} x_e. Exhaust all g in {-1,+1}^n; exact half-integer/rational arithmetic. Baseline no-failure solve using deterministic lexicographic column pivot order and free variables zero; rank obstruction for infeasible targets. For each single lost edge e, compare fault-oblivious frozen remaining values; fault-aware full global recomputation; and additive repair with permitted surviving edges whose endpoints both lie within distance r in the ORIGINAL topology of at least one endpoint of lost edge, for r=0,1,2,3, and full graph. Correction must solve unsigned incidence B_surv delta = x_e (unit_u+unit_v), zero outside permitted set. Fault label is assumed known (charge ideal global tag bits separately; local availability not free). For each topology/failure/r, precompute exact solution or dual inconsistency for UNIT residual, and then scale by x_e; zero residual always succeeds. Verify rank characterization directly, candidate field row replay for every target and failure and selected exact rational Gaussian elimination against an independent component-parity/odd-cycle certificate: connected nonbipartite components have full row rank; bipartite component demands signed balance, isolated node zero. Derive constructive odd cycle solution or odd-length surviving path correction as available, compare actual certificate to rank, not assumed minimal support. Include even/odd cycle controls, chord itself erased, possible bridges, no failure, and frozen-weight impossibility for simultaneous all-target all-single-edge robustness (any nonzero edge removal changes its two rows). Charge edge count, maximum degree, configured and nonzero weights, rational magnitude/denominator, number of changed edges (deterministic solver not claimed minimum), maximum repair distance, observation and communication assumptions, residual checking and explicit output cost; no actual timing, energy, physical dynamics, continuous robustness or hardware guarantee. Report architecture/fault/radius frontier, both target-dependent and universal feasibility; show explicit witness for each distinct local/global failure, and separate global feasibility from locality of acquiring target or failure inputs. No optimization of topology after outcomes.",
       "selection_reason": "Pinned r148 has no ready engineering investigation/synthesis or E2 owner, five outstanding reviews (one Babel provenance referral), zero active investigations; completed category counts 11/7/4. New fault-repair capability consumer of reviewed RECIPCA26-A1, not a new CA-rule census or relabeling PROTEUS/LOOM/LATCH. Research source W1/W2/W3 and scoped V2 review retained conservatively, E2 new test design; V1/V3 preliminary review path subject to actual contribution check. No physical deployment. Revalidated at r149; prior exact stale receipt rejected after concurrent V2 checkpoint; no task or E2 admission created.",
-      "status": "running",
+      "status": "completed",
       "stop": "One deterministic local implementation, cap 2 million target/failure/radius evaluations; no external paid compute, changes to live systems, or general minimum edge count claim. If exact source unavailable or solver fails, preserve exact obstacle and retry condition. Do not expand into fault-tolerant dynamics or all-CA census.",
       "success": "Replayable exact finite census, independent structural feasibility checker and per-target row replays; compare all frozen architectures and repair interfaces, report exact negative controls and resource tradeoffs, changed belief and concrete next test. Preserve source attribution, capability update and transfer limitations. A null advantage or unavoidable global repair is valid.",
       "target_commit": "205c5a83f5aab369b6712a59d439384c6ba227ad",
       "target_paths": [
         "ops/commands/E2-propose-TRUSS-reciprocal-fault-r149-20261215.json"
       ]
+    },
+    {
+      "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T05:44:39.039441Z",
+      "generation": 0,
+      "id": "review:TRUSS-reciprocal-fault",
+      "kind": "review",
+      "owner": null,
+      "program": "truss",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+      "target_paths": [
+        "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/REPORT.md",
+        "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/RESULT.json"
+      ],
+      "target_task": "TRUSS-reciprocal-fault"
     }
   ],
-  "updated_at": "2026-12-15T05:42:13.411671Z"
+  "updated_at": "2026-12-15T05:44:39.039441Z"
 }
