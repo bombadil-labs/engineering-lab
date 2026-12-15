@@ -4517,6 +4517,16 @@
       "task_id": "review:TRUSS-chord-density-radius",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T11:30:07.126613Z",
+      "id": "E2-claim-SEAM-coverage-r190-20261215",
+      "revision": 191,
+      "source_commit": "b1372db2b238bca533240f7c8a089757d0ede06e",
+      "source_path": "ops/commands/E2-claim-SEAM-coverage-r190-20261215.json",
+      "task_id": "SEAM-workload-coverage",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -5650,6 +5660,29 @@
       "revision": 63,
       "schema": "engineering-receipt-v1",
       "source_commit": "069bb39ca5763dfe0e4b19c54602e0bba0c1cf4b",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-SEAM-coverage-r190-20261215": {
+      "command_blob": "61c41e43f2d2825316d9f6f09712eb574c5a3e3e",
+      "fingerprint": "4c74caed40123d752083053fcb08d987d3d1b1282a14c0f352da78f9aff04cd9",
+      "id": "E2-claim-SEAM-coverage-r190-20261215",
+      "recorded_at": "2026-12-15T11:30:07.126613Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SEAM-coverage-r190-20261215",
+          "claimed_at": "2026-12-15T11:30:07.126613Z",
+          "expires_at": "2026-12-15T13:00:07.126613Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T11:30:07.126613Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "SEAM-workload-coverage"
+      },
+      "revision": 191,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b1372db2b238bca533240f7c8a089757d0ede06e",
       "status": "accepted",
       "worker": "E2"
     },
@@ -8551,7 +8584,7 @@
       "worker": "V3"
     }
   },
-  "revision": 190,
+  "revision": 191,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15882,15 +15915,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T11:05:57.718012Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SEAM-workload-coverage",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SEAM-coverage-r190-20261215",
+        "claimed_at": "2026-12-15T11:30:07.126613Z",
+        "expires_at": "2026-12-15T13:00:07.126613Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T11:30:07.126613Z",
+        "worker": "E2"
+      },
       "program": "seam",
       "recovery": [],
       "result": null,
       "scope": "Preserve the three exact SEAM backends (eager, Fenwick, sorted endpoints) and the same labelled fan, point/full/changed-output contracts. First reproduce the pinned 360 stored rows and stop record from d94a2c23fd6b5a01ea890d6a120822a4f652eae4 using its unchanged replay; stop on discrepancy. Then replace only the edit schedule, not data structure implementation or accounting, and separately price schedule construction. At n=16 compare the original 256-edit LCG trace with an exhaustive 256 ordered endpoint pairs in lexicographic order and a second deterministic permutation of the 256 pairs (index j -> (73*j+19) mod 256). This exhausts pair marginals but is not an IID sequence. At n=64,256 compare the original 256-edit trace with 256 edits covering every length equally (length=1+(j mod n); start=(73*j+19) mod (n-length+1)), and a reversed ordering of the same multiset. These are intentionally stratified, not uniform endpoints. Reset to empty at each trace. For each edit independently compute fan boundary by incidence XOR; check point/full and changed support. Freeze eight point queries per epoch using the original point schedule, all three representations, both canonical/permuted label conventions and the original counterfactual point/full scan schedule. Reuse the original permutation and cost model; report map construction and accesses, bit/word reads/writes, comparisons, state entries, label emissions, changed support, cap and any excluded rows separately. Record histogram of lengths, distinct ordered pairs where defined, distinct intervals, peak/mean endpoint count, and per-size/workload output and index costs; do not confuse pair marginal coverage with temporal independence. The same multiset in different order may produce different fragmentation; no ranking by one resource. Complete sizes in order 16,64,256 and each trace in stated order; preserve every completed row and exact stop location. No tuning on results. V1 sole standing candidate subject to actual contributor and availability checks.",
-      "status": "ready",
+      "status": "running",
       "stop": "One bounded local investigation <=40M total candidate logical events plus <=20M reference incidences/comparisons, <=128 MiB working-memory target; baseline counts toward cap, instrument RSS if available, preserve complete prefix on cap/mismatch. No external compute, deployment or physical throughput claim.",
       "success": "Reproduce baseline or precise discrepancy; obtain checked exact readout and separately priced resource vectors with explicit realized coverage/order statistics, retain negative cases.",
       "target_commit": "902c203b7af0376efcaff51b5d8658563ce54ca2",
@@ -15900,5 +15940,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T11:19:33.298351Z"
+  "updated_at": "2026-12-15T11:30:07.126613Z"
 }
