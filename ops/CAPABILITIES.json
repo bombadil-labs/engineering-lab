@@ -2390,5 +2390,60 @@
     "source_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
     "source_task": "synthesis:review:SPLICE-guarded-kernel",
     "substrate": "Synthetic odd-ring binary stochastic CA"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/replay.js",
+      "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json"
+    ],
+    "dependencies": [
+      "fixed topology",
+      "prescribed face intervals",
+      "explicit label map if permuted"
+    ],
+    "desired_capability": "Exact labelled binary fan boundary under interval XOR edits",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "full materialization linear",
+      "fragmentation shifts",
+      "point-read prefix cost"
+    ],
+    "id": "SEAM-01-boundary-readout",
+    "limitations": "Logical counts only; shared full scan for schedule aggregation, no separate timed runs, no measured RSS, no physical bit packing; sorted endpoint array uses explicit shifting; no dynamic topology or lift solver. Changed output is count/lookup cost only, not sorted stream benchmark. Random noncontiguous mask decomposition scanned, no general sparse solver. Stopped at {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}}; partial workload excluded from ledger, executed counter retained.",
+    "observation_control": "shared deterministic edits and queries; canonical and permuted external labels; scan every 1/16 edits",
+    "obstacles": [
+      "physical latency and memory unmeasured",
+      "no general lift selection"
+    ],
+    "operations": [
+      "interval XOR",
+      "point read",
+      "full readout",
+      "label translation"
+    ],
+    "performance": "360 complete schedule/representation/order rows, 2950824 exact comparisons, 361098 reference incidences, 10000000 candidate counted events. {\"message\":\"Error: candidate cap\",\"where\":{\"n\":256,\"workload\":\"nested\",\"epoch\":36,\"kind\":\"eager\"}} Full interval update requires n+2 eager coordinate flips versus two endpoints (runs) or two Fenwick updates, but full output emits 2n+1 labels regardless. Point-heavy singleton and fragmentation costs can favor eager.",
+    "precision_resources": "logical bit/word reads and writes, comparisons, output labels, map entries, state entry insertions; no scalar exchange rate",
+    "representations": [
+      "eager edge bits",
+      "Fenwick difference plus raw differences",
+      "sorted run endpoints"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "adaptation: include label-map, branch and materialization reads; no geometric locality claim",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "independent review",
+      "concrete downstream consumer"
+    ],
+    "review_verdict": null,
+    "source_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+    "source_task": "SEAM-boundary-readout",
+    "substrate": "finite fixed triangular fan over F2"
   }
 ]
