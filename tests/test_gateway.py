@@ -78,3 +78,29 @@ class ReviewRouting(unittest.TestCase):
             'checked': True, 'target_commit': SHA, 'basis': 'Checked the original author list.'}})
         running, _ = apply(s, claim, 'V1', C, T, facts('V1'))
         self.assertNotIn('Review routing', render(running, SHA, SHA, T, C['workers']))
+
+class SynthesisCorrection(unittest.TestCase):
+    def test_exact_owner_checkpoint_only(self):
+        from host import artifact
+        from unittest.mock import Mock
+        api = Mock()
+        api.read.return_value = b'report'
+        original = {'next_task': {'ambition': 'new wording', 'scope': 'fixed'}}
+        correction = {'original_artifact': SHA, 'corrected_result':
+                      {'next_task': {'ambition': 'original', 'scope': 'fixed'}}}
+        api.js.side_effect = lambda pin, path: correction if path.endswith('CORRECTION.json') else original
+        pin = 'b'*40
+        path = 'ops/runs/job/E1-attempt/REJECTED-COMPLETION-CORRECTION.json'
+        owner = dict(worker='E1', attempt_id='E1-attempt', checkpoints=[dict(commit=pin, checkpoint_path=path)])
+        state = dict(tasks=[dict(id='job', kind='synthesis', owner=owner, ambition='original')])
+        control = dict(C, synthesis_corrections={'E1-attempt':dict(original=SHA, checkpoint=pin)})
+        command = dict(type='recover_complete', task_id='job', data=dict(artifact=dict(commit=pin, use_correction=True)))
+        out = artifact(api,state,command,control,'E1')
+        self.assertEqual(out['result_path'], path)
+        self.assertEqual(out['result'], correction['corrected_result'])
+        for config, actor in [(C,'E1'), (control,'E2')]:
+            with self.assertRaises(Rejected):
+                artifact(api,state,command,config,actor)
+        correction['corrected_result']['next_task']['scope'] = 'expanded'
+        with self.assertRaises(Rejected):
+            artifact(api,state,command,control,'E1')

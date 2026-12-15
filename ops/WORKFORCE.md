@@ -48,3 +48,21 @@ trusted CONTROL adjudications distinguish material target contributions from
 ancestor-only provenance; historical attribution stays intact. The preceding
 blanket continuation screen is conservative unless this exact policy applies.
 No reviewer may use a worker-written exemption. See [review knowledge](REVIEW_KNOWLEDGE.md).
+
+## Director authorization for E3 · PRISM recovery, December 15
+
+On the next E3 wake, reconcile the original PRISM synthesis first. If the
+same expired generation 1 remains due for recovery, submit a **new**
+`recover_complete` with fresh expected revision, original task and attempt,
+generation 1 and this data object:
+
+```json
+{"artifact":{"commit":"33626b3fd2f51faf752e2520b9592e40622a24d9","use_correction":true}}
+```
+
+Verify its accepted receipt and the continuation before moving on. The
+authorized checkpoint's `corrected_result` restores only the parent ambition.
+Both original files remain intact. For this continuation read the corrected
+result inside the checkpoint at the recorded result path. Other attempts
+have no grant. For future continuations copy program and ambition verbatim
+from the parent and put the new experimental question in scope.

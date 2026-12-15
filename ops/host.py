@@ -97,6 +97,24 @@ def artifact(api,state,c,control,w):
     report=prefix+'REPORT.md';result=prefix+'RESULT.json'
     require(api.read(commit,report),'Original report missing')
     body=api.js(commit,result);require(isinstance(body,dict),'Original result missing')
+    if a.get('use_correction') is True:
+        grant=control.get('synthesis_corrections',{}).get(o['attempt_id'])
+        require(typ=='recover_complete' and t['kind']=='synthesis' and w==o['worker']
+                and grant and grant['checkpoint']==commit,'Unapproved synthesis correction')
+        path=prefix+'REJECTED-COMPLETION-CORRECTION.json'
+        require({'commit':commit,'checkpoint_path':path} in o.get('checkpoints',[]),
+                'Correction was not checkpointed by this owner')
+        correction=api.js(commit,path)
+        require(isinstance(correction,dict) and correction.get('original_artifact')==grant['original']
+                and api.read(grant['original'],report)==api.read(commit,report)
+                and digest(api.js(grant['original'],result))==digest(body),
+                'Original synthesis changed')
+        require(isinstance(body.get('next_task'),dict),'Missing continuation')
+        body=deepcopy(body)
+        body['next_task']['ambition']=t['ambition']
+        require(digest(correction.get('corrected_result'))==digest(body),
+                'Correction must only restore canonical ambition')
+        result=path
     return {'commit':commit,'report_path':report,'result_path':result,'result':body}
 
 def inventory(api,state,c,control):
