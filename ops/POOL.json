@@ -4614,6 +4614,16 @@
       "task_id": "SPLICE-reentry-economics",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T12:13:12.477538Z",
+      "id": "V1-complete-TRUSS-density-803f7896",
+      "revision": 195,
+      "source_commit": "e86ffb941386c0c39297a516254bfe08a29ed2f9",
+      "source_path": "ops/commands/V1-complete-TRUSS-density-803f7896.json",
+      "task_id": "review:TRUSS-chord-density-radius",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -7649,6 +7659,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-TRUSS-density-803f7896": {
+      "command_blob": "64d238fe0576d55c1b3a563ae5e7e9afd807e2a0",
+      "fingerprint": "4c2c5af8d3b3aa508208d5ea2b8b9fafc8f32055347249306fe1ecae3f618003",
+      "id": "V1-complete-TRUSS-density-803f7896",
+      "recorded_at": "2026-12-15T12:13:12.477538Z",
+      "response": {
+        "result_commit": "e282386b8e9859073df3546026631fcb899e82da",
+        "status": "completed",
+        "task_id": "review:TRUSS-chord-density-radius"
+      },
+      "revision": 195,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e86ffb941386c0c39297a516254bfe08a29ed2f9",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-recover-POLIS-recourse-r53-20261214T1615Z": {
       "command_blob": "473594edf176bcd1035145eb74358a70a37cb901",
       "fingerprint": "dad08c8de4a6a7a61a3b8eba1b6781366ffcc5e7efe6f67c354e38f611f4a689",
@@ -8739,7 +8765,7 @@
       "worker": "V3"
     }
   },
-  "revision": 194,
+  "revision": 195,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15782,8 +15808,26 @@
     },
     {
       "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-TRUSS-density-5fb7f5f7",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/RECONSTRUCTION.md",
+              "commit": "6ee403db44a7ef054d6550f705ec3e8c1b83be58"
+            }
+          ],
+          "claimed_at": "2026-12-15T11:17:37.287302Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T12:13:12.477538Z",
+          "expires_at": "2026-12-15T12:49:33.298351Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T11:19:33.298351Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T12:13:12.477538Z",
       "contributors": [
         "E1",
         "E2",
@@ -15798,25 +15842,37 @@
       "generation": 1,
       "id": "review:TRUSS-chord-density-radius",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-TRUSS-density-5fb7f5f7",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/RECONSTRUCTION.md",
-            "commit": "6ee403db44a7ef054d6550f705ec3e8c1b83be58"
-          }
-        ],
-        "claimed_at": "2026-12-15T11:17:37.287302Z",
-        "expires_at": "2026-12-15T12:49:33.298351Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T11:19:33.298351Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "truss",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T12:13:12.477538Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "e282386b8e9859073df3546026631fcb899e82da",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite even rings n=12,24,48,96, frozen chord family, known single edge erasure and unit demand, original-graph radius. Not topology optimization, arbitrary demands, multi-fault repair, support minimization or physical communication/observation cost. No measured RSS or physical timing, no independent replay of author adjacency-visit instrumentation. Half-integers and max coefficient/support refer to submitted certificates, not minimum resource bounds. Headline counts exposed before reconstruction. Physical scheduler run identity unavailable.",
+        "outcome": "exact-finite-radius-and-certificate-census-reproduced",
+        "report_path": "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/REPORT.md",
+        "result_path": "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld within frozen scope: independently recomputed all 28 graphs and 1,644 exact minimum radii and global ranks by parity-cover reachability; directly replayed all 1,644 submitted primal and 1,644 dual certificates; matched all architecture summaries, 903 lower-bound controls, 360 dense paths and 291 small exhaustive radius checks. The prior 723 gap count excluded 180 bare-ring controls.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
@@ -16219,7 +16275,41 @@
         "ops/runs/SEAM-workload-coverage/E2-SEAM-coverage-r190-20261215/RESULT.json"
       ],
       "target_task": "SEAM-workload-coverage"
+    },
+    {
+      "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T12:13:12.477538Z",
+      "generation": 0,
+      "id": "synthesis:review:TRUSS-chord-density-radius",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "truss",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "e282386b8e9859073df3546026631fcb899e82da",
+      "target_paths": [
+        "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/REPORT.md",
+        "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/RESULT.json"
+      ],
+      "target_task": "review:TRUSS-chord-density-radius"
     }
   ],
-  "updated_at": "2026-12-15T12:06:27.633363Z"
+  "updated_at": "2026-12-15T12:13:12.477538Z"
 }
