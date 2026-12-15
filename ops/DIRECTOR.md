@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T06:54:12.214726Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 163
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9465278f28fc6942a34fc8dd8167fb828889fddf/ops/POOL.json)
+Observed: 2026-12-15T07:04:04.200685Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 164
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/58bd176e5ec271d3dd6b6a77f0507e7070f4b485/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-15T06:54:12.214726Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:TRANSFER-BABEL-unknown-gap | ready / 16h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPLICE-guarded-kernel | ready / 1h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRUSS-reciprocal-fault | running / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| HEM-signed-gauge | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus |
+| HEM-signed-gauge | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus |
 | synthesis:review:PRISM-diagnostic-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 70, 'complete': 66, 'propose': 10, 'recover': 2, 'checkpoint': 15}.
+Accepted command counts: {'claim': 71, 'complete': 66, 'propose': 10, 'recover': 2, 'checkpoint': 15}.
 Rejected commands: 10.
 Completed investigation categories: {'continuation': 11, 'exploration': 8, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
