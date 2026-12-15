@@ -1,0 +1,29 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E3-propose-SPLICE-guarded-kernel-r141-20261215",
+  "type": "propose",
+  "expected_revision": 141,
+  "task_id": "SPLICE-guarded-kernel",
+  "attempt_id": "E3-SPLICE-proposal-r141-20261215",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Pinned r141 has no owned or ready engineering work, four review obligations including one without a standing candidate; no review claim. One bounded transfer of the independently assessed ODDRUIN restricted exact kernel into a concrete guarded simulation backend, distinct from upstream joint-noise/size asymptotics. Exploration category, completed 11/6/4. Credit W1 W2 W3 V3; V1/V2 remain possible reviewers subject to actual provenance. No imported code.",
+    "task": {
+      "id": "SPLICE-guarded-kernel",
+      "kind": "investigation",
+      "program": "splice",
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "W1",
+        "W2",
+        "W3",
+        "V3"
+      ],
+      "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
+      "scope": "Transfer the reviewed stride-two interval closure only (research-lab a35fc12f47db75ee5d713ed2a722f41997b6bee1:lab/factory/work/ODDRUIN26-A1/W3-ODDRUIN26-A1-20261215T0234Z-91c2e0f4/REPORT.md; independent V3 assessment 1d73feb31b96faa361cb35f4297de2482c4b1dd2:lab/factory/reviews/ODDRUIN26-A1-R-a35fc12f/V3-ODDRUIN-A1-758ded16/REPORT.md). Synthetic engineering disturbance, NOT the paper's noise parameter: after synchronous baseline kernel (equal neighbors copy; split neighbors keep old center with p, flip with 1-p), independently XOR each output bit with Bernoulli e. On odd L a compressed state stores labelled start a and width k of a stride-two interval x={a+2j mod L:0<=j<k}; canonical empty/full. Retain a, not just k. Compare A raw physical-bit oracle with independent product row enumeration and raw step sampler; B unguarded width-only negative control (same-weight masks 3 and 5 at L7 p1/4 e0, and rotated singleton labelled output laws); C guarded interval backend with raw fallback. In baseline interval step next positions a+1+2j, j=0..k-2 forced ones, optional j=-1,k-1 independently with success q=1-p for k<=floor(L/2), p otherwise. Handle k=1 adjacency, empty/full and seams explicitly; convert two endpoint outcomes to new labelled interval without scanning. Precompute no-disturbance probability (1-e)^L; when absent stay compressed; when present materialize exact baseline then apply a nonempty mask sampled from conditional iid Bernoulli distribution (enumerate first flip i with weight (1-e)^i e / [1-(1-e)^L], subsequent bits independently, e=0 special case). Raw fallback computes original physical kernel then noise, then detects a stride-two interval by cyclic transition scan and re-enters compressed only on lossless exact match. Test exact Fraction or integer-scaled complete labelled row equality (not just width or moments) for every raw input L=3,5,7, p=1/4,1/2,3/4 and e=0,1/32,1/4. For oracle use per-site composed output probability e+(1-2e)*baseline probability; for compressed branch expand endpoint outcomes and conditional noise masks; for raw fallback independent baseline/noise convolution or separate physical product construction with explicit guard/roundtrip test. Check all raw input guard classifications, every reachable output roundtrip, row normalization, boundary cases; compare raw and compressed two-step row at one single defect and one invalid mask for L5 p1/4 e1/32. Exact row checks establish transition law, not empirical RNG quality. Implement runnable step backends with seeded deterministic sampling and logical counters, separate random variate count, bit reads/writes, guard scans, materializations, cached probability bit lengths/setup, label tracking and fallback/reentry. Exercise fixed 256-step trajectories L=15,31,63, p=1/4,1/2,3/4, e=0,1/(32L),1/4, start singleton and deterministic alternating-invalid input (verify guard), seeds 17 and 29; report branch occupancy and counters, no exact trajectory coupling requirement or speed claim. Use exact rational branch probabilities or explicitly distinguish approximate sampler from exact verified kernel; no unqualified floating-point exactness. Report negative cases where guard/reentry/conditional sampling overhead erases savings. Source method catalog research-lab 98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision (use exact row as deterministic answer); method:32648371b7faa7a3eabd7e2ab438a4da93d5cf29fa97668bfcdb1fbd029f2cf7 observable-law-quotient is analogy only, not theorem transport. Exchange contract main engineering exchange/README.md and research ops/exchange/README.md. Preserve attribution and source pins.",
+      "success": "Reproducible exact labelled-row agreement and guard roundtrip with explicit failing unguarded control, or precise counterexample; executable backend or precise obstacle; logical cost ledger with conditions where fast path wins and fails, exact vs approximate sampling disclosure, capability update and cross-lab disposition. Do not conflate correctness with performance.",
+      "stop": "27 parameter/size groups (all 168 input masks per combination of p/e), <=2 million weighted branch/output terms, two-step L5 controls, <=55296 trajectory steps and <=10 million bit-level logical operations, <=256 MiB logical working data; stop on first unexplained exact disagreement or budget prefix. No larger runs, source noise asymptotics, physical performance claim, deployment, or paid compute."
+    }
+  }
+}
