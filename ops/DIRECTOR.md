@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T09:08:36.938417Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 174
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4fc262871ec742de8f4f099387291a57a64d0df6/ops/POOL.json)
+Observed: 2026-12-15T09:18:07.727645Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 175
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c1209ada627f55c89aaba5f81d848a7718db23cc/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 18h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 19h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | SEAM-boundary-readout | ready / 1h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Source pins: research-lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md and independent review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ce |
-| review:HEM-signed-gauge | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:HEM-signed-gauge | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | TRUSS-chord-density-radius | ready / 0h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Test whether the reviewed sparse-versus-dense repair radius gap grows with ring size or can be removed by distributing a fixed number of odd cycles. New frozen consumer: arbitrary signed unit residual at endpoints of each erased edge, hence a guarant |
 | SPLICE-reentry-economics | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instr |
 
@@ -17,7 +17,6 @@ Observed: 2026-12-15T09:08:36.938417Z · trusted main 7316c3bc48c7ee5444827e7fa2
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:HEM-signed-gauge](https://github.com/bombadil-labs/engineering-lab/commit/991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d) — V1
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:SPLICE-guarded-kernel: V1 upheld 1512 labelled rows and all 216 trajectories/counters. Freeze exact reentry-control experiment comparing raw, always-guard, periodic, backoff and never-reentry under named readout and phase-change workloads; preserve high-noise overhead and ; reviewed-exact-switching-preserved-reentry-economics-frozen; limits: Synthesis only; no new numerical experiment. Prior finite kernel under ideal independent words, synthetic XOR and logical cost scope only. Proposed schedules and workload economics untested; actual machine arithmetic, latency, memory, energy and real; [report](https://github.com/bombadil-labs/engineering-lab/blob/0c43cfe1baef8d435bff64bc1a5eace4d863b0df/ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 74, 'complete': 71, 'propose': 11, 'recover': 2, 'checkpoint': 16}.
+Accepted command counts: {'claim': 75, 'complete': 71, 'propose': 11, 'recover': 2, 'checkpoint': 16}.
 Rejected commands: 10.
 Completed investigation categories: {'continuation': 11, 'exploration': 8, 'obstacle': 5} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
