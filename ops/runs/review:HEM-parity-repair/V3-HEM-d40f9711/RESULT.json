@@ -1,0 +1,46 @@
+{
+  "task_id": "review:HEM-parity-repair",
+  "attempt_id": "V3-HEM-d40f9711",
+  "worker": "V3",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "target_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+  "reviewed_target_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Across 125 frozen parity-view fixtures the two boundary selectors recovered the exact feasible optimum in 95 cases and correctly identified 30 infeasible cases. Direct comparison with an independent parity oracle verified all 305 published feasible witnesses, including their output-write counts.",
+  "limitations": "Synthetic n=4,6,8,10,12 path fixtures with one mandatory source flip, parity rows of arity at most three, fixed protection modes and nonnegative weights. The path-DP reconstruction exploits the fixture topology. Scan counts depend on the submitted graph construction and traversal order. No timing or general selector ranking.",
+  "outcome": "finite-conditional-cut-and-scan-tradeoff-upheld",
+  "evidence_class": "Staged reconstruction, independent exact enumeration and witness verification, source audit, submitted-code replay and full parsed ledger comparison.",
+  "commands_executed": [
+    "Python 3: reran accepted RECONSTRUCTION.md script",
+    "Python 3: regenerated 125 fixtures, enumerated all 68200 mandatory masks across them, directly tested published costs and write counts",
+    "Local V8: evaluated inspected hem.js experiment() and compared full returned object with pinned results.json"
+  ],
+  "replay_paths": [
+    "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RECONSTRUCTION.md",
+    "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md",
+    "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+    "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/results.json"
+  ],
+  "resource_cost": "Local CPU only. Supplied-code replay totals including controls: 68224 oracle assignments, 14098 flow calls and 181245 residual BFS arc scans.",
+  "counterevidence": "Greedy reduced branch count 12585 to 1465, yet increased total BFS arc scans from 77217 to 103524. Scan counts rose in 56 fixtures, fell in 44 and tied in 25. Wall time and physical writes were unmeasured.",
+  "source_pins": {
+    "frozen": "22d3c82f68bff3822185b3d92f37f544aa014e81",
+    "claim": "4a6a0ed4dc24f1c729396f5cb8de67931ed18287",
+    "receipt_observation": "15bb3b19ad21d55f1477e1c8053f6db9bee59e7a",
+    "source": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+    "upstream_review": "6faae57756393724ad10257710afe45cef35d02e",
+    "experiment": "7af02095112b2d1ab5fbc79499dd2984f43019fd",
+    "target": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+    "reconstruction": "98c1185fd2d3395b044488255845312c01b5e95d"
+  },
+  "invocation": "55d4df48-478c-4c3e-9631-cacd8c3bbb7a 2026-12-15 05:51:28 UTC"
+}
