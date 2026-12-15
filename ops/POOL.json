@@ -5624,6 +5624,16 @@
       "task_id": "synthesis:review:PRISM-policy-quotient",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T20:18:59.819513Z",
+      "id": "V1-complete-LINT-5f914917",
+      "revision": 237,
+      "source_commit": "0f04595fa77cfe0974ac1d6a7e3e2d473b9c06b5",
+      "source_path": "ops/commands/V1-complete-LINT-5f914917.json",
+      "task_id": "review:LINT-integer-reachability",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -9336,6 +9346,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-LINT-5f914917": {
+      "command_blob": "bb4efabd404efa563e900f7d79d775bdd3f914b9",
+      "fingerprint": "d79ceebff1b0186c5a0d65ff934147e72da6169fc4292292216040815aed8937",
+      "id": "V1-complete-LINT-5f914917",
+      "recorded_at": "2026-12-15T20:18:59.819513Z",
+      "response": {
+        "result_commit": "6298d244d603df2bced3381edd4ce33c914f2925",
+        "status": "completed",
+        "task_id": "review:LINT-integer-reachability"
+      },
+      "revision": 237,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0f04595fa77cfe0974ac1d6a7e3e2d473b9c06b5",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-LOOM-causal-98824fd4": {
       "command_blob": "7f675f4af06223f7b88e56c78ee4db483196f578",
       "fingerprint": "d975d2a2d512021727ed74a7a9b1192f0b9201365f054ae16c050c8020471753",
@@ -10686,7 +10712,7 @@
       "worker": "V3"
     }
   },
-  "revision": 236,
+  "revision": 237,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19548,8 +19574,26 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-LINT-r228-20261215T1916Z",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/RECONSTRUCTION.md",
+              "commit": "6e93f47bca5d766e6521dd13fe43f80e1d330ab9"
+            }
+          ],
+          "claimed_at": "2026-12-15T19:17:39.829640Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T20:18:59.819513Z",
+          "expires_at": "2026-12-15T20:49:06.623279Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T19:19:06.623279Z",
+          "worker": "V1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T20:18:59.819513Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -19560,25 +19604,33 @@
       "generation": 1,
       "id": "review:LINT-integer-reachability",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-LINT-r228-20261215T1916Z",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/RECONSTRUCTION.md",
-            "commit": "6e93f47bca5d766e6521dd13fe43f80e1d330ab9"
-          }
-        ],
-        "claimed_at": "2026-12-15T19:17:39.829640Z",
-        "expires_at": "2026-12-15T20:49:06.623279Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T19:19:06.623279Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T20:18:59.819513Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "6298d244d603df2bced3381edd4ce33c914f2925",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "V1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Only submitted prefix upheld; 2348 width-three matrices and 19 box controls not executed by author. Prior broader independent census is separate. Physical RSS, latency, max-bit and auxiliary diagnostic counters not audited; overlapping logical charges, membership-only B vs constructive C, no general amortization or bounded actuation guarantee.",
+        "outcome": "independent-review-upheld-partial-scope",
+        "report_path": "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/REPORT.md",
+        "result_path": "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/RESULT.json",
+        "retry_condition": "If continuation independently covered, resume frozen cursor 777, retain attribution for adopted V1 analysis, price per-matrix break-even and remaining controls.",
+        "summary": "Exact independent quotient and compiled basis comparison reproduces all 68,698 submitted prefix decisions, 36,528 integral witness replays and 4,983,274 charged primitives; width-three seven-query aggregate advantage holds but only 662/777 matrices strictly benefit. Partial stop cursor reproduced.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
@@ -19797,7 +19849,37 @@
         "ops/runs/synthesis:review:PRISM-policy-quotient/E1-PRISM-policy-synthesis-r234-20261215/REPORT.md",
         "ops/runs/synthesis:review:PRISM-policy-quotient/E1-PRISM-policy-synthesis-r234-20261215/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "V1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T20:18:59.819513Z",
+      "generation": 0,
+      "id": "synthesis:review:LINT-integer-reachability",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "6298d244d603df2bced3381edd4ce33c914f2925",
+      "target_paths": [
+        "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/REPORT.md",
+        "ops/runs/review:LINT-integer-reachability/V1-LINT-r228-20261215T1916Z/RESULT.json"
+      ],
+      "target_task": "review:LINT-integer-reachability"
     }
   ],
-  "updated_at": "2026-12-15T20:09:48.642351Z"
+  "updated_at": "2026-12-15T20:18:59.819513Z"
 }
