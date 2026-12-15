@@ -3950,6 +3950,16 @@
       "task_id": "review:TRUSS-reciprocal-fault",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T08:09:51.465750Z",
+      "id": "E1-complete-HEM-gauge-r168-20261215",
+      "revision": 169,
+      "source_commit": "ab55f14624fd512972f1a3c8529525efa55b44d1",
+      "source_path": "ops/commands/E1-complete-HEM-gauge-r168-20261215.json",
+      "task_id": "HEM-signed-gauge",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4358,6 +4368,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-HEM-gauge-r168-20261215": {
+      "command_blob": "6d9800f6daf9beb7d591ccecdd904bfaad5a2b23",
+      "fingerprint": "c7fd445d88cc8f9f5ba68b4c172e8025dedffcbb3d1aac612900f5175ce8967a",
+      "id": "E1-complete-HEM-gauge-r168-20261215",
+      "recorded_at": "2026-12-15T08:09:51.465750Z",
+      "response": {
+        "result_commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
+        "status": "completed",
+        "task_id": "HEM-signed-gauge"
+      },
+      "revision": 169,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ab55f14624fd512972f1a3c8529525efa55b44d1",
       "status": "accepted",
       "worker": "E1"
     },
@@ -7506,7 +7532,7 @@
       "worker": "V3"
     }
   },
-  "revision": 168,
+  "revision": 169,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13616,8 +13642,20 @@
     },
     {
       "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-HEM-gauge-r163-20261215",
+          "claimed_at": "2026-12-15T07:03:55.856756Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T08:09:51.465750Z",
+          "expires_at": "2026-12-15T08:33:55.856756Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T07:03:55.856756Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T08:09:51.465750Z",
       "contributors": [
         "E1",
         "E3",
@@ -13631,19 +13669,34 @@
       "generation": 1,
       "id": "HEM-signed-gauge",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-HEM-gauge-r163-20261215",
-        "claimed_at": "2026-12-15T07:03:55.856756Z",
-        "expires_at": "2026-12-15T08:33:55.856756Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T07:03:55.856756Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "hem",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T08:09:51.465750Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Aborted return; no gauge census emitted or final control assertions executed. Combined ceiling checked but actual count lost; runtime RSS unmeasured. Arc insertion order is suspected, not isolated. No production or general tractability claim.",
+        "outcome": "partial-stopped-baseline-cost-reproduction-mismatch",
+        "report_path": "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/REPORT.md",
+        "result_path": "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/RESULT.json",
+        "retry_condition": "Restore original row-order arc construction in old arm, reproduce pinned ledger and isolate ordering with identical graphs, then complete frozen signed-gauge comparison under fresh admission and independent review.",
+        "summary": "Stopped on an exact old-arm cost-reproduction assertion: 1465 branches and 7616 augmentations reproduce but residual scans 93012 vs pinned 103524. Source and exception preserved. No new signed-gauge economic verdict.",
+        "worker": "E1"
+      },
       "scope": "Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus deterministic conflict-endpoint binary branching. Preserve mandatory bit, hard penalty and direct row replay; compare exact penalized and feasible optima, certify flow/cut and transformed objective; record conflicting cycle and per-factor versus aggregated gauge, price all stages separately.",
-      "status": "running",
+      "status": "completed",
       "stop": "<=20M combined counted checks/transitions; <=128 MiB local memory; stop on mismatch, cap or completion and preserve partial replay. No paid compute, production performance, deployment or general hardness claim.",
       "success": "Reproducible exact fixture census and cost vectors; all applicable solver optima and replay certificates agree or precise counterexample; explicit balanced/frustrated/cancellation/hard-conflict controls; no claim of dominance from branch count alone.",
       "target_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
@@ -13881,7 +13934,39 @@
         "ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/RESULT.json"
       ],
       "target_task": "review:TRUSS-reciprocal-fault"
+    },
+    {
+      "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T08:09:51.465750Z",
+      "generation": 0,
+      "id": "review:HEM-signed-gauge",
+      "kind": "review",
+      "owner": null,
+      "program": "hem",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
+      "target_paths": [
+        "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/REPORT.md",
+        "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/RESULT.json"
+      ],
+      "target_task": "HEM-signed-gauge"
     }
   ],
-  "updated_at": "2026-12-15T07:46:10.436505Z"
+  "updated_at": "2026-12-15T08:09:51.465750Z"
 }
