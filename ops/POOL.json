@@ -2446,6 +2446,62 @@
       "source_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
       "source_task": "SEAM-boundary-readout",
       "substrate": "finite fixed triangular fan over F2"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/truss.js",
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/results.json"
+      ],
+      "dependencies": [
+        "signed exact edge weights",
+        "known single erasure",
+        "original graph metric"
+      ],
+      "desired_capability": "Exact reciprocal field repair under known single edge loss with bounded support radius",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Spreading exactly two chords worsens max radius by one at every tested n; smallest chord-free gap is not a sufficient predictor of repair radius.",
+        "Even bare ring loses full row rank but every erased-edge unit residual remains repairable, at n/2-1 radius.",
+        "All 1065 full-rank cases with radius >1 exhibit local obstruction despite global solvability.",
+        "Chosen positive certificates may use more edges than necessary: dense explicit 3-edge path versus tree construction up to 5 edges."
+      ],
+      "id": "TRUSS-01-reciprocal-fault-repair",
+      "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed.",
+      "observation_control": "known erased edge and old signed weight; radius measured in original graph",
+      "obstacles": [
+        "no priced fault acquisition or communication",
+        "not optimized topology",
+        "gap alone insufficient"
+      ],
+      "operations": [
+        "component rank",
+        "monotone radius search",
+        "exact primal/dual replay"
+      ],
+      "performance": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+      "precision_resources": "Degree 2/3/4, topology m edges with two endpoint labels per edge, doubled integer unit certificates denominator <=2, max selected coefficient magnitude 2; separate radius, support, fault input and communication.",
+      "representations": [
+        "signless incidence",
+        "alternating component signs",
+        "tree plus odd edge correction"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "1c868268d569737f231903a11e94de4368bed666",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+        }
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "test component odd-cycle accessibility mechanism with exact provenance and approved continuation"
+      ],
+      "review_verdict": null,
+      "source_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+      "source_task": "TRUSS-chord-density-radius",
+      "substrate": "synthetic ring with triangle chords and dense range-two comparator"
     }
   ],
   "events": [
@@ -4258,6 +4314,16 @@
       "task_id": "TRUSS-chord-density-radius",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T10:08:06.764668Z",
+      "id": "E1-complete-TRUSS-density-r181-20261215",
+      "revision": 182,
+      "source_commit": "a32e50507b3c1a3b041d06d9ab294a6eadc18c6a",
+      "source_path": "ops/commands/E1-complete-TRUSS-density-r181-20261215.json",
+      "task_id": "TRUSS-chord-density-radius",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4984,6 +5050,22 @@
       "revision": 174,
       "schema": "engineering-receipt-v1",
       "source_commit": "34c65a5c55a21c64a58fe42439a3afc73f3e4884",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-TRUSS-density-r181-20261215": {
+      "command_blob": "1c8e18c702da88806d46b356af947c2f68b63e53",
+      "fingerprint": "247c827a1d33bae34336f88149a6252dcdf4563e5eac40f5015cdd3c464206c7",
+      "id": "E1-complete-TRUSS-density-r181-20261215",
+      "recorded_at": "2026-12-15T10:08:06.764668Z",
+      "response": {
+        "result_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+        "status": "completed",
+        "task_id": "TRUSS-chord-density-radius"
+      },
+      "revision": 182,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a32e50507b3c1a3b041d06d9ab294a6eadc18c6a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -8102,7 +8184,7 @@
       "worker": "V3"
     }
   },
-  "revision": 181,
+  "revision": 182,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14883,8 +14965,20 @@
     },
     {
       "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-TRUSS-density-r180-20261215",
+          "claimed_at": "2026-12-15T10:04:49.787152Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T10:08:06.764668Z",
+          "expires_at": "2026-12-15T11:34:49.787152Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T10:04:49.787152Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T10:08:06.764668Z",
       "contributors": [
         "E2",
         "E3",
@@ -14898,19 +14992,88 @@
       "generation": 1,
       "id": "TRUSS-chord-density-radius",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-TRUSS-density-r180-20261215",
-        "claimed_at": "2026-12-15T10:04:49.787152Z",
-        "expires_at": "2026-12-15T11:34:49.787152Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T10:04:49.787152Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "truss",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T10:08:06.764668Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/truss.js",
+              "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/results.json"
+            ],
+            "dependencies": [
+              "signed exact edge weights",
+              "known single erasure",
+              "original graph metric"
+            ],
+            "desired_capability": "Exact reciprocal field repair under known single edge loss with bounded support radius",
+            "failure_modes": [
+              "Spreading exactly two chords worsens max radius by one at every tested n; smallest chord-free gap is not a sufficient predictor of repair radius.",
+              "Even bare ring loses full row rank but every erased-edge unit residual remains repairable, at n/2-1 radius.",
+              "All 1065 full-rank cases with radius >1 exhibit local obstruction despite global solvability.",
+              "Chosen positive certificates may use more edges than necessary: dense explicit 3-edge path versus tree construction up to 5 edges."
+            ],
+            "id": "TRUSS-01-reciprocal-fault-repair",
+            "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed.",
+            "observation_control": "known erased edge and old signed weight; radius measured in original graph",
+            "obstacles": [
+              "no priced fault acquisition or communication",
+              "not optimized topology",
+              "gap alone insufficient"
+            ],
+            "operations": [
+              "component rank",
+              "monotone radius search",
+              "exact primal/dual replay"
+            ],
+            "performance": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+            "precision_resources": "Degree 2/3/4, topology m edges with two endpoint labels per edge, doubled integer unit certificates denominator <=2, max selected coefficient magnitude 2; separate radius, support, fault input and communication.",
+            "representations": [
+              "signless incidence",
+              "alternating component signs",
+              "tree plus odd edge correction"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "1c868268d569737f231903a11e94de4368bed666",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+              }
+            ],
+            "retry_conditions": [
+              "independent reconstruction",
+              "test component odd-cycle accessibility mechanism with exact provenance and approved continuation"
+            ],
+            "substrate": "synthetic ring with triangle chords and dense range-two comparator"
+          }
+        ],
+        "category": "continuation",
+        "commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed.",
+        "outcome": "exact-topology-radius-frontier-with-nonmonotone-placement-counterevidence",
+        "report_path": "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/REPORT.md",
+        "result_path": "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+        "worker": "E1"
+      },
       "scope": "Test whether the reviewed sparse-versus-dense repair radius gap grows with ring size or can be removed by distributing a fixed number of odd cycles. New frozen consumer: arbitrary signed unit residual at endpoints of each erased edge, hence a guarantee for every old edge weight, stronger than the prior fixed-baseline binary-target census; do not conflate these. For n=12,24,48,96 use cycle, full distance-two ring, and C_n plus k disjoint triangle chords (a,a+2 mod n), k in {2,4,8} only if 3k<=n. Compare clustered starts a=3j and distributed starts a=floor(j*n/k), j=0..k-1; deduplicate identical architectures and count them. Freeze all topology families before execution. For every edge deletion compare global rank and minimum radius r in the ORIGINAL graph allowing surviving edges with both endpoints within r of either erased endpoint, for unit demand e_u+e_v. Use monotone binary search on r with component signed-balance check; verify threshold boundaries r and r-1 and brute radius enumeration on n=12; construct exact primal corrections or explicit left-null witnesses at the thresholds, independently check exact row equations and witness annihilation; check cycle parity and chord-erasure controls. Separately determine whether remaining incidence has full row rank (all real target fields), and retain unit-repair failures despite full rank. Analyze prospective lower bound: for a failed ring edge in a chord-free arc, r strictly below distance from its endpoint set to any chord endpoint and too small to cover the entire ring gives a permitted graph consisting of separated paths with one demand endpoint each, hence inconsistency. Verify applicability explicitly, record counterexamples and derive scaling only under proved hypotheses; compare max radius with longest chord-free gap and k/n, no optimized placement or global minimum claim. Compare dense family to explicit length-three alternating surviving paths for each lost edge type (n>=12), check all paths and support radius; report if proof fails. Charge total edge count, max degree, radius, changed support counts for chosen witnesses, coefficient magnitude and denominator, topology/label storage, fault input and full-read/communication assumptions separately; no universal physical locality assertion. Use complete-read-footprint method pinned in synthesis; fault identity and old weight remain assumed, not measured. No all-target enumeration or paid compute.",
-      "status": "running",
+      "status": "completed",
       "stop": "Stop after <=200000 component-feasibility/rank calls or if local runtime budget is reached; report exact covered scope, no unsupported extrapolation. No production deployment, optimal topology theorem, physical dynamics, actual communication or general multi-fault guarantee.",
       "success": "Deterministic replayable per-architecture/per-edge table, exact positive and negative threshold certificates, independent brute n12 crosscheck, scoped gap lower bound or counterexample, and comparison of clustered versus distributed versus dense topology at matched edge counts. Explicitly separate unit-demand universality, post-fault full rank and actual observation requirements. Null placement advantage is valid.",
       "target_commit": "4f519819ce78c71002b9e103aade2b44028d8021",
@@ -14992,7 +15155,40 @@
         "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/RESULT.json"
       ],
       "target_task": "SEAM-boundary-readout"
+    },
+    {
+      "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T10:08:06.764668Z",
+      "generation": 0,
+      "id": "review:TRUSS-chord-density-radius",
+      "kind": "review",
+      "owner": null,
+      "program": "truss",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+      "target_paths": [
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/REPORT.md",
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/RESULT.json"
+      ],
+      "target_task": "TRUSS-chord-density-radius"
     }
   ],
-  "updated_at": "2026-12-15T10:04:49.787152Z"
+  "updated_at": "2026-12-15T10:08:06.764668Z"
 }
