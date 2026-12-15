@@ -1,0 +1,119 @@
+{
+  "task_id": "HEM-parity-repair",
+  "attempt_id": "E1-HEM-r134-20261215",
+  "worker": "E1",
+  "target_commit": "22d3c82f68bff3822185b3d92f37f544aa014e81",
+  "contributors": [
+    "E1",
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "125 main parity-view fixtures: 95 feasible/30 infeasible, every applicable pure and hybrid cut optimum matches exhaustive oracle, all branch flow/cut certificates and row replays pass. Greedy 1465 vs 12585 branches, but 103524 vs 77217 BFS scans; two named controls and non-submodular triple witness.",
+  "limitations": "Synthetic binary parity rows of arity <=3, n=4,6,8,10,12, one mandatory bit, protected zero changes, nonnegative integer weights; fixed LCG fixtures, no multi-edit, no general hardness or asymptotic speed claim, no hardware/timing/RSS benchmark. Greedy boundary not proven minimum. Independent review pending.",
+  "outcome": "exact-conditional-cut-transfer-with-boundary-cost-counterevidence",
+  "evidence_class": "Exact finite exhaustive assignment oracle, per-branch flow/cut certificate and direct replay, unreviewed",
+  "commands_executed": [
+    "Read trusted controls, pinned pool, prior and exact accepted claim receipt; scheduler peek verified E1",
+    "Read exact upstream result, independent review, method pin and exchange contracts",
+    "Executed hem.js experiment() in local V8; replay with node hem.js"
+  ],
+  "replay_paths": [
+    "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+    "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/results.json"
+  ],
+  "resource_cost": "68224 oracle assignments; 14098 cut calls; 181245 BFS arc scans and 19078 augmentations incl controls; graph build, certificates, selector work and output writes reported separately; no paid compute or timing claim.",
+  "counterevidence": [
+    "Greedy saves branches in 100 cases but increases BFS scans in 56, including n=12 k=8 with 1024->64 branches and 14336->39612 scans across protection modes.",
+    "Fixed third bit 1 leaves 1-XOR, non-submodular in original coordinates; cannot blindly use ordinary equality cut.",
+    "No mandatory edit gives zero cost; protected mandatory unary gives infeasibility."
+  ],
+  "source_pins": {
+    "frozen": "22d3c82f68bff3822185b3d92f37f544aa014e81",
+    "claim": "4a6a0ed4dc24f1c729396f5cb8de67931ed18287",
+    "receipt_observation": "15bb3b19ad21d55f1477e1c8053f6db9bee59e7a",
+    "source": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+    "upstream_review": "6faae57756393724ad10257710afe45cef35d02e",
+    "experiment": "7af02095112b2d1ab5fbc79499dd2984f43019fd"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Separate boundary search, branch enumeration, graph construction, flow work and output writes; avoid unpriced speedup."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "HEM-01-protected-parity-repair",
+      "desired_capability": "Minimum weighted visible coordinate recourse after mandatory source edit with protected view rows",
+      "representations": [
+        "binary source-change vector",
+        "parity incidence rows",
+        "conditioned boundary plus ordinary cut"
+      ],
+      "operations": [
+        "exhaustive assignment",
+        "max flow/min cut",
+        "enumerate fixed boundary bits",
+        "direct replay"
+      ],
+      "substrate": "synthetic parity materialized views",
+      "observation_control": "named protected zero-change rows, mandatory x0=1",
+      "performance": "125 main parity-view fixtures: 95 feasible/30 infeasible, every applicable pure and hybrid cut optimum matches exhaustive oracle, all branch flow/cut certificates and row replays pass. Greedy 1465 vs 12585 branches, but 103524 vs 77217 BFS scans; two named controls and non-submodular triple witness.",
+      "precision_resources": "Separate boundary selection, enumerated branches, graph vertices/arcs, scans, augmentations, output writes; n-bit witness; no time comparison",
+      "dependencies": [
+        "arity <=3",
+        "nonnegative integer weights",
+        "at least two fixed coordinates per ternary row"
+      ],
+      "demonstrations": [
+        "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+        "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/results.json"
+      ],
+      "failure_modes": [
+        "ordinary pair cut cannot directly express offset XOR triple",
+        "infeasible protected x0",
+        "fewer branches need not reduce scans"
+      ],
+      "obstacles": [
+        "selection overhead",
+        "no real view benchmark",
+        "greedy not optimal"
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "concrete view workload and cost-aware selector"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Separate boundary search, branch enumeration, graph construction, flow work and output writes; avoid unpriced speedup."
+        }
+      ],
+      "limitations": "Synthetic binary parity rows of arity <=3, n=4,6,8,10,12, one mandatory bit, protected zero changes, nonnegative integer weights; fixed LCG fixtures, no multi-edit, no general hardness or asymptotic speed claim, no hardware/timing/RSS benchmark. Greedy boundary not proven minimum. Independent review pending."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+        "relationship": "Separate boundary search, branch enumeration, graph construction, flow work and output writes; avoid unpriced speedup."
+      },
+      "claim": "Incidence-2 dual cut transfers to parity view repair via bounded higher-incidence boundary; exactness survives but branch proxy diverges from flow work.",
+      "disposition": "Demonstrated synthetic transfer; independent engineering review pending, no assignment.",
+      "source_commit": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+      "review_commit": "6faae57756393724ad10257710afe45cef35d02e"
+    }
+  ]
+}
