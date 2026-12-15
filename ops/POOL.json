@@ -1724,6 +1724,66 @@
       "source_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
       "source_task": "synthesis:review:LATCH-epoch-reuse",
       "substrate": "Finite abstract authenticated sender/receiver"
+    },
+    {
+      "demonstrations": [
+        "2125a96d2109163d36bccc88b09673e2d773cc37:ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/braid.js",
+        "1d310631b69ae633ff838f1acd52b73874242c25:ops/runs/review:BRAID-buffer-interleaving/V1-BRAID-census-20261215T0109Z/reconstruct.py"
+      ],
+      "dependencies": [
+        "preserve local order",
+        "no lost or partial events",
+        "fixed interface and context domain"
+      ],
+      "desired_capability": "Certify universal or existential shared-buffer interleaving safety from local word labels",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "equal-cardinality wrong partition",
+        "decision label need not provide shared constructive witness (prospective)"
+      ],
+      "id": "BRAID-reviewed-decision-frontier",
+      "limitations": "Independent review upheld finite decision claims only; no constructive or compositional experiment.",
+      "observation_control": "word-only deterministic labels; capacity and start public at decoder; all 12 contexts",
+      "obstacles": [
+        "no fixed-width E savings",
+        "no named constructive consumer"
+      ],
+      "operations": [
+        "grid reachability",
+        "prefix extrema test",
+        "symmetric two-sided quotient lookup"
+      ],
+      "performance": "V1 upheld 193548 cases, E 70066 positives/75 classes/7 ideal bits; A 8312 positives/16 classes/4 ideal bits; raw 127/7 bits",
+      "precision_resources": "Length <=6; C=2..4; ideal class indexes only; no practical latency or memory benchmark",
+      "representations": [
+        "raw word",
+        "prefix extrema",
+        "local feasibility",
+        "exact target response quotient"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact Boolean response fibers, not cardinality; prospective constructive set-valued target",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price message length, interaction, controller memory and witness construction separately",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "A named scheduling consumer requiring noninteractive constructive output or reusable concatenation, with declared lengths/metadata, communication and computation budget, and an independent reviewer V2 or V3 screened for actual overlap. Compare raw grid reconstruction, exact decision labels, and a constructive set-intersection criterion; do not extend enumeration just to increase sample size."
+      ],
+      "review_verdict": null,
+      "source_commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
+      "source_task": "synthesis:review:BRAID-buffer-interleaving",
+      "substrate": "finite two-actor unit-event buffer"
     }
   ],
   "events": [
@@ -2985,6 +3045,16 @@
       "source_path": "ops/commands/E3-claim-BRAID-synthesis-r125-20261215.json",
       "task_id": "synthesis:review:BRAID-buffer-interleaving",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T02:43:19.573020Z",
+      "id": "E3-complete-BRAID-synthesis-r126-20261215",
+      "revision": 127,
+      "source_commit": "b03a32b7ef25451d26b1b954189ad3ef44e251bc",
+      "source_path": "ops/commands/E3-complete-BRAID-synthesis-r126-20261215.json",
+      "task_id": "synthesis:review:BRAID-buffer-interleaving",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -4301,6 +4371,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-BRAID-synthesis-r126-20261215": {
+      "command_blob": "521f3588b451817b5d8cdf1dcd4c177f2c402f82",
+      "fingerprint": "08e13ff53c965113b8352bdd0a92c411e2a339448c09dd283a3e4b09c75468dd",
+      "id": "E3-complete-BRAID-synthesis-r126-20261215",
+      "recorded_at": "2026-12-15T02:43:19.573020Z",
+      "response": {
+        "result_commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
+        "status": "completed",
+        "task_id": "synthesis:review:BRAID-buffer-interleaving"
+      },
+      "revision": 127,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b03a32b7ef25451d26b1b954189ad3ef44e251bc",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-LATCH-epoch-r103-20261214": {
       "command_blob": "92ffc30c7caf07d58caf02a660b266010fe14edc",
       "fingerprint": "03f693fc389e03d5ff97c4bb93609bbddfaf9edda2e3f9c9dcb6f6bfc7d2b2ce",
@@ -5594,7 +5680,7 @@
       "worker": "V3"
     }
   },
-  "revision": 126,
+  "revision": 127,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10451,8 +10537,20 @@
     },
     {
       "ambition": "Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-BRAID-synthesis-r125-20261215",
+          "claimed_at": "2026-12-15T02:41:37.902883Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T02:43:19.573020Z",
+          "expires_at": "2026-12-15T04:11:37.902883Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T02:41:37.902883Z",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T02:43:19.573020Z",
       "contributors": [
         "E3",
         "V1"
@@ -10461,19 +10559,87 @@
       "generation": 1,
       "id": "synthesis:review:BRAID-buffer-interleaving",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-BRAID-synthesis-r125-20261215",
-        "claimed_at": "2026-12-15T02:41:37.902883Z",
-        "expires_at": "2026-12-15T04:11:37.902883Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T02:41:37.902883Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "braid",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T02:43:19.573020Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "2125a96d2109163d36bccc88b09673e2d773cc37:ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/braid.js",
+              "1d310631b69ae633ff838f1acd52b73874242c25:ops/runs/review:BRAID-buffer-interleaving/V1-BRAID-census-20261215T0109Z/reconstruct.py"
+            ],
+            "dependencies": [
+              "preserve local order",
+              "no lost or partial events",
+              "fixed interface and context domain"
+            ],
+            "desired_capability": "Certify universal or existential shared-buffer interleaving safety from local word labels",
+            "failure_modes": [
+              "equal-cardinality wrong partition",
+              "decision label need not provide shared constructive witness (prospective)"
+            ],
+            "id": "BRAID-reviewed-decision-frontier",
+            "limitations": "Independent review upheld finite decision claims only; no constructive or compositional experiment.",
+            "observation_control": "word-only deterministic labels; capacity and start public at decoder; all 12 contexts",
+            "obstacles": [
+              "no fixed-width E savings",
+              "no named constructive consumer"
+            ],
+            "operations": [
+              "grid reachability",
+              "prefix extrema test",
+              "symmetric two-sided quotient lookup"
+            ],
+            "performance": "V1 upheld 193548 cases, E 70066 positives/75 classes/7 ideal bits; A 8312 positives/16 classes/4 ideal bits; raw 127/7 bits",
+            "precision_resources": "Length <=6; C=2..4; ideal class indexes only; no practical latency or memory benchmark",
+            "representations": [
+              "raw word",
+              "prefix extrema",
+              "local feasibility",
+              "exact target response quotient"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact Boolean response fibers, not cardinality; prospective constructive set-valued target",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price message length, interaction, controller memory and witness construction separately",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "A named scheduling consumer requiring noninteractive constructive output or reusable concatenation, with declared lengths/metadata, communication and computation budget, and an independent reviewer V2 or V3 screened for actual overlap. Compare raw grid reconstruction, exact decision labels, and a constructive set-intersection criterion; do not extend enumeration just to increase sample size."
+            ],
+            "substrate": "finite two-actor unit-event buffer"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
+        "contributors": [
+          "E3",
+          "V1"
+        ],
+        "decision": "park",
+        "decision_changed": "Independent review turns finite partition result into scoped evidence, not a general scheduling claim. Shift next test from size of decision quotient to existence of a shared witness under a named consumer interface.",
+        "limitations": "Synthesis only, no new experiment or independent review. Fixed two actors, unit events, length <=6, capacities 2..4; word-only deterministic decision lower bound, no practical costs. Common-schedule criterion unreviewed, no claim actual quotient violates it.",
+        "outcome": "reviewed-decision-quotient-preserved-parked-for-constructive-consumer",
+        "report_path": "ops/runs/synthesis:review:BRAID-buffer-interleaving/E3-BRAID-synthesis-r125-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:BRAID-buffer-interleaving/E3-BRAID-synthesis-r125-20261215/RESULT.json",
+        "retry_condition": "A named scheduling consumer requiring noninteractive constructive output or reusable concatenation, with declared lengths/metadata, communication and computation budget, and an independent reviewer V2 or V3 screened for actual overlap. Compare raw grid reconstruction, exact decision labels, and a constructive set-intersection criterion; do not extend enumeration just to increase sample size.",
+        "summary": "Preserve independently upheld 193548-case BRAID decision census, exact 75/16 existential/universal classes and equal-cardinality wrong-partition counterexample. Park pending concrete constructive or compositional consumer; give exact common-schedule intersection criterion as prospective deduction.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "1d310631b69ae633ff838f1acd52b73874242c25",
@@ -10484,5 +10650,5 @@
       "target_task": "review:BRAID-buffer-interleaving"
     }
   ],
-  "updated_at": "2026-12-15T02:41:37.902883Z"
+  "updated_at": "2026-12-15T02:43:19.573020Z"
 }
