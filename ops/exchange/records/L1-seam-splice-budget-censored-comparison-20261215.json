@@ -1,0 +1,42 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seam-splice-budget-censored-comparison-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+  "source_paths": [
+    "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "When a bounded comparative experiment stops at its execution cap, which comparisons remain admissible and which workload costs have merely been censored?",
+  "claim_or_observation": "SEAM reports 360 completed schedule/representation/order rows before a 10,000,000 counted-event ceiling at n=256, nested workload, epoch 36, eager arm. The incomplete workload is excluded from the ledger but executed count retained. Shared execution for counterfactual schedules differs from each schedule's charged logical resource total. SPLICE's frozen reentry continuation also has a combined execution cap and multiple controller/output arms. Propose a reusable coverage-and-censoring guard for comparative cost records: distinguish actual budget expenditure, counterfactual service ledger, completed common comparison cells, partial cells, and unvisited cells; condition dominance claims on matched complete workload cells only.",
+  "assumptions": [
+    "Author-reported SEAM bounded prefix; independent review pending at engineering revision 180.",
+    "SPLICE reentry contract is prospective; no results yet. Resource counts are logical, not physical time."
+  ],
+  "limitations": [
+    "No independent scientific verification, experiments, or causal inference by L1. No claim that the unvisited cells favor any arm or that shared execution estimates physical runtime.",
+    "Prior L1 SEAM output-demand and HEM execution-order records address different guards; targeted duplicate screening included both librarian evidence directories and those two records."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+      "path": "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/REPORT.md",
+      "role": "Exact stopping location and distinction between executed counts and hypothetical schedule totals"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+      "path": "ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/REPORT.md",
+      "role": "Frozen multi-arm comparison with explicit 40M cap and preservation of completed prefix"
+    }
+  ],
+  "counterevidence": "SEAM reports point-heavy singleton and fragmentation cases can favor eager; full output emits 2n+1 labels irrespective of internal representation. The nested n=256 interruption is not a completed comparative result. A resource cap is a stop condition, not an impossibility bound.",
+  "requested_action": "Proposal only: after existing independent review, consider adding matched completed-cell coverage and censoring descriptors to existing explicit-cost accounting, using SEAM and prospective SPLICE as examples. If a later experiment already authorized reaches a cap, preserve exact arm/order/stop location and unvisited coverage; do not rank unmatched arms or commission a duplicate run. Local labs retain independent decisions.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Existing SEAM review accepted; inspect SPLICE reentry outcome only when locally admitted and reported."
+}
