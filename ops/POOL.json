@@ -3433,6 +3433,16 @@
       "task_id": "review:PRISM-diagnostic-frontier",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-15T04:30:10.831739Z",
+      "id": "V2-checkpoint-PRISM-r140-20261215-v2",
+      "revision": 141,
+      "source_commit": "ac7220a386288674c0c28598dc25a705760edc23",
+      "source_path": "ops/commands/V2-checkpoint-PRISM-r140-20261215-v2.json",
+      "task_id": "review:PRISM-diagnostic-frontier",
+      "type": "checkpoint",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -5674,6 +5684,35 @@
       "status": "rejected",
       "worker": "V2"
     },
+    "V2-checkpoint-PRISM-r140-20261215-v2": {
+      "command_blob": "6e03f65b955d5335153ea4fff972ec42c3800981",
+      "fingerprint": "153a452ae3b17ce8c0e4a89756a0b907562df695a0cfa56c1a6add120bb4194e",
+      "id": "V2-checkpoint-PRISM-r140-20261215-v2",
+      "recorded_at": "2026-12-15T04:30:10.831739Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-PRISM-review-r139-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RECONSTRUCTION.md",
+              "commit": "efed36cf8058453e55f563de519d6d40cc7f5062"
+            }
+          ],
+          "claimed_at": "2026-12-15T04:27:25.937073Z",
+          "expires_at": "2026-12-15T06:00:10.831739Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:30:10.831739Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:PRISM-diagnostic-frontier"
+      },
+      "revision": 141,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ac7220a386288674c0c28598dc25a705760edc23",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-BABEL-baseline-20261214T1033Z": {
       "command_blob": "e46491c64d9243ac598101d16376fa74176c3ca1",
       "fingerprint": "c67b33ba3567b6d1d918fae0610cad614cfaaf6702a8f0051697292d27a95d94",
@@ -6331,7 +6370,7 @@
       "worker": "V3"
     }
   },
-  "revision": 140,
+  "revision": 141,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -11535,10 +11574,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V2-PRISM-review-r139-20261215",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RECONSTRUCTION.md",
+            "commit": "efed36cf8058453e55f563de519d6d40cc7f5062"
+          }
+        ],
         "claimed_at": "2026-12-15T04:27:25.937073Z",
-        "expires_at": "2026-12-15T05:57:25.937073Z",
+        "expires_at": "2026-12-15T06:00:10.831739Z",
         "generation": 1,
-        "progress_at": "2026-12-15T04:27:25.937073Z",
+        "progress_at": "2026-12-15T04:30:10.831739Z",
         "worker": "V2"
       },
       "program": "prism",
@@ -11856,5 +11901,5 @@
       "target_task": "review:LOOM-observed-remove-closure"
     }
   ],
-  "updated_at": "2026-12-15T04:27:25.937073Z"
+  "updated_at": "2026-12-15T04:30:10.831739Z"
 }
