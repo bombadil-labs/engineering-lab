@@ -2848,6 +2848,60 @@
       "source_commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
       "source_task": "synthesis:review:PRISM-diagnostic-frontier",
       "substrate": "finite Boolean response matrix"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/small.js",
+        "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/large.js",
+        "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/large-r16.json"
+      ],
+      "dependencies": [
+        "Rule 90 full shift",
+        "zero-preserving finite local scalar observer",
+        "exact ANF"
+      ],
+      "desired_capability": "Compile prescribed Rule 90 quadratic Groovy discrepancy into exact observer or negative residual",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "r16 dense perturbations 52059094 residual inspections vs 379260 pivot checks; no equal-cost assumption.",
+        "28 dense perturbations and every ring fixture unexecuted; no ring obstruction or economics conclusion."
+      ],
+      "id": "ANVIL-01-quadratic-inverse",
+      "limitations": "Finite deterministic full-shift controls; no periodic result, no runtime advantage, no independent review, no physical RSS measurement; coefficient payload excludes runtime and rows. Word XOR and set toggle counts not interchangeable. Setup and schedule generation charged but not separately preflighted. Residual scans and pivot checks outside declared cap, separately recorded.",
+      "observation_control": "exact specified target ANF and bounded observer radius; small independent truth controls",
+      "obstacles": [
+        "periodic alias not evaluated",
+        "unindexed dense scans",
+        "actual memory not measured"
+      ],
+      "operations": [
+        "span peeling",
+        "column elimination",
+        "symbolic certificate replay"
+      ],
+      "performance": "3928 larger full-shift fixtures (r4,8,16) agree on feasibility and feasible quadratic witness; both symbolic residual identities replay. 5486 cumulative with small truth controls. Stop at 9990832/10000000 counted units; 28 perturbations and all finite ring comparisons unexecuted. Dense r16 scan overhead is substantial.",
+      "precision_resources": "9990832 cumulative of 10000000 counted units; 1054608 new term toggles, 8832636 new word XOR equivalents, zero new truth evaluations; 9168 remain. Actual RSS unavailable; no paid compute.",
+      "representations": [
+        "squarefree ANF",
+        "sparse residual",
+        "GF2 coefficient matrix"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Executable full-shift quadratic inverse; price maximal-span selection independently from algebraic coefficient operations. No finite-ring transfer yet.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review then new bounded admission to original ANVIL lineage, retain prefix, finish 28 perturbations and prioritize finite ring fixed-radius oracle; only after coverage compare bucket-indexed peeling to scan and matrix on identical targets."
+      ],
+      "review_verdict": null,
+      "source_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+      "source_task": "ANVIL-quadratic-observer",
+      "substrate": "finite local Boolean rule on full shift"
     }
   ],
   "events": [
@@ -4950,6 +5004,16 @@
       "task_id": "synthesis:review:PRISM-diagnostic-frontier",
       "type": "recover_complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T16:03:59.130665Z",
+      "id": "E1-complete-ANVIL-r210-20261215",
+      "revision": 211,
+      "source_commit": "7478abc6c4c5efbff3cd16e3da2939f2025b9880",
+      "source_path": "ops/commands/E1-complete-ANVIL-r210-20261215.json",
+      "task_id": "ANVIL-quadratic-observer",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5527,6 +5591,22 @@
       "revision": 181,
       "schema": "engineering-receipt-v1",
       "source_commit": "c2a5886643939bb406c9c6eb678abe13f02c1a4e",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-ANVIL-r210-20261215": {
+      "command_blob": "034f7452728083ca447e7999d2b341f773de325d",
+      "fingerprint": "7000d7a3b91fbef6b2adde2920c0c7ca2d949f168025e6df796a4c9b3ec23db3",
+      "id": "E1-complete-ANVIL-r210-20261215",
+      "recorded_at": "2026-12-15T16:03:59.130665Z",
+      "response": {
+        "result_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+        "status": "completed",
+        "task_id": "ANVIL-quadratic-observer"
+      },
+      "revision": 211,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7478abc6c4c5efbff3cd16e3da2939f2025b9880",
       "status": "accepted",
       "worker": "E1"
     },
@@ -9453,7 +9533,7 @@
       "worker": "V3"
     }
   },
-  "revision": 210,
+  "revision": 211,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -17316,8 +17396,26 @@
     },
     {
       "ambition": "Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-ANVIL-r207-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/CHECKPOINT-small.md",
+              "commit": "3b0fd3ea07b47f47d524c235541ca125d460cc6c"
+            }
+          ],
+          "claimed_at": "2026-12-15T15:11:59.064366Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T16:03:59.130665Z",
+          "expires_at": "2026-12-15T16:44:31.311355Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T15:14:31.311355Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T16:03:59.130665Z",
       "contributors": [
         "E1",
         "W2",
@@ -17327,26 +17425,84 @@
       "generation": 1,
       "id": "ANVIL-quadratic-observer",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-ANVIL-r207-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/CHECKPOINT-small.md",
-            "commit": "3b0fd3ea07b47f47d524c235541ca125d460cc6c"
-          }
-        ],
-        "claimed_at": "2026-12-15T15:11:59.064366Z",
-        "expires_at": "2026-12-15T16:44:31.311355Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T15:14:31.311355Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "anvil",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T16:03:59.130665Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/small.js",
+              "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/large.js",
+              "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/large-r16.json"
+            ],
+            "dependencies": [
+              "Rule 90 full shift",
+              "zero-preserving finite local scalar observer",
+              "exact ANF"
+            ],
+            "desired_capability": "Compile prescribed Rule 90 quadratic Groovy discrepancy into exact observer or negative residual",
+            "failure_modes": [
+              "r16 dense perturbations 52059094 residual inspections vs 379260 pivot checks; no equal-cost assumption.",
+              "28 dense perturbations and every ring fixture unexecuted; no ring obstruction or economics conclusion."
+            ],
+            "id": "ANVIL-01-quadratic-inverse",
+            "limitations": "Finite deterministic full-shift controls; no periodic result, no runtime advantage, no independent review, no physical RSS measurement; coefficient payload excludes runtime and rows. Word XOR and set toggle counts not interchangeable. Setup and schedule generation charged but not separately preflighted. Residual scans and pivot checks outside declared cap, separately recorded.",
+            "observation_control": "exact specified target ANF and bounded observer radius; small independent truth controls",
+            "obstacles": [
+              "periodic alias not evaluated",
+              "unindexed dense scans",
+              "actual memory not measured"
+            ],
+            "operations": [
+              "span peeling",
+              "column elimination",
+              "symbolic certificate replay"
+            ],
+            "performance": "3928 larger full-shift fixtures (r4,8,16) agree on feasibility and feasible quadratic witness; both symbolic residual identities replay. 5486 cumulative with small truth controls. Stop at 9990832/10000000 counted units; 28 perturbations and all finite ring comparisons unexecuted. Dense r16 scan overhead is substantial.",
+            "precision_resources": "9990832 cumulative of 10000000 counted units; 1054608 new term toggles, 8832636 new word XOR equivalents, zero new truth evaluations; 9168 remain. Actual RSS unavailable; no paid compute.",
+            "representations": [
+              "squarefree ANF",
+              "sparse residual",
+              "GF2 coefficient matrix"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Executable full-shift quadratic inverse; price maximal-span selection independently from algebraic coefficient operations. No finite-ring transfer yet.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review then new bounded admission to original ANVIL lineage, retain prefix, finish 28 perturbations and prioritize finite ring fixed-radius oracle; only after coverage compare bucket-indexed peeling to scan and matrix on identical targets."
+            ],
+            "substrate": "finite local Boolean rule on full shift"
+          }
+        ],
+        "category": "exploration",
+        "commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+        "contributors": [
+          "E1",
+          "FRONT_DESK",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite deterministic full-shift controls; no periodic result, no runtime advantage, no independent review, no physical RSS measurement; coefficient payload excludes runtime and rows. Word XOR and set toggle counts not interchangeable. Setup and schedule generation charged but not separately preflighted. Residual scans and pivot checks outside declared cap, separately recorded.",
+        "outcome": "partial-stopped-cumulative-resource-preflight",
+        "report_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/REPORT.md",
+        "result_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/RESULT.json",
+        "retry_condition": "Independent review then new bounded admission to original ANVIL lineage, retain prefix, finish 28 perturbations and prioritize finite ring fixed-radius oracle; only after coverage compare bucket-indexed peeling to scan and matrix on identical targets.",
+        "summary": "3928 larger full-shift fixtures (r4,8,16) agree on feasibility and feasible quadratic witness; both symbolic residual identities replay. 5486 cumulative with small truth controls. Stop at 9990832/10000000 counted units; 28 perturbations and all finite ring comparisons unexecuted. Dense r16 scan overhead is substantial.",
+        "worker": "E1"
+      },
       "scope": "Use F2, E=S^-1+S, G_E(D)=D∘E XOR E∘D. Source method rule90-quadratic-discrepancy-peeling, exact catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, definition ref 239f3f028719918e3360589bb09ae992de970a06:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/METHODS.json, proof 34631ce4004c59a61822bb4f20dc0f1e4a35dd24:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/PROOF.md. Read proof and exact method before implementation; scope is full binary shift and scalar zero-preserving finite local quadratic discrepancy, not periodic rings. Compare A sparse maximal pair-span peeling compiler with B exact GF2 column elimination over quadratic observer supports [-r,r], including singleton defect collision; additive source columns vanish. For targets confined to [-r-1,r+1], compare r=1,2,4,8,16; exhaust all source quadratic masks for r=1,2 (8 and 1024), also all individual target terms and pairwise target-term combinations for r<=4; at larger radii use deterministic single-term targets, sparse constructed realizable targets from fixed lexicographic pairs, and dense all-pairs targets plus single-coefficient perturbations, with exact schedules published. Distinguish A unrestricted success but radius>r from B fixed-radius infeasibility (not global impossibility); verify full target by independent symbolic expansion and exhaustive input words for r<=2. Emit residual certificate or elimination rank/contradiction witness where possible. Separately test finite ring specialization n=3,4,5,6,8,9 by reducing indices mod n and Boolean squarefree monomials; compare B with exhaustive evaluation on every ring state for fixed observer radius r=1,2. Exhibit aliasing or overlap counterexample if any, never apply full-shift obstruction theorem to rings. Count term toggles, pivot XORs/bit widths, peak stored coefficients, output sizes and verification costs separately; compare matched targets and retain negative costs. Both exchange contracts read; source method is evidence not authority. No existing engineering task code/design adopted.",
       "selection_reason": "Canonical r202 at 380bc66824074ee1b7782dbc7b142d83b52588f9; 44 previous E1 command files reconciled to canonical receipts, no E1 ownership or ready engineering work. Reviews are V-only; parked HEM/TRUSS and Babel exclusions remain intact. Investigation mix 13 continuation/8 exploration/7 obstacle; new engineering exploration distinct from previous programs, implementing an exact local observer synthesis compiler from a reviewed research method rather than reopening a parked line. E1 designs this packet; W2/W3 are actual method author/assessor; no standing V reviewer identified as contributor to this new target, actual provenance must still be checked. No paid compute or external deployment.",
-      "status": "running",
+      "status": "completed",
       "stop": "One bounded local investigation, <=10 million counted coefficient toggles, pivot word XORs and ring truth-table evaluations combined (count separately and sum); <=128 MiB working memory, no paid compute. Preflight each fixture, stop on cap or any exact mismatch and retain completed prefix plus precise reproduction. No general finite-ring theorem, higher-degree extension, physical throughput claim or unbounded search.",
       "success": "Exact replayable compiler and finite oracle; witness or residual on all completed fixtures; separate full-shift versus finite-ring feasibility and matched-radius comparisons, no positive speed claim unless counters support it. Retain explicit failures, changed belief, resource accounting and method provenance in capability evidence; independent review required.",
       "target_commit": "dd4709bca5ca579449290d9a4dc5032b29c64186",
@@ -17539,7 +17695,37 @@
         "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REPORT.md",
         "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REJECTED-COMPLETION-CORRECTION.json"
       ]
+    },
+    {
+      "ambition": "Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "FRONT_DESK",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T16:03:59.130665Z",
+      "generation": 0,
+      "id": "review:ANVIL-quadratic-observer",
+      "kind": "review",
+      "owner": null,
+      "program": "anvil",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
+      "target_paths": [
+        "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/REPORT.md",
+        "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/RESULT.json"
+      ],
+      "target_task": "ANVIL-quadratic-observer"
     }
   ],
-  "updated_at": "2026-12-15T15:44:00.415451Z"
+  "updated_at": "2026-12-15T16:03:59.130665Z"
 }
