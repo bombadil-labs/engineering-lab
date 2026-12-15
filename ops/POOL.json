@@ -5014,6 +5014,16 @@
       "task_id": "ANVIL-quadratic-observer",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T16:10:39.187984Z",
+      "id": "V1-claim-ANVIL-r211-20261215",
+      "revision": 212,
+      "source_commit": "b3cc2b0095259994979e6cea28371e698b169bc6",
+      "source_path": "ops/commands/V1-claim-ANVIL-r211-20261215.json",
+      "task_id": "review:ANVIL-quadratic-observer",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -7907,6 +7917,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-ANVIL-r211-20261215": {
+      "command_blob": "fc2407c62ede4d3337e66a7af62668a351c1ea06",
+      "fingerprint": "ed142714ef6d2754006d549a7bfbeb30e2ce7d1a372a8e183493020fa2d757f8",
+      "id": "V1-claim-ANVIL-r211-20261215",
+      "recorded_at": "2026-12-15T16:10:39.187984Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-ANVIL-r211-20261215",
+          "claimed_at": "2026-12-15T16:10:39.187984Z",
+          "expires_at": "2026-12-15T17:40:39.187984Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T16:10:39.187984Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:ANVIL-quadratic-observer"
+      },
+      "revision": 212,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b3cc2b0095259994979e6cea28371e698b169bc6",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-BRAID-r117-20261215T0109Z": {
       "command_blob": "56888bfaede1c7967efadf8389a737bba9aa5032",
       "fingerprint": "b36a60a17ca181b9138360bf1b3ce7fd70eadc05ddc0f36233764f09c2664677",
@@ -9533,7 +9566,7 @@
       "worker": "V3"
     }
   },
-  "revision": 211,
+  "revision": 212,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -17708,15 +17741,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T16:03:59.130665Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:ANVIL-quadratic-observer",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-ANVIL-r211-20261215",
+        "claimed_at": "2026-12-15T16:10:39.187984Z",
+        "expires_at": "2026-12-15T17:40:39.187984Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T16:10:39.187984Z",
+        "worker": "V1"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
@@ -17727,5 +17767,5 @@
       "target_task": "ANVIL-quadratic-observer"
     }
   ],
-  "updated_at": "2026-12-15T16:03:59.130665Z"
+  "updated_at": "2026-12-15T16:10:39.187984Z"
 }
