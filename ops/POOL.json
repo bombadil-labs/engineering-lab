@@ -4153,6 +4153,16 @@
       "task_id": "review:HEM-signed-gauge",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T09:27:14.288805Z",
+      "id": "E2-claim-SEAM-r176-20261215",
+      "revision": 177,
+      "source_commit": "9268278e7997d7772ff4872221b10cec412f9c48",
+      "source_path": "ops/commands/E2-claim-SEAM-r176-20261215.json",
+      "task_id": "SEAM-boundary-readout",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -5185,6 +5195,29 @@
       "revision": 63,
       "schema": "engineering-receipt-v1",
       "source_commit": "069bb39ca5763dfe0e4b19c54602e0bba0c1cf4b",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-SEAM-r176-20261215": {
+      "command_blob": "dd739a7a4ce635c2e03c3b186ecafccdde337d06",
+      "fingerprint": "db41c088df7df3d172a525828a94c4b3934abc2797b66d79481f49f09a4b8e13",
+      "id": "E2-claim-SEAM-r176-20261215",
+      "recorded_at": "2026-12-15T09:27:14.288805Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SEAM-readout-r176-20261215",
+          "claimed_at": "2026-12-15T09:27:14.288805Z",
+          "expires_at": "2026-12-15T10:57:14.288805Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T09:27:14.288805Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "SEAM-boundary-readout"
+      },
+      "revision": 177,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9268278e7997d7772ff4872221b10cec412f9c48",
       "status": "accepted",
       "worker": "E2"
     },
@@ -7883,7 +7916,7 @@
       "worker": "V3"
     }
   },
-  "revision": 176,
+  "revision": 177,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14265,16 +14298,23 @@
         "W3"
       ],
       "created_at": "2026-12-15T07:25:55.974692Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SEAM-boundary-readout",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SEAM-readout-r176-20261215",
+        "claimed_at": "2026-12-15T09:27:14.288805Z",
+        "expires_at": "2026-12-15T10:57:14.288805Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T09:27:14.288805Z",
+        "worker": "E2"
+      },
       "program": "seam",
       "recovery": [],
       "result": null,
       "scope": "Source pins: research-lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md and independent review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md (correct-with-scope; source-native alternate lift is zero-recourse; explicit output bound is not a certificate-operation bound). Exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. Do not claim a new zigzag persistence algorithm or optimal repair. New consumer receives prescribed contiguous face interval XOR updates in a fixed n-face fan over F2 (not searching for a lift). Maintain exact boundary readout: n private outer edges with coefficient a_i; n+1 spokes with coefficient a_i xor a_(i-1), padded by zero. Compare (A) eagerly maintained edge bits using interval update with boundary endpoint toggles, (B) range-XOR difference/Fenwick representation supporting point prefix queries and O(n) scan materialization, (C) sorted disjoint run representation or balanced indexed equivalent with explicit operation counts. Freeze sizes n=16,64,256; 256 update epochs per size per workload; deterministic seed 0x51EA2026; interval workloads full fan, singleton, alternating nested intervals, and seeded uniformly chosen endpoints; after each edit compare 0,1,8 point reads plus full scan every 16 edits or every edit as separate consumer schedules (same edit streams and same query schedules per representation). Include arbitrary external edge-label permutation vs canonical ordering; count lookup index construction, entries and access; no free remapping, no claim arbitrary permutation destroys coordinate-level compression. Full readout must emit all 2n+1 labelled bits in common requested order. Add optional changed-label output as separate contract (exact symmetric difference since last edit, not a full readout); account enumeration cost at least interval length plus two endpoints. Independently derive reference boundary by XOR of individual triangle edge lists for every epoch, replay all point and full outputs, include duplicate interval cancellation, empty initial state, full fan, endpoint and singleton controls, and a seeded noncontiguous update decomposed into singleton runs (charge decomposition; no general sparse solver). Record logical bit/word touches, comparisons, entries allocated, worst/mean observed operations, readout labels emitted and explicit indexing metadata separately; no claims of physical timing, memory bytes, arbitrary topology or homology-class maintenance. Compare total cost under named schedules without assigning exchange rate between different primitives; report cases where eager wins and deferred work merely relocates cost. Frozen parameters before execution; permit smaller exact checkpoint only with explicit bounds if local budget exceeded.",
       "selection_reason": "At exact canonical e7b46453d608a05b0660577bdee1a7943d27d118 r166 no E2 owner or ready engineer task, one running investigation and one running synthesis, no explicit hold in active task records, category counts 11/8/4. New readout-service consumer of scoped ZIGCERT result: not a continuation of HEM's optimizer, LOOM's merge quotient, or SPLICE's stochastic kernel. Obstacle category tests where a compact repair certificate actually ceases to save readout work. W1/W2/W3 and V2 source contributions conservatively retained; V1/V3 preliminary candidates subject to actual provenance screening. E2 scheduler enabled and exact lane commands reconciled (29 accepted, one rejected).",
-      "status": "ready",
+      "status": "running",
       "stop": "One bounded local investigation, maximum 2 million reference triangle incidences and 10 million candidate logical operations; if cap reached report completed prefix and exact replay coordinates. No production deployment, external compute, dynamic topology, minimum-cut optimization, or general zigzag claims. Park if no consumer-relevant advantage or no independent coverage.",
       "success": "Deterministic replay program and complete results with zero unexplained mismatches or preserved exact failure, separate logical-resource ledgers per workload and representation; demonstrate whether any advantage survives identical point/full readout contracts including label map. Report counterevidence, changed belief, next test or precise blocker, source attribution and capability evidence; do not treat a compact certificate as a speedup by itself.",
       "target_commit": "45ba85058e437501053c029e122da70a83986b91",
@@ -14641,5 +14681,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T09:20:25.303997Z"
+  "updated_at": "2026-12-15T09:27:14.288805Z"
 }
