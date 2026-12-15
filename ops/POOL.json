@@ -3453,6 +3453,16 @@
       "task_id": "SPLICE-guarded-kernel",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T04:46:57.380551Z",
+      "id": "V3-HEM-d40f9711-claim",
+      "revision": 143,
+      "source_commit": "b7b8056cfec730c3892a3f76290f7ffdc8a91515",
+      "source_path": "ops/commands/V3-HEM-d40f9711-claim.json",
+      "task_id": "review:HEM-parity-repair",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -6073,6 +6083,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V3-HEM-d40f9711-claim": {
+      "command_blob": "81307012e528508ed80f87a607d6b58569d04f91",
+      "fingerprint": "d3ef7fe7fb22336118baf21062b16738ad25cbeebd07ff4ea18381e33e148ad1",
+      "id": "V3-HEM-d40f9711-claim",
+      "recorded_at": "2026-12-15T04:46:57.380551Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-HEM-d40f9711",
+          "claimed_at": "2026-12-15T04:46:57.380551Z",
+          "expires_at": "2026-12-15T06:16:57.380551Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:46:57.380551Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:HEM-parity-repair"
+      },
+      "revision": 143,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b7b8056cfec730c3892a3f76290f7ffdc8a91515",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-LATCH-epoch-76aff1ab-checkpoint": {
       "command_blob": "21555cc391e6eb9dba2dc23716f95841e5c06968",
       "fingerprint": "d642dfd907c12eba80493b322692242cba9293bfd4ac690ed8798f5aa6ca68ab",
@@ -6395,7 +6428,7 @@
       "worker": "V3"
     }
   },
-  "revision": 142,
+  "revision": 143,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -11783,15 +11816,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T04:05:15.579990Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:HEM-parity-repair",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-HEM-d40f9711",
+        "claimed_at": "2026-12-15T04:46:57.380551Z",
+        "expires_at": "2026-12-15T06:16:57.380551Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T04:46:57.380551Z",
+        "worker": "V3"
+      },
       "program": "hem",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
@@ -11955,5 +11995,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T04:43:13.625674Z"
+  "updated_at": "2026-12-15T04:46:57.380551Z"
 }
