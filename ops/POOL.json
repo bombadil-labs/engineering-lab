@@ -5340,6 +5340,16 @@
       "task_id": "PRISM-policy-quotient",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T18:46:43.812542Z",
+      "id": "V3-PRISM-3cda7c6b-claim",
+      "revision": 226,
+      "source_commit": "3183b70fdb1a5ba488837f78f3191bacf35357b3",
+      "source_path": "ops/commands/V3-PRISM-3cda7c6b-claim.json",
+      "task_id": "review:PRISM-policy-quotient",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -9919,6 +9929,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-PRISM-3cda7c6b-claim": {
+      "command_blob": "7a40970d5955f8737414979e5e530aee5acae52c",
+      "fingerprint": "d0c1ee29012b5afd4475e0c14c1a8ef0ced73fef4a88f7745b6f52c30471f01a",
+      "id": "V3-PRISM-3cda7c6b-claim",
+      "recorded_at": "2026-12-15T18:46:43.812542Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-PRISM-3cda7c6b",
+          "claimed_at": "2026-12-15T18:46:43.812542Z",
+          "expires_at": "2026-12-15T20:16:43.812542Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T18:46:43.812542Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:PRISM-policy-quotient"
+      },
+      "revision": 226,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3183b70fdb1a5ba488837f78f3191bacf35357b3",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SEAM-a079016d-checkpoint": {
       "command_blob": "269d257b6f1730014a20d4c46237e9f1eae53b72",
       "fingerprint": "9404da0a6ac3b59b87a73e1673dec485e82fa9fd92ffa26115b250d1a2e221b7",
@@ -10173,7 +10206,7 @@
       "worker": "V3"
     }
   },
-  "revision": 225,
+  "revision": 226,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -18810,15 +18843,22 @@
         "V2"
       ],
       "created_at": "2026-12-15T18:41:53.941571Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PRISM-policy-quotient",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-PRISM-3cda7c6b",
+        "claimed_at": "2026-12-15T18:46:43.812542Z",
+        "expires_at": "2026-12-15T20:16:43.812542Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T18:46:43.812542Z",
+        "worker": "V3"
+      },
       "program": "prism",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
@@ -18829,5 +18869,5 @@
       "target_task": "PRISM-policy-quotient"
     }
   ],
-  "updated_at": "2026-12-15T18:41:53.941571Z"
+  "updated_at": "2026-12-15T18:46:43.812542Z"
 }
