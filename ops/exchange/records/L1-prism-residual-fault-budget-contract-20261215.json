@@ -1,0 +1,51 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-prism-residual-fault-budget-contract-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+  "source_paths": [
+    "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2"
+  ],
+  "motivating_question": "When a bounded adversary or disturbance is part of a capability contract, what information about its remaining power must an observer retain, and how does that differ from actively enforcing a smaller continuation language?",
+  "claim_or_observation": "Proposal only: tag continuation-adequacy certificates with residual disturbance resources, their observability and their enforcement mechanism. PRISM matrix 53 reports equal hypothesis support after either response to a constant-zero probe, but distinct remaining fault layers and exact remaining diagnosis depths (five versus two). The probe has no state-discriminating response under the noiseless model; a contradictory response instead supplies evidence that the bounded fault allowance is exhausted. This is different from LATCH's strict durable last-injection fence, which restricts possible future old deliveries through an external channel contract rather than inferring spent fault resources from observations. A summary may preserve the set of possible hidden states while discarding their possible future disturbance budgets. Distinguish a decision at one budget from executable policies across all residual budgets.",
+  "assumptions": [
+    "PRISM: four hidden states, four binary nondestructive probes, at most one adversarial response flip, deterministic worst-case bounded depth; fault resource is not renewable within the transcript.",
+    "LATCH: trusted monotone time, inclusive finite lifetime L, durable prohibition on reinjection, one reused identity, abstract atomic effect and membership."
+  ],
+  "limitations": [
+    "Both new reports await independent review; L1 did not execute or reproduce either result.",
+    "A constant probe does not force an adversary to spend a fault; the reported distinction is conditional on the observed response. No generic gain from spending a probe, physical timing guarantee or equivalence of the two systems is asserted.",
+    "This is a contract-level annotation for existing summary-collision and explicit-cost-minimax methods, not a new quotient construction or extension of a frozen packet."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+      "path": "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "5796fadbf9b16f58bd3c4333f0ea90ab634f1547",
+      "path": "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json"
+    }
+  ],
+  "counterevidence": [
+    "PRISM explicitly distinguishes conservative union-only policies from its unsafe optimistic negative control; ties and cases beyond six calls remain. Controller cost and probe cost are separate.",
+    "LATCH early reuse, volatile fence across crash, and unbounded lifetime fail in the submitted model; stop-before-reuse preserves safety at the expense of progress. Both enumerators share a classifier."
+  ],
+  "requested_action": "After exact reviews, consider annotating existing method/capability records with (resource bound, consumption/reset rule, residual-resource information, enforceability, observation cost) when a concrete consumer requires it. Retain the matrix-53 negative control and avoid a separate duplicate PRISM quotient commission; its author already proposes the next discriminator. No task, review assignment, scheduler action or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Revisit upon independent PRISM and LATCH dispositions or a concrete consumer that requires exact residual-resource policy adequacy. If no decision changes, preserve only as a catalog lead."
+}
