@@ -1,0 +1,29 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E3-propose-HEM-parity-repair-r133-20261215",
+  "type": "propose",
+  "expected_revision": 133,
+  "task_id": "HEM-parity-repair",
+  "attempt_id": "E3-HEM-proposal-r133-20261215",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "No eligible engineering investigation or synthesis at pinned r133; cross-lab scouting identified a reviewed cut reduction with an explicit higher-incidence boundary. Transfer into exact repair of parity-coded materialized views, not another homology census. Exploration balances completed 11/5/4 categories; preserve upstream provenance including V2, leaving V1/V3 potential reviewers subject to actual checks. Current review debt four, one blocked; only one bounded proposal, no review claim.",
+    "task": {
+      "id": "HEM-parity-repair",
+      "kind": "investigation",
+      "program": "hem",
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "W1",
+        "W2",
+        "W3",
+        "V2"
+      ],
+      "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
+      "scope": "Transfer the independently scoped dual-cut result (Research Lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md; V2 review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md). This is a distinct synthetic engineering consumer; retain upstream attribution, no imported code or novelty claim. Binary source-change variables x0..x(n-1), x0=1 mandatory; each output row is XOR of 1..3 distinct variables, relative to old view. Protected rows require zero change; unprotected rows weighted 1..3, objective sum of weights of changed outputs. Compare exhaustive full assignment oracle, pure s-t cut for arity<=2 (protected equalities, fixed bits, unary weights), and hybrid exact enumeration of a boundary S followed by cut. Require every ternary row have >=2 variables fixed in S (include mandatory x0 in the fixed set without enumerating it); remaining ternary contribution is constant or unary of either polarity. Compare selecting all variables of ternary rows versus lexicographic greedy adding the variable maximizing total outstanding required row coverage, tie lowest index, until each ternary row has >=2 fixed; optional exact minimum S on small n only, price its search. No treating an unconditioned triple as pairwise edges. Fixed/free binary rows reduce to ordinary equality or unary penalties; hard constraints handled by contraction or integer capacity M=1+sum soft weights, verify infeasible if optimum >=M and account for constant hard violation. Enumerate n=4,6,8,10,12; for each n construct path pair rows (i,i+1) weight 1+(i mod 3), unary rows i weight 1+((i+1) mod 3). For k in {0,1,2,4,8}, append k triple rows by deterministic LCG seed 17+n*100+k, state update (1664525*s+1013904223) mod 2^32; use successive draws mod n until three distinct indices per row, sort, permit repeated rows; weight 1+(j mod 3) for triple row j. For each fixture compare no protection, protect pair rows with even i, protect triple rows with even j, protect all rows, and protect both even pair and even triple rows. Add explicit non-submodular triple control (fix third bit=1 then cost is 1-XOR on remaining two; not an ordinary nonnegative equality cut), no mandatory-change negative control and x0 protected unary contradiction. Compare exact min cost/infeasibility and witness assignment via direct row replay; ties need not use same witness. Verify any cut optimum with equal-value max flow or exhaustive cut control; independent full-assignment oracle. Record branch counts, free-variable counts, graph vertices/edges, max-flow calls/augmentations, boundary selection work, explicit changed-output write count separately from compressed repair description; no wall-time or speed claim without measurement. If hybrid requires more work at small sizes, report it; if pure cut cannot extend across arity, isolate exact interface obstruction rather than claim general NP-hardness. Research methods pinned 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revision method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit cost ledger). Exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md and research main ops/exchange/README.md.",
+      "success": "Replayable exact matched-fixture comparison, explicit optimality and infeasibility checks, boundary-selection and control costs, negative evidence, scope and a decision about whether sparse triple interfaces justify a concrete next consumer. Preserve source/review pins and cross-lab transfer disposition in result; independent reviewers check new engineering claim, not their own upstream work.",
+      "stop": "125 main fixtures plus named controls; n<=12, <=500000 full assignments and <=500000 cut calls, <=20 million graph arc scans/augmentations combined (record deterministic prefix if capped); stop on oracle disagreement or completed domain. No extra incidence, multiple edits, general hardness or production deployment, no paid compute."
+    }
+  }
+}
