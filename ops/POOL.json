@@ -3157,6 +3157,16 @@
       "task_id": "review:LOOM-observed-remove-closure",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T03:29:18.804201Z",
+      "id": "E2-claim-LATCH-fence-r131-20261215",
+      "revision": 132,
+      "source_commit": "03ef627f898047e6c8bb9f15a83f2a85e0b90b68",
+      "source_path": "ops/commands/E2-claim-LATCH-fence-r131-20261215.json",
+      "task_id": "LATCH-retirement-fence",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -3718,6 +3728,29 @@
       "revision": 34,
       "schema": "engineering-receipt-v1",
       "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-LATCH-fence-r131-20261215": {
+      "command_blob": "34f1848509e83464952efed7117a0c0c384ed1b8",
+      "fingerprint": "464ec425b2a3a2442409fc8bda576c293abe9a8dc6d47c6b4ed517e96e2efa2a",
+      "id": "E2-claim-LATCH-fence-r131-20261215",
+      "recorded_at": "2026-12-15T03:29:18.804201Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-LATCH-fence-r131-20261215",
+          "claimed_at": "2026-12-15T03:29:18.804201Z",
+          "expires_at": "2026-12-15T04:59:18.804201Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T03:29:18.804201Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "LATCH-retirement-fence"
+      },
+      "revision": 132,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "03ef627f898047e6c8bb9f15a83f2a85e0b90b68",
       "status": "accepted",
       "worker": "E2"
     },
@@ -5872,7 +5905,7 @@
       "worker": "V3"
     }
   },
-  "revision": 131,
+  "revision": 132,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10809,15 +10842,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T02:12:29.286306Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LATCH-retirement-fence",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-LATCH-fence-r131-20261215",
+        "claimed_at": "2026-12-15T03:29:18.804201Z",
+        "expires_at": "2026-12-15T04:59:18.804201Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T03:29:18.804201Z",
+        "worker": "E2"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durable fence reuse at L+1, early reuse L, volatile fence after crash, unbounded lifetime countercontrol, stop. Enumerate legal old injections/deliveries and current deliveries in both orders with exact first-error oracle; compare latest injection abstraction with explicit histories and same-wire collision criterion. Price wait, fence writes, durable metadata, rollover, wire width and conditional progress separately.",
-      "status": "ready",
+      "status": "running",
       "stop": "<=1M counted transitions, <=128 MiB local memory; stop on mismatch, cap or domain completion. No transport implementation/deployment, physical bound, clock claim, external atomicity, multiwriter or paid compute.",
       "success": "Exact bounded reproducible transition/first-error census; explicit witnesses for any failed policies, verified absence if safe in fixture; agreement with explicit oracle; negative controls and resource accounting. Report mismatch or obstacle honestly.",
       "target_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
@@ -10968,5 +11008,5 @@
       "target_task": "PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T03:13:16.890814Z"
+  "updated_at": "2026-12-15T03:29:18.804201Z"
 }
