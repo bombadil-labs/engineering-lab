@@ -1,0 +1,160 @@
+{
+  "task_id": "synthesis:review:SPLICE-guarded-kernel",
+  "attempt_id": "E1-SPLICE-synthesis-r172-20261215",
+  "worker": "E1",
+  "target_commit": "099a06c0ab17076d050de2484a440854fbefe1eb",
+  "contributors": [
+    "E1",
+    "E3",
+    "V1",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "V1 upheld 1512 labelled rows and all 216 trajectories/counters. Freeze exact reentry-control experiment comparing raw, always-guard, periodic, backoff and never-reentry under named readout and phase-change workloads; preserve high-noise overhead and precision counterevidence.",
+  "limitations": "Synthesis only; no new numerical experiment. Prior finite kernel under ideal independent words, synthetic XOR and logical cost scope only. Proposed schedules and workload economics untested; actual machine arithmetic, latency, memory, energy and real consumer workload not measured. V2 sole preliminary standing candidate subject to actual overlap checks.",
+  "outcome": "reviewed-exact-switching-preserved-reentry-economics-frozen",
+  "evidence_class": "Pinned independently upheld finite evidence; prospective controller invariant and frozen experimental design",
+  "commands_executed": [
+    "Read current trusted main controls, pinned canonical and lane heads; reconcile 36 prior commands and last exact receipt; verify scheduler registration via peek and exact accepted synthesis claim.",
+    "Read original result/report, independent review report/result, upstream source/review and both exchange contracts, and verify two pinned research catalog method revisions.",
+    "No numerical experiment executed."
+  ],
+  "replay_paths": [
+    "d9fda82bcee94bb8f737806d5bb107395931b611:ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+    "099a06c0ab17076d050de2484a440854fbefe1eb:ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/REPORT.md",
+    "ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/REPORT.md"
+  ],
+  "resource_cost": "Connector reads and synthesis artifact writes only; prospective cap 40M combined counted operations/checks/words and 128 MiB memory target; no paid compute.",
+  "counterevidence": [
+    "Width-only masks 3 and 5 at L7 yield different laws; rotated singleton labelled laws differ.",
+    "At L63 high disturbance guard-inclusive reads 776850 vs 580608 raw, compressed only 6/3072 steps.",
+    "Rare L63 exact cache denominator 692 bits; random variate savings overstate random-word savings; full output and physical BigInt costs unmeasured.",
+    "Backoff may delay profitable reentry, especially after phase changes; this is a prospective failure mode, not a measured result."
+  ],
+  "decision": "continue",
+  "decision_changed": "Independent review preserves exact labelled law and implementation-specific cost tradeoff. Since the exact raw kernel is always available, guard cadence can change representation occupancy without changing physical law under the ideal sampling contract. Test whether the cost of observing applicability can itself be reduced, including explicit output and precision costs, without claiming that backoff wins. Park if V2 independence is unavailable.",
+  "next_task": {
+    "id": "SPLICE-reentry-economics",
+    "kind": "investigation",
+    "program": "splice",
+    "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
+    "scope": "Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instrument without changing traversal, sampling or random-word stream; first reproduce the pinned 216 trajectory counters for the original always-guard and raw arms and exact 1512 row census (or stop with exact discrepancy). Compare raw-only, original always-guard, fixed raw-mode guard intervals 4 and 16 (first eligible guard after that many raw steps), and deterministic exponential backoff (initial interval 1, double on failed guard up to 16, reset on successful reentry; preserve interval across raw steps; reset on new raw excursion). A never-reenter arm starts compressed only if initial exact guard passes and otherwise stays raw; no approximate guard, no future information, no using elapsed wall time. Use original L=15,63; p=1/4,3/4; e=0,1/(32L),1/4; starts singleton and verified alternating-invalid; seeds17,29; 256 steps each; add a named phase-change stream for each L,p,start,seed (64 steps rare,64 high,64 zero,64 rare) with exact known per-step e; precompute and charge each distinct probability cache. Cross all arms with full labelled output every step and every 16 steps, plus no requested output (same simulation stream for a given arm; readout must not change representation, RNG, guard schedule or dynamics; compare emitted output to exact materialization). Use original seeded backend sampling, not coupled trajectory claims. Separate deterministic pathwise guard-control harness: for L3,5,7 every input and every possible next physical mask (including zero-probability pairs, explicitly a representational stress test), initialize each arm in every reachable countdown/backoff state or exhaustively enumerate finite control transitions, check that exact guard never changes physical state, skipped guards remain raw, and output matches. Establish full law via conditional per-history exact kernel: given physical x and arbitrary past controller state, each selected backend yields the same K_e(x,dy); subsequent representation decision preserves y; no lookahead into next random words. Compare exact small rows again for allowed backend branches, do not treat deterministic PRNG as proof of ideal randomness. Report per-arm per-workload logical bit reads/writes, guard scans, label updates, skipped and successful probes, countdown/counter updates, occupancy, materializations, cache construction counts and peak entries/bit widths, random variates/words, rejection iterations, explicit full-output labels and materialization cost; for arithmetic count BigInt operations by operand bit-length buckets and max bit length (not actual machine instructions). No scalar exchange rate across resource dimensions. Report max/mean and cases where raw or always-guard wins, no dominance inferred from one cost. Reuse pinned source and exact author result, preserve reviewer V1 and upstream attribution; V2 only potential standing reviewer, check actual independence.",
+    "success": "Deterministic replay and exact guard/control/kernel checks or precise obstruction; baseline counters match before comparisons; per-arm workload cost vectors including full outputs and arithmetic proxy, explicit counterevidence and controller-specific failure modes, no physical speed claim.",
+    "stop": "One local bounded investigation <=40M combined counted checks/logical operations/random words, <=128 MiB working memory target; instrument RSS if available, otherwise distinguish logical bounds. Stop on baseline discrepancy, exact mismatch, cap or completed frozen census; preserve completed prefix and exception. No external/paid compute, deployment or generalized CA claim.",
+    "category": "continuation",
+    "contributors": [
+      "E1",
+      "E3",
+      "V1",
+      "V3",
+      "W1",
+      "W2",
+      "W3"
+    ]
+  },
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "initial_pool": "9dacee3b59fe662ca64f8689bdf09d5be911174d",
+    "claim": "803ee26dbc22219ff38e5bddc7cbc5438b7511e6",
+    "admission": "5dbf03f01dd56764444dda70676a7bb33ef3dbb5",
+    "investigation": "d9fda82bcee94bb8f737806d5bb107395931b611",
+    "review": "099a06c0ab17076d050de2484a440854fbefe1eb",
+    "upstream": "a35fc12f47db75ee5d713ed2a722f41997b6bee1",
+    "upstream_review": "1d73feb31b96faa361cb35f4297de2482c4b1dd2"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Compare full labelled transition law, not width or compressed occupancy."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Separate guard, representation transfer, sampling precision, cache, output and scheduler costs."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "SPLICE-01-guarded-exact-kernel",
+      "desired_capability": "Opportunistically switch exact labelled stochastic backends and control reentry observation costs",
+      "representations": [
+        "raw labelled physical mask",
+        "labelled stride-two interval",
+        "controller countdown/backoff and exact rational cache"
+      ],
+      "operations": [
+        "exact raw step",
+        "endpoint update",
+        "conditional disturbance",
+        "guard and lossless reentry",
+        "nonmutating full output"
+      ],
+      "substrate": "Synthetic odd-ring binary stochastic CA",
+      "observation_control": "Reviewed full labelled kernel; prospective history-measurable guard schedules",
+      "performance": "1512 exact rows and 216 trajectories independently upheld; high disturbance L63 guard-inclusive reads 33.8% above raw; backoff advantage untested.",
+      "precision_resources": "Price logical access, cache construction, BigInt operand lengths, random words, guard bookkeeping and full output separately.",
+      "dependencies": [
+        "exact raw fallback",
+        "exact guard and label",
+        "ideal independent words for exact law",
+        "named workload"
+      ],
+      "demonstrations": [
+        "d9fda82bcee94bb8f737806d5bb107395931b611:ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json",
+        "099a06c0ab17076d050de2484a440854fbefe1eb:ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/REPORT.md"
+      ],
+      "failure_modes": [
+        "width-only collision",
+        "dropped labels",
+        "high-noise scan overhead",
+        "prospective missed reentry after backoff"
+      ],
+      "obstacles": [
+        "unmeasured physical arithmetic and output costs",
+        "unknown guard schedule economics",
+        "single remaining potential reviewer"
+      ],
+      "retry_conditions": [
+        "execute frozen reentry experiment and independently review",
+        "real consumer benchmark before adoption"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Compare full labelled transition law, not width or compressed occupancy."
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Separate guard, representation transfer, sampling precision, cache, output and scheduler costs."
+        }
+      ],
+      "limitations": "Synthesis only; no new numerical experiment. Prior finite kernel under ideal independent words, synthetic XOR and logical cost scope only. Proposed schedules and workload economics untested; actual machine arithmetic, latency, memory, energy and real consumer workload not measured. V2 sole preliminary standing candidate subject to actual overlap checks."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+        "relationship": "Separate guard, representation transfer, sampling precision, cache, output and scheduler costs."
+      },
+      "claim": "Guard observation cadence is a separate computational resource when exact raw fallback exists; nonanticipating guard scheduling can alter representation occupancy without changing the conditional physical law. Cost can move from guard reads to missed compression opportunities.",
+      "disposition": "Prospective lead only; no assignment or new numerical verification."
+    }
+  ]
+}
