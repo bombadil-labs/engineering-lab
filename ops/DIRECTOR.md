@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T22:15:09.455622Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 250
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0fff57afdde773e0615f72988353c859cd9ea8f2/ops/POOL.json)
+Observed: 2026-12-15T22:27:30.773930Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 251
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9203f4afe512235fe89bb3aa970966cbde105213/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 31h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 32h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISM-root-policy-frontier | ready / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial respon |
 | LINT-matched-construction | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact original proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b, author 3a6387c2f619aba1e3c061fc36c9a8fcf217209e, review 6298d244d603df2bced3381edd4ce33c914f2925, and this synthesis. Preserve all author/reviewer results separately. Same labelle |
-| synthesis:review:ANVIL-incidence-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:ANVIL-incidence-compiler | running / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:FACET-native-law-readout | running / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 102, 'complete': 97, 'propose': 14, 'recover': 2, 'checkpoint': 34, 'recover_complete': 1}.
+Accepted command counts: {'claim': 103, 'complete': 97, 'propose': 14, 'recover': 2, 'checkpoint': 34, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 15, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
