@@ -1,0 +1,36 @@
+# PRISM — executable selected-policy quotient, finite negative compression result
+
+Original admission r216; E3-PRISM-quotient-r215-20261215 generation 1. Historical contributors E1/E2/E3/V2 retained. Current ownership checked at canonical r224, 21d0a3a02bc51e186b94aa5b5660bd332d7e4bcb; exact claim and prior checkpoint receipts accepted. Registered scheduler enabled via peek (get failed); previous invocation terminal confirmed. Trusted main controls enabled, paid compute prohibited, no hold observed. Original frozen target 33626b3fd2f51faf752e2520b9592e40622a24d9.
+
+Prior oracle checkpoint c49c835544b3b9217e6eb84ba6585d54f1773628: 91,854 state-budget comparisons across 162 normalized interfaces; 90 root-feasible; 36,114 feasible nonterminal all-state occurrences, 7,915 reachable. Exact finite three-way common-optimal-probe obstruction and action-set successor-label collision preserved. The pairwise-intersection obstruction is a hyperedge-level condition, not a result about all capacity graphs.
+
+## Compiled representation result
+
+Executed policy-quotient.js in a local JS isolate; replay with node policy-quotient.js and compare stdout to policy-quotient.json. Source 475f61c7fceea9970d225bafb3f2ccbe989f2074, result 4e875f683872e9b8e8d17c236beca686dfd3a2f1. No separate Node process run.
+
+| Representation | Sum classes all | Max classes all / ideal bits | Sum classes reachable | Max reachable / ideal bits |
+|---|---:|---:|---:|---:|
+| A | 91854 | 81 / 7 | 24895 | 65 / 7 |
+| B | 18144 | 16 / 4 | 7834 | 15 / 4 |
+| C | 9783 | 12 / 4 | 4769 | 8 / 3 |
+| D | 20516 | 44 / 6 | 8734 | 27 / 5 |
+| E | 42738 | 77 / 7 | 10997 | 46 / 6 |
+| F | 42738 | 77 / 7 | 10997 | 46 / 6 |
+
+A exact masks (8 literal mask bits, 7 ideal dense-state bits); B support only (4 literal bits); C exact depth and terminal labels; D C plus action set; E all-probe transition closure; F selected smallest canonical depth-optimal probe closure. Counts are per interface and remaining public budget, then summed; maxima not global class counts. Reachable counts omit empty, include states reachable under any legal probe, not just selected policy. FAIL stops in compiled representation, not in physical reachability. Dense reachable class IDs are an ideal renumbering, not the actual all-state IDs used in runtime. No measured physical storage saving.
+
+**Contrary evidence:** E and F yield identical partitions, verified by zero directional collision violations both ways on all 1,134 interface-budget strata, not just equal counts. Every feasible nonterminal occurrence is its own class in both: 36,114 live classes for 36,114 live occurrences, and 7,915/7,915 reachable. Thus the fixed selected-policy quotient does not compress the live hidden hypothesis state at all in this domain. Terminal/FAIL aggregation explains the overall class reductions. D fails to determine F in 875 all-state strata and 432 reachable strata, while F determines D on this domain. B fails to determine C in 966 all-state strata; C fails to determine D in 882. Exact witnesses in JSON. No claim of global minimality across alternative policy choices or larger interfaces.
+
+## Execution and cost ledger
+
+F runtime reads only table entry, public d and class ID, receives response and obtains next class; verifier separately uses full-mask transition and oracle to check each legal branch, optimal action, exact terminal label and worst remaining depth. All 46320 feasible state-budget initializations (including empty and singleton) plus 90 explicit feasible root replays passed; 346302 visited nodes including repeated paths and explicit roots. Sum root worst calls 450 (mean 5 over 90); each exact depth retained in row, bounded by six. Empty responses checked as sentinel, not physical branches. Root failures remain separately tagged.
+
+All-state E has 42,738 q/output entries (6,624 stopping, 36,114 live) and 244,172 ordered child labels; probe order public. F has 42,738 q/output entries, 36,114 selected-probe indices and 72,228 child labels. F cuts transition/probe entries (108,342 versus 244,172) without reducing live-state class count. Reachable E/F both have 10,997 q/output entries excluding empty, 3,082 stopping and 7,915 live; 57,984 E child labels vs 7,915 F probe indices + 15,830 F child labels. 972 extra per-layer empty sentinel allowances in either reachable accounting (conservative, may not all be referenced). A/B/C/D have no stored transition table in this comparison; A exact mask solver requires online state transition/optimization if not compiled; B/C/D cannot serve as exact executable closed controllers for all states, so no equivalent probe-cost claim for them. B support is directly computed, C needs depth oracle, D additionally optimal mask (up to 4 bits). E/F each require one arbitrary-state initialization mapping per state-budget (91,854 rows across interfaces) or 24,895 reachable rows; root-only 162 entries (including FAIL), not 91,854. A can initialize directly from masks, B via OR. All class maps counted uniformly in the machine ledger, not claimed necessary implementation overhead for A/B. C/D need offline oracle or lookup to initialize. These are logical entry counts, not comparable byte or energy savings. Actual class-index bit widths per layer and overhead of packed tables not measured.
+
+New counted operations 3771526: oracle 422556, compile 658594, collision 1397988, replay 1292388. Total cumulative 13810003/30,000,000 including prior conservative reservation. Cap enforced before charged operations. No RSS measurement; per-interface arrays bounded (81 states, seven layers, four probes, two response labels); retained rows and witnesses small logical structures. JS runtime overhead, allocation, hashing/serialization not counted; no physical memory hard guarantee or paid compute.
+
+## Changed belief and next test
+
+Observation economy and controller table economy can improve without reducing live-state representational complexity. An optimized policy has fewer transition entries here, but exact labelled observations retain every feasible nonterminal hypothesis configuration. Investigate alternative optimal-policy choice and whether one can merge classes by jointly choosing actions and successor equivalences, or whether a finite distinguishability proof makes that impossible. Compare root-policy reachable versus any-probe reachability and charge construction and initialization. This is a proposed next test, not executed or admitted. Independent review first (V2 inherited; actual reviewer provenance screen needed). No general theorem, physical implementation or minimum controller claim.
+
+Research method pins retained from accepted census: research-lab@34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json, summary collision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a and explicit-cost-minimax method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9. Cross-lab lead retained here: extend summary-collision to common-action intersections and policy transition equivalence; distinguish summary compression from policy table compression. No cross-lab assignment or claim of reviewed transfer. Exchange contract path ops/exchange/README.md not found at trusted main on this wake; no exchange write.
