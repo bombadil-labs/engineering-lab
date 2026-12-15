@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T19:10:07.952025Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 228
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d80ab1ce0afd80b22b7ed3f7be6d9c38b51e4751/ops/POOL.json)
+Observed: 2026-12-15T19:17:45.137282Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 229
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5890781b0b27dfd67782458b6937bbe48d05f116/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-15T19:10:07.952025Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 28h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | ANVIL-incidence-compiler | ready / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Original author 4c95407d9d468dfe9326ad463aa86f1f76b81fd3 and independent V1 review 795f0c762f449db248a6280ab3d1e47bdbc33b4e; read exact frozen synthesis/report and source method before execution. Fixed quadratic source support [-r,r] and squarefree z |
 | review:PRISM-policy-quotient | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LINT-integer-reachability | ready / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LINT-integer-reachability | running / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LINT-integer-reachability](https://github.com/bombadil-labs/engineering-lab/commit/3a6387c2f619aba1e3c061fc36c9a8fcf217209e) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - LINT-integer-reachability: 777 width-three matrices / 38073 queries, all exact B/C decisions agree and 24447 positive witnesses replay. Cumulative 1402 matrices / 68698 queries / 36528 positive witnesses; 24932 rational-only positives. One-query compilation loses; repeated agg; partial-stopped-cumulative-resource-preflight; limits: Width-two full census, width-three lexicographic prefix only (2348 matrices and 19 box controls missing); no IID, independent engineering verdict, physical RSS/latency, general dimension or bounded-actuation result. Overlapping logical counters, heur; [report](https://github.com/bombadil-labs/engineering-lab/blob/3a6387c2f619aba1e3c061fc36c9a8fcf217209e/ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 94, 'complete': 90, 'propose': 13, 'recover': 2, 'checkpoint': 28, 'recover_complete': 1}.
+Accepted command counts: {'claim': 95, 'complete': 90, 'propose': 13, 'recover': 2, 'checkpoint': 28, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 14, 'exploration': 10, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
