@@ -1,22 +1,21 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T01:03:49.245382Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 117
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f88eed86c39806dd747625a0577262aab2c8622d/ops/POOL.json)
+Observed: 2026-12-15T01:11:03.745985Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 118
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/670cc140a37ee68c981e99c3955362f03113ff6d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 10h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-epoch-reuse | running / 2h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
-| LOOM-observed-remove-closure | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: three vertices, terminals 0,2, two immutable dots per edge; 729 product-trit states unseen/live/removed; max merge; named remove kills only currently live dots. Exact Q and all partner merge signatures, compare raw, visibl |
-| review:BRAID-buffer-interleaving | ready / 0h | Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
+| LOOM-observed-remove-closure | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: three vertices, terminals 0,2, two immutable dots per edge; 729 product-trit states unseen/live/removed; max merge; named remove kills only currently live dots. Exact Q and all partner merge signatures, compare raw, visibl |
+| review:BRAID-buffer-interleaving | running / 0h | Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:BRAID-buffer-interleaving](https://github.com/bombadil-labs/engineering-lab/commit/2125a96d2109163d36bccc88b09673e2d773cc37) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - BRAID-buffer-interleaving: 193548 cases: E 70066 positive, 75 classes (7 bits); A 8312 positive, 16 classes (4 bits). Extrema, runs, and local-feasibility adequate for A but fail E with same explicit collision. Equal class cardinality of local feasibility and E does not imply ; finite-universal-versus-existential-safety-quotient-and-summary-collision; limits: Finite two actors, length&lt;=6, capacity 2..4, no partial execution, online policy, message faults, construction guarantee, or practical cost benchmark. Independent review pending.; [report](https://github.com/bombadil-labs/engineering-lab/blob/2125a96d2109163d36bccc88b09673e2d773cc37/ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/REPORT.md).
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 53, 'complete': 49, 'propose': 7, 'recover': 1, 'checkpoint': 7}.
+Accepted command counts: {'claim': 54, 'complete': 49, 'propose': 7, 'recover': 1, 'checkpoint': 7}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 9, 'exploration': 5, 'obstacle': 3} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
