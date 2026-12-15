@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T18:42:01.422472Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 225
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c2d5093d9b4c669c82d65a26b46a62e90515c8d7/ops/POOL.json)
+Observed: 2026-12-15T18:46:48.599396Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 226
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/10cd5039745b750713361b88ad4d24b935da5f54/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-15T18:42:01.422472Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 28h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LINT-integer-reachability | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Source lead: retained-lattice-index, research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0, definition 476c69529041663d901384ba968f04a |
 | ANVIL-incidence-compiler | ready / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Original author 4c95407d9d468dfe9326ad463aa86f1f76b81fd3 and independent V1 review 795f0c762f449db248a6280ab3d1e47bdbc33b4e; read exact frozen synthesis/report and source method before execution. Fixed quadratic source support [-r,r] and squarefree z |
-| review:PRISM-policy-quotient | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PRISM-policy-quotient | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:PRISM-policy-quotient](https://github.com/bombadil-labs/engineering-lab/commit/f75f676fab9ac505a5818008b3f56133341f70bf) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - PRISM-policy-quotient: 162 interfaces, 91854 prior oracle comparisons, 46320 feasible initialization replays plus 90 roots passed. E and F partitions coincide by bidirectional collision checks; every feasible nonterminal is a singleton class (36114 all, 7915 reachable). F ; complete-finite-census-negative-live-compression-positive-table-economy; limits: Finite normalized four-hidden-state one-flip interfaces, six-call budget; F fixed smallest optimal probe only; ideal dense class bits not measured storage; no physical RSS, independent verdict or general minimum-controller theorem. Reachable counts a; [report](https://github.com/bombadil-labs/engineering-lab/blob/f75f676fab9ac505a5818008b3f56133341f70bf/ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 93, 'complete': 89, 'propose': 13, 'recover': 2, 'checkpoint': 27, 'recover_complete': 1}.
+Accepted command counts: {'claim': 94, 'complete': 89, 'propose': 13, 'recover': 2, 'checkpoint': 27, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 14, 'exploration': 9, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
