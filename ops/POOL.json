@@ -4419,6 +4419,16 @@
       "task_id": "review:SEAM-boundary-readout",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T11:03:43.437168Z",
+      "id": "E1-claim-SEAM-synthesis-r186-20261215",
+      "revision": 187,
+      "source_commit": "6a00cd4e1802c3020d2891bd9314d03572d504c0",
+      "source_path": "ops/commands/E1-claim-SEAM-synthesis-r186-20261215.json",
+      "task_id": "synthesis:review:SEAM-boundary-readout",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4788,6 +4798,29 @@
       "revision": 11,
       "schema": "engineering-receipt-v1",
       "source_commit": "c9614815f07a16e29fefc6154b862fd538f9cb11",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SEAM-synthesis-r186-20261215": {
+      "command_blob": "a2059ede2aeaaf15b759c99b94b30c70df3491b5",
+      "fingerprint": "26a6e29e44396b5e05b357f39855d7dea91ea77d8e06e4227f366940522a3947",
+      "id": "E1-claim-SEAM-synthesis-r186-20261215",
+      "recorded_at": "2026-12-15T11:03:43.437168Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SEAM-synthesis-r186-20261215",
+          "claimed_at": "2026-12-15T11:03:43.437168Z",
+          "expires_at": "2026-12-15T12:33:43.437168Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T11:03:43.437168Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SEAM-boundary-readout"
+      },
+      "revision": 187,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a00cd4e1802c3020d2891bd9314d03572d504c0",
       "status": "accepted",
       "worker": "E1"
     },
@@ -8362,7 +8395,7 @@
       "worker": "V3"
     }
   },
-  "revision": 186,
+  "revision": 187,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15558,15 +15591,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T10:53:13.830279Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SEAM-boundary-readout",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SEAM-synthesis-r186-20261215",
+        "claimed_at": "2026-12-15T11:03:43.437168Z",
+        "expires_at": "2026-12-15T12:33:43.437168Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T11:03:43.437168Z",
+        "worker": "E1"
+      },
       "program": "seam",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
@@ -15577,5 +15617,5 @@
       "target_task": "review:SEAM-boundary-readout"
     }
   ],
-  "updated_at": "2026-12-15T10:53:13.830279Z"
+  "updated_at": "2026-12-15T11:03:43.437168Z"
 }
