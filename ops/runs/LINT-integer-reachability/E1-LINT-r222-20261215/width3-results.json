@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "matrices": 777,
+    "queries": 38073,
+    "positives": 24447,
+    "rationalFalse": 11940,
+    "rank": [
+      0,
+      39,
+      738
+    ],
+    "firstFalse": {
+      "A": [
+        [
+          -2,
+          -2
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "b": [
+        -3,
+        -3
+      ],
+      "base": [
+        1,
+        2
+      ],
+      "aug": [
+        1,
+        1
+      ]
+    },
+    "firstPositiveOutsideBox": null,
+    "boxAssignments": 2058,
+    "boxMatrices": 6,
+    "boxPositive": 18,
+    "boxMissedPositive": 0,
+    "storedCoefficients": 4662,
+    "first": {},
+    "costs": {
+      "setup": {
+        "B-setup": {
+          "det": 6993,
+          "euclid": 6274,
+          "coeff": 13267,
+          "oracle": 0,
+          "div": 6274,
+          "read": 13986,
+          "write": 0
+        },
+        "C-setup": {
+          "det": 0,
+          "euclid": 3226,
+          "coeff": 229477,
+          "oracle": 0,
+          "div": 17843,
+          "read": 142011,
+          "write": 62847
+        }
+      },
+      "first1": {
+        "B-query": {
+          "det": 10878,
+          "euclid": 13050,
+          "coeff": 27036,
+          "oracle": 0,
+          "div": 13050,
+          "read": 24864,
+          "write": 0
+        },
+        "C-query": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 3808,
+          "oracle": 0,
+          "div": 2494,
+          "read": 3885,
+          "write": 0
+        },
+        "witness": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 9282,
+          "oracle": 0,
+          "div": 0,
+          "read": 6630,
+          "write": 1326
+        }
+      },
+      "first7": {
+        "B-query": {
+          "det": 76146,
+          "euclid": 89175,
+          "coeff": 187077,
+          "oracle": 0,
+          "div": 89175,
+          "read": 174048,
+          "write": 0
+        },
+        "C-query": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 27926,
+          "oracle": 0,
+          "div": 18048,
+          "read": 27195,
+          "write": 0
+        },
+        "witness": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 62769,
+          "oracle": 0,
+          "div": 0,
+          "read": 44835,
+          "write": 8967
+        }
+      },
+      "first49": {
+        "B-query": {
+          "det": 533022,
+          "euclid": 579510,
+          "coeff": 1264824,
+          "oracle": 0,
+          "div": 579510,
+          "read": 1218336,
+          "write": 0
+        },
+        "C-query": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 198952,
+          "oracle": 0,
+          "div": 129806,
+          "read": 190365,
+          "write": 0
+        },
+        "witness": {
+          "det": 0,
+          "euclid": 0,
+          "coeff": 513387,
+          "oracle": 0,
+          "div": 0,
+          "read": 366705,
+          "write": 73341
+        }
+      }
+    },
+    "controls": []
+  },
+  "stats": {
+    "B-setup": {
+      "det": 6993,
+      "euclid": 6274,
+      "coeff": 13267,
+      "oracle": 0,
+      "div": 6274,
+      "read": 13986,
+      "write": 0,
+      "maxBits": 4
+    },
+    "C-setup": {
+      "det": 0,
+      "euclid": 3226,
+      "coeff": 229477,
+      "oracle": 0,
+      "div": 17843,
+      "read": 142011,
+      "write": 62847,
+      "maxBits": 5
+    },
+    "box": {
+      "det": 0,
+      "euclid": 0,
+      "coeff": 24696,
+      "oracle": 2058,
+      "div": 0,
+      "read": 18522,
+      "write": 0,
+      "maxBits": 4
+    },
+    "B-query": {
+      "det": 533022,
+      "euclid": 579510,
+      "coeff": 1264824,
+      "oracle": 0,
+      "div": 579510,
+      "read": 1218336,
+      "write": 0,
+      "maxBits": 4
+    },
+    "C-query": {
+      "det": 0,
+      "euclid": 0,
+      "coeff": 198952,
+      "oracle": 0,
+      "div": 129806,
+      "read": 190365,
+      "write": 0,
+      "maxBits": 4
+    },
+    "witness": {
+      "det": 0,
+      "euclid": 0,
+      "coeff": 513387,
+      "oracle": 0,
+      "div": 0,
+      "read": 366705,
+      "write": 73341,
+      "maxBits": 6
+    }
+  },
+  "total": 3375686,
+  "cap": 3392412,
+  "stop": {
+    "reason": "preflight",
+    "nextIndex": 777,
+    "nextMatrix": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "notes": "Phase counters overlap: det includes 1x1 and 2x2; coeff includes modulo/divisions, scalar arithmetic including determinant internals; euclid iterations additionally charged. read/write are explicit selected vector access counts, not all JS accesses. Width three prefix, no extra Gram controls (preserved from width two). JS safe integer checked for arithmetic, zero uses 0 bits. Prior charge 1607588; cap is remaining charge. 20000 preflight plus hard per-primitive cap."
+}
