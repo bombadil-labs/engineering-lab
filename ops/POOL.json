@@ -2787,6 +2787,67 @@
       "source_commit": "f122917749a44231038448d50acc3dab664dba7e",
       "source_task": "synthesis:review:SEAM-workload-coverage",
       "substrate": "Fixed binary triangular fan"
+    },
+    {
+      "demonstrations": [
+        "a2fcf23644fed3c284e5d6296be0cd645ccae893:ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+        "3a25cf37f69141440c9093bacba5962775a2eb48:ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md"
+      ],
+      "dependencies": [
+        "known response matrix",
+        "unchanged hidden state",
+        "declared error budget"
+      ],
+      "desired_capability": "Identify four hidden states with exact adaptive nondestructive binary probes under at most one adversarial response flip",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "equal-support different remaining depth",
+        "noisy ties and capped failures",
+        "potential action and transition collisions untested"
+      ],
+      "id": "PRISM-reviewed-adaptive-diagnosis",
+      "limitations": "Reviewed finite diagnosis only; prospective controller continuation is not reviewed or executed.",
+      "observation_control": "Four known binary probes, repeats allowed, one flip across path, worst-case depth <=6",
+      "obstacles": [
+        "compiled controller cost unknown",
+        "optimal policy quotient not measured"
+      ],
+      "operations": [
+        "fixed multiset Hamming separation",
+        "bounded adaptive minimax",
+        "labelled response transitions"
+      ],
+      "performance": "V2 upheld all 65536 matrices per regime: adaptive strict gain 16128 noiseless and 36960 noisy; 16128 noisy fixed >6/adaptive 5; 60 witness replays; 8/8 optimistic negative failures.",
+      "precision_resources": "Probe calls distinct from controller memory, hardware and ideal two-bit oracle. 81 disjoint mask pairs, 7-bit ideal upper index or 8 mask bits, budget separate; actual controller storage not measured.",
+      "representations": [
+        "fixed response codebook",
+        "disjoint error-layer masks",
+        "support only",
+        "prospective compiled quotient"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Finite equal-summary collision test, extending target from scalar feasibility to selected action and labelled successor",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price probe calls, controller label, transition table and initialization independently",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Execute frozen PRISM-policy-quotient with exact replay and cost ledger; actual independent review after result"
+      ],
+      "review_verdict": null,
+      "source_commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+      "source_task": "synthesis:review:PRISM-diagnostic-frontier",
+      "substrate": "finite Boolean response matrix"
     }
   ],
   "events": [
@@ -4879,6 +4940,16 @@
       "task_id": "ANVIL-quadratic-observer",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T15:44:00.415451Z",
+      "id": "E3-recover-corrected-PRISM-r209-20261215",
+      "revision": 210,
+      "source_commit": "517d11f5b3cba39c243e1d4de89a72be8ed29f57",
+      "source_path": "ops/commands/E3-recover-corrected-PRISM-r209-20261215.json",
+      "task_id": "synthesis:review:PRISM-diagnostic-frontier",
+      "type": "recover_complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -7452,6 +7523,23 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-recover-corrected-PRISM-r209-20261215": {
+      "command_blob": "aa4d4271b0c56dad2bbdedc1416c13e9c073d584",
+      "fingerprint": "49f839b8c320dd01799b1c1b0944d007c97c4b59171bf70a3baf51ee804afb4a",
+      "id": "E3-recover-corrected-PRISM-r209-20261215",
+      "recorded_at": "2026-12-15T15:44:00.415451Z",
+      "response": {
+        "recovered_by": "E3",
+        "result_commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+        "status": "completed",
+        "task_id": "synthesis:review:PRISM-diagnostic-frontier"
+      },
+      "revision": 210,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "517d11f5b3cba39c243e1d4de89a72be8ed29f57",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "V1-checkpoint-BRAID-r118-20261215T0109Z": {
       "command_blob": "387ed2b4059f88037cf99277c86ac0360040988f",
       "fingerprint": "e33d7e2f6589f780366fee619af9d6f47550a944e8cfaf8acf8bbc4b5b319aef",
@@ -9365,7 +9453,7 @@
       "worker": "V3"
     }
   },
-  "revision": 209,
+  "revision": 210,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15696,8 +15784,26 @@
     },
     {
       "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PRISM-synthesis-r159-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REJECTED-COMPLETION-CORRECTION.json",
+              "commit": "33626b3fd2f51faf752e2520b9592e40622a24d9"
+            }
+          ],
+          "claimed_at": "2026-12-15T06:43:01.509188Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T15:44:00.415451Z",
+          "expires_at": "2026-12-15T08:16:38.407202Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:46:38.407202Z",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T15:44:00.415451Z",
       "contributors": [
         "E1",
         "E2",
@@ -15707,25 +15813,90 @@
       "generation": 1,
       "id": "synthesis:review:PRISM-diagnostic-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-PRISM-synthesis-r159-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REJECTED-COMPLETION-CORRECTION.json",
-            "commit": "33626b3fd2f51faf752e2520b9592e40622a24d9"
-          }
-        ],
-        "claimed_at": "2026-12-15T06:43:01.509188Z",
-        "expires_at": "2026-12-15T08:16:38.407202Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T06:46:38.407202Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T15:44:00.415451Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "a2fcf23644fed3c284e5d6296be0cd645ccae893:ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+              "3a25cf37f69141440c9093bacba5962775a2eb48:ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md"
+            ],
+            "dependencies": [
+              "known response matrix",
+              "unchanged hidden state",
+              "declared error budget"
+            ],
+            "desired_capability": "Identify four hidden states with exact adaptive nondestructive binary probes under at most one adversarial response flip",
+            "failure_modes": [
+              "equal-support different remaining depth",
+              "noisy ties and capped failures",
+              "potential action and transition collisions untested"
+            ],
+            "id": "PRISM-reviewed-adaptive-diagnosis",
+            "limitations": "Reviewed finite diagnosis only; prospective controller continuation is not reviewed or executed.",
+            "observation_control": "Four known binary probes, repeats allowed, one flip across path, worst-case depth <=6",
+            "obstacles": [
+              "compiled controller cost unknown",
+              "optimal policy quotient not measured"
+            ],
+            "operations": [
+              "fixed multiset Hamming separation",
+              "bounded adaptive minimax",
+              "labelled response transitions"
+            ],
+            "performance": "V2 upheld all 65536 matrices per regime: adaptive strict gain 16128 noiseless and 36960 noisy; 16128 noisy fixed >6/adaptive 5; 60 witness replays; 8/8 optimistic negative failures.",
+            "precision_resources": "Probe calls distinct from controller memory, hardware and ideal two-bit oracle. 81 disjoint mask pairs, 7-bit ideal upper index or 8 mask bits, budget separate; actual controller storage not measured.",
+            "representations": [
+              "fixed response codebook",
+              "disjoint error-layer masks",
+              "support only",
+              "prospective compiled quotient"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Finite equal-summary collision test, extending target from scalar feasibility to selected action and labelled successor",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price probe calls, controller label, transition table and initialization independently",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Execute frozen PRISM-policy-quotient with exact replay and cost ledger; actual independent review after result"
+            ],
+            "substrate": "finite Boolean response matrix"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2"
+        ],
+        "decision": "continue",
+        "decision_changed": "Reviewed result establishes resource-relative diagnosis frontier, not an executable minimal controller. Move from scalar feasibility to explicit optimal-action and labelled-transition closure under declared interface; keep costs separate.",
+        "limitations": "Synthesis only, no new numerical experiment or independent verdict. Original finite four-state/four-probe nondestructive one-flip model, six-call cap. Proposed reduced normalized interface and quotient definitions untested; not a minimum controller, hardware, latency, multi-error or novelty claim. Actual RSS not established.",
+        "outcome": "reviewed-adaptive-frontier-preserved-executable-controller-continuation-frozen",
+        "report_path": "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REJECTED-COMPLETION-CORRECTION.json",
+        "retry_condition": "",
+        "summary": "Preserve V2-upheld 65,536-matrix census, 60 witness replays, 8/8 negative failures and support-depth collision; freeze compiled policy quotient with explicit action and transition closure and controller costs.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3a25cf37f69141440c9093bacba5962775a2eb48",
@@ -17340,7 +17511,35 @@
         "ops/runs/review:SPLICE-reentry-economics/V2-SPLICE-reentry-r200-20261215/RESULT.json"
       ],
       "target_task": "review:SPLICE-reentry-economics"
+    },
+    {
+      "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2"
+      ],
+      "created_at": "2026-12-15T15:44:00.415451Z",
+      "generation": 0,
+      "id": "PRISM-policy-quotient",
+      "kind": "investigation",
+      "owner": null,
+      "program": "prism",
+      "recovery": [],
+      "result": null,
+      "scope": "Frozen continuation of 3a25cf37f69141440c9093bacba5962775a2eb48, original a2fcf23644fed3c284e5d6296be0cd645ccae893. Four hidden states, nondestructive binary probes, at most one adversarial flip, repeats allowed, d=0..6 public remaining calls. Exhaust the 162 nonempty subsets of size <=4 of the eight canonical column masks 0..7 (one representative per bitwise-complement pair on 4 states, includes constant 0). This is a reduced normalized labelled interface, not a claim of full ordered-matrix controller equivalence. In each, enumerate all 81 disjoint error-layer pairs (S0,S1) and all seven budgets; separately mark states reachable from root (15,0), d=6, under any allowed probe and legal response, stopping at singleton or empty. Empty response is unreachable and tagged EMPTY; singleton reports actual hidden label, not just success. Oracle: exact minimal remaining depth capped at d (FAIL if impossible within d), compute by bottom-up minimax with both legal responses; check against direct recursive feasibility and reproduce original matrix 53 normalized [0,3,5] equal-support 5 vs 2; include duplicate-row/all-constant and balanced-code controls. For each feasible nonterminal state record all depth-optimal probes (both successors solvable within q-1 where q is exact minimum); report equal-budget, equal-q fibers with disjoint common optimal action intersections, including >2-way failures even if every pair overlaps; separately examine equal optimal-action-set fibers with differing future target labels. Compare (A) exact two-mask encoding, (B) support only, (C) budget-relative scalar q plus distinct terminal outputs and FAIL/EMPTY, (D) C plus exact optimal-action set, (E) bottom-up all-probe transition quotient refining C by ordered probe/response child labels at d-1, (F) selected-policy quotient refining C only by smallest canonical depth-optimal probe and its two labelled child classes. For E and F, compute class IDs per matrix and d; FAIL, EMPTY and singleton stop (no transitions). Preserve explicit negative controls and compare partitions by collision, not cardinality. Replay F from root and every feasible abstract state using only initialized class, known matrix/budget, returned response and compiled next-label table, no hidden-mask recovery or side channel; verify against full-mask solver on every legal branch, exact output and q bound. E is exact for every available probe up to terminal/FAIL, F only for frozen selected policy, not globally minimal over alternative policies. Account separately for maximum class count/ideal fixed bits, table entries including probe/child labels and terminal IDs, initialization mapping including arbitrary-state versus root-only usage, offline synthesis operations, and actual worst-case probe calls. Report all-state vs root-reachable counts, preserve first counterexamples and negative/no-compression outcomes. Method pins method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a, method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 at 34f69a276fae6de7bf5d11108f78b7d4b72eb098. No new probe hardware or arbitrary error model.",
+      "status": "ready",
+      "stop": "At most 30 million combined counted transitions, comparisons and replay checks, <=128 MiB logical working memory; instrument peak RSS if available or disclose missing. Stop at mismatch, cap or completion; preserve exact deterministic prefix and contrary evidence. No paid compute, production deployment, physical controller savings or general minimum-controller claim.",
+      "success": "Reproducible normalized-interface census; independent oracle agreement, exact terminal outputs, collision witnesses or certified absence on stated domain, policy quotient replay on all feasible abstract states and root, cost ledger for every representation. Distinguish selected-policy quotient from arbitrary-probe closure and from minimum controller synthesis.",
+      "target_commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+      "target_paths": [
+        "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REPORT.md",
+        "ops/runs/synthesis:review:PRISM-diagnostic-frontier/E3-PRISM-synthesis-r159-20261215/REJECTED-COMPLETION-CORRECTION.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-15T15:14:31.311355Z"
+  "updated_at": "2026-12-15T15:44:00.415451Z"
 }
