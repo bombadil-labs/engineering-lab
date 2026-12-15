@@ -3493,6 +3493,64 @@
       "source_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
       "source_task": "LINT-matched-construction",
       "substrate": "fixed labelled integer 2D outputs, 2 or 3 actuators, unbounded signed coefficients"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md"
+      ],
+      "dependencies": [
+        "reviewed QUANDFIB generator coverage",
+        "reviewed FACET finite census",
+        "known exact labels"
+      ],
+      "desired_capability": "Identify hidden native law or target property by minimally augmenting the instrument and pricing execution",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "residual uncovered pair",
+        "full even signature not free",
+        "raw response semantics not preserved by partition dedup",
+        "invalid cocycle"
+      ],
+      "id": "FACET-native-law-readout",
+      "limitations": "Analytical synthesis and finite reviewed observations, not independent review of augmentation or physical costs.",
+      "observation_control": "Known observer; b=2,4 base, odd access allowed per label; exact labelled noiseless calls",
+      "obstacles": [
+        "minimal access singleton vs pair census not executed",
+        "runtime Pareto test unexecuted",
+        "noise and general groups out of scope"
+      ],
+      "operations": [
+        "signature collision test",
+        "residual pair coverage",
+        "fixed permission minimization",
+        "generator bound",
+        "conditional policy replay"
+      ],
+      "performance": "Reviewed 42 fibers; 31 property cheaper; 42 law and 26 mixed-property complete even collisions. Analytical prospective <=2 fixed added labels, <=4 laws per residual class.",
+      "precision_resources": "No new measured economy. Separate permission count, even/odd calls, conditional alphabet width, compilation, verification, physical costs.",
+      "representations": [
+        "labelled multiplier vectors",
+        "complete even-signature classes",
+        "target-conflicting residual pair bitsets",
+        "fixed access set",
+        "conditional labelled decision tree"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Summary collision conceptual lead; new residual pair coverage formulation, not adopted implementation",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1"
+        }
+      ],
+      "retry_conditions": [
+        "execute frozen FACET-minimal-access-augmentation under admission; V2 actual independent scope check"
+      ],
+      "review_verdict": null,
+      "source_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
+      "source_task": "synthesis:review:FACET-native-law-readout",
+      "substrate": "finite labelled affine laws Z/(2^k), k=3..6 reviewed finite evidence"
     }
   ],
   "events": [
@@ -6065,6 +6123,16 @@
       "task_id": "synthesis:review:FACET-native-law-readout",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T23:31:27.075842Z",
+      "id": "E2-complete-FACET-synthesis-r257-20261215",
+      "revision": 258,
+      "source_commit": "106b0dfd1319a200981ed6dbb68c4a27ab163ce3",
+      "source_path": "ops/commands/E2-complete-FACET-synthesis-r257-20261215.json",
+      "task_id": "synthesis:review:FACET-native-law-readout",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -7925,6 +7993,22 @@
       "revision": 35,
       "schema": "engineering-receipt-v1",
       "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-FACET-synthesis-r257-20261215": {
+      "command_blob": "6ccaaee2acba39f080fcaffc6fd24e65d22cc6e9",
+      "fingerprint": "395060c4c0d01f917eb9bc3e4e90604799b909e5005e9ba4e74a2b46b1c91946",
+      "id": "E2-complete-FACET-synthesis-r257-20261215",
+      "recorded_at": "2026-12-15T23:31:27.075842Z",
+      "response": {
+        "result_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
+        "status": "completed",
+        "task_id": "synthesis:review:FACET-native-law-readout"
+      },
+      "revision": 258,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "106b0dfd1319a200981ed6dbb68c4a27ab163ce3",
       "status": "accepted",
       "worker": "E2"
     },
@@ -11601,7 +11685,7 @@
       "worker": "V3"
     }
   },
-  "revision": 257,
+  "revision": 258,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -21392,8 +21476,20 @@
     },
     {
       "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-FACET-synthesis-r256-20261215",
+          "claimed_at": "2026-12-15T23:29:18.536205Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T23:31:27.075842Z",
+          "expires_at": "2026-12-16T00:59:18.536205Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T23:29:18.536205Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T23:31:27.075842Z",
       "contributors": [
         "E3",
         "V1",
@@ -21406,19 +21502,90 @@
       "generation": 1,
       "id": "synthesis:review:FACET-native-law-readout",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-FACET-synthesis-r256-20261215",
-        "claimed_at": "2026-12-15T23:29:18.536205Z",
-        "expires_at": "2026-12-16T00:59:18.536205Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T23:29:18.536205Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "facet",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T23:31:27.075842Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md"
+            ],
+            "dependencies": [
+              "reviewed QUANDFIB generator coverage",
+              "reviewed FACET finite census",
+              "known exact labels"
+            ],
+            "desired_capability": "Identify hidden native law or target property by minimally augmenting the instrument and pricing execution",
+            "failure_modes": [
+              "residual uncovered pair",
+              "full even signature not free",
+              "raw response semantics not preserved by partition dedup",
+              "invalid cocycle"
+            ],
+            "id": "FACET-native-law-readout",
+            "limitations": "Analytical synthesis and finite reviewed observations, not independent review of augmentation or physical costs.",
+            "observation_control": "Known observer; b=2,4 base, odd access allowed per label; exact labelled noiseless calls",
+            "obstacles": [
+              "minimal access singleton vs pair census not executed",
+              "runtime Pareto test unexecuted",
+              "noise and general groups out of scope"
+            ],
+            "operations": [
+              "signature collision test",
+              "residual pair coverage",
+              "fixed permission minimization",
+              "generator bound",
+              "conditional policy replay"
+            ],
+            "performance": "Reviewed 42 fibers; 31 property cheaper; 42 law and 26 mixed-property complete even collisions. Analytical prospective <=2 fixed added labels, <=4 laws per residual class.",
+            "precision_resources": "No new measured economy. Separate permission count, even/odd calls, conditional alphabet width, compilation, verification, physical costs.",
+            "representations": [
+              "labelled multiplier vectors",
+              "complete even-signature classes",
+              "target-conflicting residual pair bitsets",
+              "fixed access set",
+              "conditional labelled decision tree"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Summary collision conceptual lead; new residual pair coverage formulation, not adopted implementation",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1"
+              }
+            ],
+            "retry_conditions": [
+              "execute frozen FACET-minimal-access-augmentation under admission; V2 actual independent scope check"
+            ],
+            "substrate": "finite labelled affine laws Z/(2^k), k=3..6 reviewed finite evidence"
+          }
+        ],
+        "category": "exploration",
+        "commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Reviewed access obstruction suggests constructive residual pair coverage; distinguish hardware permission and runtime diagnosis rather than merely deepen policy search; preserve V2 preliminary review path.",
+        "limitations": "No new numerical experiment; pair-cover and generator bound are analytical synthesis pending review. Fixed known labelled noiseless affine fibers only; full even signature not free, no physical or general group result; charge arithmetic only. V2 sole preliminary independent candidate.",
+        "outcome": "reviewed finite evidence synthesized, prospective minimal access continuation",
+        "report_path": "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent FACET finite minima upheld. Analytical residual target-conflicting pair coverage exactly characterizes fixed odd-access augmentation; two generator labels suffice under reviewed coverage, each full even-signature class has <=4 laws. Freeze matched permission versus actual execution-cost test.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "cd79fb28300e3a0ec2993353cbdd838ce6a5406d",
@@ -21427,7 +21594,38 @@
         "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/RESULT.json"
       ],
       "target_task": "review:FACET-native-law-readout"
+    },
+    {
+      "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T23:31:27.075842Z",
+      "generation": 0,
+      "id": "FACET-minimal-access-augmentation",
+      "kind": "investigation",
+      "owner": null,
+      "program": "facet",
+      "recovery": [],
+      "result": null,
+      "scope": "Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order; unit/empty separate controls. Independently reconstruct or replay stored full multiplier vectors with direct native-product oracle. Compare raw complete even b=2,4 signatures to ell mod n/2 (assert exact equivalence), verify all odd b induce same partition as b=1 for each fixed a. For each target build unordered residual conflicting pair universe, candidate a coverage bitsets, exact 0/1/2 minimum fixed permission set by exhaustive raw signature baseline vs pair cover, all ties or deterministic counts/hash and canonical witness; certificate of no smaller set including uncovered pair for every rejected singleton; verify generator bound and max residual class size <=4. Compare fixed {1,2}, best per known fiber, and common permission set for all fibers at each n (no cross-fiber pair; separate target universes). Separately compare adaptive conditional odd queries within full even signature class vs fixed permission: label full signature acquisition cost explicitly n b=2 calls if used; no free runtime preprocessing. For runtime comparison compute exact worst-case call-count/odd-call-count Pareto on original access and minimal fixed permission sets via target-homogeneous recursion with deterministic memoization, or bounded prefix and explicit unresolved search. Include previous fixed two-generator odd baseline, and actual conditional scheme using two even generator queries then conditional odd query(s) (generator residues determine residual candidates but not assumed equal to full even signature: verify). Record (even calls, odd calls, allowed labels, response bits, setup/search/replay) separately, no arbitrary common cost. Test all selected policies on every compatible law; exact collision witnesses for impossible contracts. Include 56 unit-observer and observer-preserving invalid-cocycle controls separately if budget permits. No noise/general group extrapolation. V2 sole preliminary standing independent candidate; actual overlap check required.",
+      "status": "ready",
+      "stop": "Hard precharge 10M explicit logical primitives and conservative 128 MiB payload or inability to bound; first unresolved discrepancy or cap or frozen schedule complete. Priority all per-fiber permission minima, common sets, then runtime policy optimization. Preserve deterministic cursor and completed rows. No paid compute.",
+      "success": "Exact matched permission minima and certificates for finite fibers, comparison to generator baseline and actually priced conditional execution; preserve contrary evidence and partial prefix with no assumption of runtime gain.",
+      "target_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
+      "target_paths": [
+        "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md",
+        "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-15T23:29:18.536205Z"
+  "updated_at": "2026-12-15T23:31:27.075842Z"
 }
