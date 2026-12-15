@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T05:15:56.326899Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 148
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6b7d0e6ed2c0da81f7fae3ad462a377de1810c09/ops/POOL.json)
+Observed: 2026-12-15T05:29:41.089992Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 149
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d4c48d6ae1122b23014720be1e877e9a85262749/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 14h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 15h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | running / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:HEM-parity-repair | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 65, 'complete': 60, 'propose': 9, 'recover': 2, 'checkpoint': 12}.
+Accepted command counts: {'claim': 65, 'complete': 60, 'propose': 9, 'recover': 2, 'checkpoint': 13}.
 Rejected commands: 7.
 Completed investigation categories: {'continuation': 11, 'exploration': 7, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
