@@ -2786,5 +2786,66 @@
     "source_commit": "f122917749a44231038448d50acc3dab664dba7e",
     "source_task": "synthesis:review:SEAM-workload-coverage",
     "substrate": "Fixed binary triangular fan"
+  },
+  {
+    "demonstrations": [
+      "a2fcf23644fed3c284e5d6296be0cd645ccae893:ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+      "3a25cf37f69141440c9093bacba5962775a2eb48:ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md"
+    ],
+    "dependencies": [
+      "known response matrix",
+      "unchanged hidden state",
+      "declared error budget"
+    ],
+    "desired_capability": "Identify four hidden states with exact adaptive nondestructive binary probes under at most one adversarial response flip",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "equal-support different remaining depth",
+      "noisy ties and capped failures",
+      "potential action and transition collisions untested"
+    ],
+    "id": "PRISM-reviewed-adaptive-diagnosis",
+    "limitations": "Reviewed finite diagnosis only; prospective controller continuation is not reviewed or executed.",
+    "observation_control": "Four known binary probes, repeats allowed, one flip across path, worst-case depth <=6",
+    "obstacles": [
+      "compiled controller cost unknown",
+      "optimal policy quotient not measured"
+    ],
+    "operations": [
+      "fixed multiset Hamming separation",
+      "bounded adaptive minimax",
+      "labelled response transitions"
+    ],
+    "performance": "V2 upheld all 65536 matrices per regime: adaptive strict gain 16128 noiseless and 36960 noisy; 16128 noisy fixed >6/adaptive 5; 60 witness replays; 8/8 optimistic negative failures.",
+    "precision_resources": "Probe calls distinct from controller memory, hardware and ideal two-bit oracle. 81 disjoint mask pairs, 7-bit ideal upper index or 8 mask bits, budget separate; actual controller storage not measured.",
+    "representations": [
+      "fixed response codebook",
+      "disjoint error-layer masks",
+      "support only",
+      "prospective compiled quotient"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Finite equal-summary collision test, extending target from scalar feasibility to selected action and labelled successor",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Price probe calls, controller label, transition table and initialization independently",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Execute frozen PRISM-policy-quotient with exact replay and cost ledger; actual independent review after result"
+    ],
+    "review_verdict": null,
+    "source_commit": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+    "source_task": "synthesis:review:PRISM-diagnostic-frontier",
+    "substrate": "finite Boolean response matrix"
   }
 ]
