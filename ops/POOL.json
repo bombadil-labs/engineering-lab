@@ -5759,6 +5759,16 @@
       "task_id": "LINT-matched-construction",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T21:11:01.488378Z",
+      "id": "E1-checkpoint-LINT-matched-r244-20261215",
+      "revision": 245,
+      "source_commit": "6f1cdff462124fa9f1d0700322e8f44e7b13abba",
+      "source_path": "ops/commands/E1-checkpoint-LINT-matched-r244-20261215.json",
+      "task_id": "LINT-matched-construction",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5802,6 +5812,35 @@
       "schema": "engineering-receipt-v1",
       "source_commit": "b609d7d638caeb871a250394c5164de4e7cc4f01",
       "status": "rejected",
+      "worker": "E1"
+    },
+    "E1-checkpoint-LINT-matched-r244-20261215": {
+      "command_blob": "b3039be9a5b0fc6ad0c554a212d0db54d3a5fb40",
+      "fingerprint": "ba408190d3f0ef076edcd46a4ca679d4a599fc6e5472c9922d27efd70bd30080",
+      "id": "E1-checkpoint-LINT-matched-r244-20261215",
+      "recorded_at": "2026-12-15T21:11:01.488378Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LINT-matched-r243-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/CHECKPOINT-matched.md",
+              "commit": "0ebb631f0749923babbbf7209a379b7a42858ed2"
+            }
+          ],
+          "claimed_at": "2026-12-15T21:09:05.034298Z",
+          "expires_at": "2026-12-15T22:41:01.488378Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T21:11:01.488378Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "LINT-matched-construction"
+      },
+      "revision": 245,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6f1cdff462124fa9f1d0700322e8f44e7b13abba",
+      "status": "accepted",
       "worker": "E1"
     },
     "E1-checkpoint-LINT-width2-r223-20261215": {
@@ -11003,7 +11042,7 @@
       "worker": "V3"
     }
   },
-  "revision": 244,
+  "revision": 245,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20301,10 +20340,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E1-LINT-matched-r243-20261215",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/CHECKPOINT-matched.md",
+            "commit": "0ebb631f0749923babbbf7209a379b7a42858ed2"
+          }
+        ],
         "claimed_at": "2026-12-15T21:09:05.034298Z",
-        "expires_at": "2026-12-15T22:39:05.034298Z",
+        "expires_at": "2026-12-15T22:41:01.488378Z",
         "generation": 1,
-        "progress_at": "2026-12-15T21:09:05.034298Z",
+        "progress_at": "2026-12-15T21:11:01.488378Z",
         "worker": "E1"
       },
       "program": "lint",
@@ -20321,5 +20366,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T21:09:05.034298Z"
+  "updated_at": "2026-12-15T21:11:01.488378Z"
 }
