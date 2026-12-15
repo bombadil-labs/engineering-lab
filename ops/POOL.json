@@ -4324,6 +4324,16 @@
       "task_id": "TRUSS-chord-density-radius",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T10:10:52.116686Z",
+      "id": "V1-complete-HEM-99ca8b55",
+      "revision": 183,
+      "source_commit": "7895e539eee33625627050b24bc32d5da7c1cf32",
+      "source_path": "ops/commands/V1-complete-HEM-99ca8b55.json",
+      "task_id": "review:HEM-signed-gauge",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -7002,6 +7012,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-HEM-99ca8b55": {
+      "command_blob": "f831eb00b9d5e1cc454e9a7cd25e8f3c9bb17344",
+      "fingerprint": "c21d1f5dc69b34ae1117497958932d61da1c5f5c9efc8ebcc9ce3006ba06f16c",
+      "id": "V1-complete-HEM-99ca8b55",
+      "recorded_at": "2026-12-15T10:10:52.116686Z",
+      "response": {
+        "result_commit": "01f1eec6971a4cef0c2bcf633d299aed7a406792",
+        "status": "completed",
+        "task_id": "review:HEM-signed-gauge"
+      },
+      "revision": 183,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7895e539eee33625627050b24bc32d5da7c1cf32",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-LATCH-fence-5f892b0d": {
       "command_blob": "61db0d30176a1b9149b02da77a47522e077d0456",
       "fingerprint": "9666396136f1cd5bc6444721307820262030f2036ab57529e23ea1a6eb2c144b",
@@ -8184,7 +8210,7 @@
       "worker": "V3"
     }
   },
-  "revision": 182,
+  "revision": 183,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14790,8 +14816,26 @@
     },
     {
       "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-HEM-gauge-5a2eeba0",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/RECONSTRUCTION.md",
+              "commit": "513b24e9234ac13fa260fe9444ef13eeb55859d7"
+            }
+          ],
+          "claimed_at": "2026-12-15T09:17:59.677497Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T10:10:52.116686Z",
+          "expires_at": "2026-12-15T10:50:25.303997Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T09:20:25.303997Z",
+          "worker": "V1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T10:10:52.116686Z",
       "contributors": [
         "E1",
         "E3",
@@ -14805,25 +14849,36 @@
       "generation": 1,
       "id": "review:HEM-signed-gauge",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-HEM-gauge-5a2eeba0",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/RECONSTRUCTION.md",
-            "commit": "513b24e9234ac13fa260fe9444ef13eeb55859d7"
-          }
-        ],
-        "claimed_at": "2026-12-15T09:17:59.677497Z",
-        "expires_at": "2026-12-15T10:50:25.303997Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T09:20:25.303997Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "hem",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T10:10:52.116686Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "01f1eec6971a4cef0c2bcf633d299aed7a406792",
+        "contributors": [
+          "E1",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite baseline ordering diagnostic only; no new gauge run or final control assertion; timing and RSS unmeasured; no general dominance or production claim.",
+        "outcome": "upheld-partial-baseline-obstruction-causal-ordering-isolated",
+        "report_path": "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/REPORT.md",
+        "result_path": "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/RESULT.json",
+        "retry_condition": "Match traversal policy on both arms; reproduce original baseline before interpreting gauge costs; new admitted investigation required.",
+        "summary": "Upheld partial stopped result only. Independent stable unary-first partition of identical directed arcs exactly reproduces 93012 versus 103524 row-order scans across 125 fixtures; both have 7616 augmentations, 1465 branches. No gauge economic verdict.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
@@ -15188,7 +15243,40 @@
         "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/RESULT.json"
       ],
       "target_task": "TRUSS-chord-density-radius"
+    },
+    {
+      "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T10:10:52.116686Z",
+      "generation": 0,
+      "id": "synthesis:review:HEM-signed-gauge",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "hem",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "01f1eec6971a4cef0c2bcf633d299aed7a406792",
+      "target_paths": [
+        "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/REPORT.md",
+        "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/RESULT.json"
+      ],
+      "target_task": "review:HEM-signed-gauge"
     }
   ],
-  "updated_at": "2026-12-15T10:08:06.764668Z"
+  "updated_at": "2026-12-15T10:10:52.116686Z"
 }
