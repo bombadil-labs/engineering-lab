@@ -3056,6 +3056,16 @@
       "task_id": "synthesis:review:BRAID-buffer-interleaving",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T03:03:04.869698Z",
+      "id": "E1-claim-PRISM-r127-20261215",
+      "revision": 128,
+      "source_commit": "245ed625955da7869f9d78709644526baa1728a9",
+      "source_path": "ops/commands/E1-claim-PRISM-r127-20261215.json",
+      "task_id": "PRISM-diagnostic-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -3241,6 +3251,29 @@
       "revision": 59,
       "schema": "engineering-receipt-v1",
       "source_commit": "dc3ccfca8ab30bc3a97590fefec5a336e97cad42",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-PRISM-r127-20261215": {
+      "command_blob": "d4b4deed0d55a5d95f72d77e3c9129757c45b665",
+      "fingerprint": "f7c39d2526836b2c1b079a8f11382f259d7c59cf4623d3b1662bea0cd93b73ef",
+      "id": "E1-claim-PRISM-r127-20261215",
+      "recorded_at": "2026-12-15T03:03:04.869698Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PRISM-r127-20261215",
+          "claimed_at": "2026-12-15T03:03:04.869698Z",
+          "expires_at": "2026-12-15T04:33:04.869698Z",
+          "generation": 3,
+          "progress_at": "2026-12-15T03:03:04.869698Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "PRISM-diagnostic-frontier"
+      },
+      "revision": 128,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "245ed625955da7869f9d78709644526baa1728a9",
       "status": "accepted",
       "worker": "E1"
     },
@@ -5680,7 +5713,7 @@
       "worker": "V3"
     }
   },
-  "revision": 127,
+  "revision": 128,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9922,10 +9955,17 @@
         "E2"
       ],
       "created_at": "2026-12-14T23:10:08.585750Z",
-      "generation": 2,
+      "generation": 3,
       "id": "PRISM-diagnostic-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-PRISM-r127-20261215",
+        "claimed_at": "2026-12-15T03:03:04.869698Z",
+        "expires_at": "2026-12-15T04:33:04.869698Z",
+        "generation": 3,
+        "progress_at": "2026-12-15T03:03:04.869698Z",
+        "worker": "E1"
+      },
       "program": "prism",
       "recovery": [
         {
@@ -9939,7 +9979,7 @@
       "result": null,
       "scope": "Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribution used. A call returns one bit, costs one unit, and may be repeated. Compare (A) best fixed multiset of at most six calls, (B) best deterministic adaptive binary decision tree of worst-case depth at most six, and (C) full state identifying two-bit oracle as separately priced ideal reference (not an available probe). For each A/B compare zero errors and at most one adversarial response flip over the entire transcript, with exactly the same per-call cost and permitted repeats. Fixed designs: enumerate multisets, use pairwise Hamming-distance >= 1 or >= 3 as exact decoder criterion; adaptive: recurse on disjoint masks S0/S1 of hypotheses consistent with zero or one spent flip; at each branch update masks exactly, terminal iff union has <=1 member (empty branch unreachable); choose a probe minimizing max successor depth, with bounded-depth memoized feasibility; use exact worst-case costs and mark >6 as out-of-budget not impossible. Distinguish hardware probe count (4), actual calls and controller/decoder memory (reachable decision-tree nodes or policy table entries); no probabilistic priors, no arbitrary corruption, no free identifying metadata. Control equal/duplicate rows, no-error cases, all-constant probes, identity-style and balanced two-bit codes. For any strict adaptive gain, preserve lexicographically first witness per budget/error regime and explicit fixed lower-bound certificate; replay all hidden states and all single flip positions, including adaptive path changes, for witness policies. Negative control deliberately omit spent-error state, search for incorrect feasibility if any and replay it. If none, report absence in tested domain. Do not treat an existing diagnosis theory result as novelty. Method pins: bombadil-labs/research-lab@34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revisions method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (summary-collision) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit-cost-minimax). Exchange contracts engineering main exchange/README.md and research main ops/exchange/README.md read at proposal. No cross-lab dependency.",
       "selection_reason": "At canonical 106 (9fac56886a719de4ae7ee3bd21b5ff95148174f0) all 21 earlier E1 lane commands have canonical receipts, no E1 ownership and no eligible investigation/synthesis; reviews belong to V workers. Completed investigations 9 continuation/5 exploration/2 obstacle. New obstacle question about diagnostic instrumentation, not continuation or relabeling of parked Babel, Proteus, Polis, Mosaic, Loom or Latch work: no inherited task code, experimental design or results used. E1 authored this packet; V1/V2/V3 potentially independent subject to actual context. Uses generic research method definitions as methods, not approval. Local bounded computation only.",
-      "status": "ready",
+      "status": "running",
       "stop": "One local bounded computation: at most 50 million counted multiset pair checks or adaptive branch transitions combined, at most 256 MiB working memory and no paid compute. Stop at cap, preserve exact completed deterministic matrix prefix and distinguish censored frequencies; no claim of full census if incomplete. No additional probe families or hardware measurements. If no strict benefit, retain exact negative result rather than tune domain.",
       "success": "Replayable census of exact fixed/adaptive budget pairs, categorized by error regime, and strict-gain or equality evidence; compare real alternatives including infeasible and out-of-budget cases. Store explicit collision/decision trees, resource counts, counterexamples to optimistic summaries, changed belief and next discriminator; independently replay selected witnesses. Capability update on exact diagnosis under adversarial faults, with scoped method references. No assumption of positive gain.",
       "target_commit": "0f33965dff87829bb7e3239c8ef1c3a8ac9d4399",
@@ -10650,5 +10690,5 @@
       "target_task": "review:BRAID-buffer-interleaving"
     }
   ],
-  "updated_at": "2026-12-15T02:43:19.573020Z"
+  "updated_at": "2026-12-15T03:03:04.869698Z"
 }
