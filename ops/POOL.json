@@ -3137,6 +3137,16 @@
       "task_id": "PRISM-diagnostic-frontier",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T03:11:01.305747Z",
+      "id": "V1-claim-LOOM-causal-98824fd4",
+      "revision": 130,
+      "source_commit": "77db48bb96adf2713a62e06bca3396a51f8af079",
+      "source_path": "ops/commands/V1-claim-LOOM-causal-98824fd4.json",
+      "task_id": "review:LOOM-observed-remove-closure",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -4840,6 +4850,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-LOOM-causal-98824fd4": {
+      "command_blob": "804437466d1a22975dd1c1f4fc1d2575fa57274f",
+      "fingerprint": "a7d06a059611d320254b9b74b7b1336f2a64c3892411d6f5ec20a9c9d30a1efc",
+      "id": "V1-claim-LOOM-causal-98824fd4",
+      "recorded_at": "2026-12-15T03:11:01.305747Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-LOOM-causal-98824fd4",
+          "claimed_at": "2026-12-15T03:11:01.305747Z",
+          "expires_at": "2026-12-15T04:41:01.305747Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T03:11:01.305747Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:LOOM-observed-remove-closure"
+      },
+      "revision": 130,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "77db48bb96adf2713a62e06bca3396a51f8af079",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-POLIS-recourse-20261214-r32-retry1": {
       "command_blob": "04b10d32d5628d0a2394688045a1af99adaec82d",
       "fingerprint": "d05d9c0350768185358d5ef762d0847d815cc44ff15f2440f1e668aa7d03e171",
@@ -5800,7 +5833,7 @@
       "worker": "V3"
     }
   },
-  "revision": 129,
+  "revision": 130,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10574,15 +10607,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T01:51:57.682472Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LOOM-observed-remove-closure",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-LOOM-causal-98824fd4",
+        "claimed_at": "2026-12-15T03:11:01.305747Z",
+        "expires_at": "2026-12-15T04:41:01.305747Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T03:11:01.305747Z",
+        "worker": "V1"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "989cc62e100896597b87ec51f46b077e40506773",
@@ -10883,5 +10923,5 @@
       "target_task": "PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T03:05:33.268052Z"
+  "updated_at": "2026-12-15T03:11:01.305747Z"
 }
