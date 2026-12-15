@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T20:32:35.897461Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 241
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/cbeb0f2e29ff1a393e02169ca7463ce78269c0d1/ops/POOL.json)
+Observed: 2026-12-15T20:45:52.532823Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 242
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/490da7075741d1a452aec88f62312a3d5bcc4dcb/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 30h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANVIL-incidence-compiler | running / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| FACET-native-law-readout | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Distinct engineering consumer of reviewed QUANDFIB26-A1, not a reopening or novelty claim. Research source 2fa52043143ef52472ff9755d91aeb6a7ef485a0:lab/factory/work/QUANDFIB26-A1/d190f2ff-e8ed-4649-a748-34b413603590/REPORT.md and V3 review cbf584ae66 |
+| FACET-native-law-readout | running / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Distinct engineering consumer of reviewed QUANDFIB26-A1, not a reopening or novelty claim. Research source 2fa52043143ef52472ff9755d91aeb6a7ef485a0:lab/factory/work/QUANDFIB26-A1/d190f2ff-e8ed-4649-a748-34b413603590/REPORT.md and V3 review cbf584ae66 |
 | PRISM-root-policy-frontier | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial respon |
 | LINT-matched-construction | ready / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact original proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b, author 3a6387c2f619aba1e3c061fc36c9a8fcf217209e, review 6298d244d603df2bced3381edd4ce33c914f2925, and this synthesis. Preserve all author/reviewer results separately. Same labelle |
 
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 99, 'complete': 95, 'propose': 14, 'recover': 2, 'checkpoint': 30, 'recover_complete': 1}.
+Accepted command counts: {'claim': 100, 'complete': 95, 'propose': 14, 'recover': 2, 'checkpoint': 30, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 15, 'exploration': 10, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
