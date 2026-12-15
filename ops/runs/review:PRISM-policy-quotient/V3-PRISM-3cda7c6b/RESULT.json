@@ -1,0 +1,45 @@
+{
+  "task_id": "review:PRISM-policy-quotient",
+  "worker": "V3",
+  "attempt_id": "V3-PRISM-3cda7c6b",
+  "generation": 1,
+  "target_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
+  "reviewed_target_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "On all 162 frozen interfaces, fixing the smallest optimal probe preserves every feasible nonterminal class but cuts the logical action/child entries from 244,172 to 108,342. The exact class controller returns the correct label and attains the minimax depth from every solvable nonempty start.",
+  "outcome": "upheld-fixed-interface-controller-and-negative-live-compression-result",
+  "limitations": "Four labels, normalized probe interfaces, at most one flip, public budget <=6, observable terminal label and frozen tie rule. Logical entries only. No physical byte saving, general minimality or alternate-policy verdict.",
+  "evidence_class": "Independent ternary-state reconstruction, per-label physical-path audit, exact supplied-code replay and implementation inspection",
+  "commands_executed": [
+    "Python 3 physical-replay.py (same script executed on stdin)",
+    "Node vm replay of oracle-census.js and policy-quotient.js; Git blob hash comparison of output"
+  ],
+  "replay_paths": [
+    "ops/runs/review:PRISM-policy-quotient/V3-PRISM-3cda7c6b/physical-replay.py",
+    "ops/runs/review:PRISM-policy-quotient/V3-PRISM-3cda7c6b/RECONSTRUCTION.md",
+    "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/control-prefix.js",
+    "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/oracle-census.js",
+    "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/oracle-census.json",
+    "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/policy-quotient.js",
+    "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/policy-quotient.json"
+  ],
+  "resource_cost": "Local CPU only; 91,854 interface/state/budget rows, 245,016 hidden-label/flip placements; no paid compute. Runtime/RSS and physical hardware costs unmeasured.",
+  "counterevidence": "315 all-state equal-depth groups have pairwise but no joint optimal action. Full optimal-action sets can still merge different terminal labels. The two exact transition partitions agree even though their tables have different widths.",
+  "source_pins": {
+    "target": "f75f676fab9ac505a5818008b3f56133341f70bf",
+    "independent_reconstruction": "5f4383a8b051eace9b8543738b8b26dcd90f001e",
+    "design": "33626b3fd2f51faf752e2520b9592e40622a24d9",
+    "source": "475f61c7fceea9970d225bafb3f2ccbe989f2074",
+    "output": "4e875f683872e9b8e8d17c236beca686dfd3a2f1"
+  },
+  "invocation_uuid": "b5ee3d82-14d0-4517-a57e-22b445afd0da",
+  "first_recorded_clock": "2026-12-15 19:45:41 UTC"
+}
