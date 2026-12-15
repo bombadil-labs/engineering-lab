@@ -1,0 +1,125 @@
+{
+  "task_id": "PRISM-root-policy-frontier",
+  "attempt_id": "E3-PRISM-root-r252-20261215",
+  "worker": "E3",
+  "target_commit": "588a149696b674522ebe25fd9e0d1c5e15e5d31f",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3"
+  ],
+  "summary": "Bounded 82/162 interfaces, 37 feasible matched roots q=5. Raw live smallest/largest/greedy/local/slack 552/523/518/518/483. Slack improves local in 35/37, greedy ties exact local in all 37, no live quotient mergers. 5476 physical-response simulations and 137 shared-oracle brute controls passed. Hard cap exhausted; 80 unresolved, cursor 96.",
+  "limitations": "Deterministic finite prefix, not complete census or general theorem. Exact raw objective, not quotient minimum; stored witness examples not every table. Brute shares oracle; physical memory and latency unmeasured. Failed naive retry consumed 3M; only full rows credited. Independent review outstanding.",
+  "outcome": "bounded-partial-resource-exhaustion",
+  "evidence_class": "Executed exact finite matched raw-frontier construction and response replay, bounded partial, not independently reviewed",
+  "commands_executed": [
+    "Verified trusted controls, scheduler via peek, prior terminal invocation, prior receipt and pinned r258 owner.",
+    "Executed original prismRootCheckpoint with start 46 and 3M cap in local JS isolate; no completed row.",
+    "Executed root-resume.js with 4M cap in local JS isolate; saved exact output; Node replay not separately executed."
+  ],
+  "replay_paths": [
+    "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.js",
+    "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.json",
+    "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.js",
+    "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.json"
+  ],
+  "resource_cost": "10000000/10000000 charged logical operations: 3M prior, 3M failed retry, 4M optimized resume. No paid compute or measured RSS.",
+  "counterevidence": [
+    "Greedy ties exact local raw frontier for all 37; no positive global-local gap shown.",
+    "No live quotient mergers; slack increases terminal entries 310 to 333.",
+    "Hard cap reached before remaining 80 interfaces."
+  ],
+  "changed_belief": "Same root-optimal depth can admit fewer instantiated live distinctions by use of slack. Partial-union representation permits exact dedup offline; not measured runtime economy.",
+  "next_test": "Independent review then separately authorized bounded suffix at 96 or independently certified frontier lower bounds; no budget left in this attempt.",
+  "source_pins": {
+    "canonical": "4516fa3fea74237284888aeaad841aefc3df3438",
+    "frozen": "588a149696b674522ebe25fd9e0d1c5e15e5d31f",
+    "prior_checkpoint": "68e466aa43f6f07e98756f5c6f7dcf08cfa6e8cd",
+    "source": "1dc5416b6b2b3d13e89350690a7acc29da1bf5c4",
+    "output": "a0a061f874f7e86b8d87f0939090d7a3f7ad799e"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Exact partial-union and controller signature collisions"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Price observation and synthesis/controller separately"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "PRISM-root-policy-frontier",
+      "desired_capability": "Root-specific exact adaptive diagnosis with minimum reachable raw live state machinery at fixed optimum observation depth",
+      "representations": [
+        "exact two masks",
+        "public-budget frontier",
+        "partial-union mask",
+        "compiled labelled class table"
+      ],
+      "operations": [
+        "minimax",
+        "joint action selection",
+        "union frontier DP",
+        "prefix dedup",
+        "labelled replay"
+      ],
+      "substrate": "Finite four-label nondestructive binary probe interface",
+      "observation_control": "At most one adversarial response flip; repeat probes; optimum root horizon five on matched prefix",
+      "performance": "Bounded 82/162 interfaces, 37 feasible matched roots q=5. Raw live smallest/largest/greedy/local/slack 552/523/518/518/483. Slack improves local in 35/37, greedy ties exact local in all 37, no live quotient mergers. 5476 physical-response simulations and 137 shared-oracle brute controls passed. Hard cap exhausted; 80 unresolved, cursor 96.",
+      "precision_resources": "10M charged logical units; 82 matched interfaces; counts of probe/child/terminal/init entries separate; no measured physical cost.",
+      "dependencies": [
+        "exact transition oracle",
+        "fixed normalized probe interface",
+        "public remaining budget",
+        "root-specific initialization"
+      ],
+      "demonstrations": [
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.js",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.json",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.js",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.json"
+      ],
+      "failure_modes": [
+        "naive exact frontier retry exhausts budget",
+        "greedy ties exact local",
+        "no live quotient mergers",
+        "terminal cost tradeoff"
+      ],
+      "obstacles": [
+        "80 unresolved interfaces",
+        "no independent reconstruction yet",
+        "no measured storage or runtime"
+      ],
+      "retry_conditions": [
+        "independent review then separately authorized bounded suffix or certified lower bound"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact partial-union and controller signature collisions"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Price observation and synthesis/controller separately"
+        }
+      ],
+      "limitations": "Deterministic finite prefix, not complete census or general theorem. Exact raw objective, not quotient minimum; stored witness examples not every table. Brute shares oracle; physical memory and latency unmeasured. Failed naive retry consumed 3M; only full rows credited. Independent review outstanding."
+    }
+  ]
+}
