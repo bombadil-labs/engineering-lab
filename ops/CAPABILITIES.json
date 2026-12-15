@@ -2324,5 +2324,71 @@
     "source_commit": "4f519819ce78c71002b9e103aade2b44028d8021",
     "source_task": "synthesis:review:TRUSS-reciprocal-fault",
     "substrate": "Reviewed finite rings n6..9; proposed scaling n12..96 not yet executed"
+  },
+  {
+    "demonstrations": [
+      "d9fda82bcee94bb8f737806d5bb107395931b611:ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json",
+      "099a06c0ab17076d050de2484a440854fbefe1eb:ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/REPORT.md"
+    ],
+    "dependencies": [
+      "exact raw fallback",
+      "exact guard and label",
+      "ideal independent words for exact law",
+      "named workload"
+    ],
+    "desired_capability": "Opportunistically switch exact labelled stochastic backends and control reentry observation costs",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "width-only collision",
+      "dropped labels",
+      "high-noise scan overhead",
+      "prospective missed reentry after backoff"
+    ],
+    "id": "SPLICE-01-guarded-exact-kernel",
+    "limitations": "Synthesis only; no new numerical experiment. Prior finite kernel under ideal independent words, synthetic XOR and logical cost scope only. Proposed schedules and workload economics untested; actual machine arithmetic, latency, memory, energy and real consumer workload not measured. V2 sole preliminary standing candidate subject to actual overlap checks.",
+    "observation_control": "Reviewed full labelled kernel; prospective history-measurable guard schedules",
+    "obstacles": [
+      "unmeasured physical arithmetic and output costs",
+      "unknown guard schedule economics",
+      "single remaining potential reviewer"
+    ],
+    "operations": [
+      "exact raw step",
+      "endpoint update",
+      "conditional disturbance",
+      "guard and lossless reentry",
+      "nonmutating full output"
+    ],
+    "performance": "1512 exact rows and 216 trajectories independently upheld; high disturbance L63 guard-inclusive reads 33.8% above raw; backoff advantage untested.",
+    "precision_resources": "Price logical access, cache construction, BigInt operand lengths, random words, guard bookkeeping and full output separately.",
+    "representations": [
+      "raw labelled physical mask",
+      "labelled stride-two interval",
+      "controller countdown/backoff and exact rational cache"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Compare full labelled transition law, not width or compressed occupancy.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate guard, representation transfer, sampling precision, cache, output and scheduler costs.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "execute frozen reentry experiment and independently review",
+      "real consumer benchmark before adoption"
+    ],
+    "review_verdict": null,
+    "source_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+    "source_task": "synthesis:review:SPLICE-guarded-kernel",
+    "substrate": "Synthetic odd-ring binary stochastic CA"
   }
 ]
