@@ -1,0 +1,28 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E1-propose-LINT-integer-reachability-r217-20261215",
+  "type": "propose",
+  "expected_revision": 217,
+  "task_id": "LINT-integer-reachability",
+  "attempt_id": "E1-proposal-LINT-r217-20261215",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Fresh pinned canonical r217 bda7bdf68fa4939342ff3795355c08e551b2d486; 50 preceding E1 commands have exact matching receipt filenames, no E1 owner or ready engineering investigation/synthesis. PRISM running under E3 and ANVIL under V1 review; do not reopen parked lines or claim Babel review. One running investigation below cap. Mix 13 continuation/9 exploration/7 obstacle; new distinct engineering consumer of reviewed retained-lattice-index, not a continuation of real-valued TRUSS or binary HEM. E1 frozen design; W2/W3 and CURATOR are upstream method/provenance, not presumed independent reviewers. No known material standing V reviewer contribution to new design; verify actual provenance at review. Both exchange contracts read. No paid compute.",
+    "task": {
+      "id": "LINT-integer-reachability",
+      "kind": "investigation",
+      "program": "lint",
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "W2",
+        "W3",
+        "CURATOR"
+      ],
+      "scope": "Source lead: retained-lattice-index, research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0, definition 476c69529041663d901384ba968f04acf590a9aa:lab/factory/knowledge/methods/seeds/20261125-transports.json, bounded source implementation 361b6f30792e8f66b23ece574c2aaabc67813da5:lab/factory/engine/method_tools.py (lattice_signature); independent W3 source review c9a0cf4e3a96cb9a972f5a8455ebeeb6db3f4f7d:lab/factory/reviews/RH26-B3-R-9d0807ae/W3-RH26-B3R-20261125T2346Z-v1/REVIEW.md. Catalog and source helper inspected; read exact definition and review before implementation. Both exchange contracts engineering main exchange/README.md and research main ops/exchange/README.md. Consumer: fixed labelled 2D integer output lattice, matrix A of 2 or 3 integer actuator columns, target b, unbounded signed integer coefficients (no magnitude/rate/physical constraints). Freeze all 625 labelled 2x2 matrices with entries -2..2, plus append each of (0,0),(1,0),(0,1),(1,1),(2,-1) to each for 2x3 controls. Targets b in [-3,3]^2. Compare A rational rank-only reachability (not exact integer), B exact rank and maximal-minor gcd test on A and [A|b], using equal rank and equal saturation index iff b is in column lattice; prove criterion using nested equal-rank lattices and index multiplicativity, handle rank zero. C compiled 2D integer basis via extended gcd on second coordinates, tracked column combinations giving vector (x,g), g>=0; if g>0 subtract (y_i/g)*(x,g) from each column, take gcd h>=0 of horizontal residuals with tracked coefficients. Membership iff g divides b_y and h divides b_x-(b_y/g)*x, with h=0 interpreted as equality to zero. If all y_i=0, use gcd of x coordinates and require b_y=0; zero matrix only zero target. Verify generated basis lies in image and every original column lies in basis, track integer coefficients and replay A*z=b for every positive query. Independently implement B using 1x1 and 2x2 minors; no shared gcd-derived basis assumption, compare all rows and stop on disagreement. Enumerate coefficient box [-3,3]^k for a deterministic subset of 25 lexicographically spaced matrices per width as positive-witness control only; absence from box is not impossibility. Explicit rational false-positive and rank-deficient controls; equal output row Gram 25 from matrices [[5,0],[0,0]] and [[3,4],[0,0]], same rational image different integer target reachability, test b=(1,0),(5,0). Compare exact B per query against C setup plus 1,7,49 queries in lexicographic target order and full materialization of witness coefficients. Separate answer-only and constructive costs, record gcd/Euclid iterations, determinant evaluations, integer divisions, arithmetic operand bit lengths, stored coefficients, read and write counts, and negative cases; no physical speed claim or general SNF novelty. Preserve lexicographic first counterexamples and changed belief, capability update and transfer lead if supported.",
+      "success": "Exact rank/index criterion proof and compiled basis certificate, all executed B/C decisions equal and positive witnesses replay, explicit rational/Gram collision, separate setup/query/witness costs and counterevidence. Distinguish integer reachability from bounded-actuator feasibility. Independent review required.",
+      "stop": "One bounded local investigation <=5 million counted determinant evaluations, Euclid iterations, coefficient arithmetic operations and oracle assignment evaluations combined; count separately and sum, preflight before each matrix, stop at cap or exact mismatch retaining prefix and reproducible obstacle. <=128 MiB working memory, stream summaries rather than all witnesses; preserve witness replay failures. No paid compute, no external deployment, no general higher-dimensional efficiency assertion."
+    }
+  }
+}
