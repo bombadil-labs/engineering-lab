@@ -3970,6 +3970,16 @@
       "task_id": "review:SPLICE-guarded-kernel",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T08:27:25.687298Z",
+      "id": "E2-claim-TRUSS-synthesis-r170-20261215",
+      "revision": 171,
+      "source_commit": "df60e371b4f0344ed9200fdc7c9c17547bd32876",
+      "source_path": "ops/commands/E2-claim-TRUSS-synthesis-r170-20261215.json",
+      "task_id": "synthesis:review:TRUSS-reciprocal-fault",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -4963,6 +4973,29 @@
       "revision": 63,
       "schema": "engineering-receipt-v1",
       "source_commit": "069bb39ca5763dfe0e4b19c54602e0bba0c1cf4b",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-TRUSS-synthesis-r170-20261215": {
+      "command_blob": "1e60a9e1ef60984f0bc443dffe35fa80f066dcfd",
+      "fingerprint": "919dbf1c20e0b806ef2262cf3b27d32236d6d27af61c2e2398d9eefab43c7839",
+      "id": "E2-claim-TRUSS-synthesis-r170-20261215",
+      "recorded_at": "2026-12-15T08:27:25.687298Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-TRUSS-synthesis-r170-20261215",
+          "claimed_at": "2026-12-15T08:27:25.687298Z",
+          "expires_at": "2026-12-15T09:57:25.687298Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T08:27:25.687298Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:TRUSS-reciprocal-fault"
+      },
+      "revision": 171,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "df60e371b4f0344ed9200fdc7c9c17547bd32876",
       "status": "accepted",
       "worker": "E2"
     },
@@ -7558,7 +7591,7 @@
       "worker": "V3"
     }
   },
-  "revision": 170,
+  "revision": 171,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13971,15 +14004,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T07:46:10.436505Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:TRUSS-reciprocal-fault",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-TRUSS-synthesis-r170-20261215",
+        "claimed_at": "2026-12-15T08:27:25.687298Z",
+        "expires_at": "2026-12-15T09:57:25.687298Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T08:27:25.687298Z",
+        "worker": "E2"
+      },
       "program": "truss",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f97af966174df27f6febead01a9846a2f51b05c4",
@@ -14054,5 +14094,5 @@
       "target_task": "review:SPLICE-guarded-kernel"
     }
   ],
-  "updated_at": "2026-12-15T08:15:56.266905Z"
+  "updated_at": "2026-12-15T08:27:25.687298Z"
 }
