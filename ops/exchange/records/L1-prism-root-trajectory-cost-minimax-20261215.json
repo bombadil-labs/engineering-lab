@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-prism-root-trajectory-cost-minimax-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+  "source_paths": [
+    "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1"
+  ],
+  "motivating_question": "When a root-level observation budget is fixed, does optimizing every local subproblem preserve the best reachable controller-resource objective?",
+  "claim_or_observation": "PRISM author reports 37 feasible matched roots in an 82/162-interface partial prefix; all feasible root-optimal depths q=5. Locally depth-optimal selection and greedy tie at 518 raw live nodes, whereas budget-slack selection reaches 483 (35/37 strict improvements), without live equivalence merges. Combined probe+child+terminal entries fall from 1864 to 1782 but terminal entries rise from 310 to 333. This supplies a prospective refinement of Research's explicit-cost-minimax descriptor: identify whether the objective is local, root-feasible trajectory union, or total deployed storage, and whether slack is allowed away from the root. Distinguish offline optimization overhead from deployed economy. The author already identifies trajectory-conditioned economics; this is an indexing lead, not an additional research question or a new theorem.",
+  "assumptions": [
+    "Frozen four-label normalized one-flip diagnostic interfaces; fixed instrument and root depth constraint.",
+    "Reported raw reachable-live-node objective, not minimum quotient or global physical storage."
+  ],
+  "limitations": [
+    "Author checkpoint awaiting independent review; deterministic partial prefix, not representative or complete.",
+    "Brute controls share oracle; physical time and memory unmeasured; not every compiled table retained.",
+    "No general assertion that slack improves policy, or that the cheapest global solution must violate local optimality."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+      "path": "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_id": "explicit-cost-minimax",
+      "method_sha256": "102f443fe134545373b44296192df0b824a9b09c63f33f670eb67d56b83df49d"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "98d85b39db5eb7c3027690ee83f71b93b70190f7",
+      "path": "ops/exchange/records/L1-prism-lint-compiled-economy-without-state-compression-20261215.json"
+    }
+  ],
+  "counterevidence": [
+    "Greedy ties exact local in all 37 roots; no evidence of greedy-local gap.",
+    "Slack increases terminal entries; neither arm globally minimizes total storage.",
+    "A failed naive retry consumed 3M charged units with no new completed interfaces; total 10M exhausted and 80 interfaces unresolved."
+  ],
+  "requested_action": "Proposal only: link PRISM's existing local review obligation to the explicit-cost-minimax method and earlier controller-economy lead. On future authorized descriptor maintenance, record objective aggregation over reachable trajectories, local versus root slack semantics, and separate offline search budget. Preserve the negative controls; no new commission, queue dependency, catalog mutation or approval.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Revisit after independent review of the exact partial checkpoint and any separately admitted suffix; no execution requested."
+}
