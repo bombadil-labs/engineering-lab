@@ -3850,6 +3850,16 @@
       "task_id": "synthesis:review:LATCH-retirement-fence",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T06:28:28.621228Z",
+      "id": "V2-complete-PRISM-r158-20261215",
+      "revision": 159,
+      "source_commit": "2831e3878e7fc0cd67e3d64cb676a7a6b1761ff6",
+      "source_path": "ops/commands/V2-complete-PRISM-r158-20261215.json",
+      "task_id": "review:PRISM-diagnostic-frontier",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -6762,6 +6772,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-PRISM-r158-20261215": {
+      "command_blob": "0718d87ebf1f442eaa6a1878ea9111972606e685",
+      "fingerprint": "c75791b5a1be0d1655b65f44a03b45995762cffa2ebfecd5d8281df406df17e1",
+      "id": "V2-complete-PRISM-r158-20261215",
+      "recorded_at": "2026-12-15T06:28:28.621228Z",
+      "response": {
+        "result_commit": "3a25cf37f69141440c9093bacba5962775a2eb48",
+        "status": "completed",
+        "task_id": "review:PRISM-diagnostic-frontier"
+      },
+      "revision": 159,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2831e3878e7fc0cd67e3d64cb676a7a6b1761ff6",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-PROTEUS-review-20261214T0932Z": {
       "command_blob": "a89ab13c88558181c7ccf2718b7f02ae46cdb255",
       "fingerprint": "fc811eeb80175610f41f308fb2d026aeed07b69e476d8c937044f6e0af362ad4",
@@ -7168,7 +7194,7 @@
       "worker": "V3"
     }
   },
-  "revision": 158,
+  "revision": 159,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12360,8 +12386,30 @@
     },
     {
       "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-PRISM-review-r139-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RECONSTRUCTION.md",
+              "commit": "efed36cf8058453e55f563de519d6d40cc7f5062"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/COMPARISON-BLOCKER.md",
+              "commit": "ddc58eac7e4ac7c468f3d2d5fac5b9b8b7e6c179"
+            }
+          ],
+          "claimed_at": "2026-12-15T04:27:25.937073Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T06:28:28.621228Z",
+          "expires_at": "2026-12-15T06:59:37.171459Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T05:29:37.171459Z",
+          "worker": "V2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T06:28:28.621228Z",
       "contributors": [
         "E1",
         "E2"
@@ -12370,29 +12418,31 @@
       "generation": 1,
       "id": "review:PRISM-diagnostic-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-PRISM-review-r139-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RECONSTRUCTION.md",
-            "commit": "efed36cf8058453e55f563de519d6d40cc7f5062"
-          },
-          {
-            "checkpoint_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/COMPARISON-BLOCKER.md",
-            "commit": "ddc58eac7e4ac7c468f3d2d5fac5b9b8b7e6c179"
-          }
-        ],
-        "claimed_at": "2026-12-15T04:27:25.937073Z",
-        "expires_at": "2026-12-15T06:59:37.171459Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T05:29:37.171459Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T06:28:28.621228Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "3a25cf37f69141440c9093bacba5962775a2eb48",
+        "contributors": [
+          "E1",
+          "E2",
+          "V2"
+        ],
+        "decision_changed": "Present hypothesis support does not preserve future resource-relative identification feasibility; error-budget knowledge changes available operations.",
+        "limitations": "Four hidden states, four known nondestructive binary probes, repetitions permitted, deterministic worst-case <=6 calls, zero or at most one adversarial flip; >6 censored, not necessarily impossible. No blind or fresh context claim. Author primitive cost counts and RSS not independently instrumented; no general minimal controller, hardware, stochastic, multi-error or novelty claim. Physical run binding unavailable.",
+        "outcome": "upheld-exact-finite-adaptive-diagnosis-and-resource-relative-summary-collision",
+        "report_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md",
+        "result_path": "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RESULT.json",
+        "retry_condition": "If synthesis supports it, examine bounded policy-preserving quotient and common optimal-action intersections, not merely same scalar depth.",
+        "summary": "Exact target restored; all eight census cells agree with accepted independent reconstruction. 60 exact author witness tree replays succeed, 8/8 optimistic negative-control flips fail. Equal-support remaining-depth collision 5 versus 2 verified. Upheld within frozen finite diagnostic model.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
@@ -13356,7 +13406,35 @@
         "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/RESULT.json"
       ],
       "target_task": "review:LATCH-retirement-fence"
+    },
+    {
+      "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2"
+      ],
+      "created_at": "2026-12-15T06:28:28.621228Z",
+      "generation": 0,
+      "id": "synthesis:review:PRISM-diagnostic-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "prism",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "3a25cf37f69141440c9093bacba5962775a2eb48",
+      "target_paths": [
+        "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md",
+        "ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/RESULT.json"
+      ],
+      "target_task": "review:PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T06:27:25.738564Z"
+  "updated_at": "2026-12-15T06:28:28.621228Z"
 }
