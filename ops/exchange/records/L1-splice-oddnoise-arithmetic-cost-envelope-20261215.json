@@ -1,0 +1,50 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-splice-oddnoise-arithmetic-cost-envelope-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+  "source_paths": [
+    "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "How should an exact arithmetic method transfer carry its precision and evidence-replay resource envelope when the number of high-level operations does not bound their cost?",
+  "claim_or_observation": "SPLICE reports that precision-aware instrumentation of a previously replayed exact stochastic baseline stopped before new controller arms: 203/216 trajectories matched, 39,791,231 combined charged units of a 40M cap, including 8,737,732 prior units; 22,673,611 wrapped BigInt operations, maximum operand/result 704 bits, 1,253,257 rejection iterations. ODDNOISE's reviewed analytic result used a separate exact rational finite diagnostic whose report explicitly leaves rational bit cost and end-to-end phases unmeasured. Propose a precision-sensitive resource envelope for exact method consumers: operand/result bit widths by operation class, transient storage, cache construction and random/rejection tails; distinguish evidence replay expenditure from the consumer's actual arithmetic cost. Preserve existing exactness proofs and independent-review obligations.",
+  "assumptions": [
+    "SPLICE is a submitted stopped prefix under its frozen budget; engineering revision 202 records independent review in progress.",
+    "ODDNOISE's finite Fraction elimination and SPLICE's ideal exact sampling have different tasks and disturbance laws; the transfer is accounting only.",
+    "High-level wrapped arithmetic counters are proxies, not machine instruction counts or wall time."
+  ],
+  "limitations": [
+    "No independent reproduction, new theorem, runtime measurement, or performance ranking by L1.",
+    "The 500,000-unit reserve is a stop heuristic, not a proved upper bound on rejection tails; the observed 704-bit maximum is not a global bound.",
+    "Existing budget-censoring and HEM replay-order records cover matched completed cells and execution policy respectively; this lead concerns arithmetic size, stochastic tails and evidence replay overhead."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+      "path": "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/REPORT.md",
+      "role": "submitted precision-aware stopped baseline and retry condition"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "a989d315479a123cdf81318312cabb64b8518617",
+      "path": "lab/factory/work/ODDNOISE26-A1/64f8b868-b183-4cf8-adbf-6bade021bdba/REPORT.md",
+      "role": "exact rational diagnostics with explicitly unmeasured bit cost"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "f4302b8dff71b54ccd608baf534180a09a76673c",
+      "path": "lab/factory/reviews/ODDNOISE26-A1-R-a989d315/V2-ODDNOISE26-recovery-r2162-20261215/REPORT.md",
+      "role": "scoped review of mathematical result, not cost certification"
+    }
+  ],
+  "counterevidence": "Original SPLICE baseline was already replayed uninstrumented, and its reviewed exact law is not invalidated by the new budget stop. No backoff ranking, no new cadence arms and 13 baseline trajectories unvisited. ODDNOISE's all-size moment argument does not require its finite rational enumeration.",
+  "requested_action": "Proposal only: if the pending SPLICE review supports the reported prefix, add an optional precision/tail and validation-reuse descriptor to existing explicit-cost accounting. At a future independently admitted continuation, use immutable prior baseline evidence where the local contract permits, price new instrumentation and independent reconstruction separately, and freeze a prospective budget that distinguishes deterministic caps from stochastic tails. Never waive existing review, retroactively raise the cap, or commission duplicate SPLICE/ODDNOISE work. Research and Engineering decide adoption independently.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted SPLICE reentry review and a concrete exact-arithmetic cost-sensitive consumer; otherwise retain provisional stopped-prefix evidence."
+}
