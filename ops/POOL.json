@@ -3754,6 +3754,16 @@
       "task_id": "synthesis:review:HEM-parity-repair",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T06:12:41.565417Z",
+      "id": "V1-complete-LATCH-fence-5f892b0d-retry",
+      "revision": 156,
+      "source_commit": "3cb7b956d9d274c72f0160af92e5b16e3d16902f",
+      "source_path": "ops/commands/V1-complete-LATCH-fence-5f892b0d-retry.json",
+      "task_id": "review:LATCH-retirement-fence",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -6015,6 +6025,22 @@
       "status": "rejected",
       "worker": "V1"
     },
+    "V1-complete-LATCH-fence-5f892b0d-retry": {
+      "command_blob": "239758b822cb3a267f433ed7122852ab4350a8bb",
+      "fingerprint": "3087d6c502859ea53e6ab3bd4f9c316e32dd7ba86e4086410363c0d25320e056",
+      "id": "V1-complete-LATCH-fence-5f892b0d-retry",
+      "recorded_at": "2026-12-15T06:12:41.565417Z",
+      "response": {
+        "result_commit": "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c",
+        "status": "completed",
+        "task_id": "review:LATCH-retirement-fence"
+      },
+      "revision": 156,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3cb7b956d9d274c72f0160af92e5b16e3d16902f",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-LOOM-causal-98824fd4": {
       "command_blob": "7f675f4af06223f7b88e56c78ee4db483196f578",
       "fingerprint": "d975d2a2d512021727ed74a7a9b1192f0b9201365f054ae16c050c8020471753",
@@ -7017,7 +7043,7 @@
       "worker": "V3"
     }
   },
-  "revision": 155,
+  "revision": 156,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12253,8 +12279,26 @@
     },
     {
       "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-LATCH-fence-7f09ef70",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/RECONSTRUCTION.md",
+              "commit": "96c47ef8cdb1ce3e1c102b63f3cc3442eab5dc16"
+            }
+          ],
+          "claimed_at": "2026-12-15T05:13:19.107203Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T06:12:41.565417Z",
+          "expires_at": "2026-12-15T06:45:51.472438Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T05:15:51.472438Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T06:12:41.565417Z",
       "contributors": [
         "E1",
         "E2",
@@ -12266,25 +12310,34 @@
       "generation": 1,
       "id": "review:LATCH-retirement-fence",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-LATCH-fence-7f09ef70",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/RECONSTRUCTION.md",
-            "commit": "96c47ef8cdb1ce3e1c102b63f3cc3442eab5dc16"
-          }
-        ],
-        "claimed_at": "2026-12-15T05:13:19.107203Z",
-        "expires_at": "2026-12-15T06:45:51.472438Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T05:15:51.472438Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "latch",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T06:12:41.565417Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "Restricting future environment interactions can make receiver representation sufficient, but enforcement is a separate capacity and must be priced.",
+        "limitations": "One sender, one reused identity, t=0..8, L=1..3, effect-only atomic durable receiver, trusted clock, arbitrary repeated delivery within inclusive lifetime. No production enforcement, unlimited rollover, actual memory or wire savings, lost clock, reply replay, multiwriter or external effects. No measured RSS or full author witness replay. Headline results exposed before reconstruction.",
+        "outcome": "independent finite census and analytic scoped sufficiency upheld",
+        "report_path": "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/REPORT.md",
+        "result_path": "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/RESULT.json",
+        "retry_condition": "Separately authorized independently reviewable test of actual durable retirement enforcement across all retransmission layers; otherwise park.",
+        "summary": "Upheld within frozen scope: independent reconstruction and post-checkpoint extended census agree on all 45 cases, 29,499 author-convention alternatives, 726 peak set cardinality, 36 unsafe/9 safe, exact explicit/latest projection equality; strict durable last-injection fence plus L+1 wait sufficient, equality and crash reinjection counterexamples.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "5796fadbf9b16f58bd3c4333f0ea90ab634f1547",
@@ -13050,7 +13103,38 @@
         "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/REPORT.md",
         "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-15T06:12:41.565417Z",
+      "generation": 0,
+      "id": "synthesis:review:LATCH-retirement-fence",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "latch",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c",
+      "target_paths": [
+        "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/REPORT.md",
+        "ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/RESULT.json"
+      ],
+      "target_task": "review:LATCH-retirement-fence"
     }
   ],
-  "updated_at": "2026-12-15T06:12:07.479205Z"
+  "updated_at": "2026-12-15T06:12:41.565417Z"
 }
