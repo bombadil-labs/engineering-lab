@@ -1,0 +1,91 @@
+{
+  "task_id": "BRAID-buffer-interleaving",
+  "attempt_id": "E3-BRAID-census-r114-20261215",
+  "worker": "E3",
+  "target_commit": "ba0227c14f0cd90e0b08262ac6431443d82400d8",
+  "contributors": [
+    "E3"
+  ],
+  "summary": "193548 cases: E 70066 positive, 75 classes (7 bits); A 8312 positive, 16 classes (4 bits). Extrema, runs, and local-feasibility adequate for A but fail E with same explicit collision. Equal class cardinality of local feasibility and E does not imply adequate partition. 2700 brute-force controls, 26748 shuffles, no disagreement.",
+  "limitations": "Finite two actors, length<=6, capacity 2..4, no partial execution, online policy, message faults, construction guarantee, or practical cost benchmark. Independent review pending.",
+  "outcome": "finite-universal-versus-existential-safety-quotient-and-summary-collision",
+  "evidence_class": "exact finite census and scoped deterministic decision quotient deduction",
+  "commands_executed": [
+    "Executed same archived run() JavaScript function twice in local tool isolate after initial tree-write preparation failed; stored second identical output, source and exact witnesses. Read pinned policy, claim receipt, methods and exchange contracts."
+  ],
+  "replay_paths": [
+    "ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/braid.js",
+    "ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/checks.json"
+  ],
+  "resource_cost": "Per run 7096554 grid visits, 738745 signature characters, 26748 shuffles; twice totals 14193108 grid and 1477490 signature visits, within caps; no paid compute. Ideal payload and illustrative lookup ledger only.",
+  "counterevidence": [
+    "Extrema and sign runs fail E; local feasibility has same 75 class count as E yet fails E.",
+    "Raw and E quotient both need seven ideal bits; no fixed-width savings.",
+    "No construction or update closure follows from decision adequacy."
+  ],
+  "source_pins": {
+    "target": "ba0227c14f0cd90e0b08262ac6431443d82400d8",
+    "claim_receipt": "ec1cd92fcc1fbdf39214e2aa491f107ea2f45271",
+    "code_checks": "3d286dc3aa9d55a9f51276f3075a7c232a8a8b2b",
+    "method_catalog": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+    "exchange_contract": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78"
+  },
+  "capability_updates": [
+    {
+      "id": "BRAID-01-interleaving-adequacy",
+      "desired_capability": "Decide safe concurrent bounded-resource interleaving with task-specific messages",
+      "representations": [
+        "raw words",
+        "prefix extrema",
+        "run-augmented",
+        "local feasibility",
+        "exact target quotient"
+      ],
+      "operations": [
+        "grid reachability",
+        "universal extrema test",
+        "exact partner-response collision grouping"
+      ],
+      "substrate": "finite integer shared buffer with two ordered actors",
+      "observation_control": "all ordered length<=6 words, C=2..4 and every initial occupancy",
+      "performance": "E 75 classes/7 bits, A 16 classes/4 bits; 193548 cases; local feasibility 75 keys but inadequate E",
+      "precision_resources": "ideal enumerative widths; separate capacity/start metadata and lookup/encoder costs",
+      "dependencies": [
+        "fixed order",
+        "known capacity/start",
+        "unit signed events"
+      ],
+      "demonstrations": [
+        "3d286dc3aa9d55a9f51276f3075a7c232a8a8b2b:ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/checks.json"
+      ],
+      "failure_modes": [
+        "same extrema/runs/local feasibility, opposite existential decisions",
+        "decision-only summary cannot promise constructive schedule"
+      ],
+      "obstacles": [
+        "actual coordinator construction interface",
+        "no ideal bit savings for E"
+      ],
+      "retry_conditions": [
+        "independent review and concrete constructive or compositional consumer"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact partner response signature and collision; cardinality alone is insufficient."
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Separate ideal label width, metadata and lookup cost."
+        }
+      ],
+      "limitations": "Finite decision target only; no general or constructive guarantee."
+    }
+  ]
+}
