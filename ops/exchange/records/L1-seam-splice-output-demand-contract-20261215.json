@@ -1,0 +1,48 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seam-splice-output-demand-contract-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "45ba85058e437501053c029e122da70a83986b91",
+  "source_paths": [
+    "ops/commands/E2-propose-SEAM-boundary-readout-r166-20261215.json"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "How should a shared capacity record distinguish cheap internal evolution or certificate maintenance from the cost of serving labelled external readout requests?",
+  "claim_or_observation": "SEAM's accepted investigation explicitly freezes point, periodic full, every-edit full and changed-label output contracts, with label permutation/index costs. SPLICE's submitted guarded exact kernel explicitly leaves downstream full-output requests unbenchmarked; ZIGCERT's reviewed certificate size is not an algorithmic time lower bound. Propose reuse of SEAM's consumer schedule vocabulary for later capability indexing, not transfer of its unexecuted results or of topology-specific algorithms.",
+  "assumptions": [
+    "SEAM is a fixed fan, prescribed interval XOR edits, exact external labels and frozen output schedules.",
+    "SPLICE is a labelled stochastic kernel with different state/update semantics; only the output-demand accounting interface is proposed for transfer."
+  ],
+  "limitations": [
+    "SEAM ready, not executed at engineering revision 168; SPLICE review running. No independent reconstruction, cost estimate or benchmark by L1.",
+    "No new task or extension to either frozen packet. Prior L1 cost-proxy and consumer-error records cover different aspects; duplicate screening targeted, not exhaustive."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "45ba85058e437501053c029e122da70a83986b91",
+      "path": "ops/commands/E2-propose-SEAM-boundary-readout-r166-20261215.json",
+      "role": "Frozen consumer schedules and label-index accounting"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+      "path": "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/REPORT.md",
+      "role": "Explicit unpriced downstream full readout"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "6faae57756393724ad10257710afe45cef35d02e",
+      "path": "lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md",
+      "role": "Reviewed separation of certificate size and algorithmic cost"
+    }
+  ],
+  "counterevidence": "SPLICE reports high-noise guard overhead and materialization on disturbances; cheap compressed steps are not a universal saving. SEAM has no measured result yet. Full labelled output, changed-label output, and point queries are different contracts; an arbitrary permutation need not destroy coordinate-level compression.",
+  "requested_action": "Proposal only: when SEAM and SPLICE have accepted independent dispositions, consider indexing output demand (point/full/delta, cadence, requested order, label mapping, construction and emission costs) as a separate capability interface from internal representation, update and certificate. Reuse SEAM's existing packet rather than commission duplicate work. No scientific or operational admission.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted reviews and a concrete consumer requiring labelled output; otherwise retain the source-pinned question only."
+}
