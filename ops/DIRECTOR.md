@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T00:54:47.595437Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 116
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/307e6b745ebaf03170d4eb3d3dbae60f99360802/ops/POOL.json)
+Observed: 2026-12-15T01:03:49.245382Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 117
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f88eed86c39806dd747625a0577262aab2c8622d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-15T00:54:47.595437Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:TRANSFER-BABEL-unknown-gap | ready / 10h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-epoch-reuse | running / 2h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribut |
-| LOOM-observed-remove-closure | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: three vertices, terminals 0,2, two immutable dots per edge; 729 product-trit states unseen/live/removed; max merge; named remove kills only currently live dots. Exact Q and all partner merge signatures, compare raw, visibl |
+| LOOM-observed-remove-closure | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Frozen synthesis REPORT.md: three vertices, terminals 0,2, two immutable dots per edge; 729 product-trit states unseen/live/removed; max merge; named remove kills only currently live dots. Exact Q and all partner merge signatures, compare raw, visibl |
 | review:BRAID-buffer-interleaving | ready / 0h | Determine whether distributed actors can summarize ordered resource demands sufficiently to certify or construct a safe interleaving without exchanging their complete event traces. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 52, 'complete': 49, 'propose': 7, 'recover': 1, 'checkpoint': 7}.
+Accepted command counts: {'claim': 53, 'complete': 49, 'propose': 7, 'recover': 1, 'checkpoint': 7}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 9, 'exploration': 5, 'obstacle': 3} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
