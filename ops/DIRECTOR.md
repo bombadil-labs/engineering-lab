@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T03:13:22.200582Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 131
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/10e64bb21b1f55ef8d8e485980dd6fa905505e49/ops/POOL.json)
+Observed: 2026-12-15T03:29:27.003719Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 132
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/edec45df23715424db4f862e1ddd6adb658800b2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 12h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 13h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LOOM-observed-remove-closure | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LATCH-retirement-fence | ready / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durabl |
+| LATCH-retirement-fence | running / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durabl |
 | review:PRISM-diagnostic-frontier | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 58, 'complete': 55, 'propose': 7, 'recover': 2, 'checkpoint': 9}.
+Accepted command counts: {'claim': 59, 'complete': 55, 'propose': 7, 'recover': 2, 'checkpoint': 9}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 10, 'exploration': 5, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
