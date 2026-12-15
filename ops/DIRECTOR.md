@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T03:48:10.005055Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 134
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/530e7223c5039d17c10917d2d09daab152ea4fe2/ops/POOL.json)
+Observed: 2026-12-15T04:03:26.260921Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 135
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/15bb3b19ad21d55f1477e1c8053f6db9bee59e7a/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 13h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LOOM-observed-remove-closure | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LOOM-observed-remove-closure | running / 2h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PRISM-diagnostic-frontier | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| HEM-parity-repair | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Transfer the independently scoped dual-cut result (Research Lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md; V2 review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/revi |
+| HEM-parity-repair | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Transfer the independently scoped dual-cut result (Research Lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md; V2 review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/revi |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 59, 'complete': 56, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
+Accepted command counts: {'claim': 60, 'complete': 56, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 11, 'exploration': 5, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
