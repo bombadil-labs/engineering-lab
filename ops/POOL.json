@@ -4624,6 +4624,16 @@
       "task_id": "review:TRUSS-chord-density-radius",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T13:07:43.011329Z",
+      "id": "E1-complete-SPLICE-reentry-r195-20261215",
+      "revision": 196,
+      "source_commit": "3e1af0494f3c877f071fcb9c7101aeeb0e352f1a",
+      "source_path": "ops/commands/E1-complete-SPLICE-reentry-r195-20261215.json",
+      "task_id": "SPLICE-reentry-economics",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5425,6 +5435,22 @@
       "revision": 146,
       "schema": "engineering-receipt-v1",
       "source_commit": "a4cb5cc999bf95727406c54c02a40eae6fca919a",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SPLICE-reentry-r195-20261215": {
+      "command_blob": "7d42efc49a48ec1ae639bc0a7fd4d583b4e65632",
+      "fingerprint": "15d96b4b8fd05805420498bd274650d21c9974e41d48a6d5508812cc1e05f363",
+      "id": "E1-complete-SPLICE-reentry-r195-20261215",
+      "recorded_at": "2026-12-15T13:07:43.011329Z",
+      "response": {
+        "result_commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+        "status": "completed",
+        "task_id": "SPLICE-reentry-economics"
+      },
+      "revision": 196,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3e1af0494f3c877f071fcb9c7101aeeb0e352f1a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -8777,7 +8803,7 @@
       "worker": "V3"
     }
   },
-  "revision": 195,
+  "revision": 196,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15706,8 +15732,26 @@
     },
     {
       "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SPLICE-reentry-r192-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/CHECKPOINT-baseline.md",
+              "commit": "cc6d6050085ad4443cef26516c13ff9496a9f090"
+            }
+          ],
+          "claimed_at": "2026-12-15T12:05:17.332899Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T13:07:43.011329Z",
+          "expires_at": "2026-12-15T13:36:27.633363Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T12:06:27.633363Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T13:07:43.011329Z",
       "contributors": [
         "E1",
         "E3",
@@ -15721,25 +15765,34 @@
       "generation": 1,
       "id": "SPLICE-reentry-economics",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-SPLICE-reentry-r192-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/CHECKPOINT-baseline.md",
-            "commit": "cc6d6050085ad4443cef26516c13ff9496a9f090"
-          }
-        ],
-        "claimed_at": "2026-12-15T12:05:17.332899Z",
-        "expires_at": "2026-12-15T13:36:27.633363Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T12:06:27.633363Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "splice",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T13:07:43.011329Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+        "contributors": [
+          "E1",
+          "E3",
+          "V1",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Partial baseline prefix only; no claim of performance ranking, law verification for new controllers, or comparison of output schedules. BigInt proxy counts high-level explicitly wrapped operations, not conversions, truthiness, instrumentation bookkeeping or underlying machine instructions; logical counters and wrapped operations deliberately overlap in cumulative conservative ledger. 500,000 preflight reserve is a stop heuristic, not a proven bound on rejection tails; actual counted total below cap. RSS unavailable in V8. No paid compute. The prior full uninstrumented replay is not independent review.",
+        "outcome": "partial-stopped-cumulative-resource-preflight",
+        "report_path": "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/REPORT.md",
+        "result_path": "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/RESULT.json",
+        "retry_condition": "Under a newly admitted bounded scope, avoid paying twice for an already replayed baseline: use the preserved 203-row instrumented prefix and finish the 13 remaining rows, or explicitly narrow the baseline design and use fixed per-fixture ledgers for the six-arm comparison and controller/readout stress harness. Do not retroactively change this attempt's 40M cap.",
+        "summary": "Instrumented baseline replay stopped on conservative cumulative budget preflight: 203 of 216 original trajectories exactly matched all original counters, cache and final representation; 13 not executed, no new cadence arms or stress census. 39,791,231 charged units including prior 8,737,732; 22,673,611 high-level BigInt operations, max operand/result 704 bits, 1,253,257 rejection iterations, 101 cache builds, 11,724 guard probes.",
+        "worker": "E1"
+      },
       "scope": "Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instrument without changing traversal, sampling or random-word stream; first reproduce the pinned 216 trajectory counters for the original always-guard and raw arms and exact 1512 row census (or stop with exact discrepancy). Compare raw-only, original always-guard, fixed raw-mode guard intervals 4 and 16 (first eligible guard after that many raw steps), and deterministic exponential backoff (initial interval 1, double on failed guard up to 16, reset on successful reentry; preserve interval across raw steps; reset on new raw excursion). A never-reenter arm starts compressed only if initial exact guard passes and otherwise stays raw; no approximate guard, no future information, no using elapsed wall time. Use original L=15,63; p=1/4,3/4; e=0,1/(32L),1/4; starts singleton and verified alternating-invalid; seeds17,29; 256 steps each; add a named phase-change stream for each L,p,start,seed (64 steps rare,64 high,64 zero,64 rare) with exact known per-step e; precompute and charge each distinct probability cache. Cross all arms with full labelled output every step and every 16 steps, plus no requested output (same simulation stream for a given arm; readout must not change representation, RNG, guard schedule or dynamics; compare emitted output to exact materialization). Use original seeded backend sampling, not coupled trajectory claims. Separate deterministic pathwise guard-control harness: for L3,5,7 every input and every possible next physical mask (including zero-probability pairs, explicitly a representational stress test), initialize each arm in every reachable countdown/backoff state or exhaustively enumerate finite control transitions, check that exact guard never changes physical state, skipped guards remain raw, and output matches. Establish full law via conditional per-history exact kernel: given physical x and arbitrary past controller state, each selected backend yields the same K_e(x,dy); subsequent representation decision preserves y; no lookahead into next random words. Compare exact small rows again for allowed backend branches, do not treat deterministic PRNG as proof of ideal randomness. Report per-arm per-workload logical bit reads/writes, guard scans, label updates, skipped and successful probes, countdown/counter updates, occupancy, materializations, cache construction counts and peak entries/bit widths, random variates/words, rejection iterations, explicit full-output labels and materialization cost; for arithmetic count BigInt operations by operand bit-length buckets and max bit length (not actual machine instructions). No scalar exchange rate across resource dimensions. Report max/mean and cases where raw or always-guard wins, no dominance inferred from one cost. Reuse pinned source and exact author result, preserve reviewer V1 and upstream attribution; V2 only potential standing reviewer, check actual independence.",
-      "status": "running",
+      "status": "completed",
       "stop": "One local bounded investigation <=40M combined counted checks/logical operations/random words, <=128 MiB working memory target; instrument RSS if available, otherwise distinguish logical bounds. Stop on baseline discrepancy, exact mismatch, cap or completed frozen census; preserve completed prefix and exception. No external/paid compute, deployment or generalized CA claim.",
       "success": "Deterministic replay and exact guard/control/kernel checks or precise obstruction; baseline counters match before comparisons; per-arm workload cost vectors including full outputs and arithmetic proxy, explicit counterevidence and controller-specific failure modes, no physical speed claim.",
       "target_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
@@ -16321,7 +16374,39 @@
         "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/RESULT.json"
       ],
       "target_task": "review:TRUSS-chord-density-radius"
+    },
+    {
+      "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V1",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T13:07:43.011329Z",
+      "generation": 0,
+      "id": "review:SPLICE-reentry-economics",
+      "kind": "review",
+      "owner": null,
+      "program": "splice",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+      "target_paths": [
+        "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/REPORT.md",
+        "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/RESULT.json"
+      ],
+      "target_task": "SPLICE-reentry-economics"
     }
   ],
-  "updated_at": "2026-12-15T12:13:12.477538Z"
+  "updated_at": "2026-12-15T13:07:43.011329Z"
 }
