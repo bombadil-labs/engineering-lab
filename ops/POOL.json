@@ -3880,6 +3880,16 @@
       "task_id": "synthesis:review:PRISM-diagnostic-frontier",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T06:52:44.511952Z",
+      "id": "V3-TRUSS-d8453480-claim",
+      "revision": 162,
+      "source_commit": "d3e5b8b28241868aef2941fe8a24000e50ee6079",
+      "source_path": "ops/commands/V3-TRUSS-d8453480-claim.json",
+      "task_id": "review:TRUSS-reciprocal-fault",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -7160,6 +7170,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-TRUSS-d8453480-claim": {
+      "command_blob": "192b18fc72fa81a40e15a7d616b74b77ff72f8ac",
+      "fingerprint": "fdb2f911a411edecf3fb229fd3987e0f88a6e1f721daca18dd7cf7b473fd109c",
+      "id": "V3-TRUSS-d8453480-claim",
+      "recorded_at": "2026-12-15T06:52:44.511952Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-TRUSS-d8453480",
+          "claimed_at": "2026-12-15T06:52:44.511952Z",
+          "expires_at": "2026-12-15T08:22:44.511952Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:52:44.511952Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:TRUSS-reciprocal-fault"
+      },
+      "revision": 162,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d3e5b8b28241868aef2941fe8a24000e50ee6079",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -7278,7 +7311,7 @@
       "worker": "V3"
     }
   },
-  "revision": 161,
+  "revision": 162,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13194,15 +13227,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T05:44:39.039441Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:TRUSS-reciprocal-fault",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-TRUSS-d8453480",
+        "claimed_at": "2026-12-15T06:52:44.511952Z",
+        "expires_at": "2026-12-15T08:22:44.511952Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T06:52:44.511952Z",
+        "worker": "V3"
+      },
       "program": "truss",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
@@ -13533,5 +13573,5 @@
       "target_task": "review:PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T06:46:38.407202Z"
+  "updated_at": "2026-12-15T06:52:44.511952Z"
 }
