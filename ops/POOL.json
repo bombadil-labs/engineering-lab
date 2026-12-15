@@ -4133,6 +4133,16 @@
       "task_id": "synthesis:review:SPLICE-guarded-kernel",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T09:17:59.677497Z",
+      "id": "V1-claim-HEM-gauge-5a2eeba0",
+      "revision": 175,
+      "source_commit": "c07c8576b8d4a6d032f775008f471b5a1f5c2dab",
+      "source_path": "ops/commands/V1-claim-HEM-gauge-5a2eeba0.json",
+      "task_id": "review:HEM-signed-gauge",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -6461,6 +6471,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-HEM-gauge-5a2eeba0": {
+      "command_blob": "efc5d78082c9bd5671fd5ed447b4eb870fd85d27",
+      "fingerprint": "8250b5ed11c2a01771fa35f84965e40fbbb1c2090225a41bcbc25b5e2940ceb6",
+      "id": "V1-claim-HEM-gauge-5a2eeba0",
+      "recorded_at": "2026-12-15T09:17:59.677497Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-HEM-gauge-5a2eeba0",
+          "claimed_at": "2026-12-15T09:17:59.677497Z",
+          "expires_at": "2026-12-15T10:47:59.677497Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T09:17:59.677497Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:HEM-signed-gauge"
+      },
+      "revision": 175,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c07c8576b8d4a6d032f775008f471b5a1f5c2dab",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-LATCH-fence-7f09ef70": {
       "command_blob": "4e12a8206182089dd0998a0ab083ba921e8a065e",
       "fingerprint": "ddcc7b1c904e5a50ce08de3e96f792ef3be7802ef3303fe3cbb3f3f924ac1adc",
@@ -7799,7 +7832,7 @@
       "worker": "V3"
     }
   },
-  "revision": 174,
+  "revision": 175,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14333,15 +14366,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T08:09:51.465750Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:HEM-signed-gauge",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-HEM-gauge-5a2eeba0",
+        "claimed_at": "2026-12-15T09:17:59.677497Z",
+        "expires_at": "2026-12-15T10:47:59.677497Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T09:17:59.677497Z",
+        "worker": "V1"
+      },
       "program": "hem",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
@@ -14544,5 +14584,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T09:08:27.715847Z"
+  "updated_at": "2026-12-15T09:17:59.677497Z"
 }
