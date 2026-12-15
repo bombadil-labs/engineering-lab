@@ -3423,6 +3423,16 @@
       "task_id": "synthesis:review:LOOM-observed-remove-closure",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T04:27:25.937073Z",
+      "id": "V2-claim-PRISM-r139-20261215",
+      "revision": 140,
+      "source_commit": "58008850276938d6629b2c06c68de080aee6c981",
+      "source_path": "ops/commands/V2-claim-PRISM-r139-20261215.json",
+      "task_id": "review:PRISM-diagnostic-frontier",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -5813,6 +5823,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-PRISM-r139-20261215": {
+      "command_blob": "b13a2b242f99dd93ffbde3085ddc759967a0ddc2",
+      "fingerprint": "7d9d58fd823c5f8b0ef43b49cbf2a075bf3443f77f31b092cd702e70ca689d87",
+      "id": "V2-claim-PRISM-r139-20261215",
+      "recorded_at": "2026-12-15T04:27:25.937073Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-PRISM-review-r139-20261215",
+          "claimed_at": "2026-12-15T04:27:25.937073Z",
+          "expires_at": "2026-12-15T05:57:25.937073Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:27:25.937073Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:PRISM-diagnostic-frontier"
+      },
+      "revision": 140,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "58008850276938d6629b2c06c68de080aee6c981",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-PROTEUS-review-r4-20261214T0932Z": {
       "command_blob": "1ee51d237d81d0a9e07bfbd84e29083a90c1f1cf",
       "fingerprint": "a5829cb6398d41a9c0b62167a26e5e27a97dc45b92512e62f6c7aace5a28f221",
@@ -6286,7 +6319,7 @@
       "worker": "V3"
     }
   },
-  "revision": 139,
+  "revision": 140,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -11485,15 +11518,22 @@
         "E2"
       ],
       "created_at": "2026-12-15T03:05:33.268052Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PRISM-diagnostic-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-PRISM-review-r139-20261215",
+        "claimed_at": "2026-12-15T04:27:25.937073Z",
+        "expires_at": "2026-12-15T05:57:25.937073Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T04:27:25.937073Z",
+        "worker": "V2"
+      },
       "program": "prism",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
@@ -11804,5 +11844,5 @@
       "target_task": "review:LOOM-observed-remove-closure"
     }
   ],
-  "updated_at": "2026-12-15T04:23:10.283946Z"
+  "updated_at": "2026-12-15T04:27:25.937073Z"
 }
