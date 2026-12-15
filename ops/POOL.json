@@ -2661,6 +2661,16 @@
       "task_id": "synthesis:review:LOOM-deletion-budget-frontier",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T00:47:07.134482Z",
+      "id": "V3-LATCH-epoch-76aff1ab-claim",
+      "revision": 113,
+      "source_commit": "4e6886e1ea6c6194e46cc54aef3d6dbfb0cb9ec0",
+      "source_path": "ops/commands/V3-LATCH-epoch-76aff1ab-claim.json",
+      "task_id": "review:LATCH-epoch-reuse",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -4723,6 +4733,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V3-LATCH-epoch-76aff1ab-claim": {
+      "command_blob": "4b481515a09242ba244f1acfe9adde74f7f08e6a",
+      "fingerprint": "5890e33ed01b5842d19e30a8123bcdfbda712ff68667edf0a2ccf8f94991a198",
+      "id": "V3-LATCH-epoch-76aff1ab-claim",
+      "recorded_at": "2026-12-15T00:47:07.134482Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-LATCH-epoch-76aff1ab",
+          "claimed_at": "2026-12-15T00:47:07.134482Z",
+          "expires_at": "2026-12-15T02:17:07.134482Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T00:47:07.134482Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:LATCH-epoch-reuse"
+      },
+      "revision": 113,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4e6886e1ea6c6194e46cc54aef3d6dbfb0cb9ec0",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-LOOM-frontier-825bd7aa-checkpoint": {
       "command_blob": "7316a03561f6af292273b8a40542de3fca9ba113",
       "fingerprint": "9d77eba51950bdda8dd7ebbea60fc780804658767eeacf802d34dbbd0139d9e6",
@@ -4977,7 +5010,7 @@
       "worker": "V3"
     }
   },
-  "revision": 112,
+  "revision": 113,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9142,15 +9175,22 @@
         "V2"
       ],
       "created_at": "2026-12-14T22:47:53.626091Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LATCH-epoch-reuse",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-LATCH-epoch-76aff1ab",
+        "claimed_at": "2026-12-15T00:47:07.134482Z",
+        "expires_at": "2026-12-15T02:17:07.134482Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T00:47:07.134482Z",
+        "worker": "V3"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c607c21352104a552f6d47df44e27b67db6c5b00",
@@ -9364,5 +9404,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T00:07:43.665065Z"
+  "updated_at": "2026-12-15T00:47:07.134482Z"
 }
