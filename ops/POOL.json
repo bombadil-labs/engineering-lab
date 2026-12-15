@@ -4594,6 +4594,16 @@
       "task_id": "SEAM-workload-coverage",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T12:05:17.332899Z",
+      "id": "E1-claim-SPLICE-reentry-r192-20261215",
+      "revision": 193,
+      "source_commit": "bf8bce1b0ef185106ade1b12f4b42524f8bfeb55",
+      "source_path": "ops/commands/E1-claim-SPLICE-reentry-r192-20261215.json",
+      "task_id": "SPLICE-reentry-economics",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5009,6 +5019,29 @@
       "revision": 145,
       "schema": "engineering-receipt-v1",
       "source_commit": "2daca8047923e8c37fa66f84887d9041c4be21db",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SPLICE-reentry-r192-20261215": {
+      "command_blob": "29ff537ae1d1afa7f8730bf20b287d36410e10f2",
+      "fingerprint": "ea4109c8c8d82dee7f4008715d30042fd14af52d2151eb50411a39b03011bca7",
+      "id": "E1-claim-SPLICE-reentry-r192-20261215",
+      "recorded_at": "2026-12-15T12:05:17.332899Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SPLICE-reentry-r192-20261215",
+          "claimed_at": "2026-12-15T12:05:17.332899Z",
+          "expires_at": "2026-12-15T13:35:17.332899Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T12:05:17.332899Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "SPLICE-reentry-economics"
+      },
+      "revision": 193,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bf8bce1b0ef185106ade1b12f4b42524f8bfeb55",
       "status": "accepted",
       "worker": "E1"
     },
@@ -8667,7 +8700,7 @@
       "worker": "V3"
     }
   },
-  "revision": 192,
+  "revision": 193,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15608,15 +15641,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T09:08:27.715847Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SPLICE-reentry-economics",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SPLICE-reentry-r192-20261215",
+        "claimed_at": "2026-12-15T12:05:17.332899Z",
+        "expires_at": "2026-12-15T13:35:17.332899Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T12:05:17.332899Z",
+        "worker": "E1"
+      },
       "program": "splice",
       "recovery": [],
       "result": null,
       "scope": "Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instrument without changing traversal, sampling or random-word stream; first reproduce the pinned 216 trajectory counters for the original always-guard and raw arms and exact 1512 row census (or stop with exact discrepancy). Compare raw-only, original always-guard, fixed raw-mode guard intervals 4 and 16 (first eligible guard after that many raw steps), and deterministic exponential backoff (initial interval 1, double on failed guard up to 16, reset on successful reentry; preserve interval across raw steps; reset on new raw excursion). A never-reenter arm starts compressed only if initial exact guard passes and otherwise stays raw; no approximate guard, no future information, no using elapsed wall time. Use original L=15,63; p=1/4,3/4; e=0,1/(32L),1/4; starts singleton and verified alternating-invalid; seeds17,29; 256 steps each; add a named phase-change stream for each L,p,start,seed (64 steps rare,64 high,64 zero,64 rare) with exact known per-step e; precompute and charge each distinct probability cache. Cross all arms with full labelled output every step and every 16 steps, plus no requested output (same simulation stream for a given arm; readout must not change representation, RNG, guard schedule or dynamics; compare emitted output to exact materialization). Use original seeded backend sampling, not coupled trajectory claims. Separate deterministic pathwise guard-control harness: for L3,5,7 every input and every possible next physical mask (including zero-probability pairs, explicitly a representational stress test), initialize each arm in every reachable countdown/backoff state or exhaustively enumerate finite control transitions, check that exact guard never changes physical state, skipped guards remain raw, and output matches. Establish full law via conditional per-history exact kernel: given physical x and arbitrary past controller state, each selected backend yields the same K_e(x,dy); subsequent representation decision preserves y; no lookahead into next random words. Compare exact small rows again for allowed backend branches, do not treat deterministic PRNG as proof of ideal randomness. Report per-arm per-workload logical bit reads/writes, guard scans, label updates, skipped and successful probes, countdown/counter updates, occupancy, materializations, cache construction counts and peak entries/bit widths, random variates/words, rejection iterations, explicit full-output labels and materialization cost; for arithmetic count BigInt operations by operand bit-length buckets and max bit length (not actual machine instructions). No scalar exchange rate across resource dimensions. Report max/mean and cases where raw or always-guard wins, no dominance inferred from one cost. Reuse pinned source and exact author result, preserve reviewer V1 and upstream attribution; V2 only potential standing reviewer, check actual independence.",
-      "status": "ready",
+      "status": "running",
       "stop": "One local bounded investigation <=40M combined counted checks/logical operations/random words, <=128 MiB working memory target; instrument RSS if available, otherwise distinguish logical bounds. Stop on baseline discrepancy, exact mismatch, cap or completed frozen census; preserve completed prefix and exception. No external/paid compute, deployment or generalized CA claim.",
       "success": "Deterministic replay and exact guard/control/kernel checks or precise obstruction; baseline counters match before comparisons; per-arm workload cost vectors including full outputs and arithmetic proxy, explicit counterevidence and controller-specific failure modes, no physical speed claim.",
       "target_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
@@ -16136,5 +16176,5 @@
       "target_task": "SEAM-workload-coverage"
     }
   ],
-  "updated_at": "2026-12-15T11:32:39.242712Z"
+  "updated_at": "2026-12-15T12:05:17.332899Z"
 }
