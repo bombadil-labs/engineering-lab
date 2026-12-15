@@ -1,17 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T05:31:13.752347Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 150
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3b7b3e78925c4ef226704d3436ac4965b0a663fa/ops/POOL.json)
+Observed: 2026-12-15T05:42:20.025253Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 151
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/68dbabd6fd301ffd8cf6c392d601483e0d3c5f42/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 15h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LATCH-retirement-fence | running / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LATCH-retirement-fence | running / 2h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:HEM-parity-repair | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPLICE-guarded-kernel | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| TRUSS-reciprocal-fault | ready / 0h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Source transfer: research-lab d135903c864659e5b5fdf23fbf5fdeee288cf8ca:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/REPORT.md (state-dependent reciprocal bond via x_i=J_i s_i s_{i+1}, odd triangle cancellation, nearest-neighbor exact- |
+| TRUSS-reciprocal-fault | running / 0h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Source transfer: research-lab d135903c864659e5b5fdf23fbf5fdeee288cf8ca:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/REPORT.md (state-dependent reciprocal bond via x_i=J_i s_i s_{i+1}, odd triangle cancellation, nearest-neighbor exact- |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 65, 'complete': 60, 'propose': 10, 'recover': 2, 'checkpoint': 13}.
+Accepted command counts: {'claim': 66, 'complete': 60, 'propose': 10, 'recover': 2, 'checkpoint': 13}.
 Rejected commands: 8.
 Completed investigation categories: {'continuation': 11, 'exploration': 7, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
