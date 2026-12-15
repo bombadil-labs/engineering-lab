@@ -1,0 +1,45 @@
+{
+  "task_id": "review:SPLICE-guarded-kernel",
+  "attempt_id": "V1-SPLICE-9b9ddf07",
+  "worker": "V1",
+  "target_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+  "reviewed_target_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+  "contributors": [
+    "E1",
+    "E3",
+    "V1",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "Upheld within scope: 1512 exact labelled rows, 74 roundtrips, two two-step rows and both negative controls agree; independent array-backed replay matches all 216 backend trajectories and counters, 278058 additional interval site checks. High-noise guard overhead and 692-bit rare-noise cache qualify any economic advantage.",
+  "limitations": "Synthetic independent XOR, finite exact fixtures and seeded logical costs; exact sampling conditional on ideal independent uniform words, no empirical PRNG guarantee, physical costs, BigInt word arithmetic, downstream full outputs or source noise asymptotic. Headline results visible before reconstruction. Post-checkpoint trajectory comparison after code inspection.",
+  "outcome": "independent scoped kernel and logical-cost census upheld",
+  "evidence_class": "Independent analytic derivation, exact finite reconstruction, post-checkpoint independent implementation and source inspection",
+  "commands_executed": [
+    "Prior accepted independent Python reconstruction (see checkpoint)",
+    "Current local V8 array-backed comparison against pinned results, executed twice; compare.cjs archived",
+    "Read exact target code, result, report, frozen scope, controls and receipts"
+  ],
+  "replay_paths": [
+    "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/reconstruct.py",
+    "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/compare.cjs"
+  ],
+  "resource_cost": "55296 trajectory steps, 6617583 logical operations and 1612303 random words per comparison; 278058 additional deterministic site checks per comparison; no paid compute; current RSS/time unmeasured",
+  "counterevidence": [
+    "Width-only masks 3 and 5 give different width laws; rotated singleton labelled laws differ",
+    "High noise L63 guard-inclusive reads rise 33.8%, compressed 6/3072",
+    "Rare L63 cache denominator 692 bits; BigInt costs and full output materialization unmeasured"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "decision_changed": "Exact lossless switching upheld; economic advantage conditional on workload and separately priced guard and precision costs.",
+  "retry_condition": "Named workload and independent coverage for guard scheduling, arithmetic, materialization and output costs; otherwise park.",
+  "source_pins": {
+    "target": "d9fda82bcee94bb8f737806d5bb107395931b611",
+    "frozen": "a05810c534fd3581dcea8e0ccad5422bc016e095",
+    "reconstruction": "d1ac9cf33e2f4ec7468052f96a4bfed34cccaf88",
+    "comparison": "f07f7a4d4aca4cc092fa99c0a8e4a207c5bccc50"
+  }
+}
