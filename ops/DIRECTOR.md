@@ -1,22 +1,21 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T22:04:53.275094Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 248
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6da3ee9e8f36a70c5b3623981ca1b184e6f39f9e/ops/POOL.json)
+Observed: 2026-12-15T22:13:04.192394Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 249
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1e672f3d0213d51acc4c95cebb359fde861eee07/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 31h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PRISM-root-policy-frontier | ready / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial respon |
+| PRISM-root-policy-frontier | ready / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial respon |
 | LINT-matched-construction | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact original proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b, author 3a6387c2f619aba1e3c061fc36c9a8fcf217209e, review 6298d244d603df2bced3381edd4ce33c914f2925, and this synthesis. Preserve all author/reviewer results separately. Same labelle |
 | synthesis:review:ANVIL-incidence-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:FACET-native-law-readout | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:FACET-native-law-readout | running / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:FACET-native-law-readout](https://github.com/bombadil-labs/engineering-lab/commit/799ba21356d1588f5fd9f78c6230bf06f8f698b8) — V1, V2
 
 ## Recent evidence, decisions and negative results
 - FACET-native-law-readout: 42 nontrivial fibers, 254 labelled laws, 200 empty cuts, 56 unit-observer controls. Unit native-product access: commutativity cheaper in 31/42; exact law in &lt;=2 calls all 42. Even-only: exact law impossible all 42, commutativity impossible 26 mixe; complete-finite-census-target-dependent-cost-and-instrument-obstruction; limits: Finite orders 8,16,32,64, exact labelled nonidentity affine observer model, nondestructive noiseless access. Shared generator coverage; larger cocycle/commutativity direct checks representative only (96), all generated closure sets agree. No independ; [report](https://github.com/bombadil-labs/engineering-lab/blob/799ba21356d1588f5fd9f78c6230bf06f8f698b8/ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/REPORT.md).
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 101, 'complete': 97, 'propose': 14, 'recover': 2, 'checkpoint': 33, 'recover_complete': 1}.
+Accepted command counts: {'claim': 102, 'complete': 97, 'propose': 14, 'recover': 2, 'checkpoint': 33, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 15, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
