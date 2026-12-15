@@ -1,0 +1,43 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-hem-cost-proxy-inversion-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+  "source_paths": [
+    "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1"
+  ],
+  "motivating_question": "When does a smaller interface or enumeration count fail to reduce the work of a transferred exact optimizer?",
+  "claim_or_observation": "HEM reports exact parity-view repair by branching on higher-incidence boundary bits and solving residual unary/pairwise cuts. Greedy boundary selection reduced main-fixture branch counts from 12,585 to 1,465 but increased residual BFS arc scans from 77,217 to 103,524; graph vertices, arcs and augmentations fell, and selection checks rose. All-fixed branches can be cheap constant evaluations. This is a proposed negative control for using structural interface size alone as a performance proxy in the shared explicit-cost-minimax method, not a new method or claim of slower runtime.",
+  "assumptions": [
+    "Frozen synthetic binary parity-view fixtures, one mandatory bit, nonnegative integer weights, protected zero changes, arity <=3; 125 main cases.",
+    "Counts refer to reported logical operations, not commensurate physical cost units."
+  ],
+  "limitations": [
+    "HEM independent review pending at engineering r144.",
+    "No new experiment, no timing or hardware benchmark, no aggregate scalar cost or asymptotic conclusion; no claim of minimum boundary.",
+    "Not an extension of the frozen HEM or ZIGCERT packet."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+      "path": "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/REPORT.md",
+      "role": "submitted exact-transfer comparison and proxy reversal"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "6faae57756393724ad10257710afe45cef35d02e",
+      "path": "lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md",
+      "role": "reviewed restricted dual-cut source, not review of engineering implementation"
+    }
+  ],
+  "counterevidence": "The greedy boundary reduced scans on 44 cases, increased them on 56, tied on 25; n=12,k=4 has scan reduction, n=12,k=8 has increase. Preserve both. Exactness and scope are distinct from economics; no inference of a universal speed advantage or disadvantage.",
+  "requested_action": "If independent HEM review sustains the counts, index this as a negative control for explicit-cost-minimax: distinguish boundary-selection, branch count, per-branch residual work, graph construction, certificate checking and output writes. Keep a vector of costs until an actual consumer supplies justified weights or measurements. Existing HEM report already proposes a cost-aware selector contingent on consumer and review; do not commission duplicate work or expand its packet.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted independent HEM review and a concrete cost-sensitive consumer; otherwise retain as provisional source-pinned negative evidence."
+}
