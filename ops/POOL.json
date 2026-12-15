@@ -3764,6 +3764,16 @@
       "task_id": "review:LATCH-retirement-fence",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T06:25:24.733375Z",
+      "id": "E2-claim-LATCH-fence-synthesis-r156-20261215",
+      "revision": 157,
+      "source_commit": "6b27d4ba33b6f4796cb4485f62e26ee7878514a7",
+      "source_path": "ops/commands/E2-claim-LATCH-fence-synthesis-r156-20261215.json",
+      "task_id": "synthesis:review:LATCH-retirement-fence",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -4465,6 +4475,29 @@
       "revision": 132,
       "schema": "engineering-receipt-v1",
       "source_commit": "03ef627f898047e6c8bb9f15a83f2a85e0b90b68",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-LATCH-fence-synthesis-r156-20261215": {
+      "command_blob": "99a738e0bd7e92c049fed330048c81fb04067ad2",
+      "fingerprint": "5d6fc6dece5c52f81ae96b0f091fc065d284ac5d6c03fe1f55047d2337dc1fd5",
+      "id": "E2-claim-LATCH-fence-synthesis-r156-20261215",
+      "recorded_at": "2026-12-15T06:25:24.733375Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-LATCH-fence-synthesis-r156-20261215",
+          "claimed_at": "2026-12-15T06:25:24.733375Z",
+          "expires_at": "2026-12-15T07:55:24.733375Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:25:24.733375Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LATCH-retirement-fence"
+      },
+      "revision": 157,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6b27d4ba33b6f4796cb4485f62e26ee7878514a7",
       "status": "accepted",
       "worker": "E2"
     },
@@ -7043,7 +7076,7 @@
       "worker": "V3"
     }
   },
-  "revision": 156,
+  "revision": 157,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13117,15 +13150,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T06:12:41.565417Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LATCH-retirement-fence",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-LATCH-fence-synthesis-r156-20261215",
+        "claimed_at": "2026-12-15T06:25:24.733375Z",
+        "expires_at": "2026-12-15T07:55:24.733375Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T06:25:24.733375Z",
+        "worker": "E2"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c",
@@ -13136,5 +13176,5 @@
       "target_task": "review:LATCH-retirement-fence"
     }
   ],
-  "updated_at": "2026-12-15T06:12:41.565417Z"
+  "updated_at": "2026-12-15T06:25:24.733375Z"
 }
