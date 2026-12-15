@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T04:23:16.270128Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 139
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d8bbd0e55474c8d601d460646ca249c17858a5b1/ops/POOL.json)
+Observed: 2026-12-15T04:27:29.965919Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 140
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c29b64c2e88a67c00855db317e1e8de2b42ab2ba/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 14h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PRISM-diagnostic-frontier | ready / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:HEM-parity-repair | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -15,7 +15,6 @@ Observed: 2026-12-15T04:23:16.270128Z · trusted main 7316c3bc48c7ee5444827e7fa2
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:PRISM-diagnostic-frontier](https://github.com/bombadil-labs/engineering-lab/commit/a2fcf23644fed3c284e5d6296be0cd645ccae893) — V1, V2, V3
 - [review:LATCH-retirement-fence](https://github.com/bombadil-labs/engineering-lab/commit/5796fadbf9b16f58bd3c4333f0ea90ab634f1547) — V1
 - [review:HEM-parity-repair](https://github.com/bombadil-labs/engineering-lab/commit/9df34bfbbc166d200ba7fdc6e04364f9bfbd7456) — V1, V3
 
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 61, 'complete': 59, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
+Accepted command counts: {'claim': 62, 'complete': 59, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 11, 'exploration': 6, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
