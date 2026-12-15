@@ -2202,6 +2202,72 @@
       "source_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
       "source_task": "synthesis:review:HEM-parity-repair",
       "substrate": "Synthetic binary parity views"
+    },
+    {
+      "demonstrations": [
+        "5796fadbf9b16f58bd3c4333f0ea90ab634f1547:ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/REPORT.md",
+        "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c:ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/REPORT.md"
+      ],
+      "dependencies": [
+        "all-layer prohibition on old reinjection",
+        "bounded lifetime or explicit drain",
+        "trusted restart-safe timing",
+        "effect atomicity"
+      ],
+      "desired_capability": "Safe finite command-identity reuse under delayed duplicates and crashes",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "stale replay at inclusive deadline",
+        "late retransmission after crash",
+        "unbounded lifetime",
+        "no progress under stop"
+      ],
+      "id": "LATCH-03-retirement-fence",
+      "limitations": "Synthesis of reviewed finite model only, no new experiment or independent verdict. One sender, one reused identity, t=0..8, L=1..3, one crash, trusted monotonic clock, effect-only atomic receiver. Actual retirement enforcement, reply replay, unbounded rollover, multiple writers, external effects, measured memory, wire and latency costs remain unverified. Headline counts were visible to reviewer; not every saved witness independently replayed.",
+      "observation_control": "one sender, one reused identity, inclusive lifetime, trusted time, known durable injection boundary",
+      "obstacles": [
+        "no concrete all-layer transport guarantee",
+        "no standing independent reviewer remains",
+        "unlimited rollover and reply replay untested"
+      ],
+      "operations": [
+        "fence",
+        "drain or wait",
+        "roll over",
+        "deliver",
+        "atomic effect/membership"
+      ],
+      "performance": "Independent 45/45 cases agree, 29,499 counted alternatives, peak 726, zero projected edge mismatches, 36 unsafe/9 safe; no production performance",
+      "precision_resources": "Fence durability, all-layer lifetime/drain guarantee, wait, clock, generation persistence, rollover authority and atomic effect; measure separately",
+      "representations": [
+        "explicit injection history",
+        "latest injection tick",
+        "durable fence plus bounded lifetime",
+        "non-reused identity baseline"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "same-wire observation collision, eliminate via verified input-language restriction",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "price enforcement and lost progress separately from receiver state",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Reopen only with director-authorized independent coverage for a new exact retirement-enforcement target and a concrete transport/consumer contract covering every retransmission layer, durable generation-specific injection fence, restart/clock semantics, upper lifetime or explicit drain, atomic effects and separate cost accounting. No production implementation until those are specified."
+      ],
+      "review_verdict": null,
+      "source_commit": "3366f9f4c9c5f0aa34229a397be2a4f229bbe35f",
+      "source_task": "synthesis:review:LATCH-retirement-fence",
+      "substrate": "reviewed finite integer-tick model; concrete transport unspecified"
     }
   ],
   "events": [
@@ -3774,6 +3840,16 @@
       "task_id": "synthesis:review:LATCH-retirement-fence",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T06:27:25.738564Z",
+      "id": "E2-complete-LATCH-fence-synthesis-r157-20261215",
+      "revision": 158,
+      "source_commit": "714b97b5d88109e439520f5cc65f9c5d754ca2c5",
+      "source_path": "ops/commands/E2-complete-LATCH-fence-synthesis-r157-20261215.json",
+      "task_id": "synthesis:review:LATCH-retirement-fence",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -4760,6 +4836,22 @@
       "revision": 133,
       "schema": "engineering-receipt-v1",
       "source_commit": "34f4065e5accff5033f01ed65e30b93547996607",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-LATCH-fence-synthesis-r157-20261215": {
+      "command_blob": "e9f0e90871f64fc00e9cb3bd748abc1add5d6523",
+      "fingerprint": "e4b2a63fd6e3d62c8645e2852909294a415a86f10edcf5c74ee068b1256d5112",
+      "id": "E2-complete-LATCH-fence-synthesis-r157-20261215",
+      "recorded_at": "2026-12-15T06:27:25.738564Z",
+      "response": {
+        "result_commit": "3366f9f4c9c5f0aa34229a397be2a4f229bbe35f",
+        "status": "completed",
+        "task_id": "synthesis:review:LATCH-retirement-fence"
+      },
+      "revision": 158,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "714b97b5d88109e439520f5cc65f9c5d754ca2c5",
       "status": "accepted",
       "worker": "E2"
     },
@@ -7076,7 +7168,7 @@
       "worker": "V3"
     }
   },
-  "revision": 157,
+  "revision": 158,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13139,8 +13231,20 @@
     },
     {
       "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-LATCH-fence-synthesis-r156-20261215",
+          "claimed_at": "2026-12-15T06:25:24.733375Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T06:27:25.738564Z",
+          "expires_at": "2026-12-15T07:55:24.733375Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:25:24.733375Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T06:27:25.738564Z",
       "contributors": [
         "E1",
         "E2",
@@ -13153,19 +13257,97 @@
       "generation": 1,
       "id": "synthesis:review:LATCH-retirement-fence",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-LATCH-fence-synthesis-r156-20261215",
-        "claimed_at": "2026-12-15T06:25:24.733375Z",
-        "expires_at": "2026-12-15T07:55:24.733375Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T06:25:24.733375Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "latch",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T06:27:25.738564Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "5796fadbf9b16f58bd3c4333f0ea90ab634f1547:ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/REPORT.md",
+              "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c:ops/runs/review:LATCH-retirement-fence/V1-LATCH-fence-7f09ef70/REPORT.md"
+            ],
+            "dependencies": [
+              "all-layer prohibition on old reinjection",
+              "bounded lifetime or explicit drain",
+              "trusted restart-safe timing",
+              "effect atomicity"
+            ],
+            "desired_capability": "Safe finite command-identity reuse under delayed duplicates and crashes",
+            "failure_modes": [
+              "stale replay at inclusive deadline",
+              "late retransmission after crash",
+              "unbounded lifetime",
+              "no progress under stop"
+            ],
+            "id": "LATCH-03-retirement-fence",
+            "limitations": "Synthesis of reviewed finite model only, no new experiment or independent verdict. One sender, one reused identity, t=0..8, L=1..3, one crash, trusted monotonic clock, effect-only atomic receiver. Actual retirement enforcement, reply replay, unbounded rollover, multiple writers, external effects, measured memory, wire and latency costs remain unverified. Headline counts were visible to reviewer; not every saved witness independently replayed.",
+            "observation_control": "one sender, one reused identity, inclusive lifetime, trusted time, known durable injection boundary",
+            "obstacles": [
+              "no concrete all-layer transport guarantee",
+              "no standing independent reviewer remains",
+              "unlimited rollover and reply replay untested"
+            ],
+            "operations": [
+              "fence",
+              "drain or wait",
+              "roll over",
+              "deliver",
+              "atomic effect/membership"
+            ],
+            "performance": "Independent 45/45 cases agree, 29,499 counted alternatives, peak 726, zero projected edge mismatches, 36 unsafe/9 safe; no production performance",
+            "precision_resources": "Fence durability, all-layer lifetime/drain guarantee, wait, clock, generation persistence, rollover authority and atomic effect; measure separately",
+            "representations": [
+              "explicit injection history",
+              "latest injection tick",
+              "durable fence plus bounded lifetime",
+              "non-reused identity baseline"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "same-wire observation collision, eliminate via verified input-language restriction",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "price enforcement and lost progress separately from receiver state",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Reopen only with director-authorized independent coverage for a new exact retirement-enforcement target and a concrete transport/consumer contract covering every retransmission layer, durable generation-specific injection fence, restart/clock semantics, upper lifetime or explicit drain, atomic effects and separate cost accounting. No production implementation until those are specified."
+            ],
+            "substrate": "reviewed finite integer-tick model; concrete transport unspecified"
+          }
+        ],
+        "category": "continuation",
+        "commit": "3366f9f4c9c5f0aa34229a397be2a4f229bbe35f",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "V1 independently resolved the original shared-classifier and transition counting concern within scope; do not confuse model sufficiency with an implemented retirement guarantee. All V1/V2/V3 are now inherited contributors; park rather than laundering the continuation into a new proposal.",
+        "limitations": "Synthesis of reviewed finite model only, no new experiment or independent verdict. One sender, one reused identity, t=0..8, L=1..3, one crash, trusted monotonic clock, effect-only atomic receiver. Actual retirement enforcement, reply replay, unbounded rollover, multiple writers, external effects, measured memory, wire and latency costs remain unverified. Headline counts were visible to reviewer; not every saved witness independently replayed.",
+        "outcome": "reviewed-retirement-sufficiency-preserved-enforcement-obstacle-parked",
+        "report_path": "ops/runs/synthesis:review:LATCH-retirement-fence/E2-LATCH-fence-synthesis-r156-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:LATCH-retirement-fence/E2-LATCH-fence-synthesis-r156-20261215/RESULT.json",
+        "retry_condition": "Reopen only with director-authorized independent coverage for a new exact retirement-enforcement target and a concrete transport/consumer contract covering every retransmission layer, durable generation-specific injection fence, restart/clock semantics, upper lifetime or explicit drain, atomic effects and separate cost accounting. No production implementation until those are specified.",
+        "summary": "Preserve V1's independently upheld 45-case census, 29,499 alternatives, 726 peak cardinality, 36 unsafe/9 safe, exact projection equality and strict retirement boundary. Park because all standing reviewers contributed and physical enforcement remains unspecified.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3daff28dc2ae9f3539bc50ec7d62a35d4baf532c",
@@ -13176,5 +13358,5 @@
       "target_task": "review:LATCH-retirement-fence"
     }
   ],
-  "updated_at": "2026-12-15T06:25:24.733375Z"
+  "updated_at": "2026-12-15T06:27:25.738564Z"
 }
