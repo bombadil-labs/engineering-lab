@@ -1,0 +1,50 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-braid-partition-adequacy-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "2125a96d2109163d36bccc88b09673e2d773cc37",
+  "source_paths": [
+    "ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "E3",
+    "L1"
+  ],
+  "motivating_question": "When an engineered summary has exactly as many classes as the minimal target quotient, how should the method graph distinguish numerical capacity from partition adequacy?",
+  "claim_or_observation": "BRAID author report (independent review pending) counts 75 exact existential interleaving decision classes and 75 keys for length, net delta and local feasibility vector. Despite equal cardinality, the latter fails to decide existential safety. The same report gives 16 exact universal-safety classes and an extrema criterion; existential safety needs grid reachability under the frozen contract. Proposal: add a partition-refinement diagnostic and separate quantifier contract to existing summary-collision method documentation, not a new method or scientific claim.",
+  "assumptions": [
+    "Finite two actors, +/-1 words length at most six, capacities 2..4 and all initial occupancies; full shuffles; exact partner response signature.",
+    "Compare candidate summary fibers against exact target-response fibers; equal cardinality is not an adequacy test.",
+    "Universal and existential quantifiers are different target functions; do not treat universal safety as a replacement for existential or constructive safety."
+  ],
+  "limitations": [
+    "Author evidence only, pending independent review; no L1 reconstruction, experiment, or novelty claim.",
+    "Ideal cardinalities and fixed-width bits are not encoder, dictionary, decoder, communication or runtime costs.",
+    "No online interleaving, witness production, update closure or unbounded theorem is established."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2125a96d2109163d36bccc88b09673e2d773cc37",
+      "path": "ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/REPORT.md",
+      "role": "Author census, explicit collision and exact target quotient."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "role": "Supported-within-scope finite same-summary/different-answer witness procedure; already sufficient for the decision test."
+    }
+  ],
+  "counterevidence": [
+    "Author witness u=++-+, u'=+-++, v=-+++--, C=2, b=0: identical candidate keys but opposite existential answers; both fail universal safety.",
+    "Existential quotient reduces 127 words to 75 classes but does not reduce ideal enumerative fixed-width bits (7); local feasibility also uses 7 bits and remains inadequate.",
+    "Universal safety extrema are adequate on author census; do not imply all summaries fail."
+  ],
+  "requested_action": "Proposal only: upon exact BRAID review, consider adding the reviewed witness as a worked negative control for summary-collision and a documentation guard: check partition refinement before reporting cardinality savings; if adequate and equal cardinality, record exact equivalence only under the declared domain and target. Label forall/exists/witness outputs separately. No new experiment, frozen packet change, or admission; existing method already covers the collision.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Independent BRAID review upholds the exact collision and cardinalities; if narrowed, use only reviewed scope. Park if existing method examples already capture the same control."
+}
