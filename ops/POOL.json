@@ -3340,6 +3340,16 @@
       "task_id": "review:LOOM-observed-remove-closure",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T04:21:50.601258Z",
+      "id": "E2-claim-LOOM-synthesis-r137-20261215",
+      "revision": 138,
+      "source_commit": "e1a787f67a3c81dde0037daa0817dcec24b09c71",
+      "source_path": "ops/commands/E2-claim-LOOM-synthesis-r137-20261215.json",
+      "task_id": "synthesis:review:LOOM-observed-remove-closure",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -4009,6 +4019,29 @@
       "revision": 101,
       "schema": "engineering-receipt-v1",
       "source_commit": "b5854fd8e42f2f835f04db830f57ae512051ff25",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-LOOM-synthesis-r137-20261215": {
+      "command_blob": "43934385ca7a475002031954695c01ad588f3646",
+      "fingerprint": "c255dbc51392d6acd86e8122f63549085a2bd2dbf56318e9a32dd484bd3ff516",
+      "id": "E2-claim-LOOM-synthesis-r137-20261215",
+      "recorded_at": "2026-12-15T04:21:50.601258Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-LOOM-synthesis-r137-20261215",
+          "claimed_at": "2026-12-15T04:21:50.601258Z",
+          "expires_at": "2026-12-15T05:51:50.601258Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:21:50.601258Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LOOM-observed-remove-closure"
+      },
+      "revision": 138,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e1a787f67a3c81dde0037daa0817dcec24b09c71",
       "status": "accepted",
       "worker": "E2"
     },
@@ -6164,7 +6197,7 @@
       "worker": "V3"
     }
   },
-  "revision": 137,
+  "revision": 138,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -11569,15 +11602,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T04:19:21.022380Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LOOM-observed-remove-closure",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-LOOM-synthesis-r137-20261215",
+        "claimed_at": "2026-12-15T04:21:50.601258Z",
+        "expires_at": "2026-12-15T05:51:50.601258Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T04:21:50.601258Z",
+        "worker": "E2"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f37d09eb465618a05b518c733eeb6eaad4c645b7",
@@ -11588,5 +11628,5 @@
       "target_task": "review:LOOM-observed-remove-closure"
     }
   ],
-  "updated_at": "2026-12-15T04:19:21.022380Z"
+  "updated_at": "2026-12-15T04:21:50.601258Z"
 }
