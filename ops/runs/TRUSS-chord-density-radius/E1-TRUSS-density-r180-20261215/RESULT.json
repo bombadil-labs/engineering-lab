@@ -1,0 +1,123 @@
+{
+  "task_id": "TRUSS-chord-density-radius",
+  "attempt_id": "E1-TRUSS-density-r180-20261215",
+  "worker": "E1",
+  "target_commit": "4f519819ce78c71002b9e103aade2b44028d8021",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+  "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed.",
+  "outcome": "exact-topology-radius-frontier-with-nonmonotone-placement-counterevidence",
+  "evidence_class": "Exact finite component rank/feasibility census, positive and negative threshold certificates, direct replay and scoped prospective bound; unreviewed",
+  "commands_executed": [
+    "Read trusted main controls, pinned canonical state, scheduler alternate registration and exact accepted claim receipt",
+    "Read frozen design, research method and exchange contracts",
+    "Executed truss.js experiment() in local V8; initial incorrect even-cycle assertion stopped; corrected assertion, replayed entire census",
+    "Fetched immutable source and output to verify row count and aggregate counters"
+  ],
+  "replay_paths": [
+    "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/truss.js",
+    "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/results.json"
+  ],
+  "resource_cost": "13478 component calls, 1197678 allowed adjacency visits, 197558 certificate checks, 291 brute radius calls, 903 gap checks, 360 dense paths; no paid compute or measured RSS.",
+  "counterevidence": [
+    "Spreading exactly two chords worsens max radius by one at every tested n; smallest chord-free gap is not a sufficient predictor of repair radius.",
+    "Even bare ring loses full row rank but every erased-edge unit residual remains repairable, at n/2-1 radius.",
+    "All 1065 full-rank cases with radius >1 exhibit local obstruction despite global solvability.",
+    "Chosen positive certificates may use more edges than necessary: dense explicit 3-edge path versus tree construction up to 5 edges."
+  ],
+  "source_pins": {
+    "frozen": "4f519819ce78c71002b9e103aade2b44028d8021",
+    "claim": "c2a5886643939bb406c9c6eb678abe13f02c1a4e",
+    "receipt_observation": "aad1fae871ac7b1c2259a7973148e82c6214bacb",
+    "source": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+    "upstream_review": "f97af966174df27f6febead01a9846a2f51b05c4",
+    "experiment": "42c759575937ac4ac7219cce32048c88baada5a3"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "1c868268d569737f231903a11e94de4368bed666",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+      "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "TRUSS-01-reciprocal-fault-repair",
+      "desired_capability": "Exact reciprocal field repair under known single edge loss with bounded support radius",
+      "representations": [
+        "signless incidence",
+        "alternating component signs",
+        "tree plus odd edge correction"
+      ],
+      "operations": [
+        "component rank",
+        "monotone radius search",
+        "exact primal/dual replay"
+      ],
+      "substrate": "synthetic ring with triangle chords and dense range-two comparator",
+      "observation_control": "known erased edge and old signed weight; radius measured in original graph",
+      "performance": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+      "precision_resources": "Degree 2/3/4, topology m edges with two endpoint labels per edge, doubled integer unit certificates denominator <=2, max selected coefficient magnitude 2; separate radius, support, fault input and communication.",
+      "dependencies": [
+        "signed exact edge weights",
+        "known single erasure",
+        "original graph metric"
+      ],
+      "demonstrations": [
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/truss.js",
+        "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/results.json"
+      ],
+      "failure_modes": [
+        "Spreading exactly two chords worsens max radius by one at every tested n; smallest chord-free gap is not a sufficient predictor of repair radius.",
+        "Even bare ring loses full row rank but every erased-edge unit residual remains repairable, at n/2-1 radius.",
+        "All 1065 full-rank cases with radius >1 exhibit local obstruction despite global solvability.",
+        "Chosen positive certificates may use more edges than necessary: dense explicit 3-edge path versus tree construction up to 5 edges."
+      ],
+      "obstacles": [
+        "no priced fault acquisition or communication",
+        "not optimized topology",
+        "gap alone insufficient"
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "test component odd-cycle accessibility mechanism with exact provenance and approved continuation"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "1c868268d569737f231903a11e94de4368bed666",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+          "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output."
+        }
+      ],
+      "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+        "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output."
+      },
+      "claim": "Global field realizability does not bound repair support radius; placement can shrink chord-free gaps while worsening repair radius. Complete-read footprint may be larger still.",
+      "disposition": "Demonstrated finite engineering transfer; independent review pending; no Research Lab assignment.",
+      "source_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+      "review_commit": "f97af966174df27f6febead01a9846a2f51b05c4"
+    }
+  ]
+}
