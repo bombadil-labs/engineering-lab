@@ -1,0 +1,122 @@
+{
+  "task_id": "SPLICE-guarded-kernel",
+  "attempt_id": "E1-SPLICE-r144-20261215",
+  "worker": "E1",
+  "target_commit": "a05810c534fd3581dcea8e0ccad5422bc016e095",
+  "contributors": [
+    "E1",
+    "E3",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+  "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending.",
+  "outcome": "exact-guarded-labelled-kernel-transfer-with-duty-cycle-and-precision-counterevidence",
+  "evidence_class": "Exact finite complete labelled row equality, executable seeded backend, logical-cost ledger, unreviewed",
+  "commands_executed": [
+    "Read trusted main controls and pinned pool; scheduler peek and exact claim receipt verified",
+    "Read pinned upstream result/review, method catalog and exchange contracts",
+    "Executed splice.js experiment() in local V8; replay node splice.js"
+  ],
+  "replay_paths": [
+    "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+    "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json"
+  ],
+  "resource_cost": "507846 weighted branch/output terms; 55296 steps; 6617583 logical bit accesses/guard/conditional scans/label updates; random words separately accounted; bounded logical tables, no measured RSS or paid compute.",
+  "counterevidence": [
+    "Width-only invalid mask 3 vs valid mask 5 at L7,p1/4 gives P(next width 0) 9/256 vs 0; rotated singleton labelled rows differ.",
+    "High noise L63 fast compressed 6/3072 steps and guard-inclusive reads 776850 vs 580608 raw.",
+    "Rare noise L63 exact cache denominator 692 bits; random word savings smaller than variate savings."
+  ],
+  "source_pins": {
+    "frozen": "a05810c534fd3581dcea8e0ccad5422bc016e095",
+    "claim": "2daca8047923e8c37fa66f84887d9041c4be21db",
+    "receipt_observation": "f226931dea0e7a7d87684bfb0a51b76dc0075b0a",
+    "source": "a35fc12f47db75ee5d713ed2a722f41997b6bee1",
+    "upstream_review": "1d73feb31b96faa361cb35f4297de2482c4b1dd2",
+    "experiment": "c675781aa15df5c3bf3154bdaa1fe32bcdc3c92a",
+    "results": "2607feb1ff8cb4f69dbbc00636e849679ad6734b"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "SPLICE-01-guarded-exact-kernel",
+      "desired_capability": "Opportunistically switch between labelled compressed and raw stochastic simulator without changing full transition law",
+      "representations": [
+        "raw physical mask",
+        "labelled stride-two interval (a,k)",
+        "exact rational disturbance cache"
+      ],
+      "operations": [
+        "endpoint update",
+        "conditional nonempty mask sampling",
+        "lossless materialization",
+        "guard and reentry"
+      ],
+      "substrate": "odd-ring synthetic stochastic binary cellular automaton",
+      "observation_control": "complete labelled transition row; exact interval membership",
+      "performance": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+      "precision_resources": "Logical access, random variate and word counts, cache bit lengths; no time or word arithmetic comparison",
+      "dependencies": [
+        "odd L",
+        "restricted baseline interval closure",
+        "independent XOR disturbance",
+        "exact guard",
+        "label retained"
+      ],
+      "demonstrations": [
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json"
+      ],
+      "failure_modes": [
+        "unconditional width compression",
+        "dropping label",
+        "high noise reentry scans dominate"
+      ],
+      "obstacles": [
+        "exact sampling precision overhead",
+        "no measured physical costs",
+        "no downstream output cost"
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "concrete workload for cost-aware reentry and arithmetic cost"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient."
+        }
+      ],
+      "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient."
+      },
+      "claim": "Restricted exact stochastic quotient transfers to guarded labelled simulator with raw fallback; exact row equality survives synthetic disturbance but duty cycle and sampling precision constrain economics.",
+      "disposition": "Demonstrated synthetic transfer, engineering review pending; no assignment.",
+      "source_commit": "a35fc12f47db75ee5d713ed2a722f41997b6bee1",
+      "review_commit": "1d73feb31b96faa361cb35f4297de2482c4b1dd2"
+    }
+  ]
+}
