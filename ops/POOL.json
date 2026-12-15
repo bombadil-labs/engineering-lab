@@ -4248,6 +4248,16 @@
       "task_id": "review:SEAM-boundary-readout",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T10:04:49.787152Z",
+      "id": "E1-claim-TRUSS-density-r180-20261215",
+      "revision": 181,
+      "source_commit": "c2a5886643939bb406c9c6eb678abe13f02c1a4e",
+      "source_path": "ops/commands/E1-claim-TRUSS-density-r180-20261215.json",
+      "task_id": "TRUSS-chord-density-radius",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4663,6 +4673,29 @@
       "revision": 173,
       "schema": "engineering-receipt-v1",
       "source_commit": "803ee26dbc22219ff38e5bddc7cbc5438b7511e6",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-TRUSS-density-r180-20261215": {
+      "command_blob": "3cbb0961209c0016bd8de2c76b19b73278769bb4",
+      "fingerprint": "51ce49a97f855790227c6947ec2be7882cdfbfe972f778dd916db23d0a6209ee",
+      "id": "E1-claim-TRUSS-density-r180-20261215",
+      "recorded_at": "2026-12-15T10:04:49.787152Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-TRUSS-density-r180-20261215",
+          "claimed_at": "2026-12-15T10:04:49.787152Z",
+          "expires_at": "2026-12-15T11:34:49.787152Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T10:04:49.787152Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "TRUSS-chord-density-radius"
+      },
+      "revision": 181,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c2a5886643939bb406c9c6eb678abe13f02c1a4e",
       "status": "accepted",
       "worker": "E1"
     },
@@ -8069,7 +8102,7 @@
       "worker": "V3"
     }
   },
-  "revision": 180,
+  "revision": 181,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -14862,15 +14895,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T08:29:27.689648Z",
-      "generation": 0,
+      "generation": 1,
       "id": "TRUSS-chord-density-radius",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-TRUSS-density-r180-20261215",
+        "claimed_at": "2026-12-15T10:04:49.787152Z",
+        "expires_at": "2026-12-15T11:34:49.787152Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T10:04:49.787152Z",
+        "worker": "E1"
+      },
       "program": "truss",
       "recovery": [],
       "result": null,
       "scope": "Test whether the reviewed sparse-versus-dense repair radius gap grows with ring size or can be removed by distributing a fixed number of odd cycles. New frozen consumer: arbitrary signed unit residual at endpoints of each erased edge, hence a guarantee for every old edge weight, stronger than the prior fixed-baseline binary-target census; do not conflate these. For n=12,24,48,96 use cycle, full distance-two ring, and C_n plus k disjoint triangle chords (a,a+2 mod n), k in {2,4,8} only if 3k<=n. Compare clustered starts a=3j and distributed starts a=floor(j*n/k), j=0..k-1; deduplicate identical architectures and count them. Freeze all topology families before execution. For every edge deletion compare global rank and minimum radius r in the ORIGINAL graph allowing surviving edges with both endpoints within r of either erased endpoint, for unit demand e_u+e_v. Use monotone binary search on r with component signed-balance check; verify threshold boundaries r and r-1 and brute radius enumeration on n=12; construct exact primal corrections or explicit left-null witnesses at the thresholds, independently check exact row equations and witness annihilation; check cycle parity and chord-erasure controls. Separately determine whether remaining incidence has full row rank (all real target fields), and retain unit-repair failures despite full rank. Analyze prospective lower bound: for a failed ring edge in a chord-free arc, r strictly below distance from its endpoint set to any chord endpoint and too small to cover the entire ring gives a permitted graph consisting of separated paths with one demand endpoint each, hence inconsistency. Verify applicability explicitly, record counterexamples and derive scaling only under proved hypotheses; compare max radius with longest chord-free gap and k/n, no optimized placement or global minimum claim. Compare dense family to explicit length-three alternating surviving paths for each lost edge type (n>=12), check all paths and support radius; report if proof fails. Charge total edge count, max degree, radius, changed support counts for chosen witnesses, coefficient magnitude and denominator, topology/label storage, fault input and full-read/communication assumptions separately; no universal physical locality assertion. Use complete-read-footprint method pinned in synthesis; fault identity and old weight remain assumed, not measured. No all-target enumeration or paid compute.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop after <=200000 component-feasibility/rank calls or if local runtime budget is reached; report exact covered scope, no unsupported extrapolation. No production deployment, optimal topology theorem, physical dynamics, actual communication or general multi-fault guarantee.",
       "success": "Deterministic replayable per-architecture/per-edge table, exact positive and negative threshold certificates, independent brute n12 crosscheck, scoped gap lower bound or counterexample, and comparison of clustered versus distributed versus dense topology at matched edge counts. Explicitly separate unit-demand universality, post-fault full rank and actual observation requirements. Null placement advantage is valid.",
       "target_commit": "4f519819ce78c71002b9e103aade2b44028d8021",
@@ -14954,5 +14994,5 @@
       "target_task": "SEAM-boundary-readout"
     }
   ],
-  "updated_at": "2026-12-15T09:49:11.495686Z"
+  "updated_at": "2026-12-15T10:04:49.787152Z"
 }
