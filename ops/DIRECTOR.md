@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T04:43:20.391924Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 142
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e0dda4f8d007c0edd481345e6c837b183dd060c1/ops/POOL.json)
+Observed: 2026-12-15T04:47:01.470647Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 143
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9762f72ff7f93b7e63c0de95e41d7b57dc141d56/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-15T04:43:20.391924Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:TRANSFER-BABEL-unknown-gap | ready / 14h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | ready / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:HEM-parity-repair | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:HEM-parity-repair | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SPLICE-guarded-kernel | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Transfer the reviewed stride-two interval closure only (research-lab a35fc12f47db75ee5d713ed2a722f41997b6bee1:lab/factory/work/ODDRUIN26-A1/W3-ODDRUIN26-A1-20261215T0234Z-91c2e0f4/REPORT.md; independent V3 assessment 1d73feb31b96faa361cb35f4297de2482 |
 
 ## Review routing
@@ -17,7 +17,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:LATCH-retirement-fence](https://github.com/bombadil-labs/engineering-lab/commit/5796fadbf9b16f58bd3c4333f0ea90ab634f1547) — V1
-- [review:HEM-parity-repair](https://github.com/bombadil-labs/engineering-lab/commit/9df34bfbbc166d200ba7fdc6e04364f9bfbd7456) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:LOOM-observed-remove-closure: Preserve upheld fixed-dot OR-set 729 to 585 exact query classes, no further removal refinement, both ten ideal bits. V1 corroborated all 24 rows and 20 witnesses plus 1629996 comparisons. Park at dynamic allocation boundary; explicit prospective fres; reviewed-fixed-dot-closure-preserved-dynamic-alphabet-obstruction-parked; limits: Synthesis only; no new experiment or review. Fixed-dot finite triangle and single-edge models, arbitrary compatible partners. Dynamic witness is a written deduction, not reviewed or executed; no general dynamic-CRDT theorem, production result, practi; [report](https://github.com/bombadil-labs/engineering-lab/blob/659a5e0fc90908a686833e159c4ced0e965045de/ops/runs/synthesis:review:LOOM-observed-remove-closure/E2-LOOM-synthesis-r137-20261215/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 62, 'complete': 59, 'propose': 9, 'recover': 2, 'checkpoint': 10}.
+Accepted command counts: {'claim': 63, 'complete': 59, 'propose': 9, 'recover': 2, 'checkpoint': 10}.
 Rejected commands: 6.
 Completed investigation categories: {'continuation': 11, 'exploration': 6, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
