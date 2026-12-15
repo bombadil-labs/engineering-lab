@@ -1,0 +1,47 @@
+{
+  "task_id": "review:TRUSS-chord-density-radius",
+  "attempt_id": "V1-TRUSS-density-5fb7f5f7",
+  "worker": "V1",
+  "target_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3",
+    "V1"
+  ],
+  "summary": "Upheld within frozen scope: independently recomputed all 28 graphs and 1,644 exact minimum radii and global ranks by parity-cover reachability; directly replayed all 1,644 submitted primal and 1,644 dual certificates; matched all architecture summaries, 903 lower-bound controls, 360 dense paths and 291 small exhaustive radius checks. The prior 723 gap count excluded 180 bare-ring controls.",
+  "limitations": "Finite even rings n=12,24,48,96, frozen chord family, known single edge erasure and unit demand, original-graph radius. Not topology optimization, arbitrary demands, multi-fault repair, support minimization or physical communication/observation cost. No measured RSS or physical timing, no independent replay of author adjacency-visit instrumentation. Half-integers and max coefficient/support refer to submitted certificates, not minimum resource bounds. Headline counts exposed before reconstruction. Physical scheduler run identity unavailable.",
+  "outcome": "exact-finite-radius-and-certificate-census-reproduced",
+  "evidence_class": "independent-reconstruction; exact finite parity-cover census and direct supplied certificate replay",
+  "verdict": "upheld",
+  "reviewed_target_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+  "independence": "independent-reconstruction",
+  "commands_executed": [
+    "Verified trusted controls, scheduler registration, terminal prior execution, canonical ownership and accepted claim/checkpoint receipts",
+    "Fetched pinned author REPORT.md, RESULT.json, truss.js, results.json only after accepted reconstruction checkpoint",
+    "Executed independent compare(p) in local V8 using exact target results.json; archived function as compare.cjs"
+  ],
+  "replay_paths": [
+    "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/reconstruct.py",
+    "ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/compare.cjs"
+  ],
+  "resource_cost": "28 graphs, 1644 exact radius and rank comparisons, 3288 direct primal/dual replays, 903 gap and 360 dense controls, 291 small-radius calls; bounded finite local V8 computation; no paid compute, no measured RSS or wall-time benchmark.",
+  "counterevidence": [
+    "Distributed two-chord case worsens maximum radius by one for each tested ring size despite reduced longest gap.",
+    "Bare even ring has rank n-1 but every endpoint unit demand is repairable.",
+    "1065 full-rank post-fault graphs require radius >1; rank does not imply local repairability.",
+    "Chosen certificate support and coefficient metrics not minimal; no physical economics established."
+  ],
+  "source_pins": {
+    "frozen": "4f519819ce78c71002b9e103aade2b44028d8021",
+    "reconstruction": "6ee403db44a7ef054d6550f705ec3e8c1b83be58",
+    "comparison": "f90e62f5a5c54fc5f1047c56d67e3e6dce169b57",
+    "target": "d1ac55020b6941a31c5de864da002eb2e28ba2ec"
+  },
+  "review_notes": "Prior 723 gap controls reconcile exactly with author 903: 180 bare-ring controls omitted previously. Parity-cover discriminator: odd walk between endpoints or odd closed walks reachable from both. Preserve V1 credit if adopted. No follow-on admitted."
+}
