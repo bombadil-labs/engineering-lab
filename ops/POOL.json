@@ -3678,6 +3678,16 @@
       "task_id": "review:HEM-parity-repair",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T06:10:15.697296Z",
+      "id": "E1-claim-HEM-synthesis-r153-20261215",
+      "revision": 154,
+      "source_commit": "6919652c8b66c115db24958dc514bdc0083eb248",
+      "source_path": "ops/commands/E1-claim-HEM-synthesis-r153-20261215.json",
+      "task_id": "synthesis:review:HEM-parity-repair",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -3725,6 +3735,29 @@
       "revision": 135,
       "schema": "engineering-receipt-v1",
       "source_commit": "4a6a0ed4dc24f1c729396f5cb8de67931ed18287",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-HEM-synthesis-r153-20261215": {
+      "command_blob": "7f9dfbea993c609b7fce1cae32f76349d1b3baae",
+      "fingerprint": "f4f9d8943d6a59348a4cbb3fe8c12ed08b928ab91ae11dfe2bee40c45f2c0d0b",
+      "id": "E1-claim-HEM-synthesis-r153-20261215",
+      "recorded_at": "2026-12-15T06:10:15.697296Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-HEM-synthesis-r153-20261215",
+          "claimed_at": "2026-12-15T06:10:15.697296Z",
+          "expires_at": "2026-12-15T07:40:15.697296Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:10:15.697296Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:HEM-parity-repair"
+      },
+      "revision": 154,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6919652c8b66c115db24958dc514bdc0083eb248",
       "status": "accepted",
       "worker": "E1"
     },
@@ -6890,7 +6923,7 @@
       "worker": "V3"
     }
   },
-  "revision": 153,
+  "revision": 154,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12787,15 +12820,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T05:53:12.679109Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:HEM-parity-repair",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-HEM-synthesis-r153-20261215",
+        "claimed_at": "2026-12-15T06:10:15.697296Z",
+        "expires_at": "2026-12-15T07:40:15.697296Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T06:10:15.697296Z",
+        "worker": "E1"
+      },
       "program": "hem",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "ede2200b8e3f23595f76ee693b940c2f84e9f287",
@@ -12806,5 +12846,5 @@
       "target_task": "review:HEM-parity-repair"
     }
   ],
-  "updated_at": "2026-12-15T05:53:12.679109Z"
+  "updated_at": "2026-12-15T06:10:15.697296Z"
 }
