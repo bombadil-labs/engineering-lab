@@ -1911,5 +1911,61 @@
     "source_commit": "5796fadbf9b16f58bd3c4333f0ea90ab634f1547",
     "source_task": "LATCH-retirement-fence",
     "substrate": "finite integer-tick authenticated one-sender model"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+      "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/results.json"
+    ],
+    "dependencies": [
+      "arity <=3",
+      "nonnegative integer weights",
+      "at least two fixed coordinates per ternary row"
+    ],
+    "desired_capability": "Minimum weighted visible coordinate recourse after mandatory source edit with protected view rows",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "ordinary pair cut cannot directly express offset XOR triple",
+      "infeasible protected x0",
+      "fewer branches need not reduce scans"
+    ],
+    "id": "HEM-01-protected-parity-repair",
+    "limitations": "Synthetic binary parity rows of arity <=3, n=4,6,8,10,12, one mandatory bit, protected zero changes, nonnegative integer weights; fixed LCG fixtures, no multi-edit, no general hardness or asymptotic speed claim, no hardware/timing/RSS benchmark. Greedy boundary not proven minimum. Independent review pending.",
+    "observation_control": "named protected zero-change rows, mandatory x0=1",
+    "obstacles": [
+      "selection overhead",
+      "no real view benchmark",
+      "greedy not optimal"
+    ],
+    "operations": [
+      "exhaustive assignment",
+      "max flow/min cut",
+      "enumerate fixed boundary bits",
+      "direct replay"
+    ],
+    "performance": "125 main parity-view fixtures: 95 feasible/30 infeasible, every applicable pure and hybrid cut optimum matches exhaustive oracle, all branch flow/cut certificates and row replays pass. Greedy 1465 vs 12585 branches, but 103524 vs 77217 BFS scans; two named controls and non-submodular triple witness.",
+    "precision_resources": "Separate boundary selection, enumerated branches, graph vertices/arcs, scans, augmentations, output writes; n-bit witness; no time comparison",
+    "representations": [
+      "binary source-change vector",
+      "parity incidence rows",
+      "conditioned boundary plus ordinary cut"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate boundary search, branch enumeration, graph construction, flow work and output writes; avoid unpriced speedup.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "concrete view workload and cost-aware selector"
+    ],
+    "review_verdict": null,
+    "source_commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+    "source_task": "HEM-parity-repair",
+    "substrate": "synthetic parity materialized views"
   }
 ]
