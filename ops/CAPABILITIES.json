@@ -3434,5 +3434,63 @@
     "source_commit": "724168815c54a723a521307b91a329064f409319",
     "source_task": "synthesis:review:ANVIL-incidence-compiler",
     "substrate": "Rule 90 fixed quadratic finite-local full shift; separately verified finite ring alias controls"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/matched-results.json",
+      "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-777-results.json",
+      "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-1277-results.json"
+    ],
+    "dependencies": [
+      "exact integer inputs",
+      "fixed lattice",
+      "output contract",
+      "independent review"
+    ],
+    "desired_capability": "Exact integer reachability and verified constructive witness under workload-sensitive representation choice",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "rational or Gram-only summary misses arithmetic",
+      "bounded coefficient constraints require separate test",
+      "aggregate crossover is instance dependent",
+      "direct solver not optimal"
+    ],
+    "id": "LINT-01-integer-reachability",
+    "limitations": "Finite deterministic partial evidence; no physical performance or general dimension claim.",
+    "observation_control": "fixed matrix, same query prefixes 1/7/49; matched construction separate from membership",
+    "obstacles": [
+      "1431 original matrices and 11 controls omitted at resource cap",
+      "independent review pending"
+    ],
+    "operations": [
+      "rank/index membership",
+      "basis compilation",
+      "witness construction and replay",
+      "one-shot residue enumeration"
+    ],
+    "performance": "Matched C vs D construction 0/50, 5/50, 50/50 strict wins at 1/7/49 queries; 917 additional B/C census matrices exact agreement.",
+    "precision_resources": "9968215 charged logical units continuation, separate older ledger; physical RSS/latency unknown",
+    "representations": [
+      "rational span",
+      "rank/minor gcd",
+      "tracked triangular integer basis",
+      "one-shot Cramer/Bezout"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Retained exact integer lattice information supports arithmetic feasibility; tracked basis adds construction and workload-dependent amortization.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+      }
+    ],
+    "retry_conditions": [
+      "independent review and fresh bounded admission from 1694"
+    ],
+    "review_verdict": null,
+    "source_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
+    "source_task": "LINT-matched-construction",
+    "substrate": "fixed labelled integer 2D outputs, 2 or 3 actuators, unbounded signed coefficients"
   }
 ]
