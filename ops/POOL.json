@@ -3551,6 +3551,74 @@
       "source_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
       "source_task": "synthesis:review:FACET-native-law-readout",
       "substrate": "finite labelled affine laws Z/(2^k), k=3..6 reviewed finite evidence"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.js",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.json",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.js",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.json"
+      ],
+      "dependencies": [
+        "exact transition oracle",
+        "fixed normalized probe interface",
+        "public remaining budget",
+        "root-specific initialization"
+      ],
+      "desired_capability": "Root-specific exact adaptive diagnosis with minimum reachable raw live state machinery at fixed optimum observation depth",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "naive exact frontier retry exhausts budget",
+        "greedy ties exact local",
+        "no live quotient mergers",
+        "terminal cost tradeoff"
+      ],
+      "id": "PRISM-root-policy-frontier",
+      "limitations": "Deterministic finite prefix, not complete census or general theorem. Exact raw objective, not quotient minimum; stored witness examples not every table. Brute shares oracle; physical memory and latency unmeasured. Failed naive retry consumed 3M; only full rows credited. Independent review outstanding.",
+      "observation_control": "At most one adversarial response flip; repeat probes; optimum root horizon five on matched prefix",
+      "obstacles": [
+        "80 unresolved interfaces",
+        "no independent reconstruction yet",
+        "no measured storage or runtime"
+      ],
+      "operations": [
+        "minimax",
+        "joint action selection",
+        "union frontier DP",
+        "prefix dedup",
+        "labelled replay"
+      ],
+      "performance": "Bounded 82/162 interfaces, 37 feasible matched roots q=5. Raw live smallest/largest/greedy/local/slack 552/523/518/518/483. Slack improves local in 35/37, greedy ties exact local in all 37, no live quotient mergers. 5476 physical-response simulations and 137 shared-oracle brute controls passed. Hard cap exhausted; 80 unresolved, cursor 96.",
+      "precision_resources": "10M charged logical units; 82 matched interfaces; counts of probe/child/terminal/init entries separate; no measured physical cost.",
+      "representations": [
+        "exact two masks",
+        "public-budget frontier",
+        "partial-union mask",
+        "compiled labelled class table"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact partial-union and controller signature collisions",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price observation and synthesis/controller separately",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "independent review then separately authorized bounded suffix or certified lower bound"
+      ],
+      "review_verdict": null,
+      "source_commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+      "source_task": "PRISM-root-policy-frontier",
+      "substrate": "Finite four-label nondestructive binary probe interface"
     }
   ],
   "events": [
@@ -6133,6 +6201,16 @@
       "task_id": "synthesis:review:FACET-native-law-readout",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T23:41:25.240653Z",
+      "id": "E3-complete-PRISM-root-r258-20261215",
+      "revision": 259,
+      "source_commit": "9dffed97ca127b6ebfea29025833068a522c2242",
+      "source_path": "ops/commands/E3-complete-PRISM-root-r258-20261215.json",
+      "task_id": "PRISM-root-policy-frontier",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -9237,6 +9315,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-PRISM-root-r258-20261215": {
+      "command_blob": "3e21ba138a029547f052f6081836f5df4933962d",
+      "fingerprint": "f5b9fd86ac3a78efc487da9247e5abcd51706fede45e119cacf7c6860469abc2",
+      "id": "E3-complete-PRISM-root-r258-20261215",
+      "recorded_at": "2026-12-15T23:41:25.240653Z",
+      "response": {
+        "result_commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+        "status": "completed",
+        "task_id": "PRISM-root-policy-frontier"
+      },
+      "revision": 259,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9dffed97ca127b6ebfea29025833068a522c2242",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-PRISM-synthesis-r160-20261215": {
       "command_blob": "c56d2a475072d5b80331ffe69d5e0d8696120ed8",
       "fingerprint": "f2993526030175017d73e4896894821d45ea69235920658d1ab41e411ad65b22",
@@ -11685,7 +11779,7 @@
       "worker": "V3"
     }
   },
-  "revision": 258,
+  "revision": 259,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20934,8 +21028,26 @@
     },
     {
       "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PRISM-root-r252-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/ROOT-PREFIX-CHECKPOINT.md",
+              "commit": "68e466aa43f6f07e98756f5c6f7dcf08cfa6e8cd"
+            }
+          ],
+          "claimed_at": "2026-12-15T22:42:57.397329Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T23:41:25.240653Z",
+          "expires_at": "2026-12-16T00:15:09.046780Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T22:45:09.046780Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T23:41:25.240653Z",
       "contributors": [
         "E1",
         "E2",
@@ -20947,25 +21059,97 @@
       "generation": 1,
       "id": "PRISM-root-policy-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-PRISM-root-r252-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/ROOT-PREFIX-CHECKPOINT.md",
-            "commit": "68e466aa43f6f07e98756f5c6f7dcf08cfa6e8cd"
-          }
-        ],
-        "claimed_at": "2026-12-15T22:42:57.397329Z",
-        "expires_at": "2026-12-16T00:15:09.046780Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T22:45:09.046780Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T23:41:25.240653Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.js",
+              "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-prefix.json",
+              "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.js",
+              "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/root-resume.json"
+            ],
+            "dependencies": [
+              "exact transition oracle",
+              "fixed normalized probe interface",
+              "public remaining budget",
+              "root-specific initialization"
+            ],
+            "desired_capability": "Root-specific exact adaptive diagnosis with minimum reachable raw live state machinery at fixed optimum observation depth",
+            "failure_modes": [
+              "naive exact frontier retry exhausts budget",
+              "greedy ties exact local",
+              "no live quotient mergers",
+              "terminal cost tradeoff"
+            ],
+            "id": "PRISM-root-policy-frontier",
+            "limitations": "Deterministic finite prefix, not complete census or general theorem. Exact raw objective, not quotient minimum; stored witness examples not every table. Brute shares oracle; physical memory and latency unmeasured. Failed naive retry consumed 3M; only full rows credited. Independent review outstanding.",
+            "observation_control": "At most one adversarial response flip; repeat probes; optimum root horizon five on matched prefix",
+            "obstacles": [
+              "80 unresolved interfaces",
+              "no independent reconstruction yet",
+              "no measured storage or runtime"
+            ],
+            "operations": [
+              "minimax",
+              "joint action selection",
+              "union frontier DP",
+              "prefix dedup",
+              "labelled replay"
+            ],
+            "performance": "Bounded 82/162 interfaces, 37 feasible matched roots q=5. Raw live smallest/largest/greedy/local/slack 552/523/518/518/483. Slack improves local in 35/37, greedy ties exact local in all 37, no live quotient mergers. 5476 physical-response simulations and 137 shared-oracle brute controls passed. Hard cap exhausted; 80 unresolved, cursor 96.",
+            "precision_resources": "10M charged logical units; 82 matched interfaces; counts of probe/child/terminal/init entries separate; no measured physical cost.",
+            "representations": [
+              "exact two masks",
+              "public-budget frontier",
+              "partial-union mask",
+              "compiled labelled class table"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact partial-union and controller signature collisions",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price observation and synthesis/controller separately",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "independent review then separately authorized bounded suffix or certified lower bound"
+            ],
+            "substrate": "Finite four-label nondestructive binary probe interface"
+          }
+        ],
+        "category": "continuation",
+        "commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Deterministic finite prefix, not complete census or general theorem. Exact raw objective, not quotient minimum; stored witness examples not every table. Brute shares oracle; physical memory and latency unmeasured. Failed naive retry consumed 3M; only full rows credited. Independent review outstanding.",
+        "outcome": "bounded-partial-resource-exhaustion",
+        "report_path": "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/REPORT.md",
+        "result_path": "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Bounded 82/162 interfaces, 37 feasible matched roots q=5. Raw live smallest/largest/greedy/local/slack 552/523/518/518/483. Slack improves local in 35/37, greedy ties exact local in all 37, no live quotient mergers. 5476 physical-response simulations and 137 shared-oracle brute controls passed. Hard cap exhausted; 80 unresolved, cursor 96.",
+        "worker": "E3"
+      },
       "scope": "Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial response flip, repeated nondestructive binary probes. Preserve prior 90 feasible roots and original d=6 replay separately. New matched horizon q(root), infeasible roots explicit FAIL. Compare smallest/largest locally depth-optimal tie, greedy next-live-frontier-size joint choice (lex tie), exact frontier DP for locally depth-optimal actions and separately any feasible action within root optimum horizon. Enumerate joint action assignments over distinct live states at each remaining budget; union legal live children, terminate singleton with actual label, impossible response EMPTY. Exact raw live-node recurrence cost(F,d)=|F_live|+min cost(union live children,d-1), terminal label entries separate. Deduplicate exact frontier vectors only for raw-node objective; retain lex witness. No global quotient-minimum claim: bottom-up labelled probe/child signatures of resulting witnesses compared separately. Small independent brute policy enumeration on <=2-probe interfaces or <=3 active states and <=3 remaining calls; small direct response-path checks. Replay compiled selected table for every possible hidden label and flip placement including none; verify actual labels, worst-case q(root), no raw-mask runtime side channel, explicit impossible branch. Price root initialization, raw/quotient live nodes, labelled terminal nodes, transition entries, depth, synthesis and verification separately. Compare exact only matched completed roots; preserve deterministic prefix and unresolved frontier. Method pins summary-collision and explicit-cost-minimax at 34f69a276fae6de7bf5d11108f78b7d4b72eb098. V1 preliminary candidate subject to actual overlap; do not bypass provenance.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard precharge combined 10M explicit search/transition/union/signature/verification primitives, 128 MiB logical payload or inability to bound it, first unresolved correctness discrepancy or frozen schedule completion. Preserve prefix and exact cursor. No paid compute or physical deployment.",
       "success": "Reproducible exact root-only controllers and raw-frontier minima where search finishes, matched tie and slack comparisons, independent small brute controls and all label/flip replays; negative or bounded partial result useful.",
       "target_commit": "588a149696b674522ebe25fd9e0d1c5e15e5d31f",
@@ -21625,7 +21809,37 @@
         "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md",
         "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-15T23:41:25.240653Z",
+      "generation": 0,
+      "id": "review:PRISM-root-policy-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "prism",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
+      "target_paths": [
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/REPORT.md",
+        "ops/runs/PRISM-root-policy-frontier/E3-PRISM-root-r252-20261215/RESULT.json"
+      ],
+      "target_task": "PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-15T23:31:27.075842Z"
+  "updated_at": "2026-12-15T23:41:25.240653Z"
 }
