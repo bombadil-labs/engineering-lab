@@ -1,14 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T16:43:25.588620Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 217
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/899e2dc0f5173b5d9834dd4bd90802da04fbc816/ops/POOL.json)
+Observed: 2026-12-15T17:04:05.533933Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 218
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/86a66407a4bd4b94ae06b1bb97a7ba1198e6b6ff/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 26h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PRISM-policy-quotient | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Frozen continuation of 3a25cf37f69141440c9093bacba5962775a2eb48, original a2fcf23644fed3c284e5d6296be0cd645ccae893. Four hidden states, nondestructive binary probes, at most one adversarial flip, repeats allowed, d=0..6 public remaining calls. Exhaus |
-| review:ANVIL-quadratic-observer | running / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| PRISM-policy-quotient | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Frozen continuation of 3a25cf37f69141440c9093bacba5962775a2eb48, original a2fcf23644fed3c284e5d6296be0cd645ccae893. Four hidden states, nondestructive binary probes, at most one adversarial flip, repeats allowed, d=0..6 public remaining calls. Exhaus |
+| review:ANVIL-quadratic-observer | running / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| LINT-integer-reachability | ready / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Source lead: retained-lattice-index, research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0, definition 476c69529041663d901384ba968f04a |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -36,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 91, 'complete': 86, 'propose': 12, 'recover': 2, 'checkpoint': 25, 'recover_complete': 1}.
+Accepted command counts: {'claim': 91, 'complete': 86, 'propose': 13, 'recover': 2, 'checkpoint': 25, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 13, 'exploration': 9, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
