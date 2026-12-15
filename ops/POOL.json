@@ -5034,6 +5034,16 @@
       "task_id": "review:ANVIL-quadratic-observer",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T16:28:12.352909Z",
+      "id": "E2-claim-SPLICE-reentry-synthesis-r213-20261215",
+      "revision": 214,
+      "source_commit": "e559c1e9e68869e43c503faca421dd0f7504fb3b",
+      "source_path": "ops/commands/E2-claim-SPLICE-reentry-synthesis-r213-20261215.json",
+      "task_id": "synthesis:review:SPLICE-reentry-economics",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -6412,6 +6422,29 @@
       "schema": "engineering-receipt-v1",
       "source_commit": "d8a6ee8943360939b2b8196b4eeceaec466d77c5",
       "status": "rejected",
+      "worker": "E2"
+    },
+    "E2-claim-SPLICE-reentry-synthesis-r213-20261215": {
+      "command_blob": "11a9a45bfb2f574f359a7c005175cac64d705d64",
+      "fingerprint": "d2ada7f8dd0250b5092b321616236c7d347cdd1f5bc933b1be1f89f39ae993ff",
+      "id": "E2-claim-SPLICE-reentry-synthesis-r213-20261215",
+      "recorded_at": "2026-12-15T16:28:12.352909Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SPLICE-reentry-synthesis-r213-20261215",
+          "claimed_at": "2026-12-15T16:28:12.352909Z",
+          "expires_at": "2026-12-15T17:58:12.352909Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T16:28:12.352909Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SPLICE-reentry-economics"
+      },
+      "revision": 214,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e559c1e9e68869e43c503faca421dd0f7504fb3b",
+      "status": "accepted",
       "worker": "E2"
     },
     "E2-claim-TRUSS-density-synthesis-r195-20261215": {
@@ -9605,7 +9638,7 @@
       "worker": "V3"
     }
   },
-  "revision": 213,
+  "revision": 214,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -17722,15 +17755,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T14:32:39.738767Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SPLICE-reentry-economics",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SPLICE-reentry-synthesis-r213-20261215",
+        "claimed_at": "2026-12-15T16:28:12.352909Z",
+        "expires_at": "2026-12-15T17:58:12.352909Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T16:28:12.352909Z",
+        "worker": "E2"
+      },
       "program": "splice",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "cf4d30e8803cb583769bb8114ad63f656fc3e46d",
@@ -17812,5 +17852,5 @@
       "target_task": "ANVIL-quadratic-observer"
     }
   ],
-  "updated_at": "2026-12-15T16:12:57.384375Z"
+  "updated_at": "2026-12-15T16:28:12.352909Z"
 }
