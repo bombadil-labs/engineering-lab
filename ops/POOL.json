@@ -4497,6 +4497,16 @@
       "task_id": "synthesis:review:SEAM-boundary-readout",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T11:17:37.287302Z",
+      "id": "V1-claim-TRUSS-density-5fb7f5f7",
+      "revision": 189,
+      "source_commit": "d683789ac10356d83325551e9c5d038777ddeb02",
+      "source_path": "ops/commands/V1-claim-TRUSS-density-5fb7f5f7.json",
+      "task_id": "review:TRUSS-chord-density-radius",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -7249,6 +7259,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-TRUSS-density-5fb7f5f7": {
+      "command_blob": "102fee9312d158ccb378489cd1eaf2797b840526",
+      "fingerprint": "13fb5bebc25f995ff1b1816e006d7d89d1aa32b3c1d03432081624b19a8ac54c",
+      "id": "V1-claim-TRUSS-density-5fb7f5f7",
+      "recorded_at": "2026-12-15T11:17:37.287302Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-TRUSS-density-5fb7f5f7",
+          "claimed_at": "2026-12-15T11:17:37.287302Z",
+          "expires_at": "2026-12-15T12:47:37.287302Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T11:17:37.287302Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:TRUSS-chord-density-radius"
+      },
+      "revision": 189,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d683789ac10356d83325551e9c5d038777ddeb02",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-BRAID-r123-20261215T0212Z": {
       "command_blob": "42425cc15f75462f34920088d0c380b7d3e86e9e",
       "fingerprint": "bc0ca6275ac3b9c565bc42be4f63216d1d5d2c2dd04f7bb67d78e6a8dcd3777e",
@@ -8479,7 +8512,7 @@
       "worker": "V3"
     }
   },
-  "revision": 188,
+  "revision": 189,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15522,15 +15555,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T10:08:06.764668Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:TRUSS-chord-density-radius",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-TRUSS-density-5fb7f5f7",
+        "claimed_at": "2026-12-15T11:17:37.287302Z",
+        "expires_at": "2026-12-15T12:47:37.287302Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T11:17:37.287302Z",
+        "worker": "V1"
+      },
       "program": "truss",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
@@ -15815,5 +15855,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T11:05:57.718012Z"
+  "updated_at": "2026-12-15T11:17:37.287302Z"
 }
