@@ -1784,6 +1784,67 @@
       "source_commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
       "source_task": "synthesis:review:BRAID-buffer-interleaving",
       "substrate": "finite two-actor unit-event buffer"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/results.json"
+      ],
+      "dependencies": [
+        "known response matrix",
+        "state unchanged",
+        "bounded adversarial errors"
+      ],
+      "desired_capability": "Exact bounded diagnostic identification under at most one adversarial response flip",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "union-only remaining feasibility collision",
+        "some distinct rows exceed both budgets",
+        "duplicate rows cannot identify"
+      ],
+      "id": "PRISM-01-adaptive-fault-diagnosis",
+      "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending.",
+      "observation_control": "nondestructive probes with repeats, one adversarial flip across path",
+      "obstacles": [
+        "controller realization cost unmeasured",
+        "general quotient and higher error budgets untested"
+      ],
+      "operations": [
+        "fixed multiset",
+        "adaptive binary probe selection",
+        "mask transition"
+      ],
+      "performance": "All 65536 matrices; 16128 noiseless and 36960 noisy strict gains; 16128 noisy fixed >6 but adaptive 5",
+      "precision_resources": "1 unit per probe call; four probes; witness policy node counts and fixed codebook size separately, exact logical working bounds",
+      "representations": [
+        "fixed response codebook",
+        "disjoint zero/spent-error hypothesis masks",
+        "support-only negative control"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Same hypothesis support, different remaining feasibility",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact worst-case call minimax with separate controller costs",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "test policy-preserving controller quotient"
+      ],
+      "review_verdict": null,
+      "source_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+      "source_task": "PRISM-diagnostic-frontier",
+      "substrate": "four-state four-probe Boolean response matrix"
     }
   ],
   "events": [
@@ -3066,6 +3127,16 @@
       "task_id": "PRISM-diagnostic-frontier",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T03:05:33.268052Z",
+      "id": "E1-complete-PRISM-r128-20261215",
+      "revision": 129,
+      "source_commit": "5e9200e507d3749d7b67b96a66d94cece7f899e9",
+      "source_path": "ops/commands/E1-complete-PRISM-r128-20261215.json",
+      "task_id": "PRISM-diagnostic-frontier",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -3494,6 +3565,22 @@
       "revision": 60,
       "schema": "engineering-receipt-v1",
       "source_commit": "5ca51c952313025d3b7a926467c5abf8100da85f",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-PRISM-r128-20261215": {
+      "command_blob": "476ef5c90ed6b6349d57d0b9684439a8ec3dd7d7",
+      "fingerprint": "a74547c4e75555dd6bed45514b080438f81f963034d56fea6d5f66e4f075829d",
+      "id": "E1-complete-PRISM-r128-20261215",
+      "recorded_at": "2026-12-15T03:05:33.268052Z",
+      "response": {
+        "result_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+        "status": "completed",
+        "task_id": "PRISM-diagnostic-frontier"
+      },
+      "revision": 129,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5e9200e507d3749d7b67b96a66d94cece7f899e9",
       "status": "accepted",
       "worker": "E1"
     },
@@ -5713,7 +5800,7 @@
       "worker": "V3"
     }
   },
-  "revision": 128,
+  "revision": 129,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9947,9 +10034,20 @@
           "progress_at": "2026-12-14T23:20:22.513224Z",
           "recovered_by": "E2",
           "worker": "E2"
+        },
+        {
+          "attempt_id": "E1-PRISM-r127-20261215",
+          "claimed_at": "2026-12-15T03:03:04.869698Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T03:05:33.268052Z",
+          "expires_at": "2026-12-15T04:33:04.869698Z",
+          "generation": 3,
+          "progress_at": "2026-12-15T03:03:04.869698Z",
+          "worker": "E1"
         }
       ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T03:05:33.268052Z",
       "contributors": [
         "E1",
         "E2"
@@ -9958,14 +10056,7 @@
       "generation": 3,
       "id": "PRISM-diagnostic-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-PRISM-r127-20261215",
-        "claimed_at": "2026-12-15T03:03:04.869698Z",
-        "expires_at": "2026-12-15T04:33:04.869698Z",
-        "generation": 3,
-        "progress_at": "2026-12-15T03:03:04.869698Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [
         {
@@ -9976,10 +10067,85 @@
           "paths": []
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T03:05:33.268052Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+              "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/results.json"
+            ],
+            "dependencies": [
+              "known response matrix",
+              "state unchanged",
+              "bounded adversarial errors"
+            ],
+            "desired_capability": "Exact bounded diagnostic identification under at most one adversarial response flip",
+            "failure_modes": [
+              "union-only remaining feasibility collision",
+              "some distinct rows exceed both budgets",
+              "duplicate rows cannot identify"
+            ],
+            "id": "PRISM-01-adaptive-fault-diagnosis",
+            "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending.",
+            "observation_control": "nondestructive probes with repeats, one adversarial flip across path",
+            "obstacles": [
+              "controller realization cost unmeasured",
+              "general quotient and higher error budgets untested"
+            ],
+            "operations": [
+              "fixed multiset",
+              "adaptive binary probe selection",
+              "mask transition"
+            ],
+            "performance": "All 65536 matrices; 16128 noiseless and 36960 noisy strict gains; 16128 noisy fixed >6 but adaptive 5",
+            "precision_resources": "1 unit per probe call; four probes; witness policy node counts and fixed codebook size separately, exact logical working bounds",
+            "representations": [
+              "fixed response codebook",
+              "disjoint zero/spent-error hypothesis masks",
+              "support-only negative control"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Same hypothesis support, different remaining feasibility",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact worst-case call minimax with separate controller costs",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "independent reconstruction",
+              "test policy-preserving controller quotient"
+            ],
+            "substrate": "four-state four-probe Boolean response matrix"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+        "contributors": [
+          "E1",
+          "E2"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending.",
+        "outcome": "exact-finite-adaptive-diagnosis-frontier-and-error-budget-summary-collision",
+        "report_path": "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/REPORT.md",
+        "result_path": "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Complete 65536-matrix census: adaptive strict gain in 16128 noiseless and 36960 one-flip cases; 16128 one-flip matrices adaptive 5, fixed >6. Exact same-union/different remaining-depth collision (matrix 53, constant probe responses 0 vs 1: remaining 5 vs 2). Witness trees replayed without error.",
+        "worker": "E1"
+      },
       "scope": "Freeze a diagnostic object with four equipossible hidden states h=0..3 and four nondestructive binary probes p=0..3. Exhaust all 2^16 Boolean response matrices (column p is its response across h), with state unchanged by probes and no prior distribution used. A call returns one bit, costs one unit, and may be repeated. Compare (A) best fixed multiset of at most six calls, (B) best deterministic adaptive binary decision tree of worst-case depth at most six, and (C) full state identifying two-bit oracle as separately priced ideal reference (not an available probe). For each A/B compare zero errors and at most one adversarial response flip over the entire transcript, with exactly the same per-call cost and permitted repeats. Fixed designs: enumerate multisets, use pairwise Hamming-distance >= 1 or >= 3 as exact decoder criterion; adaptive: recurse on disjoint masks S0/S1 of hypotheses consistent with zero or one spent flip; at each branch update masks exactly, terminal iff union has <=1 member (empty branch unreachable); choose a probe minimizing max successor depth, with bounded-depth memoized feasibility; use exact worst-case costs and mark >6 as out-of-budget not impossible. Distinguish hardware probe count (4), actual calls and controller/decoder memory (reachable decision-tree nodes or policy table entries); no probabilistic priors, no arbitrary corruption, no free identifying metadata. Control equal/duplicate rows, no-error cases, all-constant probes, identity-style and balanced two-bit codes. For any strict adaptive gain, preserve lexicographically first witness per budget/error regime and explicit fixed lower-bound certificate; replay all hidden states and all single flip positions, including adaptive path changes, for witness policies. Negative control deliberately omit spent-error state, search for incorrect feasibility if any and replay it. If none, report absence in tested domain. Do not treat an existing diagnosis theory result as novelty. Method pins: bombadil-labs/research-lab@34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revisions method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a (summary-collision) and method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit-cost-minimax). Exchange contracts engineering main exchange/README.md and research main ops/exchange/README.md read at proposal. No cross-lab dependency.",
       "selection_reason": "At canonical 106 (9fac56886a719de4ae7ee3bd21b5ff95148174f0) all 21 earlier E1 lane commands have canonical receipts, no E1 ownership and no eligible investigation/synthesis; reviews belong to V workers. Completed investigations 9 continuation/5 exploration/2 obstacle. New obstacle question about diagnostic instrumentation, not continuation or relabeling of parked Babel, Proteus, Polis, Mosaic, Loom or Latch work: no inherited task code, experimental design or results used. E1 authored this packet; V1/V2/V3 potentially independent subject to actual context. Uses generic research method definitions as methods, not approval. Local bounded computation only.",
-      "status": "running",
+      "status": "completed",
       "stop": "One local bounded computation: at most 50 million counted multiset pair checks or adaptive branch transitions combined, at most 256 MiB working memory and no paid compute. Stop at cap, preserve exact completed deterministic matrix prefix and distinguish censored frequencies; no claim of full census if incomplete. No additional probe families or hardware measurements. If no strict benefit, retain exact negative result rather than tune domain.",
       "success": "Replayable census of exact fixed/adaptive budget pairs, categorized by error regime, and strict-gain or equality evidence; compare real alternatives including infeasible and out-of-budget cases. Store explicit collision/decision trees, resource counts, counterexamples to optimistic summaries, changed belief and next discriminator; independently replay selected witnesses. Capability update on exact diagnosis under adversarial faults, with scoped method references. No assumption of positive gain.",
       "target_commit": "0f33965dff87829bb7e3239c8ef1c3a8ac9d4399",
@@ -10688,7 +10854,34 @@
         "ops/runs/review:BRAID-buffer-interleaving/V1-BRAID-census-20261215T0109Z/RESULT.json"
       ],
       "target_task": "review:BRAID-buffer-interleaving"
+    },
+    {
+      "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2"
+      ],
+      "created_at": "2026-12-15T03:05:33.268052Z",
+      "generation": 0,
+      "id": "review:PRISM-diagnostic-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "prism",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
+      "target_paths": [
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/REPORT.md",
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/RESULT.json"
+      ],
+      "target_task": "PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T03:03:04.869698Z"
+  "updated_at": "2026-12-15T03:05:33.268052Z"
 }
