@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T03:05:41.664804Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 129
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/dfe559435618e846915a5ac4e5d685c21dec7a33/ops/POOL.json)
+Observed: 2026-12-15T03:11:07.486447Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 130
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/90248df1ffd889fd94c9969dcd123fd8138ea154/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 12h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LOOM-observed-remove-closure | ready / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LOOM-observed-remove-closure | running / 1h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LATCH-retirement-fence | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durabl |
 | review:PRISM-diagnostic-frontier | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -15,7 +15,6 @@ Observed: 2026-12-15T03:05:41.664804Z · trusted main 7316c3bc48c7ee5444827e7fa2
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LOOM-observed-remove-closure](https://github.com/bombadil-labs/engineering-lab/commit/989cc62e100896597b87ec51f46b077e40506773) — V1
 - [review:PRISM-diagnostic-frontier](https://github.com/bombadil-labs/engineering-lab/commit/a2fcf23644fed3c284e5d6296be0cd645ccae893) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 57, 'complete': 55, 'propose': 7, 'recover': 2, 'checkpoint': 8}.
+Accepted command counts: {'claim': 58, 'complete': 55, 'propose': 7, 'recover': 2, 'checkpoint': 8}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 10, 'exploration': 5, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
