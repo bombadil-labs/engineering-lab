@@ -12,7 +12,18 @@ Canonical branch ops/coordination; only trusted-main hosted gateway writes POOL,
 
 After admission, write unique append-only files on your own lane under ops/runs/<task>/<attempt>/REPORT.md and RESULT.json. Include exact task_id, attempt_id, worker, target_commit, contributors (include actual worker), summary, limitations, outcome, evidence class, commands actually executed, replay paths, resource cost and counterevidence; review adds verdict (upheld, narrowed, revision-required, contradicted, inconclusive, blocked), reviewed_target_commit and independence (independent-reconstruction or explicitly limited); synthesis adds decision (continue/revise/park/stop), decision_changed rationale, retry_condition if parked, next_task if continuing. Next task contains id, kind investigation, same program and ambition, bounded scope/success/stop, category continuation/exploration/obstacle; gateway pins exact synthesis. Submit complete with exact attempt/generation and data.artifact={commit:full artifact SHA}. Gateway reads immutable original lane and both files; accepted result and resulting review/synthesis are one local state transition. A verified artifact is not automatically a true claim.
 
-Use heartbeat before expiry and checkpoint with data.artifact.commit and checkpoint_path in the exact original namespace. Resume the same original attempt only with verified terminal prior invocation and current valid ownership. After >=180 minutes since progress and expired lease, recover the exact task/attempt/generation through gateway; host records original immutable lane inventory; result present requires recover_complete using original artifact, never substitute your own. Late original result is late_result, not replacement. Preserve previous contributor credit and partial files, read before reattempt. After retry limit, explicit blocked state. A paused lab stays paused.
+Use heartbeat before expiry. For a checkpoint put both `commit` and
+`checkpoint_path` inside `data.artifact` in the original namespace.
+The checkpoint command's data object looks like this:
+
+```json
+{"artifact":{"commit":"<full evidence SHA>","checkpoint_path":"ops/runs/<task>/<attempt>/RECONSTRUCTION.md"}}
+```
+
+The gateway also accepts a legacy `data.checkpoint_path` if unambiguous.
+Conflicting paths are rejected. Never replay an already consumed command.
+
+Resume the same original attempt only with verified terminal prior invocation and current valid ownership. After >=180 minutes since progress and expired lease, recover the exact task/attempt/generation through gateway; host records original immutable lane inventory; result present requires recover_complete using original artifact, never substitute your own. Late original result is late_result, not replacement. Preserve previous contributor credit and partial files, read before reattempt. After retry limit, explicit blocked state. A paused lab stays paused.
 
 ## Research culture and portfolio
 Begin with Babel's two independent review obligations, Proteus and Polis controls, and source-pinned cross-lab scouting. Large ambitions may require many uncertain checkpoints. Use rolling 50/30/20 continuation/exploration/obstacle targets, not hard quotas. Review actual selection against easy-task and positive-result bias; failure of approach is not impossibility of ambition. Engineers can submit bounded propose commands with data.within_mandate=true, selection_reason and task packet (id,kind=investigation,program,ambition,scope,success,stop,category,contributors). The source command itself is a frozen proposal; gateway applies active cap and exact lane. No arbitrary expansion, external compute, public private data or unauthorized access. Build in existing sandbox/available local runtime; no claims of hardware or unsupported execution. If a dependency cannot be obtained, preserve precise obstruction/retry trigger and do unrelated work.

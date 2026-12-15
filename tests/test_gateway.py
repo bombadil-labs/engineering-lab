@@ -104,3 +104,28 @@ class SynthesisCorrection(unittest.TestCase):
         correction['corrected_result']['next_task']['scope'] = 'expanded'
         with self.assertRaises(Rejected):
             artifact(api,state,command,control,'E1')
+
+class CheckpointPaths(unittest.TestCase):
+    def test_path_compatibility_and_conflicts(self):
+        from host import artifact
+        from unittest.mock import Mock
+        api = Mock()
+        api.read.return_value = b'checkpoint'
+        state = {'tasks': [{'id': 'job', 'owner': {'worker': 'E1', 'attempt_id': 'E1-a'}}]}
+        path = 'ops/runs/job/E1-a/RECONSTRUCTION.md'
+        expected = {'commit': SHA, 'checkpoint_path': path}
+        for data in ({'artifact': expected}, {'artifact': {'commit': SHA}, 'checkpoint_path': path},
+                     {'artifact': expected, 'checkpoint_path': path}):
+            before = deepcopy(data)
+            result = artifact(api, state, cmd({'revision': 1}, 'E1', 'checkpoint', data=data), C, 'E1')
+            self.assertEqual(result, expected)
+            self.assertEqual(data, before)
+        for data in ({'artifact': expected, 'checkpoint_path': path+'2'},
+                     {'artifact': {'commit': SHA}, 'checkpoint_path': 'ops/runs/job/E2-a/file'},
+                     {'artifact': {'commit': SHA}}):
+            with self.assertRaises(Rejected):
+                artifact(api, state, cmd({'revision':1}, 'E1', 'checkpoint', data=data), C, 'E1')
+        api.read.return_value = None
+        with self.assertRaises(Rejected):
+            artifact(api, state, cmd({'revision':1}, 'E1', 'checkpoint',
+                                     data={'artifact': {'commit': SHA}, 'checkpoint_path':path}), C, 'E1')
