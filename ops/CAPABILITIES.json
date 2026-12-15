@@ -3087,5 +3087,61 @@
     "source_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
     "source_task": "PRISM-policy-quotient",
     "substrate": "finite nondestructive binary diagnostic interface"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width2.js",
+      "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3.js",
+      "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3-results.json"
+    ],
+    "dependencies": [
+      "integer action algebra",
+      "fixed output dimension two",
+      "exact tracked basis and two-way inclusion"
+    ],
+    "desired_capability": "Compile exact integer actuator reachability into reusable membership and constructive witness interface",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Single-query width-three aggregate B 77498 vs C constructive 245793 counted primitives; no unconditional benefit.",
+      "24932 rational-only positives across executed census; equal-Gram control from prior width two distinguishes integer reachability.",
+      "2348 width-three matrices and 19 box controls omitted; prefix selection bias and no completeness inference."
+    ],
+    "id": "LINT-01-integer-reachability",
+    "limitations": "Width-two full census, width-three lexicographic prefix only (2348 matrices and 19 box controls missing); no IID, independent engineering verdict, physical RSS/latency, general dimension or bounded-actuation result. Overlapping logical counters, heuristic preflight; no per-matrix amortization guarantee.",
+    "observation_control": "fixed matrix reused for lexicographic exact target queries; finite deterministic census/prefix",
+    "obstacles": [
+      "partial width-three census",
+      "physical memory and latency not measured",
+      "single-query compilation overhead"
+    ],
+    "operations": [
+      "rank/index comparison",
+      "extended gcd with tracked column combination",
+      "divisibility membership",
+      "actuator vector replay"
+    ],
+    "performance": "777 width-three matrices / 38073 queries, all exact B/C decisions agree and 24447 positive witnesses replay. Cumulative 1402 matrices / 68698 queries / 36528 positive witnesses; 24932 rational-only positives. One-query compilation loses; repeated aggregate 7/49 queries wins logical ledger including replay. Partial budget stop at 4983274/5000000.",
+    "precision_resources": "3375686 new, 4983274 cumulative of 5000000 charged determinant evaluations, Euclid iterations, scalar arithmetic and oracle assignments; 16726 remain. Largest wrapped operands six bits; actual RSS unverified; no paid compute.",
+    "representations": [
+      "rational image",
+      "maximal-minor gcd saturation index",
+      "tracked two-dimensional integer basis"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Retained-lattice-index as exact membership control; tracked Bezout basis adds constructive witness and query amortization in 2D integer actuator model.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+      }
+    ],
+    "retry_conditions": [
+      "After independent review, fresh bounded continuation from frozen index 777 without rerunning prefix; assess per-matrix amortization, remaining box controls and separate incremental add/delete question if justified."
+    ],
+    "review_verdict": null,
+    "source_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
+    "source_task": "LINT-integer-reachability",
+    "substrate": "labelled two-dimensional integer actuator matrices, unbounded signed integer action coefficients"
   }
 ]
