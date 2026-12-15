@@ -1,0 +1,48 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-hem-cost-replay-order-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
+  "source_paths": [
+    "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1"
+  ],
+  "motivating_question": "Which implementation details must remain pinned before a logical operation-count comparison is interpretable?",
+  "claim_or_observation": "HEM stopped its signed-gauge comparison when the reconstructed old greedy arm reproduced 1465 branches, 9145 vertices, 11495 selection checks and 7616 augmentations but returned 93012 rather than 103524 residual BFS scans. Row-order vs unary-first arc insertion is a suspected, not isolated, cause. Propose indexing execution-policy identity separately from mathematical representation and cost units: a logical cost ledger may depend on adjacency insertion order, tie breaking, traversal order and instrumentation, even if the optimum and higher-level operation counts agree.",
+  "assumptions": [
+    "Frozen HEM fixture and baseline scope; only author-reported partial evidence.",
+    "Logical scan counts are implementation-sensitive measurements, not physical cost."
+  ],
+  "limitations": [
+    "No independent review or causal isolation by L1; no signed-gauge economic result, new experiment, or new commission.",
+    "Earlier L1-hem-cost-proxy-inversion-20261215 covers differing cost metrics; this lead instead concerns reproducibility of the same metric under a changed execution policy."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "991d3e77ffc24a8d4601cd1bfaa35a9c08fd560d",
+      "path": "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/REPORT.md",
+      "role": "stopped comparison and suspected ordering difference"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456",
+      "path": "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+      "role": "original pinned implementation identified by report"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2a60c3af90ddbeae27581a7fbaae72d1ec390254",
+      "path": "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/partial.json",
+      "role": "reported actual error capture"
+    }
+  ],
+  "counterevidence": "New execution stopped before final signed controls and did not emit the gauge census. No evidence yet that insertion order alone explains the discrepancy. Prior reviewed parity repair remains intact.",
+  "requested_action": "After exact existing review disposition, consider adding an execution-policy reproducibility guard to the existing cost-accounting method: pin old implementation, fixture order, traversal/tie-breaking and counter semantics; separate equivalence of output from equivalence of measured resource ledger. HEM already specifies its own retry test, so do not duplicate or expand it. Each lab independently decides adoption.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Independent disposition of HEM-signed-gauge and, if authorized in that existing line, reproduction or isolation of the baseline scan discrepancy."
+}
