@@ -1663,6 +1663,67 @@
       "source_commit": "989cc62e100896597b87ec51f46b077e40506773",
       "source_task": "LOOM-observed-remove-closure",
       "substrate": "three labeled vertices, two fixed immutable add dots per edge, synthetic tombstone OR-set"
+    },
+    {
+      "demonstrations": [
+        "c607c21352104a552f6d47df44e27b67db6c5b00:ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/REPORT.md",
+        "27cff36f7d51518ae71c9926a5ec8416ddd510b6:ops/runs/review:LATCH-epoch-reuse/V3-LATCH-epoch-76aff1ab/REPORT.md"
+      ],
+      "dependencies": [
+        "Atomic effect plus membership",
+        "Trusted rollover",
+        "Retirement and delivery fairness"
+      ],
+      "desired_capability": "Safe bounded wire epoch reuse with exact duplicate-safe effects",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Same wire identity old/current",
+        "Stop blocks progress",
+        "ACK not retirement"
+      ],
+      "id": "LATCH-02-retirement-contract",
+      "limitations": "Upheld first-wrap effect model only; no new experiment.",
+      "observation_control": "Receiver sees only tag/sequence/payload and authorized rollover; old generation oracle for verification only",
+      "obstacles": [
+        "Concrete enforceable lifetime and durable last-injection fence untested"
+      ],
+      "operations": [
+        "Accept once",
+        "Replay suppression",
+        "Rollover",
+        "Prospective last-injection fence"
+      ],
+      "performance": "32 independently reconstructed cases, 42 unsafe first-error edges under unretired wrapping; zero in scoped nonreuse/retirement controls; stop blocks 8 rollovers",
+      "precision_resources": "Raw mask vs prefix index; wire bits, durable fence, wait, retirement and control cost separate; no measured transport",
+      "representations": [
+        "Nonreused epoch identity",
+        "Modulo epoch plus membership",
+        "Prospective durable injection fence"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Compare identical wire inputs requiring different effects under legal continuation language",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price sender fence, wait and durable metadata separately",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Exact bounded fence fixture and independent review",
+        "Concrete transport contract before real deployment inference"
+      ],
+      "review_verdict": null,
+      "source_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
+      "source_task": "synthesis:review:LATCH-epoch-reuse",
+      "substrate": "Finite abstract authenticated sender/receiver"
     }
   ],
   "events": [
@@ -2885,6 +2946,16 @@
       "task_id": "synthesis:review:LATCH-epoch-reuse",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T02:12:29.286306Z",
+      "id": "E1-complete-LATCH-epoch-synthesis-r122-20261215",
+      "revision": 123,
+      "source_commit": "f439ca91b5feeee1be45f1279d97255d62212550",
+      "source_path": "ops/commands/E1-complete-LATCH-epoch-synthesis-r122-20261215.json",
+      "task_id": "synthesis:review:LATCH-epoch-reuse",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -3178,6 +3249,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LATCH-epoch-synthesis-r122-20261215": {
+      "command_blob": "1caa9b470672d24aae4b6d81c8df40dcef1b1bc2",
+      "fingerprint": "17e0f4dcc45f663b1caaf9883ff17d8e7148b268a4144ff376aa174e9e94172b",
+      "id": "E1-complete-LATCH-epoch-synthesis-r122-20261215",
+      "recorded_at": "2026-12-15T02:12:29.286306Z",
+      "response": {
+        "result_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
+        "status": "completed",
+        "task_id": "synthesis:review:LATCH-epoch-reuse"
+      },
+      "revision": 123,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f439ca91b5feeee1be45f1279d97255d62212550",
       "status": "accepted",
       "worker": "E1"
     },
@@ -5422,7 +5509,7 @@
       "worker": "V3"
     }
   },
-  "revision": 122,
+  "revision": 123,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10093,8 +10180,20 @@
     },
     {
       "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LATCH-epoch-synthesis-r121-20261215",
+          "claimed_at": "2026-12-15T02:10:35.503872Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T02:12:29.286306Z",
+          "expires_at": "2026-12-15T03:40:35.503872Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T02:10:35.503872Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T02:12:29.286306Z",
       "contributors": [
         "E2",
         "E3",
@@ -10105,19 +10204,91 @@
       "generation": 1,
       "id": "synthesis:review:LATCH-epoch-reuse",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-LATCH-epoch-synthesis-r121-20261215",
-        "claimed_at": "2026-12-15T02:10:35.503872Z",
-        "expires_at": "2026-12-15T03:40:35.503872Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T02:10:35.503872Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "latch",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T02:12:29.286306Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "c607c21352104a552f6d47df44e27b67db6c5b00:ops/runs/LATCH-epoch-reuse/E3-LATCH-epoch-r102-20261214/REPORT.md",
+              "27cff36f7d51518ae71c9926a5ec8416ddd510b6:ops/runs/review:LATCH-epoch-reuse/V3-LATCH-epoch-76aff1ab/REPORT.md"
+            ],
+            "dependencies": [
+              "Atomic effect plus membership",
+              "Trusted rollover",
+              "Retirement and delivery fairness"
+            ],
+            "desired_capability": "Safe bounded wire epoch reuse with exact duplicate-safe effects",
+            "failure_modes": [
+              "Same wire identity old/current",
+              "Stop blocks progress",
+              "ACK not retirement"
+            ],
+            "id": "LATCH-02-retirement-contract",
+            "limitations": "Upheld first-wrap effect model only; no new experiment.",
+            "observation_control": "Receiver sees only tag/sequence/payload and authorized rollover; old generation oracle for verification only",
+            "obstacles": [
+              "Concrete enforceable lifetime and durable last-injection fence untested"
+            ],
+            "operations": [
+              "Accept once",
+              "Replay suppression",
+              "Rollover",
+              "Prospective last-injection fence"
+            ],
+            "performance": "32 independently reconstructed cases, 42 unsafe first-error edges under unretired wrapping; zero in scoped nonreuse/retirement controls; stop blocks 8 rollovers",
+            "precision_resources": "Raw mask vs prefix index; wire bits, durable fence, wait, retirement and control cost separate; no measured transport",
+            "representations": [
+              "Nonreused epoch identity",
+              "Modulo epoch plus membership",
+              "Prospective durable injection fence"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Compare identical wire inputs requiring different effects under legal continuation language",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price sender fence, wait and durable metadata separately",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Exact bounded fence fixture and independent review",
+              "Concrete transport contract before real deployment inference"
+            ],
+            "substrate": "Finite abstract authenticated sender/receiver"
+          }
+        ],
+        "category": "continuation",
+        "commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Independent review upholds finite decision obstruction and narrows the next question to enforcement of retirement rather than cache size. Test the lifetime/fence contract with boundary and crash countercontrols. V1 sole potential independent reviewer, subject to screening; park if no independent coverage.",
+        "limitations": "Synthesis only, no new experiment. One authenticated sender, ideal atomic effect/membership, finite horizon, abstract channel. No real-world retirement contract, clock or transport claim, measured implementation, external effects or reply replay. V1 sole potential reviewer.",
+        "outcome": "reviewed-retirement-obstacle-preserved-concrete-fence-fixture-frozen",
+        "report_path": "ops/runs/synthesis:review:LATCH-epoch-reuse/E1-LATCH-epoch-synthesis-r121-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:LATCH-epoch-reuse/E1-LATCH-epoch-synthesis-r121-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve independently upheld finite first-wrap effect decision: 32 configurations, 494 states, 2830 transitions; 42 unsafe edges under unretired wrapping, eight blocked stop rollovers. Freeze a bounded lifetime plus durable last-injection fence comparison with crash, boundary and no-lifetime negative controls.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "27cff36f7d51518ae71c9926a5ec8416ddd510b6",
@@ -10126,7 +10297,36 @@
         "ops/runs/review:LATCH-epoch-reuse/V3-LATCH-epoch-76aff1ab/RESULT.json"
       ],
       "target_task": "review:LATCH-epoch-reuse"
+    },
+    {
+      "ambition": "Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-15T02:12:29.286306Z",
+      "generation": 0,
+      "id": "LATCH-retirement-fence",
+      "kind": "investigation",
+      "owner": null,
+      "program": "latch",
+      "recovery": [],
+      "result": null,
+      "scope": "Frozen synthesis REPORT.md: t=0..8, L=1,2,3, old accepted generation 0 and new generation 2 identical tag/sequence/payload; inclusive packet lifetime, one possible crash, durable vs volatile sender injection fence. Compare ACK-only reuse at 0, durable fence reuse at L+1, early reuse L, volatile fence after crash, unbounded lifetime countercontrol, stop. Enumerate legal old injections/deliveries and current deliveries in both orders with exact first-error oracle; compare latest injection abstraction with explicit histories and same-wire collision criterion. Price wait, fence writes, durable metadata, rollover, wire width and conditional progress separately.",
+      "status": "ready",
+      "stop": "<=1M counted transitions, <=128 MiB local memory; stop on mismatch, cap or domain completion. No transport implementation/deployment, physical bound, clock claim, external atomicity, multiwriter or paid compute.",
+      "success": "Exact bounded reproducible transition/first-error census; explicit witnesses for any failed policies, verified absence if safe in fixture; agreement with explicit oracle; negative controls and resource accounting. Report mismatch or obstacle honestly.",
+      "target_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
+      "target_paths": [
+        "ops/runs/synthesis:review:LATCH-epoch-reuse/E1-LATCH-epoch-synthesis-r121-20261215/REPORT.md",
+        "ops/runs/synthesis:review:LATCH-epoch-reuse/E1-LATCH-epoch-synthesis-r121-20261215/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-15T02:10:35.503872Z"
+  "updated_at": "2026-12-15T02:12:29.286306Z"
 }
