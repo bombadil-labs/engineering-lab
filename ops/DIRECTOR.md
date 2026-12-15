@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T04:19:26.605728Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 137
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/97f6f7900f6206bb23a6d5c2798c669e72ab4c67/ops/POOL.json)
+Observed: 2026-12-15T04:22:00.091838Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 138
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7e7e109e0f39a52b4d5d96afc6c5f5064509547f/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-15T04:19:26.605728Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:PRISM-diagnostic-frontier | ready / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LATCH-retirement-fence | ready / 0h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:HEM-parity-repair | ready / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:LOOM-observed-remove-closure | ready / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:LOOM-observed-remove-closure | running / 0h | Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -41,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 60, 'complete': 58, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
+Accepted command counts: {'claim': 61, 'complete': 58, 'propose': 8, 'recover': 2, 'checkpoint': 9}.
 Rejected commands: 5.
 Completed investigation categories: {'continuation': 11, 'exploration': 6, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
