@@ -5880,6 +5880,16 @@
       "task_id": "review:FACET-native-law-readout",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T22:27:23.638021Z",
+      "id": "E2-claim-ANVIL-incidence-synthesis-r250-20261215",
+      "revision": 251,
+      "source_commit": "4b3d1a65dbda6d82a276bed4d85c12f60ab88cd5",
+      "source_path": "ops/commands/E2-claim-ANVIL-incidence-synthesis-r250-20261215.json",
+      "task_id": "synthesis:review:ANVIL-incidence-compiler",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -7084,6 +7094,29 @@
       "revision": 231,
       "schema": "engineering-receipt-v1",
       "source_commit": "049e828cc3277df657339809d672de3899e15ac1",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-ANVIL-incidence-synthesis-r250-20261215": {
+      "command_blob": "66dd6eddc623c5268e4ea13afa9f298e512ccf8d",
+      "fingerprint": "cb92331483acbbbfc430c3121a84b14a67ec931523ec8189af36f54950fd02bf",
+      "id": "E2-claim-ANVIL-incidence-synthesis-r250-20261215",
+      "recorded_at": "2026-12-15T22:27:23.638021Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-ANVIL-incidence-synthesis-r250-20261215",
+          "claimed_at": "2026-12-15T22:27:23.638021Z",
+          "expires_at": "2026-12-15T23:57:23.638021Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T22:27:23.638021Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:ANVIL-incidence-compiler"
+      },
+      "revision": 251,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4b3d1a65dbda6d82a276bed4d85c12f60ab88cd5",
       "status": "accepted",
       "worker": "E2"
     },
@@ -11270,7 +11303,7 @@
       "worker": "V3"
     }
   },
-  "revision": 250,
+  "revision": 251,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20724,15 +20757,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T21:28:42.485968Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:ANVIL-incidence-compiler",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-ANVIL-incidence-synthesis-r250-20261215",
+        "claimed_at": "2026-12-15T22:27:23.638021Z",
+        "expires_at": "2026-12-15T23:57:23.638021Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T22:27:23.638021Z",
+        "worker": "E2"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "e36c6087b0b55d3d94047d258a627d2b0e460563",
@@ -20786,5 +20826,5 @@
       "target_task": "FACET-native-law-readout"
     }
   ],
-  "updated_at": "2026-12-15T22:14:59.262977Z"
+  "updated_at": "2026-12-15T22:27:23.638021Z"
 }
