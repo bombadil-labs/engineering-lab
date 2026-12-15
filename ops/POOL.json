@@ -2146,6 +2146,62 @@
       "source_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
       "source_task": "TRUSS-reciprocal-fault",
       "substrate": "labeled finite ring graphs n6..9, signed reciprocal edge weights"
+    },
+    {
+      "demonstrations": [
+        "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456:ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+        "ede2200b8e3f23595f76ee693b940c2f84e9f287:ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md"
+      ],
+      "dependencies": [
+        "at most ternary rows",
+        "integer nonnegative weights",
+        "signed balance for direct gauge; complete fallback otherwise"
+      ],
+      "desired_capability": "Exact minimum visible parity-view recourse with less boundary conditioning",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "frustrated signed cycle",
+        "hard conflict",
+        "gauge/fallback costs may outweigh reduced conditioning"
+      ],
+      "id": "HEM-02-signed-gauge-conditional-repair",
+      "limitations": "Prior finite two-hit evidence reviewed; new gauge is prospective only.",
+      "observation_control": "Named protected rows and mandatory source flip; exact replay",
+      "obstacles": [
+        "unverified signed-gauge cost frontier",
+        "no real consumer workload"
+      ],
+      "operations": [
+        "parity repair",
+        "min cut",
+        "pair aggregation",
+        "gauge propagation",
+        "exact conflict branching"
+      ],
+      "performance": "Reviewed prior fixture: 95 feasible/30 infeasible, 305 witnesses; reduced branches but increased scans. New gauge performance untested.",
+      "precision_resources": "Count selection, aggregation, signed graph traversal, fallback, cut calls, scans, output writes separately",
+      "representations": [
+        "binary change mask",
+        "two-hit boundary and ordinary cut",
+        "prospective one-hit boundary and signed aggregate residual gauge"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Account for boundary selection, gauge/aggregation, fallback branching, graph construction, flow and output costs independently.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "execute bounded signed-gauge fixture; independently review",
+        "measure real consumer before adoption"
+      ],
+      "review_verdict": null,
+      "source_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
+      "source_task": "synthesis:review:HEM-parity-repair",
+      "substrate": "Synthetic binary parity views"
     }
   ],
   "events": [
@@ -3688,6 +3744,16 @@
       "task_id": "synthesis:review:HEM-parity-repair",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T06:12:07.479205Z",
+      "id": "E1-complete-HEM-synthesis-r154-20261215",
+      "revision": 155,
+      "source_commit": "7f3d90a2c74b03a17e5e0456fb4c4f9441989f5b",
+      "source_path": "ops/commands/E1-complete-HEM-synthesis-r154-20261215.json",
+      "task_id": "synthesis:review:HEM-parity-repair",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4089,6 +4155,22 @@
       "revision": 136,
       "schema": "engineering-receipt-v1",
       "source_commit": "93259b52833f2feba2696050bfcf730119073802",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-HEM-synthesis-r154-20261215": {
+      "command_blob": "61a25b7e36e8fc6d7ba7724b4c0260a95b525af2",
+      "fingerprint": "62e443c10f44ff94c0a2827feec34883e31c59019aa0f8ffc75da9fc2ad02576",
+      "id": "E1-complete-HEM-synthesis-r154-20261215",
+      "recorded_at": "2026-12-15T06:12:07.479205Z",
+      "response": {
+        "result_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
+        "status": "completed",
+        "task_id": "synthesis:review:HEM-parity-repair"
+      },
+      "revision": 155,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7f3d90a2c74b03a17e5e0456fb4c4f9441989f5b",
       "status": "accepted",
       "worker": "E1"
     },
@@ -6923,7 +7005,7 @@
       "worker": "V3"
     }
   },
-  "revision": 154,
+  "revision": 155,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12808,8 +12890,20 @@
     },
     {
       "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-HEM-synthesis-r153-20261215",
+          "claimed_at": "2026-12-15T06:10:15.697296Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T06:12:07.479205Z",
+          "expires_at": "2026-12-15T07:40:15.697296Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:10:15.697296Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T06:12:07.479205Z",
       "contributors": [
         "E1",
         "E3",
@@ -12823,19 +12917,88 @@
       "generation": 1,
       "id": "synthesis:review:HEM-parity-repair",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-HEM-synthesis-r153-20261215",
-        "claimed_at": "2026-12-15T06:10:15.697296Z",
-        "expires_at": "2026-12-15T07:40:15.697296Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T06:10:15.697296Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "hem",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T06:12:07.479205Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456:ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+              "ede2200b8e3f23595f76ee693b940c2f84e9f287:ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md"
+            ],
+            "dependencies": [
+              "at most ternary rows",
+              "integer nonnegative weights",
+              "signed balance for direct gauge; complete fallback otherwise"
+            ],
+            "desired_capability": "Exact minimum visible parity-view recourse with less boundary conditioning",
+            "failure_modes": [
+              "frustrated signed cycle",
+              "hard conflict",
+              "gauge/fallback costs may outweigh reduced conditioning"
+            ],
+            "id": "HEM-02-signed-gauge-conditional-repair",
+            "limitations": "Prior finite two-hit evidence reviewed; new gauge is prospective only.",
+            "observation_control": "Named protected rows and mandatory source flip; exact replay",
+            "obstacles": [
+              "unverified signed-gauge cost frontier",
+              "no real consumer workload"
+            ],
+            "operations": [
+              "parity repair",
+              "min cut",
+              "pair aggregation",
+              "gauge propagation",
+              "exact conflict branching"
+            ],
+            "performance": "Reviewed prior fixture: 95 feasible/30 infeasible, 305 witnesses; reduced branches but increased scans. New gauge performance untested.",
+            "precision_resources": "Count selection, aggregation, signed graph traversal, fallback, cut calls, scans, output writes separately",
+            "representations": [
+              "binary change mask",
+              "two-hit boundary and ordinary cut",
+              "prospective one-hit boundary and signed aggregate residual gauge"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Account for boundary selection, gauge/aggregation, fallback branching, graph construction, flow and output costs independently.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "execute bounded signed-gauge fixture; independently review",
+              "measure real consumer before adoption"
+            ],
+            "substrate": "Synthetic binary parity views"
+          }
+        ],
+        "category": "exploration",
+        "commit": "e68ed218e58885b379850b81a0771d0af8b621be",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Reviewed finite exactness survives; the original non-submodular offset example obstructs only the original coordinates, not every gauge. Test whether one-hit conditioning plus global signed gauge and exact fallback changes the cost frontier, without claiming superiority or real-world readiness. V1 only standing candidate; park if independence unavailable.",
+        "limitations": "Synthesis only, no new numerical experiment; signed gauge argument is prospective and unreviewed. Synthetic bounded parity fixture, no physical runtime, output write or memory benchmark, no production or general tractability claim. V1 sole potential reviewer subject to actual independence.",
+        "outcome": "reviewed-conditional-cut-preserved-signed-gauge-obstacle-frozen",
+        "report_path": "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve independently upheld 125-case parity repair, 305 feasible witnesses, 95 feasible/30 infeasible, and branch/scan reversal. Freeze one-hit boundary with signed gauge, parallel cancellation and exact conflict branching, against original two-hit cut and exhaustive oracle.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "ede2200b8e3f23595f76ee693b940c2f84e9f287",
@@ -12844,7 +13007,38 @@
         "ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/RESULT.json"
       ],
       "target_task": "review:HEM-parity-repair"
+    },
+    {
+      "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T06:12:07.479205Z",
+      "generation": 0,
+      "id": "HEM-signed-gauge",
+      "kind": "investigation",
+      "owner": null,
+      "program": "hem",
+      "recovery": [],
+      "result": null,
+      "scope": "Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus deterministic conflict-endpoint binary branching. Preserve mandatory bit, hard penalty and direct row replay; compare exact penalized and feasible optima, certify flow/cut and transformed objective; record conflicting cycle and per-factor versus aggregated gauge, price all stages separately.",
+      "status": "ready",
+      "stop": "<=20M combined counted checks/transitions; <=128 MiB local memory; stop on mismatch, cap or completion and preserve partial replay. No paid compute, production performance, deployment or general hardness claim.",
+      "success": "Reproducible exact fixture census and cost vectors; all applicable solver optima and replay certificates agree or precise counterexample; explicit balanced/frustrated/cancellation/hard-conflict controls; no claim of dominance from branch count alone.",
+      "target_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
+      "target_paths": [
+        "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/REPORT.md",
+        "ops/runs/synthesis:review:HEM-parity-repair/E1-HEM-synthesis-r153-20261215/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-15T06:10:15.697296Z"
+  "updated_at": "2026-12-15T06:12:07.479205Z"
 }
