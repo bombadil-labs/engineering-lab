@@ -1,0 +1,29 @@
+# SPLICE — guarded labelled stochastic kernel
+
+E1, original admission E1-SPLICE-r144-20261215 generation 1, exact accepted receipt at f226931dea0e7a7d87684bfb0a51b76dc0075b0a revision 145. Frozen E3 packet a05810c534fd3581dcea8e0ccad5422bc016e095. Credit E3, W1/W2/W3, V3; no imported implementation. Upstream restricted stride-two interval proof a35fc12f47db75ee5d713ed2a722f41997b6bee1 and independent scoped assessment 1d73feb31b96faa361cb35f4297de2482c4b1dd2 (paths in packet). Synthetic post-step independent XOR noise, not source paper's noise convention.
+
+## Exact verification
+Executed experiment() in local V8; replay with node splice.js (source c675781aa15df5c3bf3154bdaa1fe32bcdc3c92a, results 2607feb1ff8cb4f69dbbc00636e849679ad6734b). For every input at L=3,5,7, p=1/4,1/2,3/4, e=0,1/32,1/4, compare complete labelled row integer numerators on denominator 128^L. Oracle uses independent physical per-site composed probability, guard uses explicit endpoint cases and conditional nonzero-mask distribution; raw fallback uses iterative product construction with both latent baseline bit terms, not endpoint formula. 1512 rows, all normalized and equal; 74 valid guard roundtrips over all 168 input/output masks (enumerated interval family versus scan). Two-step complete row equality at L5,p1/4,e1/32 from singleton and invalid mask 3. Count 507846 weighted branch/output terms including composition and negative controls, below 2 million. All possible output masks were covered by guard census. No independent review claimed.
+
+For interior (a,k), q=1-p if k<=floor(L/2), p otherwise. Two independent Bernoulli endpoint indicators l,r give k'=k-1+l+r, a'=a+1-2l mod L except canonical empty/full. No scan on undisturbed compressed step. Noise event probability 1-(1-e)^L. Conditional on a disturbance, first flip i has weight (1-e)^i e/[1-(1-e)^L]; remaining later bits independently flipped. Row enumerator multiplies event and conditional weight after exact cancellation, and independently checks normalization of nonzero weights. Guarded sampler uses exact integer rejection choices under ideal uniform random word assumption. Actual xorshift32 deterministic finite PRNG is not a proof of independent uniform draws, nor is trajectory sampling a statistical proof. Raw fallback re-enters only on exact guard. Label is retained: rotated singleton laws differ; unrestricted width masks 3,5 at L7,p1/4,e0 give zero-width probabilities 9/256 and 0 respectively.
+
+## Cost evidence and counterevidence
+108 cases per backend (3 L, 3 p, 3 e, 2 starts, 2 seeds), 256 steps each, 55296 steps across both. Alternating-invalid constructed in stride-two order, not physical order; guard verified. Each L/noise aggregate has 3072 steps. Exact raw and fast use same seed per fixture but do not require coupled trajectories. Raw reads 3L bits and writes L output slots per step; counts implementation-specific logical accesses. Fast materialization counts set bits written (zero-initialized packed integer); guards count L+1 reads; label updates and conditional scan separate; random words separately from variates. 6617583 counted reads/writes/guard reads/conditional scans/label updates total, below 10 million; random words separate and still comfortably below 10 million if included. BigInt arithmetic and allocation are not priced, memory is logically bounded (largest exact table pair 2*128^2 integer weights, <=49 bits per numerator, trajectories are small), no measured RSS.
+
+| L | noise | compressed steps | raw vs fast bit reads (including guard) | raw vs fast random words |
+|---|---|---:|---:|---:|
+|15|0|3012|138240 / 3852|2968 / 2968|
+|15|1/(32L)|2807|138240 / 17765|53052 / 28431|
+|15|1/4|47|138240 / 185469|67714 / 67586|
+|31|0|2516|285696 / 69884|5920 / 5920|
+|31|1/(32L)|2477|285696 / 77287|104134 / 60554|
+|31|1/4|6|285696 / 383826|139298 / 139344|
+|63|0|2003|580608 / 271225|9326 / 9326|
+|63|1/(32L)|1955|580608 / 286633|206843 / 142492|
+|63|1/4|6|580608 / 776850|283428 / 282999|
+
+Rare noise L63: fast 71184 writes, 51 materializations, 1606 conditional scans, 987 label updates, 55 reentries; raw 193536 writes. Cached denominator up to 692 bits, 63 first-flip weights per trajectory; exponentiation and BigInt word complexity not measured. High noise L63 guard adds almost a full scan each step and compressed occupancy 6/3072; reads increase 33.8%. Random variate gains overstate random-word gains, e.g. rare L63 203606 -> 83310 variates but 206843 -> 142492 words. Fast initial label acquisition scans once, raw output already materialized; downstream full output requests would add materializations (not benchmarked). No actual time/energy/RSS or speed claim. The exact row proof supports composition under exact arithmetic, not source joint scaling or physical noise.
+
+Changed belief: a restricted invariant family can serve as a lossless opportunistic backend even when the whole state space is not closed, provided label and exact guard survive; disturbance need not force a scan on every compressed step. But guard duty cycle and exact sampling precision can dominate. Next test: independent reconstruction of row and guard, then only if warranted evaluate cost-aware raw-mode reentry scheduling, e.g. skipping some guards (does not change law if raw remains exact), under explicit workload and word costs. No continuation admitted here.
+
+Method: exact summary-collision revision method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a at Research Lab 98988c2cc8114daefe690f61e7797b3b4ed64d63, exact labelled integer row as deterministic target. Observable-law-quotient method:32648371b7faa7a3eabd7e2ab438a4da93d5cf29fa97668bfcdb1fbd029f2cf7 is scoped SU(2), needs revision and is analogy only, no theorem imported. Read both exchange contracts; lead recorded in RESULT, not assignment.
