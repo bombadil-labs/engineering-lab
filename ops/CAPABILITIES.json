@@ -2088,5 +2088,62 @@
     "source_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
     "source_task": "SPLICE-guarded-kernel",
     "substrate": "odd-ring synthetic stochastic binary cellular automaton"
+  },
+  {
+    "demonstrations": [
+      "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json",
+      "d72495ab2cd4189dcbc09acc2f542206133ac3af:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js"
+    ],
+    "dependencies": [
+      "known lost edge and old weight",
+      "fixed graph and precomputed correction",
+      "exact arithmetic"
+    ],
+    "desired_capability": "Exact reciprocal snapshot fields with bounded support additive single-edge fault repair",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "bipartite signed balance obstruction",
+      "local support misses relevant components",
+      "zero-weight-only frozen successes"
+    ],
+    "id": "TRUSS-01-reciprocal-fault-repair",
+    "limitations": "Finite exact model; no production or physical guarantee.",
+    "observation_control": "Exhaust all binary fields and edge losses; independent structural checker and per-target exact row replay",
+    "obstacles": [
+      "fault detection and dissemination not implemented",
+      "support locality not full read locality",
+      "no minimum edge count"
+    ],
+    "operations": [
+      "incidence solve",
+      "known edge loss",
+      "bounded-radius additive correction",
+      "global recomputation"
+    ],
+    "performance": "Two chords globally universal at radius 2,2,3,3; range-two universally repairs at r1 with 2n edges. Sparse n9 r2 fails 1792/5632 cases; no universal target.",
+    "precision_resources": "Half-integer exact, |x|<=6; charge graph edges, max degree, changed-edge counts, label bits and output separately",
+    "representations": [
+      "cycle",
+      "one chord",
+      "two disjoint chords",
+      "range-two ring",
+      "component signed-balance certificate"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate geometric actuation support from complete acquisition footprint.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "independent V1/V3 review subject to actual provenance; concrete communication/observation consumer or justified scaling question"
+    ],
+    "review_verdict": null,
+    "source_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+    "source_task": "TRUSS-reciprocal-fault",
+    "substrate": "labeled finite ring graphs n6..9, signed reciprocal edge weights"
   }
 ]
