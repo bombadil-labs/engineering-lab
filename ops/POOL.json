@@ -6045,6 +6045,16 @@
       "task_id": "LINT-matched-construction",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T23:12:01.475328Z",
+      "id": "V1-complete-FACET-13ea9fc0",
+      "revision": 256,
+      "source_commit": "2e05b8e27de294ebed80ed885cafada54048f12f",
+      "source_path": "ops/commands/V1-complete-FACET-13ea9fc0.json",
+      "task_id": "review:FACET-native-law-readout",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -10064,6 +10074,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-FACET-13ea9fc0": {
+      "command_blob": "bd4f02032482f15c581e3bb39c294f30ce177b04",
+      "fingerprint": "f048085995ece9f236109b77bfd46d0228310e4a1002dc3479d9be98e2e681bf",
+      "id": "V1-complete-FACET-13ea9fc0",
+      "recorded_at": "2026-12-15T23:12:01.475328Z",
+      "response": {
+        "result_commit": "cd79fb28300e3a0ec2993353cbdd838ce6a5406d",
+        "status": "completed",
+        "task_id": "review:FACET-native-law-readout"
+      },
+      "revision": 256,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2e05b8e27de294ebed80ed885cafada54048f12f",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-HEM-99ca8b55": {
       "command_blob": "f831eb00b9d5e1cc454e9a7cd25e8f3c9bb17344",
       "fingerprint": "c21d1f5dc69b34ae1117497958932d61da1c5f5c9efc8ebcc9ce3006ba06f16c",
@@ -11542,7 +11568,7 @@
       "worker": "V3"
     }
   },
-  "revision": 255,
+  "revision": 256,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -21200,8 +21226,26 @@
     },
     {
       "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-FACET-r248-20261215T2212Z",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/RECONSTRUCTION.md",
+              "commit": "703aa43d55811c80efc5c16e44ef0499d01055f4"
+            }
+          ],
+          "claimed_at": "2026-12-15T22:12:57.512370Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T23:12:01.475328Z",
+          "expires_at": "2026-12-15T23:44:59.262977Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T22:14:59.262977Z",
+          "worker": "V1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T23:12:01.475328Z",
       "contributors": [
         "E3",
         "V3",
@@ -21213,25 +21257,34 @@
       "generation": 1,
       "id": "review:FACET-native-law-readout",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-FACET-r248-20261215T2212Z",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/RECONSTRUCTION.md",
-            "commit": "703aa43d55811c80efc5c16e44ef0499d01055f4"
-          }
-        ],
-        "claimed_at": "2026-12-15T22:12:57.512370Z",
-        "expires_at": "2026-12-15T23:44:59.262977Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T22:14:59.262977Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "facet",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T23:12:01.475328Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "cd79fb28300e3a0ec2993353cbdd838ce6a5406d",
+        "contributors": [
+          "E3",
+          "V1",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Frozen n=8,16,32,64 noiseless labelled affine model; completeness relies on reviewed generator coverage. Headline exposure; author implementation not executed. Resource charge arithmetic only, not independent instrumentation or physical time/bytes; no general group/noisy guarantee.",
+        "outcome": "finite scientific claims upheld; resource scope limited to exact representation ledger and arithmetic reconciliation",
+        "report_path": "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/REPORT.md",
+        "result_path": "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent exact census and all diagnostic minima match; 443 stored trees, 68 collision witnesses, 893632 direct law-pair checks and larger partition/width ledgers verified. No discrepancies. Charge sums reconcile only.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
@@ -21303,7 +21356,38 @@
         "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/RESULT.json"
       ],
       "target_task": "LINT-matched-construction"
+    },
+    {
+      "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "V1",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T23:12:01.475328Z",
+      "generation": 0,
+      "id": "synthesis:review:FACET-native-law-readout",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "facet",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "cd79fb28300e3a0ec2993353cbdd838ce6a5406d",
+      "target_paths": [
+        "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/REPORT.md",
+        "ops/runs/review:FACET-native-law-readout/V1-FACET-r248-20261215T2212Z/RESULT.json"
+      ],
+      "target_task": "review:FACET-native-law-readout"
     }
   ],
-  "updated_at": "2026-12-15T23:06:34.434006Z"
+  "updated_at": "2026-12-15T23:12:01.475328Z"
 }
