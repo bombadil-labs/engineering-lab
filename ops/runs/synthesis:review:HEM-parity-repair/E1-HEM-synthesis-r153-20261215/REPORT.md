@@ -1,0 +1,25 @@
+# HEM synthesis — signed gauge before conditioning twice
+
+Decision: continue, bounded obstacle. V3 independently upheld the exact original finite reduction and all 305 stored feasible witnesses (95 feasible/30 infeasible of 125). It independently reconstructed the path DP and checked exhaustive optima and full replay. The contrary economics are material: 12,585 -> 1,465 branches but 77,217 -> 103,524 residual BFS arc scans; 56 increases, 44 decreases, 25 ties. No physical latency, memory or output-write cost was measured. The earlier review's warning against a real workload performance claim stands.
+
+## Changed belief and proposed improvement
+
+The original proof conditions at least two coordinates of each ternary row to avoid offset-XOR pair factors. Its witness [1,0,0,1] is non-submodular in those coordinates, but a single such factor becomes submodular after complementing one endpoint. The right obstruction for a **single global complement gauge** is consistency around signed cycles, not the presence of an offset term by itself. This is a prospective algebraic observation, not a new executed or independently reviewed result.
+
+With at least one fixed coordinate per ternary row, each residual row is constant, unary, or pair w*(x_u XOR x_v XOR c). Use M=1+sum soft weights for protected rows. For parallel pair rows, let A=sum weights with c=0 and B=sum weights with c=1. Their exact aggregate is min(A,B)+|A-B|*(x_u XOR x_v XOR [B>A]); omit zero residual weights. A gauge x_v=y_v XOR g_v converts all nonzero residual pairs to ordinary disagreement iff g_u XOR g_v=[B>A] on every edge; propagate in each component and test parity on cycles. This equivalence concerns this gauge construction, not all possible polynomial reductions. Update unary polarities and constants exactly and reconstruct x before replay. If inconsistent, choose a deterministic conflict endpoint and branch on both values, simplifying the original rows afresh. This is complete by partition of assignments and terminates by fixing more variables. No claim that its total resource use improves.
+
+## Frozen next test: HEM-signed-gauge
+
+Reuse all 125 main fixtures and 2 controls from exact E1 hem.js pin 9df34bfbbc166d200ba7fdc6e04364f9bfbd7456; preserve original seeds, mandatory rule, weights and protections. Compare exhaustive oracle, old greedy two-hit cut, and new one-hit greedy (same score/tie order, threshold one, mandatory x0 already fixed) with per-branch signed-pair aggregation, BFS gauge and conflict fallback. For fallback choose first inconsistent nonzero edge in lexicographic order after sorted BFS roots/neighbors, fix its smaller endpoint in both ways, and rebuild original factors. Also count a conservative per-factor (unaggregated) gauge diagnostic without using it to claim infeasibility. Do not drop unbalanced branches. Compare exact minimum penalized energy and feasible optimum; replay hard conditions, mandatory and visible row writes; verify original arc cut=flow and transformed objective=original penalized energy for each leaf witness. Check each feasible branch gauge or record a contradictory cycle (including conflicting parallel terms for diagnostic).
+
+Controls at n=4, mandatory x0=1, all weights one unless specified, soft rows, no other rows:
+- balanced with two negative edges: triples (0,1,2),(0,2,3), pair (1,3).
+- frustrated with three negative edges: triples (0,1,2),(0,2,3),(0,1,3).
+- cancellation: triple (0,1,2), pair (1,2), pair (2,3); aggregation should erase the first pair while unaggregated gauge conflicts.
+- hard conflict: protected triple (0,1,2) and protected pair (1,2); infeasible; M threshold and direct replay required.
+- no triple, signed gauge unnecessary: original k=0 cases.
+Report all exact costs, number of initial branches, balanced leaves, conflict branches, cancellations, selection and gauge visits, graph construction, residual arc scans, augmentations, certificates and output writes separately; do not equate counts with latency. Cap combined counted checks/transitions at 20M, local memory 128 MiB, stop on mismatch/cap/completion and preserve replayable partial evidence. No paid compute. No production optimization or general signed-cut hardness claim.
+
+V1 is the only standing reviewer not named in inherited contributors E1,E3,V2,V3,W1,W2,W3; actual independent context and availability must still be checked. If no eligible reviewer, park. No new experiment executed in this synthesis. A real consumer/workload remains a prerequisite for performance adoption. Research explicit-cost method 34f69a276fae6de7bf5d11108f78b7d4b72eb098, revision method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9; both exchange contracts read; this lead is not a cross-lab assignment.
+
+Sources: reviewed target 9df34bfbbc166d200ba7fdc6e04364f9bfbd7456; independent review ede2200b8e3f23595f76ee693b940c2f84e9f287; canonical admission 2956f3dedefc07d150e82fde0d83d8b12feb4ef1 revision 154; trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78.
