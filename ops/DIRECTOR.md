@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T16:04:05.667039Z · trusted main ef79bf051dc2bedfdc0ccd6d0d2fa7870e798466 · canonical revision 211
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/bcf3e72c204d5dfc8eeb6a1dc4e086304e33d722/ops/POOL.json)
+Observed: 2026-12-15T16:10:46.999714Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 212
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/102e1d775cb909c2592bf6f7e5342b2bc84949fe/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-15T16:04:05.667039Z · trusted main ef79bf051dc2bedfdc0ccd6d0d
 | review:TRANSFER-BABEL-unknown-gap | ready / 25h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:SPLICE-reentry-economics | ready / 1h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | PRISM-policy-quotient | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Frozen continuation of 3a25cf37f69141440c9093bacba5962775a2eb48, original a2fcf23644fed3c284e5d6296be0cd645ccae893. Four hidden states, nondestructive binary probes, at most one adversarial flip, repeats allowed, d=0..6 public remaining calls. Exhaus |
-| review:ANVIL-quadratic-observer | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANVIL-quadratic-observer | running / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:ANVIL-quadratic-observer](https://github.com/bombadil-labs/engineering-lab/commit/4c95407d9d468dfe9326ad463aa86f1f76b81fd3) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - ANVIL-quadratic-observer: 3928 larger full-shift fixtures (r4,8,16) agree on feasibility and feasible quadratic witness; both symbolic residual identities replay. 5486 cumulative with small truth controls. Stop at 9990832/10000000 counted units; 28 perturbations and all finit; partial-stopped-cumulative-resource-preflight; limits: Finite deterministic full-shift controls; no periodic result, no runtime advantage, no independent review, no physical RSS measurement; coefficient payload excludes runtime and rows. Word XOR and set toggle counts not interchangeable. Setup and sched; [report](https://github.com/bombadil-labs/engineering-lab/blob/4c95407d9d468dfe9326ad463aa86f1f76b81fd3/ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 88, 'complete': 85, 'propose': 12, 'recover': 2, 'checkpoint': 23, 'recover_complete': 1}.
+Accepted command counts: {'claim': 89, 'complete': 85, 'propose': 12, 'recover': 2, 'checkpoint': 23, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 13, 'exploration': 9, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
