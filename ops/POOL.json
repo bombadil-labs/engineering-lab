@@ -3910,6 +3910,16 @@
       "task_id": "HEM-signed-gauge",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T07:13:20.049654Z",
+      "id": "V1-claim-SPLICE-9b9ddf07",
+      "revision": 165,
+      "source_commit": "aa0165f0e102ddcc45a5f1e70396572124122093",
+      "source_path": "ops/commands/V1-claim-SPLICE-9b9ddf07.json",
+      "task_id": "review:SPLICE-guarded-kernel",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -6246,6 +6256,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-SPLICE-9b9ddf07": {
+      "command_blob": "f675d459d34e944f328bf618a81b1acc1441de66",
+      "fingerprint": "c72bcd6aadd8a9bb60f2259ca6f55eeb2318ada091a3d318e59bd0cbe0f0494b",
+      "id": "V1-claim-SPLICE-9b9ddf07",
+      "recorded_at": "2026-12-15T07:13:20.049654Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-SPLICE-9b9ddf07",
+          "claimed_at": "2026-12-15T07:13:20.049654Z",
+          "expires_at": "2026-12-15T08:43:20.049654Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T07:13:20.049654Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:SPLICE-guarded-kernel"
+      },
+      "revision": 165,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "aa0165f0e102ddcc45a5f1e70396572124122093",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-TRANSFER-20261214T1112Z": {
       "command_blob": "046ee0eba2a600660de71b4358944738fe04f2b4",
       "fingerprint": "c60df37fe49173b05a95d613e81e9a77e9ac0fe0ec321fd9152848b51455999d",
@@ -7383,7 +7416,7 @@
       "worker": "V3"
     }
   },
-  "revision": 164,
+  "revision": 165,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13152,15 +13185,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T05:04:47.913728Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:SPLICE-guarded-kernel",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-SPLICE-9b9ddf07",
+        "claimed_at": "2026-12-15T07:13:20.049654Z",
+        "expires_at": "2026-12-15T08:43:20.049654Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T07:13:20.049654Z",
+        "worker": "V1"
+      },
       "program": "splice",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
@@ -13658,5 +13698,5 @@
       "target_task": "review:PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T07:03:55.856756Z"
+  "updated_at": "2026-12-15T07:13:20.049654Z"
 }
