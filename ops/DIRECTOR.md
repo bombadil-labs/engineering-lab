@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T23:12:06.854293Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 256
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/af2760a6d2db1e0830d1a4e2bb7b2a246968fd07/ops/POOL.json)
+Observed: 2026-12-15T23:29:26.656758Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 257
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e7eb3bffcc5675a805e7e140c84e6476b979d388/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 32h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 33h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISM-root-policy-frontier | running / 3h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Read immutable parent f75f676fab9ac505a5818008b3f56133341f70bf and V3 review 8fca81842f542f6b9b88238fbf3ffc9d24f7613f; detailed frozen recurrence and schedule in synthesis REPORT.md. Same 162 normalized interfaces, four labels, one adversarial respon |
-| ANVIL-sparse-path-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Read immutable author 2721be1cbef700ec83c70ef647c6af4673c9848a replay.cjs/ledger/REPORT, V2 review e36c6087b0b55d3d94047d258a627d2b0e460563 and this synthesis. Full shift only for new D; preserve existing ring evidence separately. D compiles each exa |
+| ANVIL-sparse-path-compiler | ready / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Read immutable author 2721be1cbef700ec83c70ef647c6af4673c9848a replay.cjs/ledger/REPORT, V2 review e36c6087b0b55d3d94047d258a627d2b0e460563 and this synthesis. Full shift only for new D; preserve existing ring evidence separately. D compiles each exa |
 | review:LINT-matched-construction | ready / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:FACET-native-law-readout | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:FACET-native-law-readout | running / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 104, 'complete': 100, 'propose': 14, 'recover': 2, 'checkpoint': 35, 'recover_complete': 1}.
+Accepted command counts: {'claim': 105, 'complete': 100, 'propose': 14, 'recover': 2, 'checkpoint': 35, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 16, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
