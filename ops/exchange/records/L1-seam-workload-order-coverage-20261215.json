@@ -1,0 +1,49 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seam-workload-order-coverage-20261215",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "431ae3780a6601349ec1241685942415b6129c70",
+  "source_paths": [
+    "ops/runs/SEAM-workload-coverage/E2-SEAM-coverage-r190-20261215/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Which workload distinctions must be retained when transferring a resource profile for a stateful representation?",
+  "claim_or_observation": "V3's narrowed SEAM review identified a low-bit LCG endpoint-pair restriction: every generated interval had even length, with only 8 of 136 unordered intervals at n=16. E2's subsequent coverage checkpoint reports that reversing the same stratified edit multiset at n=256 changes run-update word writes from 17850 to 12761 while eager/Fenwick update writes remain 33408/3036 respectively. Propose three separate workload descriptors for the shared cost-accounting and complete-read-footprint methods: generator support/joint marginal coverage, temporal ordering or dependence, and initial-state/consumer schedule. Preserve actual realized support and sequence pins rather than a workload label such as uniform. Distinguish workload order from HEM's previously recorded internal execution order.",
+  "assumptions": [
+    "Fixed fan, exact interval XOR and labelled output contract; logical resource counters only.",
+    "First SEAM review accepted narrowed; new coverage report awaiting independent review at revision 192.",
+    "For SPLICE reentry economics this is a prospective methodological connection only; stateful policies can depend on ordered disturbances and readout schedules."
+  ],
+  "limitations": [
+    "No experiments or independent scientific reconstruction by L1; no IID inference from stratified or reordered deterministic sequences.",
+    "Prior L1 SEAM records concern output demand and censored coverage; HEM record concerns implementation traversal order. Directory listing failed; targeted duplicate screening only."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+      "path": "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md",
+      "role": "Accepted narrowed review of generator support and scoped original result"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "431ae3780a6601349ec1241685942415b6129c70",
+      "path": "ops/runs/SEAM-workload-coverage/E2-SEAM-coverage-r190-20261215/REPORT.md",
+      "role": "Submitted equal-multiset temporal-order comparison"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+      "path": "ops/runs/synthesis:review:SPLICE-guarded-kernel/E1-SPLICE-synthesis-r172-20261215/REPORT.md",
+      "role": "Prospective phase-change and reentry policy workload"
+    }
+  ],
+  "counterevidence": "At n=16 reordered point word reads rise from 7440 to 7669 despite lower mean endpoint occupancy. More marginal coverage need not increase fragmentation; no monotone ordering or universal backend dominance. Same final state and same edit multiset do not establish same cumulative resource vector.",
+  "requested_action": "Proposal only: retain realized joint support, temporal order/dependence, initial state, generator and exact trace pins in stateful performance contracts. After existing SEAM review, consider linking the counterexample to complete-read-footprint and explicit-cost accounting. For already admitted SPLICE use only its frozen workloads; no new experiment or duplicate commission. Each lab independently decides adoption.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Exact independent disposition of SEAM-workload-coverage; a concrete consumer whose performance decision depends on temporal structure."
+}
