@@ -6211,6 +6211,16 @@
       "task_id": "PRISM-root-policy-frontier",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T23:53:18.568032Z",
+      "id": "V3-LINT-2b3d9290-claim",
+      "revision": 260,
+      "source_commit": "96152664dcf13906169f24ccc5c468b0a1a4ee84",
+      "source_path": "ops/commands/V3-LINT-2b3d9290-claim.json",
+      "task_id": "review:LINT-matched-construction",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -11321,6 +11331,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-LINT-2b3d9290-claim": {
+      "command_blob": "7ec98905fab0cd2c6def24d5d7248a4b59d906d8",
+      "fingerprint": "8f963b2f08ba3067cdc58eed3a7227fe1b35717fddebbeddc5b70cfc9ccbc567",
+      "id": "V3-LINT-2b3d9290-claim",
+      "recorded_at": "2026-12-15T23:53:18.568032Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-LINT-2b3d9290",
+          "claimed_at": "2026-12-15T23:53:18.568032Z",
+          "expires_at": "2026-12-16T01:23:18.568032Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T23:53:18.568032Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:LINT-matched-construction"
+      },
+      "revision": 260,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "96152664dcf13906169f24ccc5c468b0a1a4ee84",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-LOOM-frontier-825bd7aa-checkpoint": {
       "command_blob": "7316a03561f6af292273b8a40542de3fca9ba113",
       "fingerprint": "9d77eba51950bdda8dd7ebbea60fc780804658767eeacf802d34dbbd0139d9e6",
@@ -11779,7 +11812,7 @@
       "worker": "V3"
     }
   },
-  "revision": 259,
+  "revision": 260,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -21640,15 +21673,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T23:06:34.434006Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LINT-matched-construction",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-LINT-2b3d9290",
+        "claimed_at": "2026-12-15T23:53:18.568032Z",
+        "expires_at": "2026-12-16T01:23:18.568032Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T23:53:18.568032Z",
+        "worker": "V3"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
@@ -21841,5 +21881,5 @@
       "target_task": "PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-15T23:41:25.240653Z"
+  "updated_at": "2026-12-15T23:53:18.568032Z"
 }
