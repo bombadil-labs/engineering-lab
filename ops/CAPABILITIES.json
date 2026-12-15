@@ -2671,5 +2671,61 @@
     "source_commit": "431ae3780a6601349ec1241685942415b6129c70",
     "source_task": "SEAM-workload-coverage",
     "substrate": "fixed finite triangular fan over F2"
+  },
+  {
+    "demonstrations": [
+      "e282386b8e9859073df3546026631fcb899e82da:ops/runs/review:TRUSS-chord-density-radius/V1-TRUSS-density-5fb7f5f7/REPORT.md"
+    ],
+    "dependencies": [
+      "known single erasure",
+      "old weight",
+      "signed exact weights",
+      "original metric",
+      "independent review coverage"
+    ],
+    "desired_capability": "Exact reciprocal field repair with bounded support radius after known single edge loss",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "gap-only predictor fails",
+      "global rank does not determine local repair",
+      "one odd cycle accessible to only one separated demand component insufficient"
+    ],
+    "id": "TRUSS-01-reciprocal-fault-repair",
+    "limitations": "Synthesis only; no new computation or independent verdict. Finite even rings, known single erasure and unit residual, original graph metric, signed exact weights. No optimal topology, arbitrary demands, multi-fault, minimal support, physical communication or timing claim; prior adjacency counters not independently instrumented.",
+    "observation_control": "Known erased edge and old weight; radius in original graph. No physical observation protocol.",
+    "obstacles": [
+      "no observation/routing economics",
+      "no optimal placement theorem",
+      "all standing reviewers contributed"
+    ],
+    "operations": [
+      "odd-walk reachability",
+      "threshold feasibility",
+      "primal correction",
+      "dual obstruction"
+    ],
+    "performance": "Independently upheld 1644 cases, 28 architectures, dense radius 1 on 360 losses, fixed-k gap lower bound; n96 two-chord cluster/spread 46/47, k4 45/23, k8 43/11.",
+    "precision_resources": "Separate edge count, degree, correction radius/support, coefficient precision, topology labels, complete read footprint, fault notification and communication. 474 chosen half-integer certificates; no minimum-support claim.",
+    "representations": [
+      "signless incidence",
+      "bipartition witness",
+      "parity double cover"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate permitted correction support from full read footprint of fault detection, old value, topology lookup, parity test, branching, routing and output.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "Director-authorized independent review coverage or trusted exact claim-specific provenance adjudication, then gateway admission to original TRUSS lineage. Freeze matched-budget chord layouts including two-chord clustered/spread and k>=4 controls, compare odd endpoint connection radius and two reachable odd-walk radii against gap-only predictor; reproduce all original 1644 cases, retain primal/dual threshold checks, distinguish computation of the certificate from local actuation and charge observation/routing. No new investigation until coverage."
+    ],
+    "review_verdict": null,
+    "source_commit": "6da32ddd8cc69186030b61dbd57185e67b19464d",
+    "source_task": "synthesis:review:TRUSS-chord-density-radius",
+    "substrate": "synthetic even rings with signed reciprocal weights"
   }
 ]
