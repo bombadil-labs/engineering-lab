@@ -91,7 +91,12 @@ def artifact(api,state,c,control,w):
     require(head and api.reachable(commit,head),'Artifact not on original immutable worker lane')
     prefix='ops/runs/'+t['id']+'/'+o['attempt_id']+'/'
     if typ=='checkpoint':
-        path=a.get('checkpoint_path')
+        # Older worker instructions left the nesting ambiguous. Keep the
+        # submitted command intact for receipt identity and normalize only here.
+        data=c['data']
+        path=a.get('checkpoint_path',data.get('checkpoint_path'))
+        if 'checkpoint_path' in data:
+            require(data['checkpoint_path']==path,'Conflicting checkpoint paths')
         require(isinstance(path,str) and path.startswith(prefix) and api.read(commit,path),'Missing exact checkpoint')
         return {'commit':commit,'checkpoint_path':path}
     report=prefix+'REPORT.md';result=prefix+'RESULT.json'
