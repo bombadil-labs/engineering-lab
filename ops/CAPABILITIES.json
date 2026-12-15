@@ -2727,5 +2727,64 @@
     "source_commit": "6da32ddd8cc69186030b61dbd57185e67b19464d",
     "source_task": "synthesis:review:TRUSS-chord-density-radius",
     "substrate": "synthetic even rings with signed reciprocal weights"
+  },
+  {
+    "demonstrations": [
+      "8aff894a9df9ef5fd3e06781c908ed16eddfedac:ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/REPORT.md"
+    ],
+    "dependencies": [
+      "fixed fan",
+      "prescribed interval edits",
+      "label mapping",
+      "consumer observation contract",
+      "review coverage"
+    ],
+    "desired_capability": "Maintain exact labelled boundary under prescribed interval XOR with workload-aware maintenance and observation costs",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "biased marginal coverage",
+      "temporal fragmentation",
+      "point read counterexample",
+      "linear explicit output",
+      "reordering changes intermediate observations"
+    ],
+    "id": "SEAM-01-workload-coverage",
+    "limitations": "Synthesis only; no new execution or independent verdict. Finite deterministic fan and frozen schedules, not IID; original baseline supplied-code replay only, schedule arithmetic diagnostics not independently audited, logical counts not physical runtime. No real consumer, physical memory/latency or general topology results. No physical invocation identity inferred.",
+    "observation_control": "Frozen deterministic traces and explicit canonical/permuted labels, point and full query schedules. Intermediate observations must be preserved if changing order.",
+    "obstacles": [
+      "no concrete consumer",
+      "no measured physical resource contract",
+      "all standing reviewers contributed"
+    ],
+    "operations": [
+      "interval XOR",
+      "point read",
+      "full materialization",
+      "label translation",
+      "prospective contract-constrained ordering"
+    ],
+    "performance": "V1 independently matched 324 revised rows; n256 forward/reverse endpoint writes 17850/12761, eager/Fenwick invariant. Full output 513 labels.",
+    "precision_resources": "Separate bit/word reads and writes, comparisons, storage and output labels; prospective ordering adds buffer, dependency reads, scheduling computation, delay. No scalar conversion.",
+    "representations": [
+      "eager boundary bits",
+      "Fenwick difference tree",
+      "sorted run endpoints"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Adapt complete-read-footprint to workload planning, label translation, branch predicates, index updates and explicit observation; no new geometric locality theorem.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "Named consumer with an immutable workload and observation/deadline/causal contract, explicit permitted reorderings, separately measured memory/latency/index/output resource costs, and director-authorized independent reviewer coverage or exact trusted claim-specific adjudication. Then admit original SEAM lineage; compare eager, Fenwick, endpoint representations in arrival order versus legal batching/reordering, price scheduler reads and buffering, and verify every required intermediate observation, not merely final state. No automatic continuation."
+    ],
+    "review_verdict": null,
+    "source_commit": "f122917749a44231038448d50acc3dab664dba7e",
+    "source_task": "synthesis:review:SEAM-workload-coverage",
+    "substrate": "Fixed binary triangular fan"
   }
 ]
