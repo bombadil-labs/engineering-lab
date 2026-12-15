@@ -3492,5 +3492,63 @@
     "source_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
     "source_task": "LINT-matched-construction",
     "substrate": "fixed labelled integer 2D outputs, 2 or 3 actuators, unbounded signed coefficients"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:FACET-native-law-readout/E2-FACET-synthesis-r256-20261215/REPORT.md"
+    ],
+    "dependencies": [
+      "reviewed QUANDFIB generator coverage",
+      "reviewed FACET finite census",
+      "known exact labels"
+    ],
+    "desired_capability": "Identify hidden native law or target property by minimally augmenting the instrument and pricing execution",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "residual uncovered pair",
+      "full even signature not free",
+      "raw response semantics not preserved by partition dedup",
+      "invalid cocycle"
+    ],
+    "id": "FACET-native-law-readout",
+    "limitations": "Analytical synthesis and finite reviewed observations, not independent review of augmentation or physical costs.",
+    "observation_control": "Known observer; b=2,4 base, odd access allowed per label; exact labelled noiseless calls",
+    "obstacles": [
+      "minimal access singleton vs pair census not executed",
+      "runtime Pareto test unexecuted",
+      "noise and general groups out of scope"
+    ],
+    "operations": [
+      "signature collision test",
+      "residual pair coverage",
+      "fixed permission minimization",
+      "generator bound",
+      "conditional policy replay"
+    ],
+    "performance": "Reviewed 42 fibers; 31 property cheaper; 42 law and 26 mixed-property complete even collisions. Analytical prospective <=2 fixed added labels, <=4 laws per residual class.",
+    "precision_resources": "No new measured economy. Separate permission count, even/odd calls, conditional alphabet width, compilation, verification, physical costs.",
+    "representations": [
+      "labelled multiplier vectors",
+      "complete even-signature classes",
+      "target-conflicting residual pair bitsets",
+      "fixed access set",
+      "conditional labelled decision tree"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Summary collision conceptual lead; new residual pair coverage formulation, not adopted implementation",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1"
+      }
+    ],
+    "retry_conditions": [
+      "execute frozen FACET-minimal-access-augmentation under admission; V2 actual independent scope check"
+    ],
+    "review_verdict": null,
+    "source_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
+    "source_task": "synthesis:review:FACET-native-law-readout",
+    "substrate": "finite labelled affine laws Z/(2^k), k=3..6 reviewed finite evidence"
   }
 ]
