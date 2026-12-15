@@ -3960,6 +3960,16 @@
       "task_id": "HEM-signed-gauge",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T08:15:56.266905Z",
+      "id": "V1-complete-SPLICE-44c8dd09",
+      "revision": 170,
+      "source_commit": "b33696d4165f1d559f7e5c7d76bbf48c074ef91a",
+      "source_path": "ops/commands/V1-complete-SPLICE-44c8dd09.json",
+      "task_id": "review:SPLICE-guarded-kernel",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -6494,6 +6504,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-SPLICE-44c8dd09": {
+      "command_blob": "d6e373fc0172e2632bdc9b015f8fa94dbd72ede3",
+      "fingerprint": "af82577532d5977f5ef75aa4d4744cfb6dd5e6f0e8b1ce329ad7619f0b993ca7",
+      "id": "V1-complete-SPLICE-44c8dd09",
+      "recorded_at": "2026-12-15T08:15:56.266905Z",
+      "response": {
+        "result_commit": "099a06c0ab17076d050de2484a440854fbefe1eb",
+        "status": "completed",
+        "task_id": "review:SPLICE-guarded-kernel"
+      },
+      "revision": 170,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b33696d4165f1d559f7e5c7d76bbf48c074ef91a",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-TRANSFER-20261214T1112Z": {
       "command_blob": "003041b6fc6af81dfcb259a8ce134c234476d6db",
       "fingerprint": "1e263af5c3e217eb2a15a9647491fd154901e967b71d9090170066973665b50e",
@@ -7532,7 +7558,7 @@
       "worker": "V3"
     }
   },
-  "revision": 169,
+  "revision": 170,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13290,8 +13316,26 @@
     },
     {
       "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-SPLICE-9b9ddf07",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/RECONSTRUCTION.md",
+              "commit": "d1ac9cf33e2f4ec7468052f96a4bfed34cccaf88"
+            }
+          ],
+          "claimed_at": "2026-12-15T07:13:20.049654Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T08:15:56.266905Z",
+          "expires_at": "2026-12-15T08:46:00.632071Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T07:16:00.632071Z",
+          "worker": "V1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T08:15:56.266905Z",
       "contributors": [
         "E1",
         "E3",
@@ -13304,25 +13348,35 @@
       "generation": 1,
       "id": "review:SPLICE-guarded-kernel",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-SPLICE-9b9ddf07",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/RECONSTRUCTION.md",
-            "commit": "d1ac9cf33e2f4ec7468052f96a4bfed34cccaf88"
-          }
-        ],
-        "claimed_at": "2026-12-15T07:13:20.049654Z",
-        "expires_at": "2026-12-15T08:46:00.632071Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T07:16:00.632071Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "splice",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T08:15:56.266905Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "099a06c0ab17076d050de2484a440854fbefe1eb",
+        "contributors": [
+          "E1",
+          "E3",
+          "V1",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "Exact lossless switching upheld; economic advantage conditional on workload and separately priced guard and precision costs.",
+        "limitations": "Synthetic independent XOR, finite exact fixtures and seeded logical costs; exact sampling conditional on ideal independent uniform words, no empirical PRNG guarantee, physical costs, BigInt word arithmetic, downstream full outputs or source noise asymptotic. Headline results visible before reconstruction. Post-checkpoint trajectory comparison after code inspection.",
+        "outcome": "independent scoped kernel and logical-cost census upheld",
+        "report_path": "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/REPORT.md",
+        "result_path": "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/RESULT.json",
+        "retry_condition": "Named workload and independent coverage for guard scheduling, arithmetic, materialization and output costs; otherwise park.",
+        "summary": "Upheld within scope: 1512 exact labelled rows, 74 roundtrips, two two-step rows and both negative controls agree; independent array-backed replay matches all 216 backend trajectories and counters, 278058 additional interval site checks. High-noise guard overhead and 692-bit rare-noise cache qualify any economic advantage.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
@@ -13966,7 +14020,39 @@
         "ops/runs/HEM-signed-gauge/E1-HEM-gauge-r163-20261215/RESULT.json"
       ],
       "target_task": "HEM-signed-gauge"
+    },
+    {
+      "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "V1",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T08:15:56.266905Z",
+      "generation": 0,
+      "id": "synthesis:review:SPLICE-guarded-kernel",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "splice",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "099a06c0ab17076d050de2484a440854fbefe1eb",
+      "target_paths": [
+        "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/REPORT.md",
+        "ops/runs/review:SPLICE-guarded-kernel/V1-SPLICE-9b9ddf07/RESULT.json"
+      ],
+      "target_task": "review:SPLICE-guarded-kernel"
     }
   ],
-  "updated_at": "2026-12-15T08:09:51.465750Z"
+  "updated_at": "2026-12-15T08:15:56.266905Z"
 }
