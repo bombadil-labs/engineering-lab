@@ -1844,5 +1844,72 @@
     "source_commit": "a2fcf23644fed3c284e5d6296be0cd645ccae893",
     "source_task": "PRISM-diagnostic-frontier",
     "substrate": "four-state four-probe Boolean response matrix"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/fence.js",
+      "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/results.json"
+    ],
+    "dependencies": [
+      "durable generation-specific injection prohibition",
+      "finite inclusive lifetime across all layers",
+      "trusted clock",
+      "atomic durable receiver"
+    ],
+    "desired_capability": "Safe reuse of finite command identities under crash and delayed duplicate delivery",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "inclusive deadline collision",
+      "late reinjection after crash",
+      "unbounded replay",
+      "no progress under stop"
+    ],
+    "id": "LATCH-03-retirement-fence",
+    "limitations": "Finite t=0..8, L=1..3, one sender, one reused identity, one possible crash, trusted monotonic clock, atomic durable receiver; no physical lifetime or fence implementation, reply replay, external effect atomicity, multiwriter, performance, or independent review. The two enumerators share the first-error classifier; not an independent oracle implementation. Actual RSS not instrumented; bounded logical state and edge counts only.",
+    "observation_control": "L=1..3, t=0..8, two generations identical wire, one crash; inclusive lifetime and injection-before-delivery ordering",
+    "obstacles": [
+      "actual transport lifetime guarantee",
+      "sender fence persistence across unlimited rollover",
+      "external atomicity"
+    ],
+    "operations": [
+      "fence",
+      "wait",
+      "reuse",
+      "deliver",
+      "atomic membership/effect"
+    ],
+    "performance": "29,499 enumerated transitions, 45 cases, zero projected mismatches; durable strict safe 3/3; volatile crash unsafe 27/27; early and unbounded unsafe 3/3",
+    "precision_resources": "L+1 ticks wait, one logical durable fence transition, rollover signal, trusted monotonic time, bounded packet lifetime; no measured wire savings",
+    "representations": [
+      "explicit live injection set",
+      "latest injection tick",
+      "durable sender fence",
+      "volatile fence"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "same-wire conflicting action before first new effect",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "separate cost of restricting admissible continuation language",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "separately authorized costed retirement mechanism"
+    ],
+    "review_verdict": null,
+    "source_commit": "5796fadbf9b16f58bd3c4333f0ea90ab634f1547",
+    "source_task": "LATCH-retirement-fence",
+    "substrate": "finite integer-tick authenticated one-sender model"
   }
 ]
