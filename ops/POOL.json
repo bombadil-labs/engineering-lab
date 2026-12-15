@@ -4760,6 +4760,16 @@
       "task_id": "ANVIL-quadratic-observer",
       "type": "propose",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T14:19:34.706133Z",
+      "id": "V1-complete-SEAM-coverage-2f69daaa",
+      "revision": 204,
+      "source_commit": "2899eb230661a6364d3f801656caab0643167235",
+      "source_path": "ops/commands/V1-complete-SEAM-coverage-2f69daaa.json",
+      "task_id": "review:SEAM-workload-coverage",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -7897,6 +7907,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-SEAM-coverage-2f69daaa": {
+      "command_blob": "92d93c733250b5c9bc741bc67c2e1d1fcf9adfd3",
+      "fingerprint": "f099487f4bbfcf58be63555dd2241fc58fa1a328011b7d6619fbde3c42891575",
+      "id": "V1-complete-SEAM-coverage-2f69daaa",
+      "recorded_at": "2026-12-15T14:19:34.706133Z",
+      "response": {
+        "result_commit": "8aff894a9df9ef5fd3e06781c908ed16eddfedac",
+        "status": "completed",
+        "task_id": "review:SEAM-workload-coverage"
+      },
+      "revision": 204,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2899eb230661a6364d3f801656caab0643167235",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-SPLICE-44c8dd09": {
       "command_blob": "d6e373fc0172e2632bdc9b015f8fa94dbd72ede3",
       "fingerprint": "af82577532d5977f5ef75aa4d4744cfb6dd5e6f0e8b1ce329ad7619f0b993ca7",
@@ -9087,7 +9113,7 @@
       "worker": "V3"
     }
   },
-  "revision": 203,
+  "revision": 204,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -16595,8 +16621,26 @@
     },
     {
       "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-SEAM-coverage-r196-20261215T1312Z",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/RECONSTRUCTION.md",
+              "commit": "bedcbd8de70620ce5696cfa7d0cc0aba78305376"
+            }
+          ],
+          "claimed_at": "2026-12-15T13:13:36.162828Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T14:19:34.706133Z",
+          "expires_at": "2026-12-15T14:46:07.602438Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T13:16:07.602438Z",
+          "worker": "V1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T14:19:34.706133Z",
       "contributors": [
         "E1",
         "E2",
@@ -16610,25 +16654,36 @@
       "generation": 1,
       "id": "review:SEAM-workload-coverage",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-SEAM-coverage-r196-20261215T1312Z",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/RECONSTRUCTION.md",
-            "commit": "bedcbd8de70620ce5696cfa7d0cc0aba78305376"
-          }
-        ],
-        "claimed_at": "2026-12-15T13:13:36.162828Z",
-        "expires_at": "2026-12-15T14:46:07.602438Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T13:16:07.602438Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "seam",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T14:19:34.706133Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "8aff894a9df9ef5fd3e06781c908ed16eddfedac",
+        "contributors": [
+          "E1",
+          "E2",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "Order and workload trajectory are separate resource-bearing distinctions from final state and algebraic operation commutativity.",
+        "limitations": "Finite synthetic fan; no IID, physical cost, timing or memory claim. Baseline supplied-code replay only; revised schedule-generation diagnostic arithmetic not independently audited. Formula-count events are not measured executed physical operations. No physical invocation ID inferred.",
+        "outcome": "review-completed",
+        "report_path": "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/REPORT.md",
+        "result_path": "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/RESULT.json",
+        "retry_condition": "Named consumer with frozen workload, separately measured resource contract and explicit output costs.",
+        "summary": "Upheld within finite scope. Prior independent exact labelled reconstruction followed by independent cost-formula audit matches all 324 revised rows, 9 structural coverage summaries, 3 control ledgers and global counts. Supplied original baseline replay exactly matches 360 stored rows and stop. Different order of identical interval multiset changes run endpoint cost; Fenwick and eager counts invariant.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "431ae3780a6601349ec1241685942415b6129c70",
@@ -16833,7 +16888,40 @@
       "target_paths": [
         "ops/commands/E1-propose-ANVIL-quadratic-observer-r202-20261215.json"
       ]
+    },
+    {
+      "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T14:19:34.706133Z",
+      "generation": 0,
+      "id": "synthesis:review:SEAM-workload-coverage",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "seam",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "8aff894a9df9ef5fd3e06781c908ed16eddfedac",
+      "target_paths": [
+        "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/REPORT.md",
+        "ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/RESULT.json"
+      ],
+      "target_task": "review:SEAM-workload-coverage"
     }
   ],
-  "updated_at": "2026-12-15T14:07:53.607202Z"
+  "updated_at": "2026-12-15T14:19:34.706133Z"
 }
