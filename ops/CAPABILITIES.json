@@ -3143,5 +3143,63 @@
     "source_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
     "source_task": "LINT-integer-reachability",
     "substrate": "labelled two-dimensional integer actuator matrices, unbounded signed integer action coefficients"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/ANVIL-incidence-compiler/E2-ANVIL-incidence-r230-20261215/replay.cjs",
+      "ops/runs/ANVIL-incidence-compiler/E2-ANVIL-incidence-r230-20261215/ledger.json"
+    ],
+    "dependencies": [
+      "Rule 90",
+      "F2",
+      "fixed quadratic degree",
+      "squarefree canonical labels",
+      "review"
+    ],
+    "desired_capability": "Compile prescribed quadratic discrepancy to exact inverse or explicit obstruction",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "alias to singleton or duplicate source",
+      "dropping isolated target labels",
+      "unpriced setup",
+      "assuming ring injectivity or minimal tree witness"
+    ],
+    "id": "ANVIL-01-quadratic-inverse",
+    "limitations": "Finite partial experiment pending independent review; no generalized periodic inversion or physical speed claim.",
+    "observation_control": "Exact labelled target, explicit distinction answer and witness; indexed local pairs retained under ring specialization",
+    "obstacles": [
+      "cap stop at r16 perturbation 627",
+      "large positive query economics missing"
+    ],
+    "operations": [
+      "component parity",
+      "spanning forest demand propagation",
+      "GF2 elimination",
+      "span peeling",
+      "direct ring truth evaluation"
+    ],
+    "performance": "8,012 matched completed targets, 11,544 direct ring basis/state checks, 25 r16 omitted negatives; answer charges A 59323/B 90460/C 6633559 on matched negative block, different logical primitives.",
+    "precision_resources": "10M wrapped logical cap; no elapsed time or physical RSS; logical payload bound only; setup and verification separately charged.",
+    "representations": [
+      "labelled binary incidence graph",
+      "squarefree ANF coefficient matrix",
+      "residual set"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Specialize exact two-term inverse discrepancy into binary incidence graph; distinguish fixed quadratic periodic image and indexed alias nullity.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+      }
+    ],
+    "retry_conditions": [
+      "Independent reviewer reconstruct exact prefix; remaining frozen full-shift checks with measured prefix cost and hard cap."
+    ],
+    "review_verdict": null,
+    "source_commit": "2721be1cbef700ec83c70ef647c6af4673c9848a",
+    "source_task": "ANVIL-incidence-compiler",
+    "substrate": "Rule 90 full binary shift fixed quadratic window, finite rings n=3,4,5,6,8,9 r=1,2"
   }
 ]
