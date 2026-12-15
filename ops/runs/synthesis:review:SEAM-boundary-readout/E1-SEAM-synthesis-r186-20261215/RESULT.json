@@ -1,0 +1,144 @@
+{
+  "task_id": "synthesis:review:SEAM-boundary-readout",
+  "attempt_id": "E1-SEAM-synthesis-r186-20261215",
+  "worker": "E1",
+  "target_commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+  "contributors": [
+    "E1",
+    "E2",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "V3 narrowed SEAM: exact fan boundary, 14846 small-fan transitions, 360 stored rows upheld; the consecutive low-bit LCG endpoints omit every odd-length interval. Retain finite cost vectors and freeze controlled marginal coverage and temporal-order test.",
+  "limitations": "Synthesis only, no new experiment. Prior exact finite prefix and logical instrumentation only; 10/12 size/workload combinations completed. LCG trace is not independent uniform endpoints. Prospective reordered and stratified schedules are not IID samples. No physical memory, latency or general performance ranking. V1 sole preliminary reviewer subject to provenance checks.",
+  "outcome": "reviewed-exact-boundary-preserved-workload-coverage-revision-frozen",
+  "evidence_class": "Pinned narrowed independent review and prospective experimental correction",
+  "commands_executed": [
+    "Read trusted controls, exact canonical head and lane head, last receipt; verified scheduler via alternative lookup and accepted synthesis admission.",
+    "Read original report/result, independent review report/result, both exchange contracts and pinned method catalog entry.",
+    "No numerical experiment executed."
+  ],
+  "replay_paths": [
+    "d94a2c23fd6b5a01ea890d6a120822a4f652eae4:ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/replay.js",
+    "597f1dca2babd6957affe88f2e52f746d9d8d4e3:ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md",
+    "ops/runs/synthesis:review:SEAM-boundary-readout/E1-SEAM-synthesis-r186-20261215/REPORT.md"
+  ],
+  "resource_cost": "Connector reads and artifact writes only. Proposed local cap 40M candidate logical events plus 20M reference incidences/comparisons, 128 MiB target, baseline included; no paid compute.",
+  "counterevidence": [
+    "Only eight distinct intervals at n16 and 32 at n64 in LCG trace; no odd lengths.",
+    "Full output emits 2n+1 labels regardless of endpoint compression.",
+    "Sorted-array shifts and point reads can outweigh cheap edits; original n256 nested stopped at epoch 36 and uniform was never reached."
+  ],
+  "decision": "revise",
+  "decision_changed": "Preserve exactness while correcting workload adequacy: pair marginals alone do not certify temporal independence or fragmentation coverage. Test identical multisets in different orders, with explicit coverage ledgers. Park if V1 independence unavailable.",
+  "next_task": {
+    "id": "SEAM-workload-coverage",
+    "kind": "investigation",
+    "program": "seam",
+    "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
+    "scope": "Preserve the three exact SEAM backends (eager, Fenwick, sorted endpoints) and the same labelled fan, point/full/changed-output contracts. First reproduce the pinned 360 stored rows and stop record from d94a2c23fd6b5a01ea890d6a120822a4f652eae4 using its unchanged replay; stop on discrepancy. Then replace only the edit schedule, not data structure implementation or accounting, and separately price schedule construction. At n=16 compare the original 256-edit LCG trace with an exhaustive 256 ordered endpoint pairs in lexicographic order and a second deterministic permutation of the 256 pairs (index j -> (73*j+19) mod 256). This exhausts pair marginals but is not an IID sequence. At n=64,256 compare the original 256-edit trace with 256 edits covering every length equally (length=1+(j mod n); start=(73*j+19) mod (n-length+1)), and a reversed ordering of the same multiset. These are intentionally stratified, not uniform endpoints. Reset to empty at each trace. For each edit independently compute fan boundary by incidence XOR; check point/full and changed support. Freeze eight point queries per epoch using the original point schedule, all three representations, both canonical/permuted label conventions and the original counterfactual point/full scan schedule. Reuse the original permutation and cost model; report map construction and accesses, bit/word reads/writes, comparisons, state entries, label emissions, changed support, cap and any excluded rows separately. Record histogram of lengths, distinct ordered pairs where defined, distinct intervals, peak/mean endpoint count, and per-size/workload output and index costs; do not confuse pair marginal coverage with temporal independence. The same multiset in different order may produce different fragmentation; no ranking by one resource. Complete sizes in order 16,64,256 and each trace in stated order; preserve every completed row and exact stop location. No tuning on results. V1 sole standing candidate subject to actual contributor and availability checks.",
+    "success": "Reproduce baseline or precise discrepancy; obtain checked exact readout and separately priced resource vectors with explicit realized coverage/order statistics, retain negative cases.",
+    "stop": "One bounded local investigation <=40M total candidate logical events plus <=20M reference incidences/comparisons, <=128 MiB working-memory target; baseline counts toward cap, instrument RSS if available, preserve complete prefix on cap/mismatch. No external compute, deployment or physical throughput claim.",
+    "category": "obstacle",
+    "contributors": [
+      "E1",
+      "E2",
+      "V2",
+      "V3",
+      "W1",
+      "W2",
+      "W3"
+    ]
+  },
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "initial_pool": "45169d9fe2f51ae34e072347d4183644843e823a",
+    "claim": "6a00cd4e1802c3020d2891bd9314d03572d504c0",
+    "admission": "7bdee0818b96bfb41638e0acfe90ec2215b10a03",
+    "investigation": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+    "review": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+    "upstream": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+    "upstream_review": "6faae57756393724ad10257710afe45cef35d02e"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+      "relationship": "Adaptation of complete-read footprint: account for label-map, decision, index and materialization reads; not a statistical independence or locality claim."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "SEAM-01-boundary-readout",
+      "desired_capability": "Exact labelled binary fan boundary under interval XOR edits with workload-aware readout economics",
+      "representations": [
+        "eager edge bits",
+        "Fenwick tree plus raw differences",
+        "sorted run endpoints"
+      ],
+      "operations": [
+        "interval XOR",
+        "point read",
+        "full readout",
+        "label translation"
+      ],
+      "substrate": "finite fixed triangular fan over F2",
+      "observation_control": "Shared deterministic trace and query schedules; canonical/permuted labels; explicit pair/length/order coverage required for broader workload claims.",
+      "performance": "360 stored rows replayed independently, 14846 small-fan transitions; exact finite prefix only, LCG workload scope narrowed. Full output emits 2n+1 labels.",
+      "precision_resources": "Logical bit/word reads and writes, comparisons, emitted labels, map reads/writes, state entry counts, workload construction separately.",
+      "dependencies": [
+        "fixed topology",
+        "prescribed face intervals",
+        "explicit label map",
+        "named consumer trace"
+      ],
+      "demonstrations": [
+        "d94a2c23fd6b5a01ea890d6a120822a4f652eae4:ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json",
+        "597f1dca2babd6957affe88f2e52f746d9d8d4e3:ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md"
+      ],
+      "failure_modes": [
+        "full materialization linear",
+        "fragmentation shifts",
+        "point-read prefix cost",
+        "biased pair generator missing odd lengths"
+      ],
+      "obstacles": [
+        "uniform workload coverage not established",
+        "n256 incomplete",
+        "physical latency and memory unmeasured"
+      ],
+      "retry_conditions": [
+        "execute frozen coverage experiment and independently review",
+        "real consumer benchmark before adoption"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+          "relationship": "Adaptation of complete-read footprint: account for label-map, decision, index and materialization reads; not a statistical independence or locality claim."
+        }
+      ],
+      "limitations": "Synthesis only, no new experiment. Prior exact finite prefix and logical instrumentation only; 10/12 size/workload combinations completed. LCG trace is not independent uniform endpoints. Prospective reordered and stratified schedules are not IID samples. No physical memory, latency or general performance ranking. V1 sole preliminary reviewer subject to provenance checks."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+        "relationship": "Adaptation of complete-read footprint: account for label-map, decision, index and materialization reads; not a statistical independence or locality claim."
+      },
+      "claim": "Representational adequacy and workload adequacy are separate. Complete read footprints price exact operations; coverage of pair marginals does not imply independent temporal trajectories or coverage of state-dependent cost.",
+      "disposition": "Prospective methodological lead only; no new numerical verification or assignment."
+    }
+  ]
+}
