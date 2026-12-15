@@ -1599,6 +1599,70 @@
       "source_commit": "2125a96d2109163d36bccc88b09673e2d773cc37",
       "source_task": "BRAID-buffer-interleaving",
       "substrate": "finite integer shared buffer with two ordered actors"
+    },
+    {
+      "demonstrations": [
+        "b9f64a0966c95bd979029e3c911d4aefa9d299c4:ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/census.json",
+        "b9f64a0966c95bd979029e3c911d4aefa9d299c4:ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/causal.js"
+      ],
+      "dependencies": [
+        "globally unique fixed dot identity",
+        "arbitrary compatible partners",
+        "product-max semantics"
+      ],
+      "desired_capability": "Preserve exact terminal-connectivity under arbitrary compatible replica merge and reusable named observed removal",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "lost dot identity aliases live versus removed copies",
+        "no ideal fixed-width savings",
+        "unpriced dictionary and encoder"
+      ],
+      "id": "LOOM-03-causal-closure",
+      "limitations": "Finite synthetic model and pending independent review; no automatic transfer to Rhizomatic or general mathematical result.",
+      "observation_control": "All 729 states, 531441 ordered partner merges, 2187 removals; explicit set oracle and smaller controls",
+      "obstacles": [
+        "dynamic dot allocation and causal partner constraints not modeled",
+        "concrete consumer and memory/metadata contract absent"
+      ],
+      "operations": [
+        "product-max join",
+        "observed local named removal",
+        "terminal connectivity",
+        "exact partition refinement"
+      ],
+      "performance": "585 classes vs 729 raw, both 10 ideal bits; zero refinement splits in all four fixtures; per-edge counts inadequate for merge",
+      "precision_resources": "Exact finite equality; illustrative dense dictionaries priced separately, no measured storage saving or peak memory",
+      "representations": [
+        "raw fixed-dot trits",
+        "visible edge mask",
+        "per-edge live counts",
+        "per-edge live and removed counts",
+        "exact merge-response quotient",
+        "reusable-operation quotient"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Compare exact continuation partitions and separating witnesses; test operational closure rather than assume extra distinctions.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price raw ideal widths, lookup tables and metadata separately.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review by V1 subject to actual provenance; then park absent concrete consumer or independent coverage"
+      ],
+      "review_verdict": null,
+      "source_commit": "989cc62e100896597b87ec51f46b077e40506773",
+      "source_task": "LOOM-observed-remove-closure",
+      "substrate": "three labeled vertices, two fixed immutable add dots per edge, synthetic tombstone OR-set"
     }
   ],
   "events": [
@@ -2791,6 +2855,16 @@
       "task_id": "review:BRAID-buffer-interleaving",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T01:51:57.682472Z",
+      "id": "E3-complete-LOOM-causal-r119-20261215",
+      "revision": 120,
+      "source_commit": "2c6824ae6f60d638c11f5d4c644a854756ceeb29",
+      "source_path": "ops/commands/E3-complete-LOOM-causal-r119-20261215.json",
+      "task_id": "LOOM-observed-remove-closure",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -4044,6 +4118,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-LOOM-causal-r119-20261215": {
+      "command_blob": "429465e8d7b1af8911880b621fff45720afa0fbf",
+      "fingerprint": "36925109db06b8070125261505ec4ed58613844a8c9255f38939b32bd1510224",
+      "id": "E3-complete-LOOM-causal-r119-20261215",
+      "recorded_at": "2026-12-15T01:51:57.682472Z",
+      "response": {
+        "result_commit": "989cc62e100896597b87ec51f46b077e40506773",
+        "status": "completed",
+        "task_id": "LOOM-observed-remove-closure"
+      },
+      "revision": 120,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2c6824ae6f60d638c11f5d4c644a854756ceeb29",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-LOOM-synthesis-r89-20261214": {
       "command_blob": "32fac71e337284fe2493fa0eeaedf420736d19f4",
       "fingerprint": "174ece933d90142d72c23849770388e661ff5d6ac3828845691c0eee11326eaa",
@@ -5273,7 +5363,7 @@
       "worker": "V3"
     }
   },
-  "revision": 119,
+  "revision": 120,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9731,8 +9821,20 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-LOOM-causal-r116-20261215",
+          "claimed_at": "2026-12-15T01:03:42.126790Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T01:51:57.682472Z",
+          "expires_at": "2026-12-15T02:33:42.126790Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T01:03:42.126790Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T01:51:57.682472Z",
       "contributors": [
         "E1",
         "E3",
@@ -9743,19 +9845,92 @@
       "generation": 1,
       "id": "LOOM-observed-remove-closure",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-LOOM-causal-r116-20261215",
-        "claimed_at": "2026-12-15T01:03:42.126790Z",
-        "expires_at": "2026-12-15T02:33:42.126790Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T01:03:42.126790Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T01:51:57.682472Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "b9f64a0966c95bd979029e3c911d4aefa9d299c4:ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/census.json",
+              "b9f64a0966c95bd979029e3c911d4aefa9d299c4:ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/causal.js"
+            ],
+            "dependencies": [
+              "globally unique fixed dot identity",
+              "arbitrary compatible partners",
+              "product-max semantics"
+            ],
+            "desired_capability": "Preserve exact terminal-connectivity under arbitrary compatible replica merge and reusable named observed removal",
+            "failure_modes": [
+              "lost dot identity aliases live versus removed copies",
+              "no ideal fixed-width savings",
+              "unpriced dictionary and encoder"
+            ],
+            "id": "LOOM-03-causal-closure",
+            "limitations": "Finite synthetic model and pending independent review; no automatic transfer to Rhizomatic or general mathematical result.",
+            "observation_control": "All 729 states, 531441 ordered partner merges, 2187 removals; explicit set oracle and smaller controls",
+            "obstacles": [
+              "dynamic dot allocation and causal partner constraints not modeled",
+              "concrete consumer and memory/metadata contract absent"
+            ],
+            "operations": [
+              "product-max join",
+              "observed local named removal",
+              "terminal connectivity",
+              "exact partition refinement"
+            ],
+            "performance": "585 classes vs 729 raw, both 10 ideal bits; zero refinement splits in all four fixtures; per-edge counts inadequate for merge",
+            "precision_resources": "Exact finite equality; illustrative dense dictionaries priced separately, no measured storage saving or peak memory",
+            "representations": [
+              "raw fixed-dot trits",
+              "visible edge mask",
+              "per-edge live counts",
+              "per-edge live and removed counts",
+              "exact merge-response quotient",
+              "reusable-operation quotient"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Compare exact continuation partitions and separating witnesses; test operational closure rather than assume extra distinctions.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price raw ideal widths, lookup tables and metadata separately.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review by V1 subject to actual provenance; then park absent concrete consumer or independent coverage"
+            ],
+            "substrate": "three labeled vertices, two fixed immutable add dots per edge, synthetic tombstone OR-set"
+          }
+        ],
+        "category": "continuation",
+        "commit": "989cc62e100896597b87ec51f46b077e40506773",
+        "contributors": [
+          "E1",
+          "E3",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Fixed finite globally unique dot universe; arbitrary abstract compatible partners, synthetic tombstone semantics. No fresh local dot allocation, causal clocks, GC, production implementation, actual memory or bandwidth benchmark, general closure theorem or independent review. Peak process memory not instrumented.",
+        "outcome": "finite-causal-merge-quotient-closed-without-further-refinement",
+        "report_path": "ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/REPORT.md",
+        "result_path": "ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Exact finite fixed-dot OR-set graph census: 729 raw states, 585 exact merge-query classes, unchanged after reusable named observed-remove refinement. Primary 531441 ordered merges and 2187 named removals agree with explicit set oracle. Visible, live-count and live/removed-count summaries fail arbitrary partner merge; dot identity collision 100000 vs 010000 with 200010 yields 0 vs 1. Both raw and quotient need 10 ideal fixed-width bits. Controls raw/closed 3/3,9/9,27/15. No closure split in any fixture.",
+        "worker": "E3"
+      },
       "scope": "Frozen synthesis REPORT.md: three vertices, terminals 0,2, two immutable dots per edge; 729 product-trit states unseen/live/removed; max merge; named remove kills only currently live dots. Exact Q and all partner merge signatures, compare raw, visible mask, per-edge live counts and live/removed counts; refine exact quotient under all partner merges and three reusable named remove maps, prove minimality by refinement and verify all transitions. Independent explicit adds/tombstones oracle, n=2 one edge and n=3 one-dot/edge controls. Concurrent unseen dot survives; observed replay cannot resurrect. Separate exact decision vs state update, counts/index bits/dictionaries, explicit separating witnesses or verified absence; no new ID generation except partner merge of fixed dot, no production claims.",
-      "status": "running",
+      "status": "completed",
       "stop": "<=15M counted query/transition visits, <=15M exact signature element comparisons, <=256 MiB local memory. Stop on mismatch, cap or complete domain. No larger universe, causal clock/GC claim, production deployment, paid compute or actual storage benchmark.",
       "success": "Exact replayable finite census and closed quotient cardinalities, full congruence verification and refinement minimality argument; each failed summary has collision and separating continuation; independent control agrees; cost accounting, counterevidence and changed belief. If no compression or no split, report negative result.",
       "target_commit": "672ab558f70e86b9dee12be77d523ee7e7346e09",
@@ -9802,7 +9977,36 @@
         "ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/RESULT.json"
       ],
       "target_task": "BRAID-buffer-interleaving"
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-15T01:51:57.682472Z",
+      "generation": 0,
+      "id": "review:LOOM-observed-remove-closure",
+      "kind": "review",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "989cc62e100896597b87ec51f46b077e40506773",
+      "target_paths": [
+        "ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/REPORT.md",
+        "ops/runs/LOOM-observed-remove-closure/E3-LOOM-causal-r116-20261215/RESULT.json"
+      ],
+      "target_task": "LOOM-observed-remove-closure"
     }
   ],
-  "updated_at": "2026-12-15T01:12:50.801524Z"
+  "updated_at": "2026-12-15T01:51:57.682472Z"
 }
