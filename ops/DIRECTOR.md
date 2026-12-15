@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T19:48:00.984854Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 234
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4114cd62a29136c3d9c402112ec6fff591fe56f5/ops/POOL.json)
+Observed: 2026-12-15T20:08:16.399760Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 235
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/daa5775e3f1bb245248ec3c9d9650d7256faa11a/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-15T19:48:00.984854Z · trusted main f31a654414f57c1e18659fa218
 | review:LINT-integer-reachability | running / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANVIL-incidence-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | FACET-native-law-readout | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Distinct engineering consumer of reviewed QUANDFIB26-A1, not a reopening or novelty claim. Research source 2fa52043143ef52472ff9755d91aeb6a7ef485a0:lab/factory/work/QUANDFIB26-A1/d190f2ff-e8ed-4649-a748-34b413603590/REPORT.md and V3 review cbf584ae66 |
-| synthesis:review:PRISM-policy-quotient | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PRISM-policy-quotient | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 96, 'complete': 92, 'propose': 14, 'recover': 2, 'checkpoint': 29, 'recover_complete': 1}.
+Accepted command counts: {'claim': 97, 'complete': 92, 'propose': 14, 'recover': 2, 'checkpoint': 29, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 15, 'exploration': 10, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
