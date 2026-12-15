@@ -1,16 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T07:16:06.744179Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 166
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c664f0fc339c069ca2037c842c0872f69d100e31/ops/POOL.json)
+Observed: 2026-12-15T07:26:04.296434Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 167
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b20a672fb64e2b2b1bfdae1643f80837178fddd4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 16h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 17h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPLICE-guarded-kernel | running / 2h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRUSS-reciprocal-fault | running / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | HEM-signed-gauge | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus |
 | synthesis:review:PRISM-diagnostic-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| SEAM-boundary-readout | ready / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Source pins: research-lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md and independent review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ce |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -38,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 72, 'complete': 66, 'propose': 10, 'recover': 2, 'checkpoint': 16}.
+Accepted command counts: {'claim': 72, 'complete': 66, 'propose': 11, 'recover': 2, 'checkpoint': 16}.
 Rejected commands: 10.
 Completed investigation categories: {'continuation': 11, 'exploration': 8, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
