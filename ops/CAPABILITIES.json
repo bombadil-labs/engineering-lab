@@ -2267,5 +2267,62 @@
     "source_commit": "3366f9f4c9c5f0aa34229a397be2a4f229bbe35f",
     "source_task": "synthesis:review:LATCH-retirement-fence",
     "substrate": "reviewed finite integer-tick model; concrete transport unspecified"
+  },
+  {
+    "demonstrations": [
+      "c8a063c8eb891c01641b25796f67dd2c7da91ed3:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/REPORT.md",
+      "f97af966174df27f6febead01a9846a2f51b05c4:ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md"
+    ],
+    "dependencies": [
+      "known single fault",
+      "old weight available",
+      "fixed topology",
+      "exact arithmetic"
+    ],
+    "desired_capability": "Exact signed reciprocal snapshot field under known single-edge loss with bounded additive repair support",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "bipartite imbalance",
+      "local support restriction",
+      "odd bare cycle loses post-fault feasibility"
+    ],
+    "id": "TRUSS-01-reciprocal-fault-repair",
+    "limitations": "Synthesis only; no new numerical experiment or independent verdict. Reviewed n=6..9, one known erased edge, signed exact weights, fixed lexicographic baseline, binary target fields. No physical timing, energy, dynamics, fault observation, communication, optimal support or general minimum topology claim. Scaling argument and proposed census are prospective. V1 only preliminary independent review candidate.",
+    "observation_control": "Known erased edge and old weight; support radius in original graph; separate complete read footprint",
+    "obstacles": [
+      "scaling of sparse placement unknown",
+      "fault acquisition and communication unpriced",
+      "optimal topology and support unproven"
+    ],
+    "operations": [
+      "incidence solve",
+      "unit residual repair",
+      "rank and component parity test"
+    ],
+    "performance": "V3 upheld 40808 pairs and 810 unit cases; dense r1 15872/15872, sparse two-chord worst radius 2,2,3,3; n9 sparse r2 3840/5632, no all-fault targets",
+    "precision_resources": "Exact signed half-integer original weights; edge count, degree, changed support, radius, labels, input acquisition and communication separately",
+    "representations": [
+      "cycle",
+      "one chord",
+      "two disjoint chords",
+      "full range-two ring",
+      "signed component-balance certificates"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Distinguish allowed actuation region from full acquisition and decision footprint; do not infer communication locality.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "execute TRUSS-chord-density-radius under new exact admission; V1 preliminary independent candidate only"
+    ],
+    "review_verdict": null,
+    "source_commit": "4f519819ce78c71002b9e103aade2b44028d8021",
+    "source_task": "synthesis:review:TRUSS-reciprocal-fault",
+    "substrate": "Reviewed finite rings n6..9; proposed scaling n12..96 not yet executed"
   }
 ]
