@@ -3317,6 +3317,67 @@
       "source_commit": "14773e2db639e89b404118faf1555703b8e07025",
       "source_task": "synthesis:review:LINT-integer-reachability",
       "substrate": "fixed labelled 2D integer output and two or three integer actuators; unbounded signed coefficients"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/facet-small.js",
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/small-fibers.json",
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/facet-large.js",
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/large-fibers.json"
+      ],
+      "dependencies": [
+        "reviewed QUANDFIB generator congruences",
+        "exact labelled input and output",
+        "native-product access regime"
+      ],
+      "desired_capability": "Identify a hidden native law or property with exact low-intervention diagnostic and priced access",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "target signature collision under even-only access",
+        "property not strictly cheaper in every fiber",
+        "observer compatibility does not imply cocycle"
+      ],
+      "id": "FACET-native-law-readout",
+      "limitations": "Finite orders 8,16,32,64, exact labelled nonidentity affine observer model, nondestructive noiseless access. Shared generator coverage; larger cocycle/commutativity direct checks representative only (96), all generated closure sets agree. No independent engineering review, physical bytes/time/RSS, or noisy/general group guarantee. Query partition dedup preserves partitions, not raw response codebooks.",
+      "observation_control": "Known nonunit observer, noiseless native product, all a with b in {1,2,4} or {2,4}; unit observer separate control",
+      "obstacles": [
+        "noise and general group cases untested",
+        "actual minimum intervention access transformation untested",
+        "no measured physical economics"
+      ],
+      "operations": [
+        "affine subgroup closure",
+        "generator commutator",
+        "exact partition deduplication",
+        "fixed and adaptive depth-two search",
+        "collision certificate",
+        "tree replay"
+      ],
+      "performance": "42 nontrivial fibers, 254 labelled laws, 200 empty cuts, 56 unit-observer controls. Unit native-product access: commutativity cheaper in 31/42; exact law in <=2 calls all 42. Even-only: exact law impossible all 42, commutativity impossible 26 mixed fibers. Fixed and adaptive worst-case optima match. Larger exact partition reps 177/6048 and 76/4032 raw queries.",
+      "precision_resources": "3102602/10000000 charged logical units; raw response k bits, larger maximum alphabet 16/8, representative partition cells 2292/1072 vs raw 37824/25216, excludes codebooks and physical measurement.",
+      "representations": [
+        "nonunit affine observer fiber",
+        "labelled multiplier vector",
+        "target-indexed response signature",
+        "canonical query partition",
+        "exact labelled response tree"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Summary collision conceptual lead; exact target-indexed complete response signatures, not adopted implementation",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1"
+        }
+      ],
+      "retry_conditions": [
+        "independent reconstruction and synthesis of reviewed exact finite evidence"
+      ],
+      "review_verdict": null,
+      "source_commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
+      "source_task": "FACET-native-law-readout",
+      "substrate": "finite labelled affine laws over Z/(2^k), k=3..6"
     }
   ],
   "events": [
@@ -5779,6 +5840,16 @@
       "task_id": "review:ANVIL-incidence-compiler",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-15T21:41:41.025152Z",
+      "id": "E3-complete-FACET-r246-20261215",
+      "revision": 247,
+      "source_commit": "0d13a1b16da83cde1ffb5b1781b8b2ce0a471f64",
+      "source_path": "ops/commands/E3-complete-FACET-r246-20261215.json",
+      "task_id": "FACET-native-law-readout",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -8544,6 +8615,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-FACET-r246-20261215": {
+      "command_blob": "60cb9ddf3554f1cbcd87b41cc25c4d7c68af3c8f",
+      "fingerprint": "66c67df3c1351b73e481138cffaa7331d5939c5a7ffc2ade1bdf6901a1aa28ce",
+      "id": "E3-complete-FACET-r246-20261215",
+      "recorded_at": "2026-12-15T21:41:41.025152Z",
+      "response": {
+        "result_commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
+        "status": "completed",
+        "task_id": "FACET-native-law-readout"
+      },
+      "revision": 247,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0d13a1b16da83cde1ffb5b1781b8b2ce0a471f64",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-LATCH-epoch-r103-20261214": {
       "command_blob": "92ffc30c7caf07d58caf02a660b266010fe14edc",
       "fingerprint": "03f693fc389e03d5ff97c4bb93609bbddfaf9edda2e3f9c9dcb6f6bfc7d2b2ce",
@@ -11068,7 +11155,7 @@
       "worker": "V3"
     }
   },
-  "revision": 246,
+  "revision": 247,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20072,8 +20159,26 @@
     },
     {
       "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-FACET-r241-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/SMALL-FIBER-CHECKPOINT.md",
+              "commit": "df32fe81b2653c34479564a2db54b569b3484c34"
+            }
+          ],
+          "claimed_at": "2026-12-15T20:45:42.821854Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T21:41:41.025152Z",
+          "expires_at": "2026-12-15T22:21:41.716038Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:51:41.716038Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T21:41:41.025152Z",
       "contributors": [
         "E3",
         "V3",
@@ -20085,26 +20190,91 @@
       "generation": 1,
       "id": "FACET-native-law-readout",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-FACET-r241-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/SMALL-FIBER-CHECKPOINT.md",
-            "commit": "df32fe81b2653c34479564a2db54b569b3484c34"
-          }
-        ],
-        "claimed_at": "2026-12-15T20:45:42.821854Z",
-        "expires_at": "2026-12-15T22:21:41.716038Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T20:51:41.716038Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "facet",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T21:41:41.025152Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/facet-small.js",
+              "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/small-fibers.json",
+              "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/facet-large.js",
+              "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/large-fibers.json"
+            ],
+            "dependencies": [
+              "reviewed QUANDFIB generator congruences",
+              "exact labelled input and output",
+              "native-product access regime"
+            ],
+            "desired_capability": "Identify a hidden native law or property with exact low-intervention diagnostic and priced access",
+            "failure_modes": [
+              "target signature collision under even-only access",
+              "property not strictly cheaper in every fiber",
+              "observer compatibility does not imply cocycle"
+            ],
+            "id": "FACET-native-law-readout",
+            "limitations": "Finite orders 8,16,32,64, exact labelled nonidentity affine observer model, nondestructive noiseless access. Shared generator coverage; larger cocycle/commutativity direct checks representative only (96), all generated closure sets agree. No independent engineering review, physical bytes/time/RSS, or noisy/general group guarantee. Query partition dedup preserves partitions, not raw response codebooks.",
+            "observation_control": "Known nonunit observer, noiseless native product, all a with b in {1,2,4} or {2,4}; unit observer separate control",
+            "obstacles": [
+              "noise and general group cases untested",
+              "actual minimum intervention access transformation untested",
+              "no measured physical economics"
+            ],
+            "operations": [
+              "affine subgroup closure",
+              "generator commutator",
+              "exact partition deduplication",
+              "fixed and adaptive depth-two search",
+              "collision certificate",
+              "tree replay"
+            ],
+            "performance": "42 nontrivial fibers, 254 labelled laws, 200 empty cuts, 56 unit-observer controls. Unit native-product access: commutativity cheaper in 31/42; exact law in <=2 calls all 42. Even-only: exact law impossible all 42, commutativity impossible 26 mixed fibers. Fixed and adaptive worst-case optima match. Larger exact partition reps 177/6048 and 76/4032 raw queries.",
+            "precision_resources": "3102602/10000000 charged logical units; raw response k bits, larger maximum alphabet 16/8, representative partition cells 2292/1072 vs raw 37824/25216, excludes codebooks and physical measurement.",
+            "representations": [
+              "nonunit affine observer fiber",
+              "labelled multiplier vector",
+              "target-indexed response signature",
+              "canonical query partition",
+              "exact labelled response tree"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Summary collision conceptual lead; exact target-indexed complete response signatures, not adopted implementation",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1"
+              }
+            ],
+            "retry_conditions": [
+              "independent reconstruction and synthesis of reviewed exact finite evidence"
+            ],
+            "substrate": "finite labelled affine laws over Z/(2^k), k=3..6"
+          }
+        ],
+        "category": "exploration",
+        "commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
+        "contributors": [
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite orders 8,16,32,64, exact labelled nonidentity affine observer model, nondestructive noiseless access. Shared generator coverage; larger cocycle/commutativity direct checks representative only (96), all generated closure sets agree. No independent engineering review, physical bytes/time/RSS, or noisy/general group guarantee. Query partition dedup preserves partitions, not raw response codebooks.",
+        "outcome": "complete-finite-census-target-dependent-cost-and-instrument-obstruction",
+        "report_path": "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/REPORT.md",
+        "result_path": "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "42 nontrivial fibers, 254 labelled laws, 200 empty cuts, 56 unit-observer controls. Unit native-product access: commutativity cheaper in 31/42; exact law in <=2 calls all 42. Even-only: exact law impossible all 42, commutativity impossible 26 mixed fibers. Fixed and adaptive worst-case optima match. Larger exact partition reps 177/6048 and 76/4032 raw queries.",
+        "worker": "E3"
+      },
       "scope": "Distinct engineering consumer of reviewed QUANDFIB26-A1, not a reopening or novelty claim. Research source 2fa52043143ef52472ff9755d91aeb6a7ef485a0:lab/factory/work/QUANDFIB26-A1/d190f2ff-e8ed-4649-a748-34b413603590/REPORT.md and V3 review cbf584ae662b667ee7d5bf1c4bce1ffe809ad79e:lab/factory/reviews/QUANDFIB26-A1-R-2fa52043/4c60748d-28c8-4f11-9bec-8785e32d403a/REPORT.md; catalog c634af0084d8b110bee561d996ffcdcbb724a46d:lab/factory/knowledge/METHODS.json, summary-collision conceptual lead only; exchange engineering f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md. Frozen finite domain n=2^k,k=3..6, all 1<=s<k, odd m!=1 with nonempty observer, fixed labels. Generate all compatible affine laws using reviewed generator congruences for mixed fibers, generator A powers for cyclic fibers; independently verify closure, unique label projection, observer and full multiplication cocycle at small sizes (k=3,4), plus representative larger rows. Ground truth commutativity from direct products or generator commutator, law identity from full multiplier vector; do not identify abstract group type with law. New instrument is an exact native-product call Q(a,b)=a+ell(a)b mod n, cost one, known a,b, no noise, no free unit readout. Compare targets commutativity and exact labelled law. Compare no intervention, fixed two generator probes (1,1),(2,1), best single probe, best fixed pair and optimal adaptive depth<=2 over all a and b in {1,2,4} modulo n; run separate access regimes b=1 allowed versus even-only, with fixed two generator probes (1,b),(2,b) within each regime. Deduplicate equivalent query partitions only with exact collision checks and account construction; report impossible-within-depth separately from impossible-even-with-all-queries via full signature. Require exact witnesses for ambiguous targets, replay every selected decision tree on every compatible law, record query count, response alphabet/bit width, compiled partition and search work separately. Unit observer and empty/trivial fiber are excluded from main census; include readout-only cyclic and mixed controls and arbitrary stabilizer perturbation violating cocycle. Preserve source scope; no extrapolation to noisy/general finite groups.",
       "selection_reason": "No ready engineering task or existing ownership at revision 232. PRISM is under review and must not be reopened. New source-pinned consumer of independently scoped QUANDFIB; review path V1/V2 subject to actual overlap. Exploration 10/32 completed investigations, near rolling target; proposal justified by distinct native-operation access benchmark, not quota.",
-      "status": "running",
+      "status": "completed",
       "stop": "Stop at first oracle discrepancy or conservative hard cumulative 10,000,000 logical primitive cap (count affine product, candidate/partition comparisons and tree-search work with preflight checks); preserve deterministic completed prefix, exact next fixture, and any unresolved control. No paid compute, hardware, external deployment, or continuation before review.",
       "success": "Reproducible finite law/target census with independent small oracle, exact depth-0/1/2 fixed versus adaptive decision checks in both access regimes, explicit indistinguishability certificates or replayable trees, and separate logical cost ledgers. Report whether cheaper property diagnosis actually separates from full-law reconstruction; negative result is useful.",
       "target_commit": "14683b30d910d987a12206e29762958629d76a2a",
@@ -20452,7 +20622,37 @@
         "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RESULT.json"
       ],
       "target_task": "review:ANVIL-incidence-compiler"
+    },
+    {
+      "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T21:41:41.025152Z",
+      "generation": 0,
+      "id": "review:FACET-native-law-readout",
+      "kind": "review",
+      "owner": null,
+      "program": "facet",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
+      "target_paths": [
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/REPORT.md",
+        "ops/runs/FACET-native-law-readout/E3-FACET-r241-20261215/RESULT.json"
+      ],
+      "target_task": "FACET-native-law-readout"
     }
   ],
-  "updated_at": "2026-12-15T21:28:42.485968Z"
+  "updated_at": "2026-12-15T21:41:41.025152Z"
 }
