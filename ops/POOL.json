@@ -3254,6 +3254,16 @@
       "task_id": "HEM-parity-repair",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T04:03:19.814729Z",
+      "id": "E1-claim-HEM-r134-20261215",
+      "revision": 135,
+      "source_commit": "4a6a0ed4dc24f1c729396f5cb8de67931ed18287",
+      "source_path": "ops/commands/E1-claim-HEM-r134-20261215.json",
+      "task_id": "HEM-parity-repair",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -3278,6 +3288,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-HEM-r134-20261215": {
+      "command_blob": "7aa9e3e22443f47f7946607c0386cec9c71ba4de",
+      "fingerprint": "6411ebba58e34c0839b2484c9dadfc7575ca7357d6ea10e2e1d0d2aac36facde",
+      "id": "E1-claim-HEM-r134-20261215",
+      "recorded_at": "2026-12-15T04:03:19.814729Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-HEM-r134-20261215",
+          "claimed_at": "2026-12-15T04:03:19.814729Z",
+          "expires_at": "2026-12-15T05:33:19.814729Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T04:03:19.814729Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "HEM-parity-repair"
+      },
+      "revision": 135,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4a6a0ed4dc24f1c729396f5cb8de67931ed18287",
       "status": "accepted",
       "worker": "E1"
     },
@@ -6023,7 +6056,7 @@
       "worker": "V3"
     }
   },
-  "revision": 134,
+  "revision": 135,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -11256,16 +11289,23 @@
         "W3"
       ],
       "created_at": "2026-12-15T03:48:02.342591Z",
-      "generation": 0,
+      "generation": 1,
       "id": "HEM-parity-repair",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-HEM-r134-20261215",
+        "claimed_at": "2026-12-15T04:03:19.814729Z",
+        "expires_at": "2026-12-15T05:33:19.814729Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T04:03:19.814729Z",
+        "worker": "E1"
+      },
       "program": "hem",
       "recovery": [],
       "result": null,
       "scope": "Transfer the independently scoped dual-cut result (Research Lab ad1b2cebdc8adb185d55b5ec0474a610d8c18f91:lab/factory/work/ZIGCERT26-A1/ef361b1e-9d4f-474b-93fe-543f65f3c3e7/REPORT.md; V2 review 6faae57756393724ad10257710afe45cef35d02e:lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md). This is a distinct synthetic engineering consumer; retain upstream attribution, no imported code or novelty claim. Binary source-change variables x0..x(n-1), x0=1 mandatory; each output row is XOR of 1..3 distinct variables, relative to old view. Protected rows require zero change; unprotected rows weighted 1..3, objective sum of weights of changed outputs. Compare exhaustive full assignment oracle, pure s-t cut for arity<=2 (protected equalities, fixed bits, unary weights), and hybrid exact enumeration of a boundary S followed by cut. Require every ternary row have >=2 variables fixed in S (include mandatory x0 in the fixed set without enumerating it); remaining ternary contribution is constant or unary of either polarity. Compare selecting all variables of ternary rows versus lexicographic greedy adding the variable maximizing total outstanding required row coverage, tie lowest index, until each ternary row has >=2 fixed; optional exact minimum S on small n only, price its search. No treating an unconditioned triple as pairwise edges. Fixed/free binary rows reduce to ordinary equality or unary penalties; hard constraints handled by contraction or integer capacity M=1+sum soft weights, verify infeasible if optimum >=M and account for constant hard violation. Enumerate n=4,6,8,10,12; for each n construct path pair rows (i,i+1) weight 1+(i mod 3), unary rows i weight 1+((i+1) mod 3). For k in {0,1,2,4,8}, append k triple rows by deterministic LCG seed 17+n*100+k, state update (1664525*s+1013904223) mod 2^32; use successive draws mod n until three distinct indices per row, sort, permit repeated rows; weight 1+(j mod 3) for triple row j. For each fixture compare no protection, protect pair rows with even i, protect triple rows with even j, protect all rows, and protect both even pair and even triple rows. Add explicit non-submodular triple control (fix third bit=1 then cost is 1-XOR on remaining two; not an ordinary nonnegative equality cut), no mandatory-change negative control and x0 protected unary contradiction. Compare exact min cost/infeasibility and witness assignment via direct row replay; ties need not use same witness. Verify any cut optimum with equal-value max flow or exhaustive cut control; independent full-assignment oracle. Record branch counts, free-variable counts, graph vertices/edges, max-flow calls/augmentations, boundary selection work, explicit changed-output write count separately from compressed repair description; no wall-time or speed claim without measurement. If hybrid requires more work at small sizes, report it; if pure cut cannot extend across arity, isolate exact interface obstruction rather than claim general NP-hardness. Research methods pinned 34f69a276fae6de7bf5d11108f78b7d4b72eb098:lab/factory/knowledge/METHODS.json revision method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 (explicit cost ledger). Exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md and research main ops/exchange/README.md.",
       "selection_reason": "No eligible engineering investigation or synthesis at pinned r133; cross-lab scouting identified a reviewed cut reduction with an explicit higher-incidence boundary. Transfer into exact repair of parity-coded materialized views, not another homology census. Exploration balances completed 11/5/4 categories; preserve upstream provenance including V2, leaving V1/V3 potential reviewers subject to actual checks. Current review debt four, one blocked; only one bounded proposal, no review claim.",
-      "status": "ready",
+      "status": "running",
       "stop": "125 main fixtures plus named controls; n<=12, <=500000 full assignments and <=500000 cut calls, <=20 million graph arc scans/augmentations combined (record deterministic prefix if capped); stop on oracle disagreement or completed domain. No extra incidence, multiple edits, general hardness or production deployment, no paid compute.",
       "success": "Replayable exact matched-fixture comparison, explicit optimality and infeasibility checks, boundary-selection and control costs, negative evidence, scope and a decision about whether sparse triple interfaces justify a concrete next consumer. Preserve source/review pins and cross-lab transfer disposition in result; independent reviewers check new engineering claim, not their own upstream work.",
       "target_commit": "22d3c82f68bff3822185b3d92f37f544aa014e81",
@@ -11274,5 +11314,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T03:48:02.342591Z"
+  "updated_at": "2026-12-15T04:03:19.814729Z"
 }
