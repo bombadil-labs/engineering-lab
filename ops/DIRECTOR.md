@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T13:16:14.568881Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 198
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0d7dc674424868575ce291b7cc21683fcd3ec213/ops/POOL.json)
+Observed: 2026-12-15T13:23:59.563436Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 199
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/535452dcdb177b8ec95756ad1f924c9e6093cfd2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 22h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 23h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 6h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:SEAM-workload-coverage | running / 1h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:TRUSS-chord-density-radius | ready / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:TRUSS-chord-density-radius | running / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:SPLICE-reentry-economics | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 84, 'complete': 80, 'propose': 11, 'recover': 2, 'checkpoint': 21}.
+Accepted command counts: {'claim': 85, 'complete': 80, 'propose': 11, 'recover': 2, 'checkpoint': 21}.
 Rejected commands: 13.
 Completed investigation categories: {'continuation': 13, 'exploration': 8, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
