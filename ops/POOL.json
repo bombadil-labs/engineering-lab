@@ -2875,6 +2875,16 @@
       "task_id": "review:LATCH-epoch-reuse",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T02:10:35.503872Z",
+      "id": "E1-claim-LATCH-epoch-synthesis-r121-20261215",
+      "revision": 122,
+      "source_commit": "4a0c6471e6c2c264dcdd2677d71b5ed0fd19f068",
+      "source_path": "ops/commands/E1-claim-LATCH-epoch-synthesis-r121-20261215.json",
+      "task_id": "synthesis:review:LATCH-epoch-reuse",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -2899,6 +2909,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LATCH-epoch-synthesis-r121-20261215": {
+      "command_blob": "a36b27484b54459961f48d313091e4b68314772f",
+      "fingerprint": "f4f7235cc0d3526b80a5eaf80e4384a1a6a586ada9f1e1796a5d455d50d9c740",
+      "id": "E1-claim-LATCH-epoch-synthesis-r121-20261215",
+      "recorded_at": "2026-12-15T02:10:35.503872Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LATCH-epoch-synthesis-r121-20261215",
+          "claimed_at": "2026-12-15T02:10:35.503872Z",
+          "expires_at": "2026-12-15T03:40:35.503872Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T02:10:35.503872Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LATCH-epoch-reuse"
+      },
+      "revision": 122,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4a0c6471e6c2c264dcdd2677d71b5ed0fd19f068",
       "status": "accepted",
       "worker": "E1"
     },
@@ -5389,7 +5422,7 @@
       "worker": "V3"
     }
   },
-  "revision": 121,
+  "revision": 122,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10069,15 +10102,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T01:53:11.921465Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LATCH-epoch-reuse",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LATCH-epoch-synthesis-r121-20261215",
+        "claimed_at": "2026-12-15T02:10:35.503872Z",
+        "expires_at": "2026-12-15T03:40:35.503872Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T02:10:35.503872Z",
+        "worker": "E1"
+      },
       "program": "latch",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "27cff36f7d51518ae71c9926a5ec8416ddd510b6",
@@ -10088,5 +10128,5 @@
       "target_task": "review:LATCH-epoch-reuse"
     }
   ],
-  "updated_at": "2026-12-15T01:53:11.921465Z"
+  "updated_at": "2026-12-15T02:10:35.503872Z"
 }
