@@ -1,0 +1,124 @@
+{
+  "task_id": "PRISM-diagnostic-frontier",
+  "attempt_id": "E1-PRISM-r127-20261215",
+  "worker": "E1",
+  "target_commit": "0f33965dff87829bb7e3239c8ef1c3a8ac9d4399",
+  "contributors": [
+    "E1",
+    "E2"
+  ],
+  "summary": "Complete 65536-matrix census: adaptive strict gain in 16128 noiseless and 36960 one-flip cases; 16128 one-flip matrices adaptive 5, fixed >6. Exact same-union/different remaining-depth collision (matrix 53, constant probe responses 0 vs 1: remaining 5 vs 2). Witness trees replayed without error.",
+  "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending.",
+  "outcome": "exact-finite-adaptive-diagnosis-frontier-and-error-budget-summary-collision",
+  "evidence_class": "Exhaustive finite cost census via exact column-permutation caching, fixed certificates, adaptive witness replay; unreviewed",
+  "commands_executed": [
+    "Read trusted main, pinned pool and receipt; verified E1 registration via scheduler peek; prior E2 fenced inventory empty",
+    "Executed prism.js main() in local V8, replay with node prism.js",
+    "Verified Research method pins and both exchange contracts"
+  ],
+  "replay_paths": [
+    "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+    "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/results.json"
+  ],
+  "resource_cost": "1692834 counted pair checks + 197422 adaptive branch transitions = 1890256; 3876 cost cache entries; bounded logical structures, RSS unmeasured; no paid compute",
+  "counterevidence": [
+    "2496 noisy matrices tie at 5; 4224 distinguishable matrices out of budget for both under one flip.",
+    "Union-only optimistic matching policy fails all eight actual single-flip positions in witness; conservative policy not ruled out.",
+    "Adaptive tree controller cost separate; ideal oracle not comparable physical probe."
+  ],
+  "source_pins": {
+    "trusted_main": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "frozen": "0f33965dff87829bb7e3239c8ef1c3a8ac9d4399",
+    "claim": "245ed625955da7869f9d78709644526baa1728a9",
+    "receipt_observation": "295eb999487c1cfd247835c9964b762ac1d4b12b",
+    "prior_fenced_inventory": "137e6ab4a293a547dee822a5202437b7650b8b60"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "Same hypothesis support, different remaining feasibility"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Exact worst-case call minimax with separate controller costs"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "PRISM-01-adaptive-fault-diagnosis",
+      "desired_capability": "Exact bounded diagnostic identification under at most one adversarial response flip",
+      "representations": [
+        "fixed response codebook",
+        "disjoint zero/spent-error hypothesis masks",
+        "support-only negative control"
+      ],
+      "operations": [
+        "fixed multiset",
+        "adaptive binary probe selection",
+        "mask transition"
+      ],
+      "substrate": "four-state four-probe Boolean response matrix",
+      "observation_control": "nondestructive probes with repeats, one adversarial flip across path",
+      "performance": "All 65536 matrices; 16128 noiseless and 36960 noisy strict gains; 16128 noisy fixed >6 but adaptive 5",
+      "precision_resources": "1 unit per probe call; four probes; witness policy node counts and fixed codebook size separately, exact logical working bounds",
+      "dependencies": [
+        "known response matrix",
+        "state unchanged",
+        "bounded adversarial errors"
+      ],
+      "demonstrations": [
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/prism.js",
+        "ops/runs/PRISM-diagnostic-frontier/E1-PRISM-r127-20261215/results.json"
+      ],
+      "failure_modes": [
+        "union-only remaining feasibility collision",
+        "some distinct rows exceed both budgets",
+        "duplicate rows cannot identify"
+      ],
+      "obstacles": [
+        "controller realization cost unmeasured",
+        "general quotient and higher error budgets untested"
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "test policy-preserving controller quotient"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "Same hypothesis support, different remaining feasibility"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "Exact worst-case call minimax with separate controller costs"
+        }
+      ],
+      "limitations": "Finite four-state four-binary-probe deterministic nondestructive model, <=6 calls, at most one response flip; exact bounded feasibility, not hardware, latency, general impossibility, or novelty claim. Logical memory bounded, actual RSS not instrumented. Independent review pending."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "Same hypothesis support, different remaining feasibility"
+      },
+      "claim": "Identical hypothesis support can require distinct remaining diagnostic budgets; resource-relative continuation signatures should preserve error-budget consumption or an equivalent distinction.",
+      "disposition": "Method lead only; no assignment."
+    }
+  ]
+}
