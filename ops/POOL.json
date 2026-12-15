@@ -3330,6 +3330,16 @@
       "task_id": "HEM-parity-repair",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T04:19:21.022380Z",
+      "id": "V1-complete-LOOM-causal-98824fd4",
+      "revision": 137,
+      "source_commit": "f450b31d6951017547ad0b4547a74c0a6f8f99e4",
+      "source_path": "ops/commands/V1-complete-LOOM-causal-98824fd4.json",
+      "task_id": "review:LOOM-observed-remove-closure",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -5317,6 +5327,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-LOOM-causal-98824fd4": {
+      "command_blob": "7f675f4af06223f7b88e56c78ee4db483196f578",
+      "fingerprint": "d975d2a2d512021727ed74a7a9b1192f0b9201365f054ae16c050c8020471753",
+      "id": "V1-complete-LOOM-causal-98824fd4",
+      "recorded_at": "2026-12-15T04:19:21.022380Z",
+      "response": {
+        "result_commit": "f37d09eb465618a05b518c733eeb6eaad4c645b7",
+        "status": "completed",
+        "task_id": "review:LOOM-observed-remove-closure"
+      },
+      "revision": 137,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f450b31d6951017547ad0b4547a74c0a6f8f99e4",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-POLIS-two-edit-r69-20261214T1810Z": {
       "command_blob": "c990b7f090d68894d1330dc0dd3e1933494ae4a8",
       "fingerprint": "cb286e012f955eba5d7118a7f5735a1551250e2ac43577933d49670c379a41eb",
@@ -6138,7 +6164,7 @@
       "worker": "V3"
     }
   },
-  "revision": 136,
+  "revision": 137,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -10903,8 +10929,26 @@
     },
     {
       "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-LOOM-causal-98824fd4",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/RECONSTRUCTION.md",
+              "commit": "863198ff497f00936f47d28fbb7daf494c65471a"
+            }
+          ],
+          "claimed_at": "2026-12-15T03:11:01.305747Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T04:19:21.022380Z",
+          "expires_at": "2026-12-15T04:43:16.890814Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T03:13:16.890814Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T04:19:21.022380Z",
       "contributors": [
         "E1",
         "E3",
@@ -10915,25 +10959,33 @@
       "generation": 1,
       "id": "review:LOOM-observed-remove-closure",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-LOOM-causal-98824fd4",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/RECONSTRUCTION.md",
-            "commit": "863198ff497f00936f47d28fbb7daf494c65471a"
-          }
-        ],
-        "claimed_at": "2026-12-15T03:11:01.305747Z",
-        "expires_at": "2026-12-15T04:43:16.890814Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T03:13:16.890814Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "loom",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T04:19:21.022380Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "f37d09eb465618a05b518c733eeb6eaad4c645b7",
+        "contributors": [
+          "E1",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "Fixed finite dot universe, arbitrary compatible abstract partners, triangle and single-edge fixtures only. No dynamic dot allocation, causal clocks, GC, production CRDT, general graph theorem or physical storage/bandwidth gain. Author resource instrumentation not independently audited. Persistent cooperative identity; physical invocation not inferred. Headline counts exposed prior to reconstruction.",
+        "outcome": "independent-finite-causal-closure-upheld",
+        "report_path": "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/REPORT.md",
+        "result_path": "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/RESULT.json",
+        "retry_condition": "",
+        "summary": "All four exact quotient counts and histograms, 24 summary rows and 20 author witnesses agree; 1,629,996 additional direct transition comparisons. Analytic dead-path quotient explains no observed-remove split. Primary 585 vs 729 states, both ten ideal bits.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "989cc62e100896597b87ec51f46b077e40506773",
@@ -11504,7 +11556,37 @@
         "ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/RESULT.json"
       ],
       "target_task": "HEM-parity-repair"
+    },
+    {
+      "ambition": "Determine when a task-specific lossy summary can replace full graph-state exchange without losing exact answers under replicated merges and a changed update algebra.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-15T04:19:21.022380Z",
+      "generation": 0,
+      "id": "synthesis:review:LOOM-observed-remove-closure",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "loom",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "f37d09eb465618a05b518c733eeb6eaad4c645b7",
+      "target_paths": [
+        "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/REPORT.md",
+        "ops/runs/review:LOOM-observed-remove-closure/V1-LOOM-causal-98824fd4/RESULT.json"
+      ],
+      "target_task": "review:LOOM-observed-remove-closure"
     }
   ],
-  "updated_at": "2026-12-15T04:05:15.579990Z"
+  "updated_at": "2026-12-15T04:19:21.022380Z"
 }
