@@ -5749,6 +5749,16 @@
       "task_id": "FACET-native-law-readout",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-15T21:09:05.034298Z",
+      "id": "E1-claim-LINT-matched-r243-20261215",
+      "revision": 244,
+      "source_commit": "d37868c5f2cd21d8dea612b8754db4c868eee17d",
+      "source_path": "ops/commands/E1-claim-LINT-matched-r243-20261215.json",
+      "task_id": "LINT-matched-construction",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5987,6 +5997,29 @@
       "revision": 122,
       "schema": "engineering-receipt-v1",
       "source_commit": "4a0c6471e6c2c264dcdd2677d71b5ed0fd19f068",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LINT-matched-r243-20261215": {
+      "command_blob": "e2ff60ed6d0effb51f6ff20ef2cb28ce2c77fcab",
+      "fingerprint": "27a7ae3ba7b0258c78bd51297eb03fa3809431a4734b0880e4701418e82365f2",
+      "id": "E1-claim-LINT-matched-r243-20261215",
+      "recorded_at": "2026-12-15T21:09:05.034298Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LINT-matched-r243-20261215",
+          "claimed_at": "2026-12-15T21:09:05.034298Z",
+          "expires_at": "2026-12-15T22:39:05.034298Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T21:09:05.034298Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "LINT-matched-construction"
+      },
+      "revision": 244,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d37868c5f2cd21d8dea612b8754db4c868eee17d",
       "status": "accepted",
       "worker": "E1"
     },
@@ -10970,7 +11003,7 @@
       "worker": "V3"
     }
   },
-  "revision": 243,
+  "revision": 244,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -20263,15 +20296,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T20:28:04.561208Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LINT-matched-construction",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LINT-matched-r243-20261215",
+        "claimed_at": "2026-12-15T21:09:05.034298Z",
+        "expires_at": "2026-12-15T22:39:05.034298Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T21:09:05.034298Z",
+        "worker": "E1"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Read exact original proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b, author 3a6387c2f619aba1e3c061fc36c9a8fcf217209e, review 6298d244d603df2bced3381edd4ce33c914f2925, and this synthesis. Preserve all author/reviewer results separately. Same labelled integer 2x2/2x3 actuator matrices and targets [-3,3]^2, original width-three order. Resume original B/C schedule from zero-based matrix 777 (2348 omitted; 19 selected coefficient-box controls remaining), no retrospective credit from reviewer's larger independent census. Stream exact matched rows, retain next cursor. New matched constructive control, run FIRST on 50 width-three matrices indexed floor(j*3124/49), j=0..49, all 49 targets. A rank-only is not an exact baseline; B original rank/minors/index membership; C tracked basis with setup/inclusion, membership and witness replay; D one-shot exact constructive oracle without persistent compiled basis. For rank two D lexicographically selects first nonzero determinant column pair i,j; remaining column k (zero if absent). With d=det(a_i,a_j) nonzero, enumerate t=0..|d|-1, test Cramer divisibility of b-t*a_k by d. A passing t gives integer coefficients for i,j,k; no residue gives exact nonmembership because changing t by |d| cannot change divisibility. Rank one D select a nonzero row of A, verify b on rational span, compute its scalar gcd and Bezout coefficients on demand then scale and replay; rank zero exact zero control. Verify every emitted witness A*z=b, no requirement to match the same coefficient vector. Compare B versus C answer-only and D versus C constructive with identical query prefixes 1/7/49. Track per-matrix strict win/tie/loss, setup, repeated query, witness output, verification; include every charged determinant/gcd/modulo/division/arithmetic/read/write and output unit separately, retain older overlapping convention only as separate replay ledger. Report bit widths and logical payload, no physical speed claim. Exact equal-Gram obstruction and coefficient-box controls remain separate, absence in bounded box not negative certificate. Stop before 10M explicitly counted logical primitives, 128 MiB logical payload or inability to bound, unresolved mismatch or schedule completion. Preserve exact completed matched prefix and next cursor; if new control exhausts budget leave suffix open. No paid compute. V2/V3 preliminary independent candidates subject to actual overlap. Method pin method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0 at 98988c2cc8114daefe690f61e7797b3b4ed64d63, definition 476c69529041663d901384ba968f04acf590a9aa.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard precharge 10M logical primitives and 128 MiB logical payload or inability to bound; first unresolved correctness mismatch or schedule completion. No paid compute, no physical speed claim.",
       "success": "Exact matched B/C/D decisions and replayed witnesses on completed frozen control rows; separate same-output per-matrix and aggregate cost ledgers, exact suffix progress or precise resource obstruction, preserve contrary evidence.",
       "target_commit": "14773e2db639e89b404118faf1555703b8e07025",
@@ -20281,5 +20321,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T20:51:41.716038Z"
+  "updated_at": "2026-12-15T21:09:05.034298Z"
 }
