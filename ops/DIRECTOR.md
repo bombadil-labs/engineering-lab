@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T13:38:41.231736Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 202
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/50dcd793d7cdc6f2ad82ece1f254bdc59097e2e3/ops/POOL.json)
+Observed: 2026-12-15T14:08:02.427009Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 203
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/cc85c085794ec363bfd87191f78ba8a881963d86/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,8 @@ Observed: 2026-12-15T13:38:41.231736Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | review:TRANSFER-BABEL-unknown-gap | ready / 23h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 7h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:SEAM-workload-coverage | running / 2h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:SPLICE-reentry-economics | running / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPLICE-reentry-economics | running / 1h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| ANVIL-quadratic-observer | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Use F2, E=S^-1+S, G_E(D)=D∘E XOR E∘D. Source method rule90-quadratic-discrepancy-peeling, exact catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:bd68b8deb04b5b355c6ba5f7808 |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 86, 'complete': 81, 'propose': 11, 'recover': 2, 'checkpoint': 22}.
+Accepted command counts: {'claim': 86, 'complete': 81, 'propose': 12, 'recover': 2, 'checkpoint': 22}.
 Rejected commands: 13.
 Completed investigation categories: {'continuation': 13, 'exploration': 8, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
