@@ -4409,6 +4409,16 @@
       "task_id": "synthesis:review:HEM-signed-gauge",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T10:53:13.830279Z",
+      "id": "V3-SEAM-a079016d-complete",
+      "revision": 186,
+      "source_commit": "d30d7798560a88bfec36e1b8e1a270f41d676db2",
+      "source_path": "ops/commands/V3-SEAM-a079016d-complete.json",
+      "task_id": "review:SEAM-boundary-readout",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -8150,6 +8160,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SEAM-a079016d-complete": {
+      "command_blob": "cd4f80739f19e7771506bc61321e5d87121dc1a4",
+      "fingerprint": "50accfd17b26065bf7802fad7645d3ca1e448fcd367b37602aa7d25897c79b19",
+      "id": "V3-SEAM-a079016d-complete",
+      "recorded_at": "2026-12-15T10:53:13.830279Z",
+      "response": {
+        "result_commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+        "status": "completed",
+        "task_id": "review:SEAM-boundary-readout"
+      },
+      "revision": 186,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d30d7798560a88bfec36e1b8e1a270f41d676db2",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-TRUSS-d8453480-checkpoint": {
       "command_blob": "75fad6ad72ca9252bd83bddc6ef1a0af6deeeb43",
       "fingerprint": "cf4e4f23afafbad93b9d81b39324b0856b6f107b933cdebd86a058177c3d7204",
@@ -8336,7 +8362,7 @@
       "worker": "V3"
     }
   },
-  "revision": 185,
+  "revision": 186,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15296,8 +15322,26 @@
     },
     {
       "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-SEAM-a079016d",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/RECONSTRUCTION.md",
+              "commit": "cbbdde7afffc76614cb10ec1014417798ffd241a"
+            }
+          ],
+          "claimed_at": "2026-12-15T09:47:47.898779Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T10:53:13.830279Z",
+          "expires_at": "2026-12-15T11:19:11.495686Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T09:49:11.495686Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T10:53:13.830279Z",
       "contributors": [
         "E2",
         "V2",
@@ -15309,25 +15353,34 @@
       "generation": 1,
       "id": "review:SEAM-boundary-readout",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-SEAM-a079016d",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/RECONSTRUCTION.md",
-            "commit": "cbbdde7afffc76614cb10ec1014417798ffd241a"
-          }
-        ],
-        "claimed_at": "2026-12-15T09:47:47.898779Z",
-        "expires_at": "2026-12-15T11:19:11.495686Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T09:49:11.495686Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "seam",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T10:53:13.830279Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+        "contributors": [
+          "E2",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Logical counter model, shared counterfactual schedules and one seeded permutation per size. No elapsed time, physical memory or general fragmented-workload ranking. Completed 10 of 12 size/workload combinations; only full and singleton at n=256.",
+        "outcome": "exact-readout-upheld-workload-coverage-narrowed",
+        "report_path": "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md",
+        "result_path": "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/RESULT.json",
+        "retry_condition": "",
+        "summary": "The fan boundary identity, staged exhaustive checks, and the submitted capped deterministic prefix hold. Replayed all 360 stored rows and verified output/index ledgers and dense/Fenwick edit counts. The uniform-labelled stream omits every odd-length interval and covers only eight distinct intervals at n=16 and 32 at n=64; it cannot establish behavior under independent uniform endpoints.",
+        "verdict": "narrowed",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
@@ -15491,7 +15544,38 @@
         "ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/RESULT.json"
       ],
       "target_task": "review:HEM-signed-gauge"
+    },
+    {
+      "ambition": "Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T10:53:13.830279Z",
+      "generation": 0,
+      "id": "synthesis:review:SEAM-boundary-readout",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "seam",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "597f1dca2babd6957affe88f2e52f746d9d8d4e3",
+      "target_paths": [
+        "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md",
+        "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/RESULT.json"
+      ],
+      "target_task": "review:SEAM-boundary-readout"
     }
   ],
-  "updated_at": "2026-12-15T10:27:36.274442Z"
+  "updated_at": "2026-12-15T10:53:13.830279Z"
 }
