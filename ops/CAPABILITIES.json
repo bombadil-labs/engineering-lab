@@ -1723,5 +1723,65 @@
     "source_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
     "source_task": "synthesis:review:LATCH-epoch-reuse",
     "substrate": "Finite abstract authenticated sender/receiver"
+  },
+  {
+    "demonstrations": [
+      "2125a96d2109163d36bccc88b09673e2d773cc37:ops/runs/BRAID-buffer-interleaving/E3-BRAID-census-r114-20261215/braid.js",
+      "1d310631b69ae633ff838f1acd52b73874242c25:ops/runs/review:BRAID-buffer-interleaving/V1-BRAID-census-20261215T0109Z/reconstruct.py"
+    ],
+    "dependencies": [
+      "preserve local order",
+      "no lost or partial events",
+      "fixed interface and context domain"
+    ],
+    "desired_capability": "Certify universal or existential shared-buffer interleaving safety from local word labels",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "equal-cardinality wrong partition",
+      "decision label need not provide shared constructive witness (prospective)"
+    ],
+    "id": "BRAID-reviewed-decision-frontier",
+    "limitations": "Independent review upheld finite decision claims only; no constructive or compositional experiment.",
+    "observation_control": "word-only deterministic labels; capacity and start public at decoder; all 12 contexts",
+    "obstacles": [
+      "no fixed-width E savings",
+      "no named constructive consumer"
+    ],
+    "operations": [
+      "grid reachability",
+      "prefix extrema test",
+      "symmetric two-sided quotient lookup"
+    ],
+    "performance": "V1 upheld 193548 cases, E 70066 positives/75 classes/7 ideal bits; A 8312 positives/16 classes/4 ideal bits; raw 127/7 bits",
+    "precision_resources": "Length <=6; C=2..4; ideal class indexes only; no practical latency or memory benchmark",
+    "representations": [
+      "raw word",
+      "prefix extrema",
+      "local feasibility",
+      "exact target response quotient"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact Boolean response fibers, not cardinality; prospective constructive set-valued target",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Price message length, interaction, controller memory and witness construction separately",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "A named scheduling consumer requiring noninteractive constructive output or reusable concatenation, with declared lengths/metadata, communication and computation budget, and an independent reviewer V2 or V3 screened for actual overlap. Compare raw grid reconstruction, exact decision labels, and a constructive set-intersection criterion; do not extend enumeration just to increase sample size."
+    ],
+    "review_verdict": null,
+    "source_commit": "a996493e99b80f8dac59b2a278b45feceefc78df",
+    "source_task": "synthesis:review:BRAID-buffer-interleaving",
+    "substrate": "finite two-actor unit-event buffer"
   }
 ]
