@@ -2502,6 +2502,61 @@
       "source_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
       "source_task": "TRUSS-chord-density-radius",
       "substrate": "synthetic ring with triangle chords and dense range-two comparator"
+    },
+    {
+      "demonstrations": [
+        "01f1eec6971a4cef0c2bcf633d299aed7a406792:ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/REPORT.md"
+      ],
+      "dependencies": [
+        "Exact baseline replay",
+        "Matched ordering policy",
+        "Independent review coverage"
+      ],
+      "desired_capability": "Exact minimum visible parity-view recourse with less boundary conditioning",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Traversal confound",
+        "Frustrated signed cycle",
+        "Hard conflict",
+        "Missing emitted partial evidence"
+      ],
+      "id": "HEM-02-signed-gauge-conditional-repair",
+      "limitations": "Finite reviewed ordering intervention only; no new gauge result, physical timing or memory measurement.",
+      "observation_control": "Protected rows and mandatory source flip; objective and direct row replay",
+      "obstacles": [
+        "No gauge economic verdict",
+        "All three standing reviewers contributed"
+      ],
+      "operations": [
+        "conditioning",
+        "gauge propagation",
+        "conflict branching",
+        "minimum cut",
+        "deterministic traversal ordering"
+      ],
+      "performance": "Reviewed same-graph baseline ordering: 103524 versus 93012 scans, unchanged 1465 branches and 7616 augmentations; new gauge frontier untested.",
+      "precision_resources": "Separate conditioning, aggregation, construction, ordering, search, replay and output; no inferred runtime.",
+      "representations": [
+        "binary change mask",
+        "two-hit ordinary cut",
+        "prospective one-hit signed aggregate gauge"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Explicit-cost minimax: keep construction, ordering, representation and end-to-end cost dimensions distinct; finite candidate domain only.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Director-authorized independent review coverage or trusted exact claim-specific provenance adjudication (not a worker exemption), then a new gateway admission to the original HEM lineage: reproduce the pinned row-order baseline before comparing gauge costs; run matched deterministic traversal policies, all frozen controls, exact certificates and full cost ledger under bounded resources."
+      ],
+      "review_verdict": null,
+      "source_commit": "5d64ea54203ae69fea188c6a135c0ed7cfa41f1f",
+      "source_task": "synthesis:review:HEM-signed-gauge",
+      "substrate": "Synthetic binary parity views, finite graphs"
     }
   ],
   "events": [
@@ -4344,6 +4399,16 @@
       "task_id": "synthesis:review:HEM-signed-gauge",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T10:27:36.274442Z",
+      "id": "E2-complete-HEM-gauge-synthesis-r184-20261215",
+      "revision": 185,
+      "source_commit": "aa0eb717becc4b6c8ee7428a11ccea259639abf9",
+      "source_path": "ops/commands/E2-complete-HEM-gauge-synthesis-r184-20261215.json",
+      "task_id": "synthesis:review:HEM-signed-gauge",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -5500,6 +5565,22 @@
       "revision": 35,
       "schema": "engineering-receipt-v1",
       "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-HEM-gauge-synthesis-r184-20261215": {
+      "command_blob": "93f3ff16f8ac96c12e59da320b57af65c816b390",
+      "fingerprint": "e642cdcb05200f0e9408d92d2433fe81e2e8ed7df6ec54143cfa9cf6950e6bfb",
+      "id": "E2-complete-HEM-gauge-synthesis-r184-20261215",
+      "recorded_at": "2026-12-15T10:27:36.274442Z",
+      "response": {
+        "result_commit": "5d64ea54203ae69fea188c6a135c0ed7cfa41f1f",
+        "status": "completed",
+        "task_id": "synthesis:review:HEM-signed-gauge"
+      },
+      "revision": 185,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "aa0eb717becc4b6c8ee7428a11ccea259639abf9",
       "status": "accepted",
       "worker": "E2"
     },
@@ -8243,7 +8324,7 @@
       "worker": "V3"
     }
   },
-  "revision": 184,
+  "revision": 185,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -15279,8 +15360,20 @@
     },
     {
       "ambition": "Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimization.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-HEM-gauge-synthesis-r183-20261215",
+          "claimed_at": "2026-12-15T10:25:20.571408Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T10:27:36.274442Z",
+          "expires_at": "2026-12-15T11:55:20.571408Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T10:25:20.571408Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-15T10:27:36.274442Z",
       "contributors": [
         "E1",
         "E3",
@@ -15295,19 +15388,89 @@
       "generation": 1,
       "id": "synthesis:review:HEM-signed-gauge",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-HEM-gauge-synthesis-r183-20261215",
-        "claimed_at": "2026-12-15T10:25:20.571408Z",
-        "expires_at": "2026-12-15T11:55:20.571408Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T10:25:20.571408Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "hem",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T10:27:36.274442Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "01f1eec6971a4cef0c2bcf633d299aed7a406792:ops/runs/review:HEM-signed-gauge/V1-HEM-gauge-5a2eeba0/REPORT.md"
+            ],
+            "dependencies": [
+              "Exact baseline replay",
+              "Matched ordering policy",
+              "Independent review coverage"
+            ],
+            "desired_capability": "Exact minimum visible parity-view recourse with less boundary conditioning",
+            "failure_modes": [
+              "Traversal confound",
+              "Frustrated signed cycle",
+              "Hard conflict",
+              "Missing emitted partial evidence"
+            ],
+            "id": "HEM-02-signed-gauge-conditional-repair",
+            "limitations": "Finite reviewed ordering intervention only; no new gauge result, physical timing or memory measurement.",
+            "observation_control": "Protected rows and mandatory source flip; objective and direct row replay",
+            "obstacles": [
+              "No gauge economic verdict",
+              "All three standing reviewers contributed"
+            ],
+            "operations": [
+              "conditioning",
+              "gauge propagation",
+              "conflict branching",
+              "minimum cut",
+              "deterministic traversal ordering"
+            ],
+            "performance": "Reviewed same-graph baseline ordering: 103524 versus 93012 scans, unchanged 1465 branches and 7616 augmentations; new gauge frontier untested.",
+            "precision_resources": "Separate conditioning, aggregation, construction, ordering, search, replay and output; no inferred runtime.",
+            "representations": [
+              "binary change mask",
+              "two-hit ordinary cut",
+              "prospective one-hit signed aggregate gauge"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Explicit-cost minimax: keep construction, ordering, representation and end-to-end cost dimensions distinct; finite candidate domain only.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Director-authorized independent review coverage or trusted exact claim-specific provenance adjudication (not a worker exemption), then a new gateway admission to the original HEM lineage: reproduce the pinned row-order baseline before comparing gauge costs; run matched deterministic traversal policies, all frozen controls, exact certificates and full cost ledger under bounded resources."
+            ],
+            "substrate": "Synthetic binary parity views, finite graphs"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "5d64ea54203ae69fea188c6a135c0ed7cfa41f1f",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "The baseline discrepancy is now causally isolated for the finite fixture, not merely suspected. Match traversal policies before attributing cost to gauge choice; all three standing reviewers inherited, so no admissible follow-on review path without explicit coverage.",
+        "limitations": "Synthesis only; no new numerical experiment, no emitted gauge census or final controls; finite fixture ordering effect, no physical runtime/memory measurement or general dominance. All standing reviewers inherited; no HEM adjudication.",
+        "outcome": "reviewed-baseline-ordering-obstruction-isolated-gauge-frontier-parked",
+        "report_path": "ops/runs/synthesis:review:HEM-signed-gauge/E2-HEM-gauge-synthesis-r183-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:HEM-signed-gauge/E2-HEM-gauge-synthesis-r183-20261215/RESULT.json",
+        "retry_condition": "Director-authorized independent review coverage or trusted exact claim-specific provenance adjudication (not a worker exemption), then a new gateway admission to the original HEM lineage: reproduce the pinned row-order baseline before comparing gauge costs; run matched deterministic traversal policies, all frozen controls, exact certificates and full cost ledger under bounded resources.",
+        "summary": "Independent review isolates baseline scan discrepancy: identical directed graphs, 1465 branches and 7616 augmentations, but row-order 103524 versus unary-first 93012 scans. Preserve exact parity baseline; no gauge verdict. Park with matched-policy test and independent coverage requirement.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "01f1eec6971a4cef0c2bcf633d299aed7a406792",
@@ -15318,5 +15481,5 @@
       "target_task": "review:HEM-signed-gauge"
     }
   ],
-  "updated_at": "2026-12-15T10:25:20.571408Z"
+  "updated_at": "2026-12-15T10:27:36.274442Z"
 }
