@@ -5729,6 +5729,16 @@
       "task_id": "review:ANVIL-incidence-compiler",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-15T20:45:42.821854Z",
+      "id": "E3-claim-FACET-r241-20261215",
+      "revision": 242,
+      "source_commit": "5b5292a6026c680f9de2b3de7651bfcf015e3ef4",
+      "source_path": "ops/commands/E3-claim-FACET-r241-20261215.json",
+      "task_id": "FACET-native-law-readout",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -8001,6 +8011,29 @@
       "revision": 126,
       "schema": "engineering-receipt-v1",
       "source_commit": "2283bed76ef33f1d54799e1afd2da57021a96768",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-FACET-r241-20261215": {
+      "command_blob": "2c0f98f33698b4d9014fed5434746da1db8653c0",
+      "fingerprint": "7b3ef4dd939d68bc6a6f1c777ce119c123093c271457f4ca684c7733274bd6e2",
+      "id": "E3-claim-FACET-r241-20261215",
+      "recorded_at": "2026-12-15T20:45:42.821854Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-FACET-r241-20261215",
+          "claimed_at": "2026-12-15T20:45:42.821854Z",
+          "expires_at": "2026-12-15T22:15:42.821854Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:45:42.821854Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "FACET-native-law-readout"
+      },
+      "revision": 242,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5b5292a6026c680f9de2b3de7651bfcf015e3ef4",
       "status": "accepted",
       "worker": "E3"
     },
@@ -10898,7 +10931,7 @@
       "worker": "V3"
     }
   },
-  "revision": 241,
+  "revision": 242,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19883,16 +19916,23 @@
         "W3"
       ],
       "created_at": "2026-12-15T19:45:58.384013Z",
-      "generation": 0,
+      "generation": 1,
       "id": "FACET-native-law-readout",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-FACET-r241-20261215",
+        "claimed_at": "2026-12-15T20:45:42.821854Z",
+        "expires_at": "2026-12-15T22:15:42.821854Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T20:45:42.821854Z",
+        "worker": "E3"
+      },
       "program": "facet",
       "recovery": [],
       "result": null,
       "scope": "Distinct engineering consumer of reviewed QUANDFIB26-A1, not a reopening or novelty claim. Research source 2fa52043143ef52472ff9755d91aeb6a7ef485a0:lab/factory/work/QUANDFIB26-A1/d190f2ff-e8ed-4649-a748-34b413603590/REPORT.md and V3 review cbf584ae662b667ee7d5bf1c4bce1ffe809ad79e:lab/factory/reviews/QUANDFIB26-A1-R-2fa52043/4c60748d-28c8-4f11-9bec-8785e32d403a/REPORT.md; catalog c634af0084d8b110bee561d996ffcdcbb724a46d:lab/factory/knowledge/METHODS.json, summary-collision conceptual lead only; exchange engineering f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md. Frozen finite domain n=2^k,k=3..6, all 1<=s<k, odd m!=1 with nonempty observer, fixed labels. Generate all compatible affine laws using reviewed generator congruences for mixed fibers, generator A powers for cyclic fibers; independently verify closure, unique label projection, observer and full multiplication cocycle at small sizes (k=3,4), plus representative larger rows. Ground truth commutativity from direct products or generator commutator, law identity from full multiplier vector; do not identify abstract group type with law. New instrument is an exact native-product call Q(a,b)=a+ell(a)b mod n, cost one, known a,b, no noise, no free unit readout. Compare targets commutativity and exact labelled law. Compare no intervention, fixed two generator probes (1,1),(2,1), best single probe, best fixed pair and optimal adaptive depth<=2 over all a and b in {1,2,4} modulo n; run separate access regimes b=1 allowed versus even-only, with fixed two generator probes (1,b),(2,b) within each regime. Deduplicate equivalent query partitions only with exact collision checks and account construction; report impossible-within-depth separately from impossible-even-with-all-queries via full signature. Require exact witnesses for ambiguous targets, replay every selected decision tree on every compatible law, record query count, response alphabet/bit width, compiled partition and search work separately. Unit observer and empty/trivial fiber are excluded from main census; include readout-only cyclic and mixed controls and arbitrary stabilizer perturbation violating cocycle. Preserve source scope; no extrapolation to noisy/general finite groups.",
       "selection_reason": "No ready engineering task or existing ownership at revision 232. PRISM is under review and must not be reopened. New source-pinned consumer of independently scoped QUANDFIB; review path V1/V2 subject to actual overlap. Exploration 10/32 completed investigations, near rolling target; proposal justified by distinct native-operation access benchmark, not quota.",
-      "status": "ready",
+      "status": "running",
       "stop": "Stop at first oracle discrepancy or conservative hard cumulative 10,000,000 logical primitive cap (count affine product, candidate/partition comparisons and tree-search work with preflight checks); preserve deterministic completed prefix, exact next fixture, and any unresolved control. No paid compute, hardware, external deployment, or continuation before review.",
       "success": "Reproducible finite law/target census with independent small oracle, exact depth-0/1/2 fixed versus adaptive decision checks in both access regimes, explicit indistinguishability certificates or replayable trees, and separate logical cost ledgers. Report whether cheaper property diagnosis actually separates from full-law reconstruction; negative result is useful.",
       "target_commit": "14683b30d910d987a12206e29762958629d76a2a",
@@ -20196,5 +20236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-15T20:32:30.159118Z"
+  "updated_at": "2026-12-15T20:45:42.821854Z"
 }
