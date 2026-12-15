@@ -5544,6 +5544,16 @@
       "task_id": "review:PRISM-policy-quotient",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T20:08:09.571920Z",
+      "id": "E1-claim-PRISM-policy-synthesis-r234-20261215",
+      "revision": 235,
+      "source_commit": "e6ac00877cbfd66505996fe5e16e6fb27be48708",
+      "source_path": "ops/commands/E1-claim-PRISM-policy-synthesis-r234-20261215.json",
+      "task_id": "synthesis:review:PRISM-policy-quotient",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -5943,6 +5953,29 @@
       "revision": 59,
       "schema": "engineering-receipt-v1",
       "source_commit": "dc3ccfca8ab30bc3a97590fefec5a336e97cad42",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-PRISM-policy-synthesis-r234-20261215": {
+      "command_blob": "aeaa2aa5a3e68755eabb9c663be776fdc66878b9",
+      "fingerprint": "7b67e1d879210b17e0c43de887fa14074515167f6f646aad8f32893de6e87d82",
+      "id": "E1-claim-PRISM-policy-synthesis-r234-20261215",
+      "recorded_at": "2026-12-15T20:08:09.571920Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PRISM-policy-synthesis-r234-20261215",
+          "claimed_at": "2026-12-15T20:08:09.571920Z",
+          "expires_at": "2026-12-15T21:38:09.571920Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:08:09.571920Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PRISM-policy-quotient"
+      },
+      "revision": 235,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e6ac00877cbfd66505996fe5e16e6fb27be48708",
       "status": "accepted",
       "worker": "E1"
     },
@@ -10567,7 +10600,7 @@
       "worker": "V3"
     }
   },
-  "revision": 234,
+  "revision": 235,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19542,15 +19575,22 @@
         "V3"
       ],
       "created_at": "2026-12-15T19:47:56.504911Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PRISM-policy-quotient",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-PRISM-policy-synthesis-r234-20261215",
+        "claimed_at": "2026-12-15T20:08:09.571920Z",
+        "expires_at": "2026-12-15T21:38:09.571920Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T20:08:09.571920Z",
+        "worker": "E1"
+      },
       "program": "prism",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "8fca81842f542f6b9b88238fbf3ffc9d24f7613f",
@@ -19561,5 +19601,5 @@
       "target_task": "review:PRISM-policy-quotient"
     }
   ],
-  "updated_at": "2026-12-15T19:47:56.504911Z"
+  "updated_at": "2026-12-15T20:08:09.571920Z"
 }
