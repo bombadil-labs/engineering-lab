@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T10:53:18.826702Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 186
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8de659006e4648cb7af785669ea7166bf90d9437/ops/POOL.json)
+Observed: 2026-12-15T11:03:51.933661Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 187
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f8958f2864a9b8039ea6f33ca83d633fac3c4e47/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-15T10:53:18.826702Z · trusted main 7316c3bc48c7ee5444827e7fa2
 | synthesis:review:PRISM-diagnostic-frontier | running / 4h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | SPLICE-reentry-economics | ready / 1h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instr |
 | review:TRUSS-chord-density-radius | ready / 0h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:SEAM-boundary-readout | ready / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:SEAM-boundary-readout | running / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 79, 'complete': 76, 'propose': 11, 'recover': 2, 'checkpoint': 18}.
+Accepted command counts: {'claim': 80, 'complete': 76, 'propose': 11, 'recover': 2, 'checkpoint': 18}.
 Rejected commands: 12.
 Completed investigation categories: {'continuation': 12, 'exploration': 8, 'obstacle': 6} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
