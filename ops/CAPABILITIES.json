@@ -2445,5 +2445,61 @@
     "source_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
     "source_task": "SEAM-boundary-readout",
     "substrate": "finite fixed triangular fan over F2"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/truss.js",
+      "ops/runs/TRUSS-chord-density-radius/E1-TRUSS-density-r180-20261215/results.json"
+    ],
+    "dependencies": [
+      "signed exact edge weights",
+      "known single erasure",
+      "original graph metric"
+    ],
+    "desired_capability": "Exact reciprocal field repair under known single edge loss with bounded support radius",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Spreading exactly two chords worsens max radius by one at every tested n; smallest chord-free gap is not a sufficient predictor of repair radius.",
+      "Even bare ring loses full row rank but every erased-edge unit residual remains repairable, at n/2-1 radius.",
+      "All 1065 full-rank cases with radius >1 exhibit local obstruction despite global solvability.",
+      "Chosen positive certificates may use more edges than necessary: dense explicit 3-edge path versus tree construction up to 5 edges."
+    ],
+    "id": "TRUSS-01-reciprocal-fault-repair",
+    "limitations": "Exact synthetic signed reciprocal incidence, single known erased edge and unit demand at its two endpoints, graph distance in original graph. Universal unit repair does not imply full row rank. Selected witnesses not support-minimal. No actual RSS, physical time, communication/observation or topology optimization benchmark; no multi-fault or arbitrary graph theorem. Independent review pending. Initial erroneous even-cycle assertion corrected and disclosed.",
+    "observation_control": "known erased edge and old signed weight; radius measured in original graph",
+    "obstacles": [
+      "no priced fault acquisition or communication",
+      "not optimized topology",
+      "gap alone insufficient"
+    ],
+    "operations": [
+      "component rank",
+      "monotone radius search",
+      "exact primal/dual replay"
+    ],
+    "performance": "28 distinct frozen architectures, 1644 erased-edge unit demands; all globally feasible, 1464 full-rank post-fault graphs and 1065 of those require radius >1. Dense range-two radius 1 on all 360 losses. At n=96 clustered/spread k=2 radii 46/47, k=4 45/23, k=8 43/11; bare even ring radius 47 despite rank n-1. All threshold primal/dual certificates, 291 brute radius checks, 903 chord-gap lower checks and 360 explicit dense paths pass.",
+    "precision_resources": "Degree 2/3/4, topology m edges with two endpoint labels per edge, doubled integer unit certificates denominator <=2, max selected coefficient magnitude 2; separate radius, support, fault input and communication.",
+    "representations": [
+      "signless incidence",
+      "alternating component signs",
+      "tree plus odd edge correction"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate changed-support radius from complete read footprint, including fault localization, old value, graph routing and output.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "test component odd-cycle accessibility mechanism with exact provenance and approved continuation"
+    ],
+    "review_verdict": null,
+    "source_commit": "d1ac55020b6941a31c5de864da002eb2e28ba2ec",
+    "source_task": "TRUSS-chord-density-radius",
+    "substrate": "synthetic ring with triangle chords and dense range-two comparator"
   }
 ]
