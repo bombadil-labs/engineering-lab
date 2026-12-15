@@ -3021,5 +3021,71 @@
     "source_commit": "f4edfeabef4363f4aa7dd7fe97b6a13e5ada5279",
     "source_task": "synthesis:review:ANVIL-quadratic-observer",
     "substrate": "full binary shift and prospective finite periodic quadratic restriction"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/oracle-census.js",
+      "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/policy-quotient.js",
+      "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/policy-quotient.json"
+    ],
+    "dependencies": [
+      "exact labelled output",
+      "public interface and budget",
+      "fixed selected optimal action"
+    ],
+    "desired_capability": "Exact fault-bounded adaptive diagnosis with priced executable controller",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "support collision",
+      "pairwise-but-no-common optimal action",
+      "same action set but different successor",
+      "no live-state merging under fixed policy"
+    ],
+    "id": "PRISM-policy-quotient",
+    "limitations": "Finite normalized four-hidden-state one-flip interfaces, six-call budget; F fixed smallest optimal probe only; ideal dense class bits not measured storage; no physical RSS, independent verdict or general minimum-controller theorem. Reachable counts any legal probe, exclude EMPTY; sentinel allowances separate. Exchange contract path lookup failed, no cross-lab write.",
+    "observation_control": "four hidden labels, at most one response flip, repeat probes, six public remaining calls",
+    "obstacles": [
+      "alternative policy choices not optimized",
+      "physical table cost not measured"
+    ],
+    "operations": [
+      "minimax",
+      "partition refinement",
+      "compiled response transition",
+      "labelled terminal replay"
+    ],
+    "performance": "162 interfaces, 91854 prior oracle comparisons, 46320 feasible initialization replays plus 90 roots passed. E and F partitions coincide by bidirectional collision checks; every feasible nonterminal is a singleton class (36114 all, 7915 reachable). F reduces table transition/probe entries 244172 to 108342 but not live-state count.",
+    "precision_resources": "13810003/30000000 logical units; 7 ideal bits maximum all-state executable class, 6 reachable ideal dense bits, no measured memory.",
+    "representations": [
+      "two masks",
+      "support",
+      "scalar feasibility",
+      "optimal action set",
+      "all-probe quotient",
+      "fixed selected-policy quotient"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Collision witnesses and bidirectional partition refinement",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Price control, transition entries and observations separately",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "independent review then bounded joint policy and quotient construction"
+    ],
+    "review_verdict": null,
+    "source_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
+    "source_task": "PRISM-policy-quotient",
+    "substrate": "finite nondestructive binary diagnostic interface"
   }
 ]
