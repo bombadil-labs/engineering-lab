@@ -1,0 +1,50 @@
+{
+  "task_id": "review:ANVIL-incidence-compiler",
+  "attempt_id": "V2-ANVIL-incidence-review-r239-20261215",
+  "worker": "V2",
+  "target_commit": "2721be1cbef700ec83c70ef647c6af4673c9848a",
+  "reviewed_target_commit": "2721be1cbef700ec83c70ef647c6af4673c9848a",
+  "contributors": [
+    "E1",
+    "E2",
+    "FRONT_DESK",
+    "V1",
+    "W1",
+    "W2",
+    "W3",
+    "V2"
+  ],
+  "summary": "Upheld 8,012/8,012 completed decisions: 7,987 ring targets, 11,544 basis/state checks and 25 full-shift negative perturbations, with independent exact graph/elimination/peeling certificates. Ledger counts/stages reconcile to 10M wrapped charges; mixed workload reverses answer-charge ranking.",
+  "limitations": "Scoped completed prefix only; no author code replay or independent event-by-event charge reconstruction; no physical RSS/runtime, minimum-weight witness, unrestricted degree/periodic injectivity or large positive economics. Missing full-shift rows not run. Mean projections not measured prefixes.",
+  "outcome": "upheld-completed-exact-prefix-scoped-logical-cost",
+  "evidence_class": "Independent reconstruction, exact implementation and certificate replay; source/ledger accounting inspection",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "commands_executed": [
+    "Fresh controls and exact both canonical queues, scheduler alternative verification, receipt and lane-head checks; prior terminal result corroborated.",
+    "Executed independent full-shift audit twice in JS isolate (second includes span peeling); reconstructed ledger totals and residual stage charges; inspected exact author implementation without executing it.",
+    "Prior accepted independently executed verify_ring.py at 01d7d60792eca99af03a4f39a927a155026c508c."
+  ],
+  "replay_paths": [
+    "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/verify_ring.py",
+    "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/verify_full_shift.cjs",
+    "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RECONSTRUCTION.md",
+    "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/REPORT.md"
+  ],
+  "resource_cost": "Bounded local JS exact binary checks on 528 columns and 25 targets; no new physical benchmark or charged primitive proxy, no paid compute. Author ledger 10M wrapped logical units, not reviewer resource measurement.",
+  "counterevidence": [
+    "Small rings lose indexed rank (nullity 7 and 6 at n=3,4 r2).",
+    "Mixed workload A answer 746277 > B answer 479580; dense negative subset reverses ranking.",
+    "Cap applies only to wrapped logical charges; shared setup and heterogeneous primitives prevent physical speed comparisons.",
+    "Partial row 627 and remaining frozen schedule not completed; large positive economics untested."
+  ],
+  "source_pins": {
+    "target": "2721be1cbef700ec83c70ef647c6af4673c9848a",
+    "prior_reconstruction": "cda43dfbc43245d4e5376991f515a76ef964f1b6",
+    "full_shift_verifier": "e0e34a72b1cd6fc540cdfff1fb79c6d743382676",
+    "author_code_blob": "62791df220a3d33565799d2e7e95a6a32aa30528",
+    "author_ledger_blob": "95c017e817bf92f0af390fc3b9e26947db61cad6",
+    "observed_pool": "eea66e02e0f8c36a07753e83a46f2c63f78b31ad"
+  },
+  "next_test": "If synthesis continues, freeze actual cold setup and prefix costs with positive witnesses and explicit output certificate cost; preserve independence coverage."
+}
