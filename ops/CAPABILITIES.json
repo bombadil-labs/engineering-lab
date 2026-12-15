@@ -2556,5 +2556,63 @@
     "source_commit": "5d64ea54203ae69fea188c6a135c0ed7cfa41f1f",
     "source_task": "synthesis:review:HEM-signed-gauge",
     "substrate": "Synthetic binary parity views, finite graphs"
+  },
+  {
+    "demonstrations": [
+      "d94a2c23fd6b5a01ea890d6a120822a4f652eae4:ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json",
+      "597f1dca2babd6957affe88f2e52f746d9d8d4e3:ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md"
+    ],
+    "dependencies": [
+      "fixed topology",
+      "prescribed face intervals",
+      "explicit label map",
+      "named consumer trace"
+    ],
+    "desired_capability": "Exact labelled binary fan boundary under interval XOR edits with workload-aware readout economics",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "full materialization linear",
+      "fragmentation shifts",
+      "point-read prefix cost",
+      "biased pair generator missing odd lengths"
+    ],
+    "id": "SEAM-01-boundary-readout",
+    "limitations": "Synthesis only, no new experiment. Prior exact finite prefix and logical instrumentation only; 10/12 size/workload combinations completed. LCG trace is not independent uniform endpoints. Prospective reordered and stratified schedules are not IID samples. No physical memory, latency or general performance ranking. V1 sole preliminary reviewer subject to provenance checks.",
+    "observation_control": "Shared deterministic trace and query schedules; canonical/permuted labels; explicit pair/length/order coverage required for broader workload claims.",
+    "obstacles": [
+      "uniform workload coverage not established",
+      "n256 incomplete",
+      "physical latency and memory unmeasured"
+    ],
+    "operations": [
+      "interval XOR",
+      "point read",
+      "full readout",
+      "label translation"
+    ],
+    "performance": "360 stored rows replayed independently, 14846 small-fan transitions; exact finite prefix only, LCG workload scope narrowed. Full output emits 2n+1 labels.",
+    "precision_resources": "Logical bit/word reads and writes, comparisons, emitted labels, map reads/writes, state entry counts, workload construction separately.",
+    "representations": [
+      "eager edge bits",
+      "Fenwick tree plus raw differences",
+      "sorted run endpoints"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Adaptation of complete-read footprint: account for label-map, decision, index and materialization reads; not a statistical independence or locality claim.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "execute frozen coverage experiment and independently review",
+      "real consumer benchmark before adoption"
+    ],
+    "review_verdict": null,
+    "source_commit": "902c203b7af0376efcaff51b5d8658563ce54ca2",
+    "source_task": "synthesis:review:SEAM-boundary-readout",
+    "substrate": "finite fixed triangular fan over F2"
   }
 ]
