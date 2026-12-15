@@ -5634,6 +5634,16 @@
       "task_id": "review:LINT-integer-reachability",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T20:26:19.229201Z",
+      "id": "E2-claim-LINT-synthesis-r237-20261215",
+      "revision": 238,
+      "source_commit": "e2bb8e4606dedcf2690fea6a11c7f58128fab17d",
+      "source_path": "ops/commands/E2-claim-LINT-synthesis-r237-20261215.json",
+      "task_id": "synthesis:review:LINT-integer-reachability",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -6914,6 +6924,29 @@
       "revision": 101,
       "schema": "engineering-receipt-v1",
       "source_commit": "b5854fd8e42f2f835f04db830f57ae512051ff25",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-LINT-synthesis-r237-20261215": {
+      "command_blob": "428863f04081f1c735b1f7f6a882a5f35b6b1bee",
+      "fingerprint": "ac3fe691690bfac6d3a27789315292efbe2a339162525e6e5bd762f43fc0bafe",
+      "id": "E2-claim-LINT-synthesis-r237-20261215",
+      "recorded_at": "2026-12-15T20:26:19.229201Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-LINT-synthesis-r237-20261215",
+          "claimed_at": "2026-12-15T20:26:19.229201Z",
+          "expires_at": "2026-12-15T21:56:19.229201Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:26:19.229201Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LINT-integer-reachability"
+      },
+      "revision": 238,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e2bb8e4606dedcf2690fea6a11c7f58128fab17d",
       "status": "accepted",
       "worker": "E2"
     },
@@ -10712,7 +10745,7 @@
       "worker": "V3"
     }
   },
-  "revision": 237,
+  "revision": 238,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19862,15 +19895,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T20:18:59.819513Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LINT-integer-reachability",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-LINT-synthesis-r237-20261215",
+        "claimed_at": "2026-12-15T20:26:19.229201Z",
+        "expires_at": "2026-12-15T21:56:19.229201Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T20:26:19.229201Z",
+        "worker": "E2"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "6298d244d603df2bced3381edd4ce33c914f2925",
@@ -19881,5 +19921,5 @@
       "target_task": "review:LINT-integer-reachability"
     }
   ],
-  "updated_at": "2026-12-15T20:18:59.819513Z"
+  "updated_at": "2026-12-15T20:26:19.229201Z"
 }
