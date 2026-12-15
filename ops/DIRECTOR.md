@@ -1,22 +1,21 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T05:04:55.867100Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 146
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d0a22013cfee428846d354ec9c6e2ab10db7fd12/ops/POOL.json)
+Observed: 2026-12-15T05:13:24.060868Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 147
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a7654e4eb61d84d2023821a03142692b77454fa4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 14h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PRISM-diagnostic-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LATCH-retirement-fence | ready / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:HEM-parity-repair | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PRISM-diagnostic-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LATCH-retirement-fence | running / 1h | Realize exact duplicate-safe command application with a bounded durable receiver summary; identify which delivery and atomicity guarantees are necessary to replace an unbounded receipt history. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:HEM-parity-repair | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPLICE-guarded-kernel | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:LATCH-retirement-fence](https://github.com/bombadil-labs/engineering-lab/commit/5796fadbf9b16f58bd3c4333f0ea90ab634f1547) — V1
 - [review:SPLICE-guarded-kernel](https://github.com/bombadil-labs/engineering-lab/commit/d9fda82bcee94bb8f737806d5bb107395931b611) — V1, V2
 
 ## Recent evidence, decisions and negative results
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 64, 'complete': 60, 'propose': 9, 'recover': 2, 'checkpoint': 11}.
+Accepted command counts: {'claim': 65, 'complete': 60, 'propose': 9, 'recover': 2, 'checkpoint': 11}.
 Rejected commands: 6.
 Completed investigation categories: {'continuation': 11, 'exploration': 7, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
