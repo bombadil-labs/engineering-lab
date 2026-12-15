@@ -2031,6 +2031,64 @@
       "source_commit": "659a5e0fc90908a686833e159c4ced0e965045de",
       "source_task": "synthesis:review:LOOM-observed-remove-closure",
       "substrate": "finite triangle and single-edge synthetic OR-set"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json"
+      ],
+      "dependencies": [
+        "odd L",
+        "restricted baseline interval closure",
+        "independent XOR disturbance",
+        "exact guard",
+        "label retained"
+      ],
+      "desired_capability": "Opportunistically switch between labelled compressed and raw stochastic simulator without changing full transition law",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "unconditional width compression",
+        "dropping label",
+        "high noise reentry scans dominate"
+      ],
+      "id": "SPLICE-01-guarded-exact-kernel",
+      "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending.",
+      "observation_control": "complete labelled transition row; exact interval membership",
+      "obstacles": [
+        "exact sampling precision overhead",
+        "no measured physical costs",
+        "no downstream output cost"
+      ],
+      "operations": [
+        "endpoint update",
+        "conditional nonempty mask sampling",
+        "lossless materialization",
+        "guard and reentry"
+      ],
+      "performance": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+      "precision_resources": "Logical access, random variate and word counts, cache bit lengths; no time or word arithmetic comparison",
+      "representations": [
+        "raw physical mask",
+        "labelled stride-two interval (a,k)",
+        "exact rational disturbance cache"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "concrete workload for cost-aware reentry and arithmetic cost"
+      ],
+      "review_verdict": null,
+      "source_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+      "source_task": "SPLICE-guarded-kernel",
+      "substrate": "odd-ring synthetic stochastic binary cellular automaton"
     }
   ],
   "events": [
@@ -3483,6 +3541,16 @@
       "task_id": "SPLICE-guarded-kernel",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T05:04:47.913728Z",
+      "id": "E1-complete-SPLICE-r145-20261215",
+      "revision": 146,
+      "source_commit": "a4cb5cc999bf95727406c54c02a40eae6fca919a",
+      "source_path": "ops/commands/E1-complete-SPLICE-r145-20261215.json",
+      "task_id": "SPLICE-guarded-kernel",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -4053,6 +4121,22 @@
       "revision": 12,
       "schema": "engineering-receipt-v1",
       "source_commit": "5552ae12307f42a4c01edb9e76c615f85fdc8fde",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SPLICE-r145-20261215": {
+      "command_blob": "f875c6c0d08c6b9ee5d14bcaac76b586bde92ddb",
+      "fingerprint": "dc790de4b217f272a25e5f480f46f561a24e88b76f6639da85a14dcf5e070797",
+      "id": "E1-complete-SPLICE-r145-20261215",
+      "recorded_at": "2026-12-15T05:04:47.913728Z",
+      "response": {
+        "result_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+        "status": "completed",
+        "task_id": "SPLICE-guarded-kernel"
+      },
+      "revision": 146,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a4cb5cc999bf95727406c54c02a40eae6fca919a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -6500,7 +6584,7 @@
       "worker": "V3"
     }
   },
-  "revision": 145,
+  "revision": 146,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12045,8 +12129,20 @@
     },
     {
       "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SPLICE-r144-20261215",
+          "claimed_at": "2026-12-15T05:02:18.977259Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T05:04:47.913728Z",
+          "expires_at": "2026-12-15T06:32:18.977259Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T05:02:18.977259Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T05:04:47.913728Z",
       "contributors": [
         "E3",
         "V3",
@@ -12058,27 +12154,127 @@
       "generation": 1,
       "id": "SPLICE-guarded-kernel",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-SPLICE-r144-20261215",
-        "claimed_at": "2026-12-15T05:02:18.977259Z",
-        "expires_at": "2026-12-15T06:32:18.977259Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T05:02:18.977259Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "splice",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T05:04:47.913728Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+              "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json"
+            ],
+            "dependencies": [
+              "odd L",
+              "restricted baseline interval closure",
+              "independent XOR disturbance",
+              "exact guard",
+              "label retained"
+            ],
+            "desired_capability": "Opportunistically switch between labelled compressed and raw stochastic simulator without changing full transition law",
+            "failure_modes": [
+              "unconditional width compression",
+              "dropping label",
+              "high noise reentry scans dominate"
+            ],
+            "id": "SPLICE-01-guarded-exact-kernel",
+            "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending.",
+            "observation_control": "complete labelled transition row; exact interval membership",
+            "obstacles": [
+              "exact sampling precision overhead",
+              "no measured physical costs",
+              "no downstream output cost"
+            ],
+            "operations": [
+              "endpoint update",
+              "conditional nonempty mask sampling",
+              "lossless materialization",
+              "guard and reentry"
+            ],
+            "performance": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+            "precision_resources": "Logical access, random variate and word counts, cache bit lengths; no time or word arithmetic comparison",
+            "representations": [
+              "raw physical mask",
+              "labelled stride-two interval (a,k)",
+              "exact rational disturbance cache"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "independent reconstruction",
+              "concrete workload for cost-aware reentry and arithmetic cost"
+            ],
+            "substrate": "odd-ring synthetic stochastic binary cellular automaton"
+          }
+        ],
+        "category": "exploration",
+        "commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+        "contributors": [
+          "E1",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending.",
+        "outcome": "exact-guarded-labelled-kernel-transfer-with-duty-cycle-and-precision-counterevidence",
+        "report_path": "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/REPORT.md",
+        "result_path": "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+        "worker": "E1"
+      },
       "scope": "Transfer the reviewed stride-two interval closure only (research-lab a35fc12f47db75ee5d713ed2a722f41997b6bee1:lab/factory/work/ODDRUIN26-A1/W3-ODDRUIN26-A1-20261215T0234Z-91c2e0f4/REPORT.md; independent V3 assessment 1d73feb31b96faa361cb35f4297de2482c4b1dd2:lab/factory/reviews/ODDRUIN26-A1-R-a35fc12f/V3-ODDRUIN-A1-758ded16/REPORT.md). Synthetic engineering disturbance, NOT the paper's noise parameter: after synchronous baseline kernel (equal neighbors copy; split neighbors keep old center with p, flip with 1-p), independently XOR each output bit with Bernoulli e. On odd L a compressed state stores labelled start a and width k of a stride-two interval x={a+2j mod L:0<=j<k}; canonical empty/full. Retain a, not just k. Compare A raw physical-bit oracle with independent product row enumeration and raw step sampler; B unguarded width-only negative control (same-weight masks 3 and 5 at L7 p1/4 e0, and rotated singleton labelled output laws); C guarded interval backend with raw fallback. In baseline interval step next positions a+1+2j, j=0..k-2 forced ones, optional j=-1,k-1 independently with success q=1-p for k<=floor(L/2), p otherwise. Handle k=1 adjacency, empty/full and seams explicitly; convert two endpoint outcomes to new labelled interval without scanning. Precompute no-disturbance probability (1-e)^L; when absent stay compressed; when present materialize exact baseline then apply a nonempty mask sampled from conditional iid Bernoulli distribution (enumerate first flip i with weight (1-e)^i e / [1-(1-e)^L], subsequent bits independently, e=0 special case). Raw fallback computes original physical kernel then noise, then detects a stride-two interval by cyclic transition scan and re-enters compressed only on lossless exact match. Test exact Fraction or integer-scaled complete labelled row equality (not just width or moments) for every raw input L=3,5,7, p=1/4,1/2,3/4 and e=0,1/32,1/4. For oracle use per-site composed output probability e+(1-2e)*baseline probability; for compressed branch expand endpoint outcomes and conditional noise masks; for raw fallback independent baseline/noise convolution or separate physical product construction with explicit guard/roundtrip test. Check all raw input guard classifications, every reachable output roundtrip, row normalization, boundary cases; compare raw and compressed two-step row at one single defect and one invalid mask for L5 p1/4 e1/32. Exact row checks establish transition law, not empirical RNG quality. Implement runnable step backends with seeded deterministic sampling and logical counters, separate random variate count, bit reads/writes, guard scans, materializations, cached probability bit lengths/setup, label tracking and fallback/reentry. Exercise fixed 256-step trajectories L=15,31,63, p=1/4,1/2,3/4, e=0,1/(32L),1/4, start singleton and deterministic alternating-invalid input (verify guard), seeds 17 and 29; report branch occupancy and counters, no exact trajectory coupling requirement or speed claim. Use exact rational branch probabilities or explicitly distinguish approximate sampler from exact verified kernel; no unqualified floating-point exactness. Report negative cases where guard/reentry/conditional sampling overhead erases savings. Source method catalog research-lab 98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision (use exact row as deterministic answer); method:32648371b7faa7a3eabd7e2ab438a4da93d5cf29fa97668bfcdb1fbd029f2cf7 observable-law-quotient is analogy only, not theorem transport. Exchange contract main engineering exchange/README.md and research ops/exchange/README.md. Preserve attribution and source pins.",
       "selection_reason": "Pinned r141 has no owned or ready engineering work, four review obligations including one without a standing candidate; no review claim. One bounded transfer of the independently assessed ODDRUIN restricted exact kernel into a concrete guarded simulation backend, distinct from upstream joint-noise/size asymptotics. Exploration category, completed 11/6/4. Credit W1 W2 W3 V3; V1/V2 remain possible reviewers subject to actual provenance. No imported code.",
-      "status": "running",
+      "status": "completed",
       "stop": "27 parameter/size groups (all 168 input masks per combination of p/e), <=2 million weighted branch/output terms, two-step L5 controls, <=55296 trajectory steps and <=10 million bit-level logical operations, <=256 MiB logical working data; stop on first unexplained exact disagreement or budget prefix. No larger runs, source noise asymptotics, physical performance claim, deployment, or paid compute.",
       "success": "Reproducible exact labelled-row agreement and guard roundtrip with explicit failing unguarded control, or precise counterexample; executable backend or precise obstacle; logical cost ledger with conditions where fast path wins and fails, exact vs approximate sampling disclosure, capability update and cross-lab disposition. Do not conflate correctness with performance.",
       "target_commit": "a05810c534fd3581dcea8e0ccad5422bc016e095",
       "target_paths": [
         "ops/commands/E3-propose-SPLICE-guarded-kernel-r141-20261215.json"
       ]
+    },
+    {
+      "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T05:04:47.913728Z",
+      "generation": 0,
+      "id": "review:SPLICE-guarded-kernel",
+      "kind": "review",
+      "owner": null,
+      "program": "splice",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+      "target_paths": [
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/REPORT.md",
+        "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/RESULT.json"
+      ],
+      "target_task": "SPLICE-guarded-kernel"
     }
   ],
-  "updated_at": "2026-12-15T05:02:18.977259Z"
+  "updated_at": "2026-12-15T05:04:47.913728Z"
 }
