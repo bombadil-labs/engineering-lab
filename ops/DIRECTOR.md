@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T14:33:10.709603Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 207
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0abe49d794a898ae297a440a68c32faddbcb187a/ops/POOL.json)
+Observed: 2026-12-15T15:12:05.498367Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 208
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8144f5bedd07fbe823e774164e9a4b5ec9ec1ac1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 24h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 8h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| ANVIL-quadratic-observer | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Use F2, E=S^-1+S, G_E(D)=D∘E XOR E∘D. Source method rule90-quadratic-discrepancy-peeling, exact catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:bd68b8deb04b5b355c6ba5f7808 |
+| ANVIL-quadratic-observer | running / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Use F2, E=S^-1+S, G_E(D)=D∘E XOR E∘D. Source method rule90-quadratic-discrepancy-peeling, exact catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:bd68b8deb04b5b355c6ba5f7808 |
 | synthesis:review:SPLICE-reentry-economics | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 87, 'complete': 84, 'propose': 12, 'recover': 2, 'checkpoint': 22}.
+Accepted command counts: {'claim': 88, 'complete': 84, 'propose': 12, 'recover': 2, 'checkpoint': 22}.
 Rejected commands: 14.
 Completed investigation categories: {'continuation': 13, 'exploration': 8, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
