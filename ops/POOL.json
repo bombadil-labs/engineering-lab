@@ -5769,6 +5769,16 @@
       "task_id": "LINT-matched-construction",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T21:28:42.485968Z",
+      "id": "V2-complete-ANVIL-incidence-r245-20261215",
+      "revision": 246,
+      "source_commit": "515ae7f7c1fad8f447226883edc9d88b5ae999b3",
+      "source_path": "ops/commands/V2-complete-ANVIL-incidence-r245-20261215.json",
+      "task_id": "review:ANVIL-incidence-compiler",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -10276,6 +10286,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-ANVIL-incidence-r245-20261215": {
+      "command_blob": "da4d0a0b9326d82b907d7bdc91dee9c55f069ef3",
+      "fingerprint": "49dea01ba61ebc53ee53f1f93353961669c93939ddefb978941554c625105836",
+      "id": "V2-complete-ANVIL-incidence-r245-20261215",
+      "recorded_at": "2026-12-15T21:28:42.485968Z",
+      "response": {
+        "result_commit": "e36c6087b0b55d3d94047d258a627d2b0e460563",
+        "status": "completed",
+        "task_id": "review:ANVIL-incidence-compiler"
+      },
+      "revision": 246,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "515ae7f7c1fad8f447226883edc9d88b5ae999b3",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-BABEL-baseline-20261214T1033Z": {
       "command_blob": "492cfef4a1ba7eca0490218d5e5205dc484ed19b",
       "fingerprint": "b8a8e7e515c0e3030e3391230932e73404534fc15aad2220b4490d53861d6a35",
@@ -11042,7 +11068,7 @@
       "worker": "V3"
     }
   },
-  "revision": 245,
+  "revision": 246,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -19972,8 +19998,26 @@
     },
     {
       "ambition": "Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-ANVIL-incidence-review-r239-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RECONSTRUCTION.md",
+              "commit": "cda43dfbc43245d4e5376991f515a76ef964f1b6"
+            }
+          ],
+          "claimed_at": "2026-12-15T20:30:11.059111Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T21:28:42.485968Z",
+          "expires_at": "2026-12-15T22:02:30.159118Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T20:32:30.159118Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T21:28:42.485968Z",
       "contributors": [
         "E1",
         "E2",
@@ -19987,25 +20031,36 @@
       "generation": 1,
       "id": "review:ANVIL-incidence-compiler",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-ANVIL-incidence-review-r239-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RECONSTRUCTION.md",
-            "commit": "cda43dfbc43245d4e5376991f515a76ef964f1b6"
-          }
-        ],
-        "claimed_at": "2026-12-15T20:30:11.059111Z",
-        "expires_at": "2026-12-15T22:02:30.159118Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T20:32:30.159118Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "anvil",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T21:28:42.485968Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "e36c6087b0b55d3d94047d258a627d2b0e460563",
+        "contributors": [
+          "E1",
+          "E2",
+          "FRONT_DESK",
+          "V1",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Scoped completed prefix only; no author code replay or independent event-by-event charge reconstruction; no physical RSS/runtime, minimum-weight witness, unrestricted degree/periodic injectivity or large positive economics. Missing full-shift rows not run. Mean projections not measured prefixes.",
+        "outcome": "upheld-completed-exact-prefix-scoped-logical-cost",
+        "report_path": "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/REPORT.md",
+        "result_path": "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld 8,012/8,012 completed decisions: 7,987 ring targets, 11,544 basis/state checks and 25 full-shift negative perturbations, with independent exact graph/elimination/peeling certificates. Ledger counts/stages reconcile to 10M wrapped charges; mixed workload reverses answer-charge ranking.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "2721be1cbef700ec83c70ef647c6af4673c9848a",
@@ -20364,7 +20419,40 @@
         "ops/runs/synthesis:review:LINT-integer-reachability/E2-LINT-synthesis-r237-20261215/REPORT.md",
         "ops/runs/synthesis:review:LINT-integer-reachability/E2-LINT-synthesis-r237-20261215/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "FRONT_DESK",
+        "V1",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T21:28:42.485968Z",
+      "generation": 0,
+      "id": "synthesis:review:ANVIL-incidence-compiler",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "anvil",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "e36c6087b0b55d3d94047d258a627d2b0e460563",
+      "target_paths": [
+        "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/REPORT.md",
+        "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/RESULT.json"
+      ],
+      "target_task": "review:ANVIL-incidence-compiler"
     }
   ],
-  "updated_at": "2026-12-15T21:11:01.488378Z"
+  "updated_at": "2026-12-15T21:28:42.485968Z"
 }
