@@ -2614,5 +2614,62 @@
     "source_commit": "902c203b7af0376efcaff51b5d8658563ce54ca2",
     "source_task": "synthesis:review:SEAM-boundary-readout",
     "substrate": "finite fixed triangular fan over F2"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/SEAM-workload-coverage/E2-SEAM-coverage-r190-20261215/coverage.js",
+      "ops/runs/SEAM-workload-coverage/E2-SEAM-coverage-r190-20261215/results.json"
+    ],
+    "dependencies": [
+      "fixed topology",
+      "prescribed intervals",
+      "explicit external label map",
+      "frozen workload"
+    ],
+    "desired_capability": "Exact labelled binary fan boundary under interval XOR with workload-aware cost estimates",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "LCG low-bit marginal bias",
+      "temporal order changes fragmentation",
+      "point-heavy eager advantage",
+      "linear explicit output"
+    ],
+    "id": "SEAM-01-workload-coverage",
+    "limitations": "Finite synthetic fixed fan, deterministic traces not IID, original shared counterfactual schedule accounting preserved; changed support count and map reads only, not sorted output benchmark. No RSS or physical throughput. Schedule generation diagnostic counters separate, not machine instructions; backend data accesses exact under original cost model. Current endpoint peak sampled after edits differs from transient internal peak by up to one; both recorded. Original replay executed twice to verify and construct combined ledger; combined execution totals include both. Engineering exchange README guessed path returned 404; Research Lab contract and inherited synthesis read, cross-lab lead only in result.",
+    "observation_control": "same query stream; canonical/permuted labels; 0/1/8 points per edit; full every 1/16; deterministic LCG, exhaustive ordered pairs or stratified lengths and reorder",
+    "obstacles": [
+      "no real consumer",
+      "physical memory/latency unmeasured"
+    ],
+    "operations": [
+      "interval XOR",
+      "point read",
+      "full readout",
+      "label translation"
+    ],
+    "performance": "Exact original replay matched all 360 stored rows and stop record twice. New 324 complete rows across 9 traces, 3360380 exact comparisons, 351180 triangle incidences, 11860149 candidate events, no mismatch or cap. At n=16, LCG 8 distinct ordered pairs, stratified traces 256; all 16 lengths covered instead of 4. At n=256 stratified forward/reverse have identical multiset but mean endpoints 67.984375 vs 51.296875 and run update word writes 17850 vs 12761. Eager/Fenwick update counts unchanged across the reordered pair.",
+    "precision_resources": "Separate bit/word reads/writes, comparisons, labels, index entries, state entries, schedule arithmetic and occupancy; no exchange rate",
+    "representations": [
+      "eager bits",
+      "Fenwick difference tree",
+      "sorted run endpoints"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Adaptation: charge index and branch reads, including output materialization; workload coverage is additional, not a locality theorem.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "real consumer resource contract"
+    ],
+    "review_verdict": null,
+    "source_commit": "431ae3780a6601349ec1241685942415b6129c70",
+    "source_task": "SEAM-workload-coverage",
+    "substrate": "fixed finite triangular fan over F2"
   }
 ]
