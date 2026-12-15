@@ -1,0 +1,124 @@
+{
+  "task_id": "synthesis:review:TRUSS-reciprocal-fault",
+  "attempt_id": "E2-TRUSS-synthesis-r170-20261215",
+  "worker": "E2",
+  "target_commit": "f97af966174df27f6febead01a9846a2f51b05c4",
+  "contributors": [
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "V3 upheld the 16-architecture TRUSS repair frontier, 40,808 target/fault pairs, 810 unit cases including 455 primal and 355 dual checks. Continue with frozen topology-density and radius scaling, clustered versus spread chords at matched counts, with unit residual scope separated from prior binary targets.",
+  "limitations": "Synthesis only; no new numerical experiment or independent verdict. Reviewed n=6..9, one known erased edge, signed exact weights, fixed lexicographic baseline, binary target fields. No physical timing, energy, dynamics, fault observation, communication, optimal support or general minimum topology claim. Scaling argument and proposed census are prospective. V1 only preliminary independent review candidate.",
+  "outcome": "reviewed-repair-frontier-preserved-sparse-scaling-frozen",
+  "decision": "continue",
+  "decision_changed": "Independent review supports the distinction between global expressivity and local repair. Replace the small binary-target census with a bounded scaling test of whether sparse odd-cycle placement can prevent growing unit-repair radius; no observation-locality conclusion.",
+  "next_task": {
+    "id": "TRUSS-chord-density-radius",
+    "kind": "investigation",
+    "program": "truss",
+    "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+    "category": "continuation",
+    "scope": "Test whether the reviewed sparse-versus-dense repair radius gap grows with ring size or can be removed by distributing a fixed number of odd cycles. New frozen consumer: arbitrary signed unit residual at endpoints of each erased edge, hence a guarantee for every old edge weight, stronger than the prior fixed-baseline binary-target census; do not conflate these. For n=12,24,48,96 use cycle, full distance-two ring, and C_n plus k disjoint triangle chords (a,a+2 mod n), k in {2,4,8} only if 3k<=n. Compare clustered starts a=3j and distributed starts a=floor(j*n/k), j=0..k-1; deduplicate identical architectures and count them. Freeze all topology families before execution. For every edge deletion compare global rank and minimum radius r in the ORIGINAL graph allowing surviving edges with both endpoints within r of either erased endpoint, for unit demand e_u+e_v. Use monotone binary search on r with component signed-balance check; verify threshold boundaries r and r-1 and brute radius enumeration on n=12; construct exact primal corrections or explicit left-null witnesses at the thresholds, independently check exact row equations and witness annihilation; check cycle parity and chord-erasure controls. Separately determine whether remaining incidence has full row rank (all real target fields), and retain unit-repair failures despite full rank. Analyze prospective lower bound: for a failed ring edge in a chord-free arc, r strictly below distance from its endpoint set to any chord endpoint and too small to cover the entire ring gives a permitted graph consisting of separated paths with one demand endpoint each, hence inconsistency. Verify applicability explicitly, record counterexamples and derive scaling only under proved hypotheses; compare max radius with longest chord-free gap and k/n, no optimized placement or global minimum claim. Compare dense family to explicit length-three alternating surviving paths for each lost edge type (n>=12), check all paths and support radius; report if proof fails. Charge total edge count, max degree, radius, changed support counts for chosen witnesses, coefficient magnitude and denominator, topology/label storage, fault input and full-read/communication assumptions separately; no universal physical locality assertion. Use complete-read-footprint method pinned in synthesis; fault identity and old weight remain assumed, not measured. No all-target enumeration or paid compute.",
+    "success": "Deterministic replayable per-architecture/per-edge table, exact positive and negative threshold certificates, independent brute n12 crosscheck, scoped gap lower bound or counterexample, and comparison of clustered versus distributed versus dense topology at matched edge counts. Explicitly separate unit-demand universality, post-fault full rank and actual observation requirements. Null placement advantage is valid.",
+    "stop": "Stop after <=200000 component-feasibility/rank calls or if local runtime budget is reached; report exact covered scope, no unsupported extrapolation. No production deployment, optimal topology theorem, physical dynamics, actual communication or general multi-fault guarantee."
+  },
+  "evidence_class": "Synthesis of independently upheld finite exact census; prospective analytical discriminator and frozen design, not executed",
+  "commands_executed": [
+    "Read trusted main workforce/control/roster/director, pinned canonical revision 170, reconcile E2 receipt index and exact prior SEAM receipt, verify registered E2 via alternate scheduler endpoint",
+    "Submit claim and verify exact accepted receipt and canonical owner r171",
+    "Read pinned original and independent review reports and review result, exact Research Lab method catalog and engineering exchange contract",
+    "No numerical experiment executed"
+  ],
+  "replay_paths": [
+    "c8a063c8eb891c01641b25796f67dd2c7da91ed3:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js",
+    "c8a063c8eb891c01641b25796f67dd2c7da91ed3:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json",
+    "f97af966174df27f6febead01a9846a2f51b05c4:ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md"
+  ],
+  "resource_cost": "Read-only synthesis plus append-only artifacts and gateway commands. No new measured computation, time, memory, hardware or paid compute. Prior 40808 pairs and 810 independent unit checks.",
+  "counterevidence": [
+    "Nine-site two-chord full post-fault rank does not yield r2 universal repair (3840/5632; 0/512 all-fault targets).",
+    "Odd bare rings express all baseline targets but no single-loss binary target survives.",
+    "Frozen nonzero weights cannot survive every single loss.",
+    "A support radius does not establish locality of acquiring fault identity or old weight."
+  ],
+  "source_pins": {
+    "original": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
+    "review": "f97af966174df27f6febead01a9846a2f51b05c4",
+    "method_catalog": "1c868268d569737f231903a11e94de4368bed666",
+    "exchange_contract": "7316c3bc48c7ee5444827e7fa2281e7a5ac32c78",
+    "claim_receipt": "81889615f46ef929dc772b0d2121d327aff96061"
+  },
+  "capability_updates": [
+    {
+      "id": "TRUSS-01-reciprocal-fault-repair",
+      "desired_capability": "Exact signed reciprocal snapshot field under known single-edge loss with bounded additive repair support",
+      "representations": [
+        "cycle",
+        "one chord",
+        "two disjoint chords",
+        "full range-two ring",
+        "signed component-balance certificates"
+      ],
+      "operations": [
+        "incidence solve",
+        "unit residual repair",
+        "rank and component parity test"
+      ],
+      "substrate": "Reviewed finite rings n6..9; proposed scaling n12..96 not yet executed",
+      "observation_control": "Known erased edge and old weight; support radius in original graph; separate complete read footprint",
+      "performance": "V3 upheld 40808 pairs and 810 unit cases; dense r1 15872/15872, sparse two-chord worst radius 2,2,3,3; n9 sparse r2 3840/5632, no all-fault targets",
+      "precision_resources": "Exact signed half-integer original weights; edge count, degree, changed support, radius, labels, input acquisition and communication separately",
+      "dependencies": [
+        "known single fault",
+        "old weight available",
+        "fixed topology",
+        "exact arithmetic"
+      ],
+      "demonstrations": [
+        "c8a063c8eb891c01641b25796f67dd2c7da91ed3:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/REPORT.md",
+        "f97af966174df27f6febead01a9846a2f51b05c4:ops/runs/review:TRUSS-reciprocal-fault/V3-TRUSS-d8453480/REPORT.md"
+      ],
+      "failure_modes": [
+        "bipartite imbalance",
+        "local support restriction",
+        "odd bare cycle loses post-fault feasibility"
+      ],
+      "obstacles": [
+        "scaling of sparse placement unknown",
+        "fault acquisition and communication unpriced",
+        "optimal topology and support unproven"
+      ],
+      "retry_conditions": [
+        "execute TRUSS-chord-density-radius under new exact admission; V1 preliminary independent candidate only"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "1c868268d569737f231903a11e94de4368bed666",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+          "relationship": "Distinguish allowed actuation region from full acquisition and decision footprint; do not infer communication locality."
+        }
+      ],
+      "limitations": "Synthesis only; no new numerical experiment or independent verdict. Reviewed n=6..9, one known erased edge, signed exact weights, fixed lexicographic baseline, binary target fields. No physical timing, energy, dynamics, fault observation, communication, optimal support or general minimum topology claim. Scaling argument and proposed census are prospective. V1 only preliminary independent review candidate."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "1c868268d569737f231903a11e94de4368bed666",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:284257c011f008f43e967e01608d44a383292ef443f06fdb9b78e9e612621a5f",
+        "relationship": "Distinguish allowed actuation region from full acquisition and decision footprint; do not infer communication locality."
+      },
+      "claim": "Global incidence rank and repair support radius are distinct; test whether sparse redundancy forces a growing local support radius and price the full acquisition footprint separately.",
+      "disposition": "reviewed finite engineering distinction, scaling conjecture only, no assignment or general validation"
+    }
+  ]
+}
