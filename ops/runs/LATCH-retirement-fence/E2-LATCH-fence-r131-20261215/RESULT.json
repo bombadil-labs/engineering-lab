@@ -1,0 +1,129 @@
+{
+  "task_id": "LATCH-retirement-fence",
+  "attempt_id": "E2-LATCH-fence-r131-20261215",
+  "worker": "E2",
+  "target_commit": "eb1534a47369897c55aa5cf9e6d113f77e4a733c",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3"
+  ],
+  "summary": "45 cases, 29499 explicit-set and latest-injection delivery-bundle transitions combined; exact projected edge agreement and collision-existence agreement. Strict durable fence L+1 safe in 3/3; early L fails 3/3; volatile no-crash safe 3/3, crashes fail 27/27; ACK-only and unbounded fail 3/3 each; stop safe but no progress. 36 unsafe, 9 safe. Late reinjection and no-delivery witnesses retained.",
+  "limitations": "Finite t=0..8, L=1..3, one sender, one reused identity, one possible crash, trusted monotonic clock, atomic durable receiver; no physical lifetime or fence implementation, reply replay, external effect atomicity, multiwriter, performance, or independent review. The two enumerators share the first-error classifier; not an independent oracle implementation. Actual RSS not instrumented; bounded logical state and edge counts only.",
+  "outcome": "finite-retirement-fence-sufficiency-and-crash-lifetime-obstructions",
+  "evidence_class": "executed finite exhaustive reachable-state transition comparison, shared error classifier and exact projection; analytic sufficiency within frozen model",
+  "commands_executed": [
+    "Executed census() in JS runtime once; node fence.js replay not separately executed",
+    "Read pinned source, trusted controls, accepted claim, research method catalog and both exchange contracts"
+  ],
+  "replay_paths": [
+    "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/fence.js",
+    "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/results.json"
+  ],
+  "resource_cost": "29499 counted bundle transitions, cap 1M; peak set cardinality 726; logical bounded storage, no measured RSS or hardware. Strict wait 2/3/4 ticks, one logical durable fence transition, rollover and trusted time/lifetime contract; no paid compute.",
+  "counterevidence": [
+    "Early inclusive deadline t=L admits old copy",
+    "Volatile fence permits reinjection after crash even after old copies expire",
+    "Unbounded lifetime defeats finite wait",
+    "ACK does not retire old copy",
+    "Stop and no-current-delivery paths lack progress"
+  ],
+  "decision_changed": "Interface adequacy requires authority over future old input, not just memory; enforce retirement via durable last-injection fence plus strict bounded lifetime or retain non-reuse.",
+  "retry_condition": "Independent reconstruction; then costed retirement mechanism only if review and provenance allow; park otherwise.",
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "relationship": "same-wire conflicting action before first new effect"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "separate cost of restricting admissible continuation language"
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+        "relationship": "same-wire conflicting action before first new effect"
+      },
+      "claim": "Eliminating a summary collision by restricting admissible environment continuations relocates cost into enforcement of the interface language; durability and strict time boundary are separate resources.",
+      "disposition": "lead only; exchange contracts read; no cross-lab assignment"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "LATCH-03-retirement-fence",
+      "desired_capability": "Safe reuse of finite command identities under crash and delayed duplicate delivery",
+      "representations": [
+        "explicit live injection set",
+        "latest injection tick",
+        "durable sender fence",
+        "volatile fence"
+      ],
+      "operations": [
+        "fence",
+        "wait",
+        "reuse",
+        "deliver",
+        "atomic membership/effect"
+      ],
+      "substrate": "finite integer-tick authenticated one-sender model",
+      "observation_control": "L=1..3, t=0..8, two generations identical wire, one crash; inclusive lifetime and injection-before-delivery ordering",
+      "performance": "29,499 enumerated transitions, 45 cases, zero projected mismatches; durable strict safe 3/3; volatile crash unsafe 27/27; early and unbounded unsafe 3/3",
+      "precision_resources": "L+1 ticks wait, one logical durable fence transition, rollover signal, trusted monotonic time, bounded packet lifetime; no measured wire savings",
+      "dependencies": [
+        "durable generation-specific injection prohibition",
+        "finite inclusive lifetime across all layers",
+        "trusted clock",
+        "atomic durable receiver"
+      ],
+      "demonstrations": [
+        "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/fence.js",
+        "ops/runs/LATCH-retirement-fence/E2-LATCH-fence-r131-20261215/results.json"
+      ],
+      "failure_modes": [
+        "inclusive deadline collision",
+        "late reinjection after crash",
+        "unbounded replay",
+        "no progress under stop"
+      ],
+      "obstacles": [
+        "actual transport lifetime guarantee",
+        "sender fence persistence across unlimited rollover",
+        "external atomicity"
+      ],
+      "retry_conditions": [
+        "independent reconstruction",
+        "separately authorized costed retirement mechanism"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+          "relationship": "same-wire conflicting action before first new effect"
+        },
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+          "relationship": "separate cost of restricting admissible continuation language"
+        }
+      ],
+      "limitations": "Finite t=0..8, L=1..3, one sender, one reused identity, one possible crash, trusted monotonic clock, atomic durable receiver; no physical lifetime or fence implementation, reply replay, external effect atomicity, multiwriter, performance, or independent review. The two enumerators share the first-error classifier; not an independent oracle implementation. Actual RSS not instrumented; bounded logical state and edge counts only."
+    }
+  ]
+}
