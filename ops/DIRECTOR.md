@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T15:14:39.562820Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 209
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8a3af349850be60d4336f0e95a7793aca56c98f6/ops/POOL.json)
+Observed: 2026-12-15T15:19:04.236154Z · trusted main ef79bf051dc2bedfdc0ccd6d0d2fa7870e798466 · canonical revision 209
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8486d0e17b23b85ae6141979713334d8e41ba25b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 24h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 25h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISM-diagnostic-frontier | running / 8h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | ANVIL-quadratic-observer | running / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Use F2, E=S^-1+S, G_E(D)=D∘E XOR E∘D. Source method rule90-quadratic-discrepancy-peeling, exact catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:bd68b8deb04b5b355c6ba5f7808 |
 | synthesis:review:SPLICE-reentry-economics | ready / 0h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
