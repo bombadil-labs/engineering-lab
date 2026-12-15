@@ -2145,5 +2145,61 @@
     "source_commit": "c8a063c8eb891c01641b25796f67dd2c7da91ed3",
     "source_task": "TRUSS-reciprocal-fault",
     "substrate": "labeled finite ring graphs n6..9, signed reciprocal edge weights"
+  },
+  {
+    "demonstrations": [
+      "9df34bfbbc166d200ba7fdc6e04364f9bfbd7456:ops/runs/HEM-parity-repair/E1-HEM-r134-20261215/hem.js",
+      "ede2200b8e3f23595f76ee693b940c2f84e9f287:ops/runs/review:HEM-parity-repair/V3-HEM-d40f9711/REPORT.md"
+    ],
+    "dependencies": [
+      "at most ternary rows",
+      "integer nonnegative weights",
+      "signed balance for direct gauge; complete fallback otherwise"
+    ],
+    "desired_capability": "Exact minimum visible parity-view recourse with less boundary conditioning",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "frustrated signed cycle",
+      "hard conflict",
+      "gauge/fallback costs may outweigh reduced conditioning"
+    ],
+    "id": "HEM-02-signed-gauge-conditional-repair",
+    "limitations": "Prior finite two-hit evidence reviewed; new gauge is prospective only.",
+    "observation_control": "Named protected rows and mandatory source flip; exact replay",
+    "obstacles": [
+      "unverified signed-gauge cost frontier",
+      "no real consumer workload"
+    ],
+    "operations": [
+      "parity repair",
+      "min cut",
+      "pair aggregation",
+      "gauge propagation",
+      "exact conflict branching"
+    ],
+    "performance": "Reviewed prior fixture: 95 feasible/30 infeasible, 305 witnesses; reduced branches but increased scans. New gauge performance untested.",
+    "precision_resources": "Count selection, aggregation, signed graph traversal, fallback, cut calls, scans, output writes separately",
+    "representations": [
+      "binary change mask",
+      "two-hit boundary and ordinary cut",
+      "prospective one-hit boundary and signed aggregate residual gauge"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Account for boundary selection, gauge/aggregation, fallback branching, graph construction, flow and output costs independently.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "execute bounded signed-gauge fixture; independently review",
+      "measure real consumer before adoption"
+    ],
+    "review_verdict": null,
+    "source_commit": "e68ed218e58885b379850b81a0771d0af8b621be",
+    "source_task": "synthesis:review:HEM-parity-repair",
+    "substrate": "Synthetic binary parity views"
   }
 ]
