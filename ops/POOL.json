@@ -4654,6 +4654,16 @@
       "task_id": "review:SEAM-workload-coverage",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T13:23:50.188946Z",
+      "id": "E2-claim-TRUSS-density-synthesis-r198-20261215",
+      "revision": 199,
+      "source_commit": "471bca48e0b9ad147061a7fe7cececcfa6f58c6a",
+      "source_path": "ops/commands/E2-claim-TRUSS-density-synthesis-r198-20261215.json",
+      "task_id": "synthesis:review:TRUSS-chord-density-radius",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -5914,6 +5924,29 @@
       "schema": "engineering-receipt-v1",
       "source_commit": "33c659a2d9d16566fe9e2ca0d4eb0154578df284",
       "status": "rejected",
+      "worker": "E2"
+    },
+    "E2-claim-TRUSS-density-synthesis-r198-20261215": {
+      "command_blob": "165bafe058516196b2206102d035873b81bcad8f",
+      "fingerprint": "1d4866633a426cdb2d176f8481744520bb15132b0000e10c115b55474d63b609",
+      "id": "E2-claim-TRUSS-density-synthesis-r198-20261215",
+      "recorded_at": "2026-12-15T13:23:50.188946Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-TRUSS-density-synthesis-r198-20261215",
+          "claimed_at": "2026-12-15T13:23:50.188946Z",
+          "expires_at": "2026-12-15T14:53:50.188946Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T13:23:50.188946Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:TRUSS-chord-density-radius"
+      },
+      "revision": 199,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "471bca48e0b9ad147061a7fe7cececcfa6f58c6a",
+      "status": "accepted",
       "worker": "E2"
     },
     "E2-claim-TRUSS-synthesis-r170-20261215": {
@@ -8875,7 +8908,7 @@
       "worker": "V3"
     }
   },
-  "revision": 198,
+  "revision": 199,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -16442,15 +16475,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T12:13:12.477538Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:TRUSS-chord-density-radius",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-TRUSS-density-synthesis-r198-20261215",
+        "claimed_at": "2026-12-15T13:23:50.188946Z",
+        "expires_at": "2026-12-15T14:53:50.188946Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T13:23:50.188946Z",
+        "worker": "E2"
+      },
       "program": "truss",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "e282386b8e9859073df3546026631fcb899e82da",
@@ -16493,5 +16533,5 @@
       "target_task": "SPLICE-reentry-economics"
     }
   ],
-  "updated_at": "2026-12-15T13:16:07.602438Z"
+  "updated_at": "2026-12-15T13:23:50.188946Z"
 }
