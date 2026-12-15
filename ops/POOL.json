@@ -4770,6 +4770,16 @@
       "task_id": "review:SEAM-workload-coverage",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-15T14:29:59.761652Z",
+      "id": "E2-claim-SEAM-coverage-synthesis-r204-20261215",
+      "revision": 205,
+      "source_commit": "2e13d642343c470df54cab33822c34c9d3ef3711",
+      "source_path": "ops/commands/E2-claim-SEAM-coverage-synthesis-r204-20261215.json",
+      "task_id": "synthesis:review:SEAM-workload-coverage",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -6009,6 +6019,29 @@
       "revision": 191,
       "schema": "engineering-receipt-v1",
       "source_commit": "b1372db2b238bca533240f7c8a089757d0ede06e",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-SEAM-coverage-synthesis-r204-20261215": {
+      "command_blob": "56b72be1da3c7ada064f7972ba61143ccc4bd31f",
+      "fingerprint": "80660b45bfd10e32262f7cde69991bfa71ca650606d6e85ce7b880fd0e11d550",
+      "id": "E2-claim-SEAM-coverage-synthesis-r204-20261215",
+      "recorded_at": "2026-12-15T14:29:59.761652Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SEAM-coverage-synthesis-r204-20261215",
+          "claimed_at": "2026-12-15T14:29:59.761652Z",
+          "expires_at": "2026-12-15T15:59:59.761652Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T14:29:59.761652Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SEAM-workload-coverage"
+      },
+      "revision": 205,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2e13d642343c470df54cab33822c34c9d3ef3711",
       "status": "accepted",
       "worker": "E2"
     },
@@ -9113,7 +9146,7 @@
       "worker": "V3"
     }
   },
-  "revision": 204,
+  "revision": 205,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -16904,15 +16937,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T14:19:34.706133Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SEAM-workload-coverage",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SEAM-coverage-synthesis-r204-20261215",
+        "claimed_at": "2026-12-15T14:29:59.761652Z",
+        "expires_at": "2026-12-15T15:59:59.761652Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T14:29:59.761652Z",
+        "worker": "E2"
+      },
       "program": "seam",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "8aff894a9df9ef5fd3e06781c908ed16eddfedac",
@@ -16923,5 +16963,5 @@
       "target_task": "review:SEAM-workload-coverage"
     }
   ],
-  "updated_at": "2026-12-15T14:19:34.706133Z"
+  "updated_at": "2026-12-15T14:29:59.761652Z"
 }
