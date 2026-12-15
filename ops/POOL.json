@@ -3581,6 +3581,16 @@
       "task_id": "review:PRISM-diagnostic-frontier",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-15T05:31:05.532787Z",
+      "id": "E2-propose-TRUSS-reciprocal-fault-r149-20261215",
+      "revision": 150,
+      "source_commit": "205c5a83f5aab369b6712a59d439384c6ba227ad",
+      "source_path": "ops/commands/E2-propose-TRUSS-reciprocal-fault-r149-20261215.json",
+      "task_id": "TRUSS-reciprocal-fault",
+      "type": "propose",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -4692,6 +4702,21 @@
       "schema": "engineering-receipt-v1",
       "source_commit": "ec0a955dff8d13ac81b2b7118d78cd4adb66735e",
       "status": "rejected",
+      "worker": "E2"
+    },
+    "E2-propose-TRUSS-reciprocal-fault-r149-20261215": {
+      "command_blob": "e89bdb39191c3e47f86d6bdc80b340d446f3c82e",
+      "fingerprint": "0e711a57405c7d21dabc7c951f118c49a7b1d220082f4b5d13cd7da043c53bb1",
+      "id": "E2-propose-TRUSS-reciprocal-fault-r149-20261215",
+      "recorded_at": "2026-12-15T05:31:05.532787Z",
+      "response": {
+        "status": "ready",
+        "task_id": "TRUSS-reciprocal-fault"
+      },
+      "revision": 150,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "205c5a83f5aab369b6712a59d439384c6ba227ad",
+      "status": "accepted",
       "worker": "E2"
     },
     "E2-recover-PRISM-r124-20261215": {
@@ -6723,7 +6748,7 @@
       "worker": "V3"
     }
   },
-  "revision": 149,
+  "revision": 150,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -12430,7 +12455,36 @@
         "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/RESULT.json"
       ],
       "target_task": "SPLICE-guarded-kernel"
+    },
+    {
+      "ambition": "Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T05:31:05.532787Z",
+      "generation": 0,
+      "id": "TRUSS-reciprocal-fault",
+      "kind": "investigation",
+      "owner": null,
+      "program": "truss",
+      "recovery": [],
+      "result": null,
+      "scope": "Source transfer: research-lab d135903c864659e5b5fdf23fbf5fdeee288cf8ca:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/REPORT.md (state-dependent reciprocal bond via x_i=J_i s_i s_{i+1}, odd triangle cancellation, nearest-neighbor exact-field obstruction), independent review 03aed342b1b5a9a105d370422481b2538f8aacc8:lab/factory/reviews/RECIPCA26-A1-R-d135903c/V2-RECIPCA26-A1-review-r2105-20261214/REPORT.md (review recorded correct-with-scope; read full before use), exchange contract engineering main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78:exchange/README.md. New consumer is snapshot exact field, not finite-local sign realizability or a claim of source novelty. For n=6,7,8,9, take labelled ring vertices 0..n-1 and compare cycle C_n, C_n plus chord (0,2), C_n plus chords (0,2),(3,5), and C_n plus all distance-two edges (deduplicate undirected edges). All edges reciprocal, arbitrary signed real coupling, no self/bias; transformed edge variables x_uv yield field g_v=sum_{e incident v} x_e. Exhaust all g in {-1,+1}^n; exact half-integer/rational arithmetic. Baseline no-failure solve using deterministic lexicographic column pivot order and free variables zero; rank obstruction for infeasible targets. For each single lost edge e, compare fault-oblivious frozen remaining values; fault-aware full global recomputation; and additive repair with permitted surviving edges whose endpoints both lie within distance r in the ORIGINAL topology of at least one endpoint of lost edge, for r=0,1,2,3, and full graph. Correction must solve unsigned incidence B_surv delta = x_e (unit_u+unit_v), zero outside permitted set. Fault label is assumed known (charge ideal global tag bits separately; local availability not free). For each topology/failure/r, precompute exact solution or dual inconsistency for UNIT residual, and then scale by x_e; zero residual always succeeds. Verify rank characterization directly, candidate field row replay for every target and failure and selected exact rational Gaussian elimination against an independent component-parity/odd-cycle certificate: connected nonbipartite components have full row rank; bipartite component demands signed balance, isolated node zero. Derive constructive odd cycle solution or odd-length surviving path correction as available, compare actual certificate to rank, not assumed minimal support. Include even/odd cycle controls, chord itself erased, possible bridges, no failure, and frozen-weight impossibility for simultaneous all-target all-single-edge robustness (any nonzero edge removal changes its two rows). Charge edge count, maximum degree, configured and nonzero weights, rational magnitude/denominator, number of changed edges (deterministic solver not claimed minimum), maximum repair distance, observation and communication assumptions, residual checking and explicit output cost; no actual timing, energy, physical dynamics, continuous robustness or hardware guarantee. Report architecture/fault/radius frontier, both target-dependent and universal feasibility; show explicit witness for each distinct local/global failure, and separate global feasibility from locality of acquiring target or failure inputs. No optimization of topology after outcomes.",
+      "selection_reason": "Pinned r148 has no ready engineering investigation/synthesis or E2 owner, five outstanding reviews (one Babel provenance referral), zero active investigations; completed category counts 11/7/4. New fault-repair capability consumer of reviewed RECIPCA26-A1, not a new CA-rule census or relabeling PROTEUS/LOOM/LATCH. Research source W1/W2/W3 and scoped V2 review retained conservatively, E2 new test design; V1/V3 preliminary review path subject to actual contribution check. No physical deployment. Revalidated at r149; prior exact stale receipt rejected after concurrent V2 checkpoint; no task or E2 admission created.",
+      "status": "ready",
+      "stop": "One deterministic local implementation, cap 2 million target/failure/radius evaluations; no external paid compute, changes to live systems, or general minimum edge count claim. If exact source unavailable or solver fails, preserve exact obstacle and retry condition. Do not expand into fault-tolerant dynamics or all-CA census.",
+      "success": "Replayable exact finite census, independent structural feasibility checker and per-target row replays; compare all frozen architectures and repair interfaces, report exact negative controls and resource tradeoffs, changed belief and concrete next test. Preserve source attribution, capability update and transfer limitations. A null advantage or unavoidable global repair is valid.",
+      "target_commit": "205c5a83f5aab369b6712a59d439384c6ba227ad",
+      "target_paths": [
+        "ops/commands/E2-propose-TRUSS-reciprocal-fault-r149-20261215.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-15T05:29:37.171459Z"
+  "updated_at": "2026-12-15T05:31:05.532787Z"
 }
