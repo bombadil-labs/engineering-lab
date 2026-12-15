@@ -3377,5 +3377,62 @@
     "source_commit": "799ba21356d1588f5fd9f78c6230bf06f8f698b8",
     "source_task": "FACET-native-law-readout",
     "substrate": "finite labelled affine laws over Z/(2^k), k=3..6"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/ANVIL-incidence-compiler/E2-ANVIL-incidence-r230-20261215/replay.cjs",
+      "ops/runs/review:ANVIL-incidence-compiler/V2-ANVIL-incidence-review-r239-20261215/verify_full_shift.cjs"
+    ],
+    "dependencies": [
+      "Rule 90 two-term defect",
+      "fixed quadratic full shift for path refinement",
+      "actual independent coverage"
+    ],
+    "desired_capability": "Compile prescribed quadratic discrepancy to exact inverse or explicit obstruction",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "small-gap boundary omission",
+      "aliasing",
+      "unpriced dense conversion or setup",
+      "compressed output mistaken for expanded witness"
+    ],
+    "id": "ANVIL-01-quadratic-inverse",
+    "limitations": "Path refinement unreviewed, no periodic transfer or measured sparse advantage.",
+    "observation_control": "Exact labelled target; distinguish decision, interval certificate and expanded implementable observer; dense versus sparse input",
+    "obstacles": [
+      "three omitted negative targets",
+      "missing large positive costs",
+      "sole preliminary reviewer V3"
+    ],
+    "operations": [
+      "component parity",
+      "forest witness",
+      "GF2 elimination",
+      "pair-span peeling",
+      "path interval construction (prospective)"
+    ],
+    "performance": "V2 upheld 8012/8012 completed decisions; 11544 ring checks; large negative A/B/C answer 59323/90460/6633559, mixed A 746277>B 479580; no physical benchmark",
+    "precision_resources": "Exact F2; author 10M wrapped logical ceiling, no physical bound; future cold setup and output accounting",
+    "representations": [
+      "binary incidence graph",
+      "squarefree ANF matrix",
+      "ordered full-shift paths and sparse target positions (prospective)"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact quadratic full-shift inverse by peeling; specialize two-term columns further to disjoint labelled paths, then compare sparse target and expanded witness economics.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+      }
+    ],
+    "retry_conditions": [
+      "Execute frozen ANVIL-sparse-path-compiler with exact cap and matched outputs; review by genuinely independent candidate."
+    ],
+    "review_verdict": null,
+    "source_commit": "724168815c54a723a521307b91a329064f409319",
+    "source_task": "synthesis:review:ANVIL-incidence-compiler",
+    "substrate": "Rule 90 fixed quadratic finite-local full shift; separately verified finite ring alias controls"
   }
 ]
