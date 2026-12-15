@@ -2581,6 +2581,16 @@
       "task_id": "review:LOOM-deletion-budget-frontier",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T00:05:43.997682Z",
+      "id": "E1-claim-LOOM-frontier-synthesis-r110-20261214",
+      "revision": 111,
+      "source_commit": "9d652fd86ef3d407c9fb11aa9d68b5adf85cb7c7",
+      "source_path": "ops/commands/E1-claim-LOOM-frontier-synthesis-r110-20261214.json",
+      "task_id": "synthesis:review:LOOM-deletion-budget-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -2628,6 +2638,29 @@
       "revision": 92,
       "schema": "engineering-receipt-v1",
       "source_commit": "928150360ac8e28ded5dc2d258b20b1881fcf412",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LOOM-frontier-synthesis-r110-20261214": {
+      "command_blob": "8e8a4370d44bf7714e3033d8b2d5b49b9b231130",
+      "fingerprint": "5e5344c332c3ebae56c3a0ecd733173e17086a5aa842b3d5b056ae334d6849cf",
+      "id": "E1-claim-LOOM-frontier-synthesis-r110-20261214",
+      "recorded_at": "2026-12-15T00:05:43.997682Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LOOM-frontier-synthesis-r110-20261214",
+          "claimed_at": "2026-12-15T00:05:43.997682Z",
+          "expires_at": "2026-12-15T01:35:43.997682Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T00:05:43.997682Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LOOM-deletion-budget-frontier"
+      },
+      "revision": 111,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9d652fd86ef3d407c9fb11aa9d68b5adf85cb7c7",
       "status": "accepted",
       "worker": "E1"
     },
@@ -4858,7 +4891,7 @@
       "worker": "V3"
     }
   },
-  "revision": 110,
+  "revision": 111,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -9109,15 +9142,22 @@
         "V3"
       ],
       "created_at": "2026-12-14T23:54:47.903252Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LOOM-deletion-budget-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LOOM-frontier-synthesis-r110-20261214",
+        "claimed_at": "2026-12-15T00:05:43.997682Z",
+        "expires_at": "2026-12-15T01:35:43.997682Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T00:05:43.997682Z",
+        "worker": "E1"
+      },
       "program": "loom",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "9bcfe7af1a9aad529af022dddd4497f7a2923562",
@@ -9128,5 +9168,5 @@
       "target_task": "review:LOOM-deletion-budget-frontier"
     }
   ],
-  "updated_at": "2026-12-14T23:54:47.903252Z"
+  "updated_at": "2026-12-15T00:05:43.997682Z"
 }
