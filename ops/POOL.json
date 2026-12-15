@@ -3088,6 +3088,62 @@
       "source_commit": "f75f676fab9ac505a5818008b3f56133341f70bf",
       "source_task": "PRISM-policy-quotient",
       "substrate": "finite nondestructive binary diagnostic interface"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width2.js",
+        "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3.js",
+        "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3-results.json"
+      ],
+      "dependencies": [
+        "integer action algebra",
+        "fixed output dimension two",
+        "exact tracked basis and two-way inclusion"
+      ],
+      "desired_capability": "Compile exact integer actuator reachability into reusable membership and constructive witness interface",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Single-query width-three aggregate B 77498 vs C constructive 245793 counted primitives; no unconditional benefit.",
+        "24932 rational-only positives across executed census; equal-Gram control from prior width two distinguishes integer reachability.",
+        "2348 width-three matrices and 19 box controls omitted; prefix selection bias and no completeness inference."
+      ],
+      "id": "LINT-01-integer-reachability",
+      "limitations": "Width-two full census, width-three lexicographic prefix only (2348 matrices and 19 box controls missing); no IID, independent engineering verdict, physical RSS/latency, general dimension or bounded-actuation result. Overlapping logical counters, heuristic preflight; no per-matrix amortization guarantee.",
+      "observation_control": "fixed matrix reused for lexicographic exact target queries; finite deterministic census/prefix",
+      "obstacles": [
+        "partial width-three census",
+        "physical memory and latency not measured",
+        "single-query compilation overhead"
+      ],
+      "operations": [
+        "rank/index comparison",
+        "extended gcd with tracked column combination",
+        "divisibility membership",
+        "actuator vector replay"
+      ],
+      "performance": "777 width-three matrices / 38073 queries, all exact B/C decisions agree and 24447 positive witnesses replay. Cumulative 1402 matrices / 68698 queries / 36528 positive witnesses; 24932 rational-only positives. One-query compilation loses; repeated aggregate 7/49 queries wins logical ledger including replay. Partial budget stop at 4983274/5000000.",
+      "precision_resources": "3375686 new, 4983274 cumulative of 5000000 charged determinant evaluations, Euclid iterations, scalar arithmetic and oracle assignments; 16726 remain. Largest wrapped operands six bits; actual RSS unverified; no paid compute.",
+      "representations": [
+        "rational image",
+        "maximal-minor gcd saturation index",
+        "tracked two-dimensional integer basis"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Retained-lattice-index as exact membership control; tracked Bezout basis adds constructive witness and query amortization in 2D integer actuator model.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+        }
+      ],
+      "retry_conditions": [
+        "After independent review, fresh bounded continuation from frozen index 777 without rerunning prefix; assess per-matrix amortization, remaining box controls and separate incremental add/delete question if justified."
+      ],
+      "review_verdict": null,
+      "source_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
+      "source_task": "LINT-integer-reachability",
+      "substrate": "labelled two-dimensional integer actuator matrices, unbounded signed integer action coefficients"
     }
   ],
   "events": [
@@ -5360,6 +5416,16 @@
       "task_id": "review:PRISM-policy-quotient",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-15T19:09:59.889430Z",
+      "id": "E1-complete-LINT-r227-20261215",
+      "revision": 228,
+      "source_commit": "6a88270965ae38c639f4073d93e570a763251689",
+      "source_path": "ops/commands/E1-complete-LINT-r227-20261215.json",
+      "task_id": "LINT-integer-reachability",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -6085,6 +6151,22 @@
       "revision": 123,
       "schema": "engineering-receipt-v1",
       "source_commit": "f439ca91b5feeee1be45f1279d97255d62212550",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LINT-r227-20261215": {
+      "command_blob": "3a40d478cfe6b26bba778b22774db53e0480afc8",
+      "fingerprint": "3959f3422f874cf9ffd53cbb31a474e0d6a3c1d449f354c45452233da6bef236",
+      "id": "E1-complete-LINT-r227-20261215",
+      "recorded_at": "2026-12-15T19:09:59.889430Z",
+      "response": {
+        "result_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
+        "status": "completed",
+        "task_id": "LINT-integer-reachability"
+      },
+      "revision": 228,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a88270965ae38c639f4073d93e570a763251689",
       "status": "accepted",
       "worker": "E1"
     },
@@ -10245,7 +10327,7 @@
       "worker": "V3"
     }
   },
-  "revision": 227,
+  "revision": 228,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -18682,8 +18764,26 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LINT-r222-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/CHECKPOINT-width2.md",
+              "commit": "29ccd2c15df1b7b4a71e33a3ca73bd3f71fdbfc5"
+            }
+          ],
+          "claimed_at": "2026-12-15T18:10:40.887495Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T19:09:59.889430Z",
+          "expires_at": "2026-12-15T19:42:49.240293Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T18:12:49.240293Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-15T19:09:59.889430Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -18694,26 +18794,85 @@
       "generation": 1,
       "id": "LINT-integer-reachability",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-LINT-r222-20261215",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/CHECKPOINT-width2.md",
-            "commit": "29ccd2c15df1b7b4a71e33a3ca73bd3f71fdbfc5"
-          }
-        ],
-        "claimed_at": "2026-12-15T18:10:40.887495Z",
-        "expires_at": "2026-12-15T19:42:49.240293Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T18:12:49.240293Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T19:09:59.889430Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width2.js",
+              "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3.js",
+              "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/width3-results.json"
+            ],
+            "dependencies": [
+              "integer action algebra",
+              "fixed output dimension two",
+              "exact tracked basis and two-way inclusion"
+            ],
+            "desired_capability": "Compile exact integer actuator reachability into reusable membership and constructive witness interface",
+            "failure_modes": [
+              "Single-query width-three aggregate B 77498 vs C constructive 245793 counted primitives; no unconditional benefit.",
+              "24932 rational-only positives across executed census; equal-Gram control from prior width two distinguishes integer reachability.",
+              "2348 width-three matrices and 19 box controls omitted; prefix selection bias and no completeness inference."
+            ],
+            "id": "LINT-01-integer-reachability",
+            "limitations": "Width-two full census, width-three lexicographic prefix only (2348 matrices and 19 box controls missing); no IID, independent engineering verdict, physical RSS/latency, general dimension or bounded-actuation result. Overlapping logical counters, heuristic preflight; no per-matrix amortization guarantee.",
+            "observation_control": "fixed matrix reused for lexicographic exact target queries; finite deterministic census/prefix",
+            "obstacles": [
+              "partial width-three census",
+              "physical memory and latency not measured",
+              "single-query compilation overhead"
+            ],
+            "operations": [
+              "rank/index comparison",
+              "extended gcd with tracked column combination",
+              "divisibility membership",
+              "actuator vector replay"
+            ],
+            "performance": "777 width-three matrices / 38073 queries, all exact B/C decisions agree and 24447 positive witnesses replay. Cumulative 1402 matrices / 68698 queries / 36528 positive witnesses; 24932 rational-only positives. One-query compilation loses; repeated aggregate 7/49 queries wins logical ledger including replay. Partial budget stop at 4983274/5000000.",
+            "precision_resources": "3375686 new, 4983274 cumulative of 5000000 charged determinant evaluations, Euclid iterations, scalar arithmetic and oracle assignments; 16726 remain. Largest wrapped operands six bits; actual RSS unverified; no paid compute.",
+            "representations": [
+              "rational image",
+              "maximal-minor gcd saturation index",
+              "tracked two-dimensional integer basis"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Retained-lattice-index as exact membership control; tracked Bezout basis adds constructive witness and query amortization in 2D integer actuator model.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+              }
+            ],
+            "retry_conditions": [
+              "After independent review, fresh bounded continuation from frozen index 777 without rerunning prefix; assess per-matrix amortization, remaining box controls and separate incremental add/delete question if justified."
+            ],
+            "substrate": "labelled two-dimensional integer actuator matrices, unbounded signed integer action coefficients"
+          }
+        ],
+        "category": "exploration",
+        "commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Width-two full census, width-three lexicographic prefix only (2348 matrices and 19 box controls missing); no IID, independent engineering verdict, physical RSS/latency, general dimension or bounded-actuation result. Overlapping logical counters, heuristic preflight; no per-matrix amortization guarantee.",
+        "outcome": "partial-stopped-cumulative-resource-preflight",
+        "report_path": "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/REPORT.md",
+        "result_path": "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/RESULT.json",
+        "retry_condition": "After independent review, fresh bounded continuation from frozen index 777 without rerunning prefix; assess per-matrix amortization, remaining box controls and separate incremental add/delete question if justified.",
+        "summary": "777 width-three matrices / 38073 queries, all exact B/C decisions agree and 24447 positive witnesses replay. Cumulative 1402 matrices / 68698 queries / 36528 positive witnesses; 24932 rational-only positives. One-query compilation loses; repeated aggregate 7/49 queries wins logical ledger including replay. Partial budget stop at 4983274/5000000.",
+        "worker": "E1"
+      },
       "scope": "Source lead: retained-lattice-index, research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0, definition 476c69529041663d901384ba968f04acf590a9aa:lab/factory/knowledge/methods/seeds/20261125-transports.json, bounded source implementation 361b6f30792e8f66b23ece574c2aaabc67813da5:lab/factory/engine/method_tools.py (lattice_signature); independent W3 source review c9a0cf4e3a96cb9a972f5a8455ebeeb6db3f4f7d:lab/factory/reviews/RH26-B3-R-9d0807ae/W3-RH26-B3R-20261125T2346Z-v1/REVIEW.md. Catalog and source helper inspected; read exact definition and review before implementation. Both exchange contracts engineering main exchange/README.md and research main ops/exchange/README.md. Consumer: fixed labelled 2D integer output lattice, matrix A of 2 or 3 integer actuator columns, target b, unbounded signed integer coefficients (no magnitude/rate/physical constraints). Freeze all 625 labelled 2x2 matrices with entries -2..2, plus append each of (0,0),(1,0),(0,1),(1,1),(2,-1) to each for 2x3 controls. Targets b in [-3,3]^2. Compare A rational rank-only reachability (not exact integer), B exact rank and maximal-minor gcd test on A and [A|b], using equal rank and equal saturation index iff b is in column lattice; prove criterion using nested equal-rank lattices and index multiplicativity, handle rank zero. C compiled 2D integer basis via extended gcd on second coordinates, tracked column combinations giving vector (x,g), g>=0; if g>0 subtract (y_i/g)*(x,g) from each column, take gcd h>=0 of horizontal residuals with tracked coefficients. Membership iff g divides b_y and h divides b_x-(b_y/g)*x, with h=0 interpreted as equality to zero. If all y_i=0, use gcd of x coordinates and require b_y=0; zero matrix only zero target. Verify generated basis lies in image and every original column lies in basis, track integer coefficients and replay A*z=b for every positive query. Independently implement B using 1x1 and 2x2 minors; no shared gcd-derived basis assumption, compare all rows and stop on disagreement. Enumerate coefficient box [-3,3]^k for a deterministic subset of 25 lexicographically spaced matrices per width as positive-witness control only; absence from box is not impossibility. Explicit rational false-positive and rank-deficient controls; equal output row Gram 25 from matrices [[5,0],[0,0]] and [[3,4],[0,0]], same rational image different integer target reachability, test b=(1,0),(5,0). Compare exact B per query against C setup plus 1,7,49 queries in lexicographic target order and full materialization of witness coefficients. Separate answer-only and constructive costs, record gcd/Euclid iterations, determinant evaluations, integer divisions, arithmetic operand bit lengths, stored coefficients, read and write counts, and negative cases; no physical speed claim or general SNF novelty. Preserve lexicographic first counterexamples and changed belief, capability update and transfer lead if supported.",
       "selection_reason": "Fresh pinned canonical r217 bda7bdf68fa4939342ff3795355c08e551b2d486; 50 preceding E1 commands have exact matching receipt filenames, no E1 owner or ready engineering investigation/synthesis. PRISM running under E3 and ANVIL under V1 review; do not reopen parked lines or claim Babel review. One running investigation below cap. Mix 13 continuation/9 exploration/7 obstacle; new distinct engineering consumer of reviewed retained-lattice-index, not a continuation of real-valued TRUSS or binary HEM. E1 frozen design; W2/W3 and CURATOR are upstream method/provenance, not presumed independent reviewers. No known material standing V reviewer contribution to new design; verify actual provenance at review. Both exchange contracts read. No paid compute.",
-      "status": "running",
+      "status": "completed",
       "stop": "One bounded local investigation <=5 million counted determinant evaluations, Euclid iterations, coefficient arithmetic operations and oracle assignment evaluations combined; count separately and sum, preflight before each matrix, stop at cap or exact mismatch retaining prefix and reproducible obstacle. <=128 MiB working memory, stream summaries rather than all witnesses; preserve witness replay failures. No paid compute, no external deployment, no general higher-dimensional efficiency assertion.",
       "success": "Exact rank/index criterion proof and compiled basis certificate, all executed B/C decisions equal and positive witnesses replay, explicit rational/Gram collision, separate setup/query/witness costs and counterevidence. Distinguish integer reachability from bounded-actuator feasibility. Independent review required.",
       "target_commit": "08e0b82db6842e8bc9a1acab75ee6edd2cba723b",
@@ -18912,7 +19071,36 @@
         "ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/RESULT.json"
       ],
       "target_task": "PRISM-policy-quotient"
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-15T19:09:59.889430Z",
+      "generation": 0,
+      "id": "review:LINT-integer-reachability",
+      "kind": "review",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "3a6387c2f619aba1e3c061fc36c9a8fcf217209e",
+      "target_paths": [
+        "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/REPORT.md",
+        "ops/runs/LINT-integer-reachability/E1-LINT-r222-20261215/RESULT.json"
+      ],
+      "target_task": "LINT-integer-reachability"
     }
   ],
-  "updated_at": "2026-12-15T18:48:40.455325Z"
+  "updated_at": "2026-12-15T19:09:59.889430Z"
 }
