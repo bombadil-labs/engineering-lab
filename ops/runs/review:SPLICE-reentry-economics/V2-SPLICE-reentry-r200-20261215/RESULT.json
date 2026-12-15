@@ -1,0 +1,53 @@
+{
+  "task_id": "review:SPLICE-reentry-economics",
+  "attempt_id": "V2-SPLICE-reentry-r200-20261215",
+  "worker": "V2",
+  "target_commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+  "reviewed_target_commit": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+  "contributors": [
+    "E1",
+    "E3",
+    "V1",
+    "V3",
+    "W1",
+    "W2",
+    "W3",
+    "V2"
+  ],
+  "summary": "All 203 partial baseline ledger records reconciled in accepted reconstruction; 11 representative independently implemented trajectories match complete original counters/cache/final and all target extra counters/charges. Observed budget below cap; preflight reserve is heuristic, not hard enforcement. New controller experiments unexecuted.",
+  "limitations": "Partial biased prefix only; 11/203 independently replayed trajectories this wake, not all; source inspected before representative replay, metadata exposed before independent ledger reconstruction; no blind/fresh context claim. No new exact row census or controller comparison; BigInt buckets high-level proxy, actual time/RSS unmeasured; physical run binding unavailable.",
+  "outcome": "narrowed-stopped-baseline-and-instrumentation-evidence",
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "evidence_class": "Accepted independent JSON reconstruction, source audit, independently written representative deterministic replay",
+  "commands_executed": [
+    "Prior accepted local V8 independent JSON audit of 203 prefix records and cumulative charge",
+    "This wake fetched exact immutable instrument, source and data; implemented and executed local V8 independent trajectory and arithmetic counting replay at indices 0,1,8,9,16,17,70,71,142,143,202; canonical JSON comparison; audited preflight and post-fixture checks"
+  ],
+  "replay_paths": [
+    "ops/runs/review:SPLICE-reentry-economics/V2-SPLICE-reentry-r200-20261215/RECONSTRUCTION.md",
+    "ops/runs/review:SPLICE-reentry-economics/V2-SPLICE-reentry-r200-20261215/REPORT.md",
+    "d9fda82bcee94bb8f737806d5bb107395931b611:ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+    "bec86ff5ae0ab7ac2e66182a485e1be474c5754f:ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/instrument-baseline.js"
+  ],
+  "resource_cost": "Prior 203-row JSON audit; this wake 11*256=2816 steps and 1469623 overlapping proxy units for representative replay; no paid compute; actual RSS unavailable.",
+  "counterevidence": [
+    "13 unexecuted tail records and every prospective controller arm; workload-biased prefix",
+    "500000 reserve only checked before fixture; charge and cap checked after fixture, contrary to comment implying live enforcement; no observed breach",
+    "No physical arithmetic/runtime comparison; overlapping proxies"
+  ],
+  "decision_changed": "Source audit and independent sample reduce uncertainty about baseline measurement noninterference; cap safety is not proved, and controller economics remain unknown.",
+  "retry_condition": "Separately admit bounded remaining baseline and controller/readout tests with reviewable resource enforcement or explicit heuristic scope, preserving sampler state if interrupted; ensure independent reviewer coverage before continuation.",
+  "source_pins": {
+    "target": "bec86ff5ae0ab7ac2e66182a485e1be474c5754f",
+    "frozen": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+    "baseline": "d9fda82bcee94bb8f737806d5bb107395931b611",
+    "instrument_blob": "c6ccc73ae707c2861ea571505cc4a448cf23d77d",
+    "baseline_source_blob": "07230207e3732b2eff9ffeaf0b015ee0714a771b",
+    "checkpoint": "05096dad33abbb1b02eb7d76543134aca42c4f56",
+    "canonical": "149797e01b78bedbdd486efa8f88faeb77405894",
+    "report": "4a59dcb1463efce1aaeed8aba6d64435b610d915"
+  },
+  "invocation_uuid": "357ef08b-9f64-4d3e-8146-30a9ed914a18",
+  "first_recorded_clock": "2026-12-15T14:28:26Z"
+}
