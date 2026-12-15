@@ -1,0 +1,904 @@
+{
+  "cap": 10000000,
+  "total": 10000000,
+  "counts": {
+    "table_writes": 425597,
+    "label_canonicalization": 5736,
+    "table_reads": 3132557,
+    "edge_writes": 606,
+    "component_find": 1667,
+    "label_comparisons": 2181209,
+    "traversal": 114316,
+    "edge_reads": 1186,
+    "word_xor": 687266,
+    "pivot_word_search": 9354,
+    "checks": 76075,
+    "truth_evolve": 94744,
+    "truth_bit_reads": 304928,
+    "truth_evaluations": 11544,
+    "truth_vector_writes": 28176,
+    "target_generation": 7987,
+    "bit_tests": 487504,
+    "parity_xor": 76312,
+    "pivot_checks": 165519,
+    "ledger_writes": 8012,
+    "scan_inspections": 2179705
+  },
+  "stages": {
+    "setup_common": 4804,
+    "A_setup": 22147,
+    "B_setup": 64778,
+    "ring_truth": 486903,
+    "generation": 137751,
+    "A_answer": 746277,
+    "B_answer": 479580,
+    "verification": 750251,
+    "ledger": 8012,
+    "B_witness": 68203,
+    "A_witness": 459199,
+    "alias_verification": 72,
+    "C_answer": 6653070,
+    "C_witness": 118953
+  },
+  "reports": [
+    {
+      "n": 3,
+      "r": 1,
+      "mode": "ring",
+      "W": 6,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 6,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 132,
+            "B_answer": 93,
+            "verification": 174,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 5
+        },
+        "double": {
+          "completed": 15,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 400,
+            "B_answer": 240,
+            "verification": 402,
+            "B_witness": 15,
+            "A_witness": 69
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            4,
+            5
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 264,
+            "B_answer": 132,
+            "verification": 128,
+            "A_witness": 204,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 24,
+      "setup": {
+        "A_setup": 136,
+        "B_setup": 82,
+        "ring_truth": 609
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 3,
+      "r": 2,
+      "mode": "ring",
+      "W": 6,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 6,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 132,
+            "B_answer": 93,
+            "verification": 384,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 5
+        },
+        "double": {
+          "completed": 15,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 400,
+            "B_answer": 240,
+            "verification": 864,
+            "B_witness": 15,
+            "A_witness": 69
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            4,
+            5
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 33792,
+            "B_answer": 16896,
+            "verification": 30720,
+            "A_witness": 26112,
+            "B_witness": 1536
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [
+        {
+          "sourceIndex": 2,
+          "sourcePair": [
+            -2,
+            1
+          ],
+          "kernelMask": "4",
+          "zeroColumn": true
+        },
+        {
+          "sourceIndex": 3,
+          "sourcePair": [
+            -2,
+            2
+          ],
+          "kernelMask": "9",
+          "zeroColumn": false
+        }
+      ],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 80,
+      "setup": {
+        "A_setup": 203,
+        "B_setup": 270,
+        "ring_truth": 2008,
+        "A_answer": 46,
+        "A_witness": 41,
+        "alias_verification": 36
+      },
+      "nullity": 7,
+      "finished": true
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "mode": "ring",
+      "W": 10,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 10,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 355,
+            "B_answer": 233,
+            "verification": 322,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 9
+        },
+        "double": {
+          "completed": 45,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 1781,
+            "B_answer": 1062,
+            "verification": 1426,
+            "B_witness": 27,
+            "A_witness": 105
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            8,
+            9
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 392,
+            "B_answer": 196,
+            "verification": 128,
+            "A_witness": 300,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 48,
+      "setup": {
+        "A_setup": 201,
+        "B_setup": 82,
+        "ring_truth": 1337
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mode": "ring",
+      "W": 10,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 10,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 343,
+            "B_answer": 244,
+            "verification": 676,
+            "B_witness": 4
+          },
+          "first": 0,
+          "last": 9
+        },
+        "double": {
+          "completed": 45,
+          "accepted": 4,
+          "cost": {
+            "A_answer": 1733,
+            "B_answer": 1116,
+            "verification": 2918,
+            "B_witness": 36,
+            "A_witness": 140
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            8,
+            9
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 53248,
+            "B_answer": 26624,
+            "verification": 32768,
+            "A_witness": 40960,
+            "B_witness": 2048
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [
+        {
+          "sourceIndex": 3,
+          "sourcePair": [
+            -2,
+            2
+          ],
+          "kernelMask": "8",
+          "zeroColumn": true
+        },
+        {
+          "sourceIndex": 4,
+          "sourcePair": [
+            -1,
+            0
+          ],
+          "kernelMask": "14",
+          "zeroColumn": false
+        }
+      ],
+      "rank": 4,
+      "truthRank": 4,
+      "truthChecks": 160,
+      "setup": {
+        "A_setup": 274,
+        "B_setup": 273,
+        "ring_truth": 4447,
+        "A_answer": 74,
+        "A_witness": 65,
+        "alias_verification": 36
+      },
+      "nullity": 6,
+      "finished": true
+    },
+    {
+      "n": 5,
+      "r": 1,
+      "mode": "ring",
+      "W": 15,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 15,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 791,
+            "B_answer": 498,
+            "verification": 552,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 14
+        },
+        "double": {
+          "completed": 105,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 5863,
+            "B_answer": 3507,
+            "verification": 3854,
+            "B_witness": 42,
+            "A_witness": 150
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            13,
+            14
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 552,
+            "B_answer": 276,
+            "verification": 128,
+            "A_witness": 420,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 96,
+      "setup": {
+        "A_setup": 283,
+        "B_setup": 82,
+        "ring_truth": 2941
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mode": "ring",
+      "W": 15,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 15,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 645,
+            "B_answer": 613,
+            "verification": 1125,
+            "B_witness": 13
+          },
+          "first": 0,
+          "last": 14
+        },
+        "double": {
+          "completed": 105,
+          "accepted": 15,
+          "cost": {
+            "A_answer": 4980,
+            "B_answer": 4376,
+            "verification": 7370,
+            "B_witness": 176,
+            "A_witness": 775
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            13,
+            14
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 79360,
+            "B_answer": 46080,
+            "verification": 45056,
+            "A_witness": 71680,
+            "B_witness": 5120
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [],
+      "rank": 10,
+      "truthRank": 10,
+      "truthChecks": 320,
+      "setup": {
+        "A_setup": 398,
+        "B_setup": 283,
+        "ring_truth": 9865
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 6,
+      "r": 1,
+      "mode": "ring",
+      "W": 15,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 15,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 791,
+            "B_answer": 498,
+            "verification": 552,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 14
+        },
+        "double": {
+          "completed": 105,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 5863,
+            "B_answer": 3507,
+            "verification": 3854,
+            "B_witness": 42,
+            "A_witness": 150
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            13,
+            14
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 552,
+            "B_answer": 276,
+            "verification": 128,
+            "A_witness": 420,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 192,
+      "setup": {
+        "A_setup": 283,
+        "B_setup": 82,
+        "ring_truth": 6437
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 6,
+      "r": 2,
+      "mode": "ring",
+      "W": 21,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 21,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 1333,
+            "B_answer": 1102,
+            "verification": 1667,
+            "B_witness": 10
+          },
+          "first": 0,
+          "last": 20
+        },
+        "double": {
+          "completed": 210,
+          "accepted": 13,
+          "cost": {
+            "A_answer": 14089,
+            "B_answer": 11120,
+            "verification": 16263,
+            "B_witness": 200,
+            "A_witness": 899
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            19,
+            20
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 109056,
+            "B_answer": 58368,
+            "verification": 45056,
+            "A_witness": 90112,
+            "B_witness": 5120
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [],
+      "rank": 10,
+      "truthRank": 10,
+      "truthChecks": 640,
+      "setup": {
+        "A_setup": 503,
+        "B_setup": 279,
+        "ring_truth": 21513
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 8,
+      "r": 1,
+      "mode": "ring",
+      "W": 15,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 15,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 791,
+            "B_answer": 498,
+            "verification": 552,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 14
+        },
+        "double": {
+          "completed": 105,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 5863,
+            "B_answer": 3507,
+            "verification": 3854,
+            "B_witness": 42,
+            "A_witness": 150
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            13,
+            14
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 552,
+            "B_answer": 276,
+            "verification": 128,
+            "A_witness": 420,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 768,
+      "setup": {
+        "A_setup": 283,
+        "B_setup": 82,
+        "ring_truth": 31274
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 8,
+      "r": 2,
+      "mode": "ring",
+      "W": 28,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 28,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 2440,
+            "B_answer": 1858,
+            "verification": 2400,
+            "B_witness": 10
+          },
+          "first": 0,
+          "last": 27
+        },
+        "double": {
+          "completed": 378,
+          "accepted": 12,
+          "cost": {
+            "A_answer": 33872,
+            "B_answer": 25218,
+            "verification": 32106,
+            "B_witness": 270,
+            "A_witness": 1078
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            26,
+            27
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 140288,
+            "B_answer": 72704,
+            "verification": 45056,
+            "A_witness": 111616,
+            "B_witness": 5120
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [],
+      "rank": 10,
+      "truthRank": 10,
+      "truthChecks": 2560,
+      "setup": {
+        "A_setup": 627,
+        "B_setup": 279,
+        "ring_truth": 104345
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 9,
+      "r": 1,
+      "mode": "ring",
+      "W": 15,
+      "S": 3,
+      "groups": {
+        "single": {
+          "completed": 15,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 791,
+            "B_answer": 498,
+            "verification": 552,
+            "B_witness": 3
+          },
+          "first": 0,
+          "last": 14
+        },
+        "double": {
+          "completed": 105,
+          "accepted": 3,
+          "cost": {
+            "A_answer": 5863,
+            "B_answer": 3507,
+            "verification": 3854,
+            "B_witness": 42,
+            "A_witness": 150
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            13,
+            14
+          ]
+        },
+        "source_mask": {
+          "completed": 8,
+          "accepted": 8,
+          "cost": {
+            "A_answer": 552,
+            "B_answer": 276,
+            "verification": 128,
+            "A_witness": 420,
+            "B_witness": 12
+          },
+          "first": 0,
+          "last": 7
+        }
+      },
+      "aliases": [],
+      "rank": 3,
+      "truthRank": 3,
+      "truthChecks": 1536,
+      "setup": {
+        "A_setup": 283,
+        "B_setup": 82,
+        "ring_truth": 69702
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": 9,
+      "r": 2,
+      "mode": "ring",
+      "W": 28,
+      "S": 10,
+      "groups": {
+        "single": {
+          "completed": 28,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 2440,
+            "B_answer": 1858,
+            "verification": 2400,
+            "B_witness": 10
+          },
+          "first": 0,
+          "last": 27
+        },
+        "double": {
+          "completed": 378,
+          "accepted": 12,
+          "cost": {
+            "A_answer": 33872,
+            "B_answer": 25218,
+            "verification": 32106,
+            "B_witness": 270,
+            "A_witness": 1078
+          },
+          "first": [
+            0,
+            1
+          ],
+          "last": [
+            26,
+            27
+          ]
+        },
+        "source_mask": {
+          "completed": 1024,
+          "accepted": 1024,
+          "cost": {
+            "A_answer": 140288,
+            "B_answer": 72704,
+            "verification": 45056,
+            "A_witness": 111616,
+            "B_witness": 5120
+          },
+          "first": 0,
+          "last": 1023
+        }
+      },
+      "aliases": [],
+      "rank": 10,
+      "truthRank": 10,
+      "truthChecks": 5120,
+      "setup": {
+        "A_setup": 627,
+        "B_setup": 279,
+        "ring_truth": 232425
+      },
+      "nullity": 0,
+      "finished": true
+    },
+    {
+      "n": null,
+      "r": 16,
+      "mode": "missing-first",
+      "W": 630,
+      "S": 528,
+      "groups": {
+        "dense_perturb_omitted": {
+          "completed": 25,
+          "accepted": 0,
+          "cost": {
+            "A_answer": 59323,
+            "B_answer": 90460,
+            "verification": 385544,
+            "B_witness": 41184,
+            "C_answer": 6633559,
+            "C_witness": 118656
+          },
+          "first": 602,
+          "last": 626
+        }
+      },
+      "aliases": [],
+      "rank": 528,
+      "truthRank": null,
+      "truthChecks": 0,
+      "setup": {
+        "A_setup": 18046,
+        "B_setup": 62623
+      },
+      "nullity": 0
+    }
+  ],
+  "stop": {
+    "reason": "CAP",
+    "cursor": {
+      "n": null,
+      "r": 16,
+      "mode": "missing-first",
+      "step": "fixture",
+      "kind": "dense_perturb_omitted",
+      "label": 627
+    },
+    "phase": "C_answer",
+    "total": 10000000
+  },
+  "logicalPayloadBound": "At most 100 logical arrays/maps/ledgers each <=1024 entries with <=1024 bytes per entry (100 MiB conservative logical bound); excludes interpreter/object overhead; no per-fixture retained arrays. Actual coefficient words <=10 target, <=9 source, truth <=8. Completed configuration summaries only.",
+  "ordering": "Ring n ascending then r=1,2; singles with interleaved doubles then source masks. Omitted r16 perturbations 602..629 first; other full-shift rows r4,8,16. Costs logical wrapped charges, not elapsed time. Answer and witness costs separated on shared elimination path, not independently timed."
+}
