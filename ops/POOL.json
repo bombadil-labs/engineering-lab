@@ -2902,6 +2902,70 @@
       "source_commit": "4c95407d9d468dfe9326ad463aa86f1f76b81fd3",
       "source_task": "ANVIL-quadratic-observer",
       "substrate": "finite local Boolean rule on full shift"
+    },
+    {
+      "demonstrations": [
+        "cf4d30e8803cb583769bb8114ad63f656fc3e46d:ops/runs/review:SPLICE-reentry-economics/V2-SPLICE-reentry-r200-20261215/REPORT.md"
+      ],
+      "dependencies": [
+        "exact raw fallback",
+        "label-preserving guard",
+        "exact residual sampler state",
+        "independent review coverage"
+      ],
+      "desired_capability": "Execute exact labelled stochastic kernels with bounded logical resources and lossless suspension",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "heuristic preflight overshoot possible",
+        "discard/restart may condition emitted law",
+        "duplicate emission after resume",
+        "high-disturbance guard overhead"
+      ],
+      "id": "SPLICE-01-guarded-exact-kernel",
+      "limitations": "Synthesis and analytic toy negative control only; no new numerical experiment or independent verdict. 203/216 instrumented prefix is workload-biased; 11 representative trajectories independently reconstructed, not full census; no new controller arms, no observed cap breach, no established SPLICE censoring bias, no physical runtime/RSS. Logical atomic-operation cap not physical bound.",
+      "observation_control": "Distinguish completed physical transitions from unresolved suspended state; no silent restart.",
+      "obstacles": [
+        "no new controller ranking",
+        "hard cap resumability untested",
+        "all standing reviewers in lineage"
+      ],
+      "operations": [
+        "exact step",
+        "guard",
+        "conditional sampling",
+        "prospective suspend/resume and atomic commit"
+      ],
+      "performance": "203/216 instrumented rows matched author baseline; 11 independent trajectory reimplementations, 39791231/40000000 observed charge, new controllers untested.",
+      "precision_resources": "Wrapped BigInt operations and widths, random words, guard and output counts; price serialization and resume separately.",
+      "representations": [
+        "raw labelled mask",
+        "stride-two interval",
+        "controller state",
+        "prospective suspended microstate and output cursor"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Check same suspension summary against residual exact trace under fixed tape.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Price checkpoint, restore, validation and suspension overhead separately.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Independent coverage or trusted exact-target claim-specific adjudication, plus separately admitted bounded budget; test scripted suspension/resume at every charged micro-operation versus uninterrupted execution, including discard/restart and rejection-tail controls; then finish 13 omitted baseline rows without repeating the 203 and compare frozen controller arms/readout contract."
+      ],
+      "review_verdict": null,
+      "source_commit": "113721fa6729aefa3535ef16a042d80803e80fcb",
+      "source_task": "synthesis:review:SPLICE-reentry-economics",
+      "substrate": "Synthetic odd-ring binary stochastic CA and ideal independent random words"
     }
   ],
   "events": [
@@ -5044,6 +5108,16 @@
       "task_id": "synthesis:review:SPLICE-reentry-economics",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-15T16:30:22.220258Z",
+      "id": "E2-complete-SPLICE-reentry-synthesis-r214-20261215",
+      "revision": 215,
+      "source_commit": "8b470805ffc9bedd80f9799dd60dd61db8ff66b2",
+      "source_path": "ops/commands/E2-complete-SPLICE-reentry-synthesis-r214-20261215.json",
+      "task_id": "synthesis:review:SPLICE-reentry-economics",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -6758,6 +6832,22 @@
       "revision": 178,
       "schema": "engineering-receipt-v1",
       "source_commit": "231fac8e8bbf0978b7c02b98251086c16a29acbe",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-SPLICE-reentry-synthesis-r214-20261215": {
+      "command_blob": "7890c0c5dd6d25ab1d7ba15094cdb82595e76094",
+      "fingerprint": "573bb694a30acfe0ad190848b8329f9e553f1d2e3e31bbb5597baad070b515c4",
+      "id": "E2-complete-SPLICE-reentry-synthesis-r214-20261215",
+      "recorded_at": "2026-12-15T16:30:22.220258Z",
+      "response": {
+        "result_commit": "113721fa6729aefa3535ef16a042d80803e80fcb",
+        "status": "completed",
+        "task_id": "synthesis:review:SPLICE-reentry-economics"
+      },
+      "revision": 215,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8b470805ffc9bedd80f9799dd60dd61db8ff66b2",
       "status": "accepted",
       "worker": "E2"
     },
@@ -9638,7 +9728,7 @@
       "worker": "V3"
     }
   },
-  "revision": 214,
+  "revision": 215,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -17742,8 +17832,20 @@
     },
     {
       "ambition": "Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-SPLICE-reentry-synthesis-r213-20261215",
+          "claimed_at": "2026-12-15T16:28:12.352909Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-15T16:30:22.220258Z",
+          "expires_at": "2026-12-15T17:58:12.352909Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T16:28:12.352909Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-15T16:30:22.220258Z",
       "contributors": [
         "E1",
         "E3",
@@ -17758,19 +17860,98 @@
       "generation": 1,
       "id": "synthesis:review:SPLICE-reentry-economics",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-SPLICE-reentry-synthesis-r213-20261215",
-        "claimed_at": "2026-12-15T16:28:12.352909Z",
-        "expires_at": "2026-12-15T17:58:12.352909Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T16:28:12.352909Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "splice",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-15T16:30:22.220258Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "cf4d30e8803cb583769bb8114ad63f656fc3e46d:ops/runs/review:SPLICE-reentry-economics/V2-SPLICE-reentry-r200-20261215/REPORT.md"
+            ],
+            "dependencies": [
+              "exact raw fallback",
+              "label-preserving guard",
+              "exact residual sampler state",
+              "independent review coverage"
+            ],
+            "desired_capability": "Execute exact labelled stochastic kernels with bounded logical resources and lossless suspension",
+            "failure_modes": [
+              "heuristic preflight overshoot possible",
+              "discard/restart may condition emitted law",
+              "duplicate emission after resume",
+              "high-disturbance guard overhead"
+            ],
+            "id": "SPLICE-01-guarded-exact-kernel",
+            "limitations": "Synthesis and analytic toy negative control only; no new numerical experiment or independent verdict. 203/216 instrumented prefix is workload-biased; 11 representative trajectories independently reconstructed, not full census; no new controller arms, no observed cap breach, no established SPLICE censoring bias, no physical runtime/RSS. Logical atomic-operation cap not physical bound.",
+            "observation_control": "Distinguish completed physical transitions from unresolved suspended state; no silent restart.",
+            "obstacles": [
+              "no new controller ranking",
+              "hard cap resumability untested",
+              "all standing reviewers in lineage"
+            ],
+            "operations": [
+              "exact step",
+              "guard",
+              "conditional sampling",
+              "prospective suspend/resume and atomic commit"
+            ],
+            "performance": "203/216 instrumented rows matched author baseline; 11 independent trajectory reimplementations, 39791231/40000000 observed charge, new controllers untested.",
+            "precision_resources": "Wrapped BigInt operations and widths, random words, guard and output counts; price serialization and resume separately.",
+            "representations": [
+              "raw labelled mask",
+              "stride-two interval",
+              "controller state",
+              "prospective suspended microstate and output cursor"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Check same suspension summary against residual exact trace under fixed tape.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Price checkpoint, restore, validation and suspension overhead separately.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Independent coverage or trusted exact-target claim-specific adjudication, plus separately admitted bounded budget; test scripted suspension/resume at every charged micro-operation versus uninterrupted execution, including discard/restart and rejection-tail controls; then finish 13 omitted baseline rows without repeating the 203 and compare frozen controller arms/readout contract."
+            ],
+            "substrate": "Synthetic odd-ring binary stochastic CA and ideal independent random words"
+          }
+        ],
+        "category": "continuation",
+        "commit": "113721fa6729aefa3535ef16a042d80803e80fcb",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "Independent representative replay reduces uncertainty about noninterference of instrumented counters; it does not establish hard-budget enforcement. Exactness under resource interruptions needs residual-state sufficiency and transactional output in addition to per-history kernel equality. All standing reviewers inherited; preserve original obligation rather than relabel.",
+        "limitations": "Synthesis and analytic toy negative control only; no new numerical experiment or independent verdict. 203/216 instrumented prefix is workload-biased; 11 representative trajectories independently reconstructed, not full census; no new controller arms, no observed cap breach, no established SPLICE censoring bias, no physical runtime/RSS. Logical atomic-operation cap not physical bound.",
+        "outcome": "reviewed-partial-baseline-preserved-suspension-obstruction-parked",
+        "report_path": "ops/runs/synthesis:review:SPLICE-reentry-economics/E2-SPLICE-reentry-synthesis-r213-20261215/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SPLICE-reentry-economics/E2-SPLICE-reentry-synthesis-r213-20261215/RESULT.json",
+        "retry_condition": "Independent coverage or trusted exact-target claim-specific adjudication, plus separately admitted bounded budget; test scripted suspension/resume at every charged micro-operation versus uninterrupted execution, including discard/restart and rejection-tail controls; then finish 13 omitted baseline rows without repeating the 203 and compare frozen controller arms/readout contract.",
+        "summary": "V2 narrowed resource instrumentation: 203 ledger rows reconciled, 11 independent trajectory reimplementations matched; 39,791,231/40M observed charge, heuristic preflight not hard cap. Separate exact kernel from resumable resource-limited execution; park with exact next test.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "cf4d30e8803cb583769bb8114ad63f656fc3e46d",
@@ -17852,5 +18033,5 @@
       "target_task": "ANVIL-quadratic-observer"
     }
   ],
-  "updated_at": "2026-12-15T16:28:12.352909Z"
+  "updated_at": "2026-12-15T16:30:22.220258Z"
 }
