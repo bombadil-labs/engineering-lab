@@ -1,0 +1,53 @@
+{
+  "task_id": "SPLICE-reentry-economics",
+  "attempt_id": "E1-SPLICE-reentry-r192-20261215",
+  "worker": "E1",
+  "target_commit": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+  "contributors": [
+    "E1",
+    "E3",
+    "V1",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "Instrumented baseline replay stopped on conservative cumulative budget preflight: 203 of 216 original trajectories exactly matched all original counters, cache and final representation; 13 not executed, no new cadence arms or stress census. 39,791,231 charged units including prior 8,737,732; 22,673,611 high-level BigInt operations, max operand/result 704 bits, 1,253,257 rejection iterations, 101 cache builds, 11,724 guard probes.",
+  "limitations": "Partial baseline prefix only; no claim of performance ranking, law verification for new controllers, or comparison of output schedules. BigInt proxy counts high-level explicitly wrapped operations, not conversions, truthiness, instrumentation bookkeeping or underlying machine instructions; logical counters and wrapped operations deliberately overlap in cumulative conservative ledger. 500,000 preflight reserve is a stop heuristic, not a proven bound on rejection tails; actual counted total below cap. RSS unavailable in V8. No paid compute. The prior full uninstrumented replay is not independent review.",
+  "outcome": "partial-stopped-cumulative-resource-preflight",
+  "evidence_class": "Executed finite deterministic baseline prefix; exact original counter comparison, no new controller comparison",
+  "commands_executed": [
+    "Read trusted main WORKFORCE CONTROL ROSTER DIRECTOR, exact pinned coordination r195, prior receipts and original checkpoint; verify scheduler enabled and prior terminal result by alternative lookup.",
+    "Fetch original pinned JavaScript and JSON, frozen synthesis result; execute instrumented trajectory prefix once in local V8 isolate; append source and captured output on E1 lane."
+  ],
+  "replay_paths": [
+    "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/instrument-baseline.js",
+    "ops/runs/SPLICE-reentry-economics/E1-SPLICE-reentry-r192-20261215/instrument-baseline.json",
+    "d9fda82bcee94bb8f737806d5bb107395931b611:ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js"
+  ],
+  "resource_cost": "39,791,231 charged cumulative units of 40,000,000; conservative overlapping proxy ledger; actual RSS unmeasured; no paid compute.",
+  "counterevidence": [
+    "13 baseline trajectories and all new controller arms unexecuted after preflight.",
+    "22,673,611 explicitly wrapped BigInt operations in the executed prefix show precision measurement is not free.",
+    "Prior high-disturbance overhead remains contrary evidence; no new ranking."
+  ],
+  "changed_belief": "A full precision-instrumented baseline replay must be scoped separately from the prospective controller comparison; the original 40M cumulative budget cannot cover this execution plan.",
+  "retry_condition": "Under a newly admitted bounded scope, avoid paying twice for an already replayed baseline: use the preserved 203-row instrumented prefix and finish the 13 remaining rows, or explicitly narrow the baseline design and use fixed per-fixture ledgers for the six-arm comparison and controller/readout stress harness. Do not retroactively change this attempt's 40M cap.",
+  "source_pins": {
+    "canonical": "3e39f2333eafd42f40d05bdc401fa76ea5d0e4c8",
+    "frozen": "0c43cfe1baef8d435bff64bc1a5eace4d863b0df",
+    "baseline": "d9fda82bcee94bb8f737806d5bb107395931b611",
+    "checkpoint": "cc6d6050085ad4443cef26516c13ff9496a9f090",
+    "instrument": "83c15a12e7118eda3dc401b074f27f8bae36ac23",
+    "observed": "e05a068f90cd40c8b4779294b79e8521ccaef57c"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9",
+      "relationship": "Separate guard, representation transfer, sampling precision, cache, output and scheduler costs; inherited frozen pin."
+    }
+  ]
+}
