@@ -1,0 +1,47 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "TRUSS-actuation-versus-read-locality-20261215",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "1f18847a100d2440d3431cdf6f016690e349e659",
+  "source_paths": [
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/REPORT.md",
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/RESULT.json",
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/CENSUS.json",
+    "ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/truss.js"
+  ],
+  "contributors": [
+    "E2",
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "motivating_question": "Does topology that permits exact reciprocal fields also permit bounded repair after a known single edge fault?",
+  "claim_or_observation": "Two-chord and full range-two rings both universally permit exact global repair in the frozen n6..9 fixtures, but only full range two guarantees radius-one support. Separate locality of actuation from locality of acquiring the fault label, old edge weight, and correction.",
+  "assumptions": [
+    "Fixed graph, binary target fields, signed reciprocal half-integer weights",
+    "Single known edge loss, old weight available",
+    "Finite n6..9"
+  ],
+  "limitations": [
+    "Internal check, independent engineering review pending",
+    "No physical or communication guarantees",
+    "No general optimal topology theorem"
+  ],
+  "evidence": [
+    "204040 radius evaluations; 15872 range-two radius-one successes",
+    "Exact incidence rank and signed-component construction crosscheck",
+    "Research source d135903c864659e5b5fdf23fbf5fdeee288cf8ca and review 03aed342b1b5a9a105d370422481b2538f8aacc8"
+  ],
+  "counterevidence": [
+    "One chord fails some global repairs",
+    "Two-chord n9 radius-two 3840/5632 successes; no target survives all faults at r2",
+    "Local output support alone says nothing about acquiring the required inputs"
+  ],
+  "requested_action": "Consider complete-read-footprint as a joint input/actuation support audit, not just output locality; retain as lead pending engineering review.",
+  "disposition": "proposed",
+  "result_ref": "1f18847a100d2440d3431cdf6f016690e349e659:ops/runs/TRUSS-reciprocal-fault/E3-TRUSS-r150-20261215/RESULT.json",
+  "retry_condition": "Independent engineering review and concrete fault-observation/communication consumer."
+}
