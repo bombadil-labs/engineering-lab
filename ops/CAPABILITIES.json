@@ -2030,5 +2030,63 @@
     "source_commit": "659a5e0fc90908a686833e159c4ced0e965045de",
     "source_task": "synthesis:review:LOOM-observed-remove-closure",
     "substrate": "finite triangle and single-edge synthetic OR-set"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/splice.js",
+      "ops/runs/SPLICE-guarded-kernel/E1-SPLICE-r144-20261215/results.json"
+    ],
+    "dependencies": [
+      "odd L",
+      "restricted baseline interval closure",
+      "independent XOR disturbance",
+      "exact guard",
+      "label retained"
+    ],
+    "desired_capability": "Opportunistically switch between labelled compressed and raw stochastic simulator without changing full transition law",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "unconditional width compression",
+      "dropping label",
+      "high noise reentry scans dominate"
+    ],
+    "id": "SPLICE-01-guarded-exact-kernel",
+    "limitations": "Synthetic independent post-step XOR disturbance, odd L=3,5,7 exact rows, L15/31/63 seeded logical-cost fixtures only. No source joint noise scaling, empirical RNG guarantee, time/energy/RSS or word arithmetic cost; no downstream full-output workload. Raw read counts implementation-specific. Independent review pending.",
+    "observation_control": "complete labelled transition row; exact interval membership",
+    "obstacles": [
+      "exact sampling precision overhead",
+      "no measured physical costs",
+      "no downstream output cost"
+    ],
+    "operations": [
+      "endpoint update",
+      "conditional nonempty mask sampling",
+      "lossless materialization",
+      "guard and reentry"
+    ],
+    "performance": "All 1512 complete labelled rows match and normalize; 74 interval roundtrips, two two-step rows, width and label countercontrols. 55296 trajectory steps: at L63 rare noise fast 1955/3072 compressed, reads 580608 -> 286633 incl guards, random words 206843 -> 142492; high noise fast 6/3072 compressed, reads rise to 776850. Exact integer kernel, seeded sampler under ideal random-word contract.",
+    "precision_resources": "Logical access, random variate and word counts, cache bit lengths; no time or word arithmetic comparison",
+    "representations": [
+      "raw physical mask",
+      "labelled stride-two interval (a,k)",
+      "exact rational disturbance cache"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact complete labelled row is deterministic target; width collision rejects unconditional quotient.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "independent reconstruction",
+      "concrete workload for cost-aware reentry and arithmetic cost"
+    ],
+    "review_verdict": null,
+    "source_commit": "d9fda82bcee94bb8f737806d5bb107395931b611",
+    "source_task": "SPLICE-guarded-kernel",
+    "substrate": "odd-ring synthetic stochastic binary cellular automaton"
   }
 ]
