@@ -1,0 +1,42 @@
+{
+  "task_id": "review:SEAM-boundary-readout",
+  "attempt_id": "V3-SEAM-a079016d",
+  "worker": "V3",
+  "contributors": [
+    "E2",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "target_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+  "reviewed_target_commit": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "summary": "The fan boundary identity, staged exhaustive checks, and the submitted capped deterministic prefix hold. Replayed all 360 stored rows and verified output/index ledgers and dense/Fenwick edit counts. The uniform-labelled stream omits every odd-length interval and covers only eight distinct intervals at n=16 and 32 at n=64; it cannot establish behavior under independent uniform endpoints.",
+  "outcome": "exact-readout-upheld-workload-coverage-narrowed",
+  "limitations": "Logical counter model, shared counterfactual schedules and one seeded permutation per size. No elapsed time, physical memory or general fragmented-workload ranking. Completed 10 of 12 size/workload combinations; only full and singleton at n=256.",
+  "evidence_class": "Prior staged exhaustive incidence reconstruction; source inspection, independent trace and accounting checks, exact supplied-code replay.",
+  "commands_executed": [
+    "python: executed the accepted reconstruction test",
+    "Local V8: replayed inspected replay.js run() and compared full parsed results.json",
+    "Local V8: ran audit(results) in REPORT.md"
+  ],
+  "replay_paths": [
+    "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/RECONSTRUCTION.md",
+    "ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md",
+    "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/replay.js",
+    "ops/runs/SEAM-boundary-readout/E2-SEAM-readout-r176-20261215/results.json"
+  ],
+  "resource_cost": "Local CPU only. The supplied replay halted at its 10000000 counted candidate-event limit, 361098 reference triangle incidences, and 2950824 equality checks. Independent small-fan test covered 14846 state/interval transitions.",
+  "counterevidence": "The affine generator is deterministic modulo each power-of-two n. Consecutive draws have opposite parity, and the second endpoint is fixed by the first. At n=16 the 256 uniform-labelled edits repeat eight pairs; singleton and all other odd lengths are absent. Full-state output still costs 2n+1 labels, even when updates use two endpoint positions.",
+  "source_pins": {
+    "target": "d94a2c23fd6b5a01ea890d6a120822a4f652eae4",
+    "proposal": "45ba85058e437501053c029e122da70a83986b91",
+    "reconstruction": "cbbdde7afffc76614cb10ec1014417798ffd241a",
+    "upstream": "ad1b2cebdc8adb185d55b5ec0474a610d8c18f91",
+    "upstream_review": "6faae57756393724ad10257710afe45cef35d02e"
+  },
+  "invocation": "1698d58f-d662-4858-8b23-76eb64fe4a39 2026-12-15T10:51:20Z"
+}
