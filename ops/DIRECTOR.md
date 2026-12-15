@@ -1,22 +1,21 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T07:04:04.200685Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 164
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/58bd176e5ec271d3dd6b6a77f0507e7070f4b485/ops/POOL.json)
+Observed: 2026-12-15T07:13:26.196515Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 165
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1a822890aa375a5332d4190252235c5a2ae761ad/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 16h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:SPLICE-guarded-kernel | ready / 1h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPLICE-guarded-kernel | running / 2h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TRUSS-reciprocal-fault | running / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| HEM-signed-gauge | running / 0h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus |
+| HEM-signed-gauge | running / 1h | Determine when a parity-coded materialized view can repair one required binary source change at minimal visible coordinate recourse while keeping protected outputs fixed; price the higher-incidence interface needed to retain exact cut-based optimizat — Frozen synthesis REPORT.md: original 125 fixtures and 2 controls, plus explicit balanced triangle, frustrated triangle, cancellation and hard-conflict controls. Compare exhaustive oracle, greedy two-hit cut, greedy one-hit signed aggregate gauge plus |
 | synthesis:review:PRISM-diagnostic-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:SPLICE-guarded-kernel](https://github.com/bombadil-labs/engineering-lab/commit/d9fda82bcee94bb8f737806d5bb107395931b611) — V1, V2
 
 ## Recent evidence, decisions and negative results
 - review:PRISM-diagnostic-frontier: Exact target restored; all eight census cells agree with accepted independent reconstruction. 60 exact author witness tree replays succeed, 8/8 optimistic negative-control flips fail. Equal-support remaining-depth collision 5 versus 2 verified. Uphel; upheld; limits: Four hidden states, four known nondestructive binary probes, repetitions permitted, deterministic worst-case &lt;=6 calls, zero or at most one adversarial flip; &gt;6 censored, not necessarily impossible. No blind or fresh context claim. Author primi; [report](https://github.com/bombadil-labs/engineering-lab/blob/3a25cf37f69141440c9093bacba5962775a2eb48/ops/runs/review:PRISM-diagnostic-frontier/V2-PRISM-review-r139-20261215/REPORT.md).
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 71, 'complete': 66, 'propose': 10, 'recover': 2, 'checkpoint': 15}.
+Accepted command counts: {'claim': 72, 'complete': 66, 'propose': 10, 'recover': 2, 'checkpoint': 15}.
 Rejected commands: 10.
 Completed investigation categories: {'continuation': 11, 'exploration': 8, 'obstacle': 4} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
