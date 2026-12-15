@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T11:19:40.084308Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 190
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/858bf4095de6363349b47c1c16dd14bce94379b3/ops/POOL.json)
+Observed: 2026-12-15T11:30:13.874468Z · trusted main 7316c3bc48c7ee5444827e7fa2281e7a5ac32c78 · canonical revision 191
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4e7cbadfc7623aa0c7e7d7585f12adf4f6aabc9e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 21h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:PRISM-diagnostic-frontier | running / 4h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PRISM-diagnostic-frontier | running / 5h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | SPLICE-reentry-economics | ready / 2h | Realize an exact stochastic simulator that dynamically switches representations when a cheap invariant-family update is available, preserving the full labelled transition law under disturbances and pricing validation, materialization and sampling cos — Frozen synthesis REPORT.md. Consumer: exact labelled odd-ring stochastic simulator with explicitly scheduled full output requests; original synthetic independent post-step XOR disturbance, not source paper scaling. Preserve original backend and instr |
 | review:TRUSS-chord-density-radius | running / 1h | Realize exact distributed target fields using reciprocal edge actuation with bounded interaction distance and bounded post-fault reconfiguration, separating extra topology from fault observation and nonlocal repair cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| SEAM-workload-coverage | ready / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Preserve the three exact SEAM backends (eager, Fenwick, sorted endpoints) and the same labelled fan, point/full/changed-output contracts. First reproduce the pinned 360 stored rows and stop record from d94a2c23fd6b5a01ea890d6a120822a4f652eae4 using i |
+| SEAM-workload-coverage | running / 0h | Maintain an exact labelled boundary readout after spatially compact edits without eagerly materializing every changed coordinate; identify the workload and label-index costs that make compression useful or worthless. — Preserve the three exact SEAM backends (eager, Fenwick, sorted endpoints) and the same labelled fan, point/full/changed-output contracts. First reproduce the pinned 360 stored rows and stop record from d94a2c23fd6b5a01ea890d6a120822a4f652eae4 using i |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 81, 'complete': 77, 'propose': 11, 'recover': 2, 'checkpoint': 19}.
+Accepted command counts: {'claim': 82, 'complete': 77, 'propose': 11, 'recover': 2, 'checkpoint': 19}.
 Rejected commands: 12.
 Completed investigation categories: {'continuation': 12, 'exploration': 8, 'obstacle': 6} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
