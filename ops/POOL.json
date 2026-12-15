@@ -4869,10 +4869,49 @@
       "task_id": "ANVIL-quadratic-observer",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-15T15:14:31.311355Z",
+      "id": "E1-checkpoint-ANVIL-small-corrected-r208-20261215",
+      "revision": 209,
+      "source_commit": "07b75fa6a53112ab4c17cab6a346067584a1fa47",
+      "source_path": "ops/commands/E1-checkpoint-ANVIL-small-corrected-r208-20261215.json",
+      "task_id": "ANVIL-quadratic-observer",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
   "receipts": {
+    "E1-checkpoint-ANVIL-small-corrected-r208-20261215": {
+      "command_blob": "3d0654a99b8e82ace5bf7d3ada9ecd6fb3f5c452",
+      "fingerprint": "5536f05f3cd7053da8c4f73781ac32892e2f5c9b4411db172cba6ef79a47a0fa",
+      "id": "E1-checkpoint-ANVIL-small-corrected-r208-20261215",
+      "recorded_at": "2026-12-15T15:14:31.311355Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-ANVIL-r207-20261215",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/CHECKPOINT-small.md",
+              "commit": "3b0fd3ea07b47f47d524c235541ca125d460cc6c"
+            }
+          ],
+          "claimed_at": "2026-12-15T15:11:59.064366Z",
+          "expires_at": "2026-12-15T16:44:31.311355Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T15:14:31.311355Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "ANVIL-quadratic-observer"
+      },
+      "revision": 209,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "07b75fa6a53112ab4c17cab6a346067584a1fa47",
+      "status": "accepted",
+      "worker": "E1"
+    },
     "E1-checkpoint-ANVIL-small-r208-20261215": {
       "command_blob": "09939a8b69442953685c91121f4b0778349344da",
       "fingerprint": "4e7bcf83eaebd31315756ca741e0e128b895595818956d7f7aab4541fd95f31e",
@@ -9314,7 +9353,7 @@
       "worker": "V3"
     }
   },
-  "revision": 208,
+  "revision": 209,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -17107,10 +17146,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E1-ANVIL-r207-20261215",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/ANVIL-quadratic-observer/E1-ANVIL-r207-20261215/CHECKPOINT-small.md",
+            "commit": "3b0fd3ea07b47f47d524c235541ca125d460cc6c"
+          }
+        ],
         "claimed_at": "2026-12-15T15:11:59.064366Z",
-        "expires_at": "2026-12-15T16:41:59.064366Z",
+        "expires_at": "2026-12-15T16:44:31.311355Z",
         "generation": 1,
-        "progress_at": "2026-12-15T15:11:59.064366Z",
+        "progress_at": "2026-12-15T15:14:31.311355Z",
         "worker": "E1"
       },
       "program": "anvil",
@@ -17285,5 +17330,5 @@
       "target_task": "review:SPLICE-reentry-economics"
     }
   ],
-  "updated_at": "2026-12-15T15:11:59.064366Z"
+  "updated_at": "2026-12-15T15:14:31.311355Z"
 }
