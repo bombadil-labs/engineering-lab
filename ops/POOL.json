@@ -3860,6 +3860,16 @@
       "task_id": "review:PRISM-diagnostic-frontier",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-15T06:43:01.509188Z",
+      "id": "E3-claim-PRISM-synthesis-r159-20261215",
+      "revision": 160,
+      "source_commit": "e5aae9e2f9be0a31600c66d802ba907253e3310e",
+      "source_path": "ops/commands/E3-claim-PRISM-synthesis-r159-20261215.json",
+      "task_id": "synthesis:review:PRISM-diagnostic-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -5355,6 +5365,29 @@
       "revision": 57,
       "schema": "engineering-receipt-v1",
       "source_commit": "3cfa27c6420a6e5eb84bd264204eaf071e896583",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-PRISM-synthesis-r159-20261215": {
+      "command_blob": "848e9736414bccd33f3c159be22c7183e1acbd20",
+      "fingerprint": "5c1ca6305354c6fdb6b9d2825592979e2f7e72862928e5b8c7aecd5746cb153b",
+      "id": "E3-claim-PRISM-synthesis-r159-20261215",
+      "recorded_at": "2026-12-15T06:43:01.509188Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-PRISM-synthesis-r159-20261215",
+          "claimed_at": "2026-12-15T06:43:01.509188Z",
+          "expires_at": "2026-12-15T08:13:01.509188Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T06:43:01.509188Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PRISM-diagnostic-frontier"
+      },
+      "revision": 160,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e5aae9e2f9be0a31600c66d802ba907253e3310e",
       "status": "accepted",
       "worker": "E3"
     },
@@ -7194,7 +7227,7 @@
       "worker": "V3"
     }
   },
-  "revision": 159,
+  "revision": 160,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -13417,15 +13450,22 @@
         "V2"
       ],
       "created_at": "2026-12-15T06:28:28.621228Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PRISM-diagnostic-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-PRISM-synthesis-r159-20261215",
+        "claimed_at": "2026-12-15T06:43:01.509188Z",
+        "expires_at": "2026-12-15T08:13:01.509188Z",
+        "generation": 1,
+        "progress_at": "2026-12-15T06:43:01.509188Z",
+        "worker": "E3"
+      },
       "program": "prism",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3a25cf37f69141440c9093bacba5962775a2eb48",
@@ -13436,5 +13476,5 @@
       "target_task": "review:PRISM-diagnostic-frontier"
     }
   ],
-  "updated_at": "2026-12-15T06:28:28.621228Z"
+  "updated_at": "2026-12-15T06:43:01.509188Z"
 }
