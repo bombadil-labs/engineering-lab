@@ -6945,6 +6945,16 @@
       "task_id": "LINT-congruence-cost-frontier",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T06:20:40.354316Z",
+      "id": "E2-claim-PORTAL-synthesis-r295-20261216",
+      "revision": 296,
+      "source_commit": "9a063ebf4ac4a9509eb7bd1e400b29619466ceeb",
+      "source_path": "ops/commands/E2-claim-PORTAL-synthesis-r295-20261216.json",
+      "task_id": "synthesis:review:PORTAL-ternary-cutset",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -8745,6 +8755,29 @@
       "revision": 71,
       "schema": "engineering-receipt-v1",
       "source_commit": "a38bcdb15e261120765a34dc4839fbb87653ea67",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-PORTAL-synthesis-r295-20261216": {
+      "command_blob": "d020f868d92b95705d818d531e6657278fdd23e9",
+      "fingerprint": "6d56d6f3b2c68ea6186e2ff6542e35b9343498cf872ba86e224c1824005e37d3",
+      "id": "E2-claim-PORTAL-synthesis-r295-20261216",
+      "recorded_at": "2026-12-16T06:20:40.354316Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-PORTAL-synthesis-r295-20261216",
+          "claimed_at": "2026-12-16T06:20:40.354316Z",
+          "expires_at": "2026-12-16T07:50:40.354316Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T06:20:40.354316Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PORTAL-ternary-cutset"
+      },
+      "revision": 296,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9a063ebf4ac4a9509eb7bd1e400b29619466ceeb",
       "status": "accepted",
       "worker": "E2"
     },
@@ -13349,7 +13382,7 @@
       "worker": "V3"
     }
   },
-  "revision": 295,
+  "revision": 296,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -24526,15 +24559,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T04:47:57.743311Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PORTAL-ternary-cutset",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-PORTAL-synthesis-r295-20261216",
+        "claimed_at": "2026-12-16T06:20:40.354316Z",
+        "expires_at": "2026-12-16T07:50:40.354316Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T06:20:40.354316Z",
+        "worker": "E2"
+      },
       "program": "portal",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "e426522dcb5647d10fae05c156352fec3f8338a1",
@@ -24545,5 +24585,5 @@
       "target_task": "review:PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T06:11:36.067772Z"
+  "updated_at": "2026-12-16T06:20:40.354316Z"
 }
