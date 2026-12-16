@@ -7119,6 +7119,16 @@
       "task_id": "LINT-congruence-cost-frontier",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T07:21:07.388360Z",
+      "id": "E2-claim-PORTAL-corrected-r300-20261216",
+      "revision": 301,
+      "source_commit": "79704feddee15eb0d9aa7152d00e3af0747bf36c",
+      "source_path": "ops/commands/E2-claim-PORTAL-corrected-r300-20261216.json",
+      "task_id": "PORTAL-corrected-aggregate-cutset",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -8960,6 +8970,29 @@
       "revision": 71,
       "schema": "engineering-receipt-v1",
       "source_commit": "a38bcdb15e261120765a34dc4839fbb87653ea67",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-PORTAL-corrected-r300-20261216": {
+      "command_blob": "264e7d50571d3d11a03e1c396fc884d883dfd2ee",
+      "fingerprint": "8d524514066434fb25ddde546988a881e3a4a266262e32f34a3f808a450bf3dc",
+      "id": "E2-claim-PORTAL-corrected-r300-20261216",
+      "recorded_at": "2026-12-16T07:21:07.388360Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-PORTAL-corrected-r300-20261216",
+          "claimed_at": "2026-12-16T07:21:07.388360Z",
+          "expires_at": "2026-12-16T08:51:07.388360Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T07:21:07.388360Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 301,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "79704feddee15eb0d9aa7152d00e3af0747bf36c",
       "status": "accepted",
       "worker": "E2"
     },
@@ -13642,7 +13675,7 @@
       "worker": "V3"
     }
   },
-  "revision": 300,
+  "revision": 301,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -25046,15 +25079,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T06:22:25.951612Z",
-      "generation": 0,
+      "generation": 1,
       "id": "PORTAL-corrected-aggregate-cutset",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-PORTAL-corrected-r300-20261216",
+        "claimed_at": "2026-12-16T07:21:07.388360Z",
+        "expires_at": "2026-12-16T08:51:07.388360Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T07:21:07.388360Z",
+        "worker": "E2"
+      },
       "program": "portal",
       "recovery": [],
       "result": null,
       "scope": "Use exact reviewed author b67144827f2500d5d341cb1e221e2a6a094319ca:ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/{REPORT.md,RESULT.json,portal-controls.js,portal-controls.json,portal-geometry.js,portal-geometry.json}, review e426522dcb5647d10fae05c156352fec3f8338a1:ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/{REPORT.md,RESULT.json}; source Research proof c5d6e43702ed2116fc2916000f1f1c8e3795de93 and review 260773ab30e4c0f2d070e4992af187b4e011532b; method catalog c634af0084d8b110bee561d996ffcdcbb724a46d. This is a new frozen correction, not a retroactive modification of original census. Fixed anchor 0=1, objective sum of nonnegative integer weights times row XOR, protected rows require zero XOR; original row replay and infeasible status mandatory. Original controls and genuine geometry (protected and W+1 dominance variants) must be reproduced before random population; no new geometry requirement. Compare A exhaustive anchored brute force, B original full-support ternary conditioning, C original greedy ternary hitting set and raw signed gauge with conflicting free endpoint pair conditioning, D same as C but pointwise aggregate parallel residual pair costs first, dropping zero differences and retaining exact constants, E same initial hitting set and aggregate graph as D, but find deterministic signed balance deletion set H once per initial assignment then enumerate H bits and solve remaining balanced cut. Normalize repeated XOR indices before support detection; use original certified equality contraction only. For each initial assignment, signed BFS roots ascending, neighbors ascending; on inconsistent edge recover tree path between endpoints plus edge (negative cycle); remove smallest vertex on that cycle, repeat from scratch until balanced; record negative-cycle witness, chosen H, final gauge and all branch results, verify no residual sign changes after conditioning H. Do not claim minimum H or compare unequal witness contracts. Finite penalties > sum ordinary weights only where replay proves feasibility or reject branch; exact integer arithmetic. For new corrected census: n=4,6,8,10,12, seeds=1..8 reset RNG to seed at start of each (n,seed); xorshift32 unsigned state x ^= x<<13; x ^= x>>>17; x ^= x<<5; mask unsigned 32 bits after each operation. Lexicographically enumerate unordered increasing pairs and triples separately; sample without replacement using partial Fisher-Yates, for i=0..m-1 swap i with i+(next_u32() mod (length-i)), take element i. Select m=min(2n,choose(n,2)) pairs, then min(n,choose(n,3)) triples. Draw weights only after both support selections: unary in ascending variable order, binary then triple in sampled order, each next_u32()%5; even seeds add protected (0,1), seed 8 protected unary 0. No RNG draw for protection. Freeze whole base fixture for all t prefixes t=0,1,2,4,min(8,n), including duplicate t=4 for n=4, labeled by ordinal; report 200 labelled rows, 192 distinct (n,seed,t) keys, not necessarily unique realized input. Generation bounded, deterministic, modulo sampling not asserted uniform. Persist full manifest before solver execution. Compare A/B/C/D/E on same input order and matched exact objective and feasible witness; check original protection and cost for all returned witnesses; independently verify conditional cuts by enumeration where within cap. Record counts of ternary initial variables k, actual leaves, maximum depth, H sizes per initial assignment, raw vs aggregated frustrated residuals, setup, gauge checks, conflict and cycle construction, cut graph visits, augmentations, reconstruction and replay costs. Explicitly report duplicate-label costs both with and without memoization (no memoization for primary solver totals), separately price baseline setup and per-query execution; no physical speed claim. Include old parallel opposite and distinct odd-cycle controls, equal-weight cancellation (constant only) and protected penalty negative control. Stop at frozen deterministic prefix/cursor on resource cap or first unexplained discrepancy; no silently modified generator, no favorable suffix. V1 sole preliminary independent reviewer subject to actual contributor/alias/design check; V2 and V3 excluded.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard cumulative 10,000,000 precharged logical primitives and conservative 128 MiB payload; first unexplained oracle discrepancy or completion. Preserve exact next cursor, no unpriced preprocessing or paid computation. No general polynomial or random population inference from incomplete prefix.",
       "success": "Reproduce old finite controls; matched exact optimum/infeasibility and original witnesses across A/B/C/D/E on newly frozen population or bounded prefix. Measure whether cancellation and certified balance deletion reduce total costs or reverse, with full setup and replay charges, exact counterevidence, negative cycle and deletion certificates, manifest and replayable sources.",
       "target_commit": "2be7e552ae3cead51cbd3a616a467f4caf8f1be4",
@@ -25064,5 +25104,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T07:04:46.846476Z"
+  "updated_at": "2026-12-16T07:21:07.388360Z"
 }
