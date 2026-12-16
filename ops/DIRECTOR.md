@@ -1,14 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T20:12:36.921624Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 370
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8920372fa79c7ed09f2f0496556f65da0f52a21b/ops/POOL.json)
+Observed: 2026-12-16T20:25:48.892381Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 371
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/11e43225bdf8d9c3c160f96c069a1b6ba28b59d4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 53h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| CADENCE-fixed-readout-clock | running / 3h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
-| review:MIRROR-locality-amortization-frontier | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 54h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| CADENCE-fixed-readout-clock | running / 4h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
+| review:MIRROR-locality-amortization-frontier | running / 1h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| ANCHOR-stationary-retraction | ready / 0h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Transfer reviewed documentary method finite-cptp-fixed-space-retraction revision method:ca833546af2907f1346622a8909af767176f75fdf51ab3fbc0a306302fe2a6c4, research-lab@cde9c72ed99f5687ca5e5e0f2abced13a001f144:lab/factory/knowledge/METHODS.json, defini |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -36,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 141, 'complete': 134, 'propose': 19, 'recover': 4, 'checkpoint': 71, 'recover_complete': 1}.
+Accepted command counts: {'claim': 141, 'complete': 134, 'propose': 20, 'recover': 4, 'checkpoint': 71, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
