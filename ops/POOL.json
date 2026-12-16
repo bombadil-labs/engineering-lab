@@ -7399,6 +7399,16 @@
       "task_id": "GRAFT-joint-lift-interface",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T12:11:12.570087Z",
+      "id": "E1-claim-LINT-synthesis-r316-20261216",
+      "revision": 317,
+      "source_commit": "cc56478436171681886aa458a2e31f818c5958c6",
+      "source_path": "ops/commands/E1-claim-LINT-synthesis-r316-20261216.json",
+      "task_id": "synthesis:review:LINT-congruence-cost-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -8011,6 +8021,29 @@
       "revision": 223,
       "schema": "engineering-receipt-v1",
       "source_commit": "40e904d6a95be73b99edfc7df894810cd003a2da",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LINT-synthesis-r316-20261216": {
+      "command_blob": "d2aadd286ca55ee45ab26f6dd977622d97f7aae9",
+      "fingerprint": "022b97be13c4de89f043dc524ed3fc3291cb0790a05d86e68e86919454365bfc",
+      "id": "E1-claim-LINT-synthesis-r316-20261216",
+      "recorded_at": "2026-12-16T12:11:12.570087Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LINT-synthesis-r316-20261216",
+          "claimed_at": "2026-12-16T12:11:12.570087Z",
+          "expires_at": "2026-12-16T13:41:12.570087Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T12:11:12.570087Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LINT-congruence-cost-frontier"
+      },
+      "revision": 317,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "cc56478436171681886aa458a2e31f818c5958c6",
       "status": "accepted",
       "worker": "E1"
     },
@@ -14375,7 +14408,7 @@
       "worker": "V3"
     }
   },
-  "revision": 316,
+  "revision": 317,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26130,15 +26163,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T10:39:19.803995Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LINT-congruence-cost-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LINT-synthesis-r316-20261216",
+        "claimed_at": "2026-12-16T12:11:12.570087Z",
+        "expires_at": "2026-12-16T13:41:12.570087Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T12:11:12.570087Z",
+        "worker": "E1"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
@@ -26179,5 +26219,5 @@
       "target_task": "GRAFT-joint-lift-interface"
     }
   ],
-  "updated_at": "2026-12-16T11:41:01.191242Z"
+  "updated_at": "2026-12-16T12:11:12.570087Z"
 }
