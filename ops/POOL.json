@@ -5024,6 +5024,66 @@
       "source_commit": "f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62",
       "source_task": "ANCHOR-stationary-retraction",
       "substrate": "Explicit finite classical column-stochastic matrix, exact rational arithmetic"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
+        "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md"
+      ],
+      "dependencies": [
+        "invertible target and Q",
+        "legal E for native",
+        "correct G=Dprime^-1 E Dprime",
+        "explicit stride/step keyed conversions"
+      ],
+      "desired_capability": "Exact coarse-clock fixed-readout cell-first realization and switching between eligible clock regimes",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "rank aliasing",
+        "noncommuting naive G=E",
+        "skipping conversion",
+        "switching overhead exceeding saved update"
+      ],
+      "id": "CADENCE-fixed-readout-clock",
+      "limitations": "Finite reviewed compiler evidence, analytical cost counterexample under simple ledger only; no physical cost, universal lower bound or nonlinear transport.",
+      "observation_control": "V3 exact independent reconstruction; h unchanged through eligible conversion",
+      "obstacles": [
+        "7 original rows incomplete",
+        "no scheduled execution measurement",
+        "only preliminary V2 reviewer"
+      ],
+      "operations": [
+        "exact rational matrix power",
+        "rank and native eligibility screen",
+        "forced H",
+        "cached H_next H_prev^-1",
+        "fine fallback"
+      ],
+      "performance": "68/75 compiler rows independently upheld; no measured execution economics; illustrative scalar warm constant compiled 5r+6 vs fine 10r, alternating compiled 16r vs fine 15r",
+      "precision_resources": "Original 10M exhausted; max normalized 586 bits; synthesis no new run",
+      "representations": [
+        "original fine state",
+        "powered full matrix",
+        "native diagonal cell retention",
+        "full-linear retention",
+        "fixed-h triangular coordinate transition"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Corrected fixed-readout exact cell-first realization, not an economic theorem.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+        }
+      ],
+      "retry_conditions": [
+        "Separate accepted bounded continuation claim; actual independent V2 provenance or park/referral"
+      ],
+      "review_verdict": null,
+      "source_commit": "5fef04250855cab6b432f75e75b086746038e208",
+      "source_task": "synthesis:review:CADENCE-fixed-readout-clock",
+      "substrate": "Finite rational linear cell-first maps, fixed h readout, equal state dimension"
     }
   ],
   "events": [
@@ -8846,6 +8906,16 @@
       "task_id": "synthesis:review:CADENCE-fixed-readout-clock",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T23:06:52.727101Z",
+      "id": "E1-complete-CADENCE-synthesis-r382-20261216",
+      "revision": 383,
+      "source_commit": "62fc48de81bcd5996f7fe817ae29991ee1d6defe",
+      "source_path": "ops/commands/E1-complete-CADENCE-synthesis-r382-20261216.json",
+      "task_id": "synthesis:review:CADENCE-fixed-readout-clock",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10225,6 +10295,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-CADENCE-synthesis-r382-20261216": {
+      "command_blob": "03f23d4b81172363e95ef5a481f603615247bbe1",
+      "fingerprint": "75ec884c6acf25c6c8322683b6bb30f6a90c25a5cbcf77241309f0599d3603cc",
+      "id": "E1-complete-CADENCE-synthesis-r382-20261216",
+      "recorded_at": "2026-12-16T23:06:52.727101Z",
+      "response": {
+        "result_commit": "5fef04250855cab6b432f75e75b086746038e208",
+        "status": "completed",
+        "task_id": "synthesis:review:CADENCE-fixed-readout-clock"
+      },
+      "revision": 383,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "62fc48de81bcd5996f7fe817ae29991ee1d6defe",
       "status": "accepted",
       "worker": "E1"
     },
@@ -17296,7 +17382,7 @@
       "worker": "V3"
     }
   },
-  "revision": 382,
+  "revision": 383,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31277,8 +31363,20 @@
     },
     {
       "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-CADENCE-synthesis-r381-20261216",
+          "claimed_at": "2026-12-16T23:03:53.717663Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T23:06:52.727101Z",
+          "expires_at": "2026-12-17T00:33:53.717663Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T23:03:53.717663Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-16T23:06:52.727101Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -31293,19 +31391,94 @@
       "generation": 1,
       "id": "synthesis:review:CADENCE-fixed-readout-clock",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-CADENCE-synthesis-r381-20261216",
-        "claimed_at": "2026-12-16T23:03:53.717663Z",
-        "expires_at": "2026-12-17T00:33:53.717663Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T23:03:53.717663Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "cadence",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T23:06:52.727101Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
+              "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md"
+            ],
+            "dependencies": [
+              "invertible target and Q",
+              "legal E for native",
+              "correct G=Dprime^-1 E Dprime",
+              "explicit stride/step keyed conversions"
+            ],
+            "desired_capability": "Exact coarse-clock fixed-readout cell-first realization and switching between eligible clock regimes",
+            "failure_modes": [
+              "rank aliasing",
+              "noncommuting naive G=E",
+              "skipping conversion",
+              "switching overhead exceeding saved update"
+            ],
+            "id": "CADENCE-fixed-readout-clock",
+            "limitations": "Finite reviewed compiler evidence, analytical cost counterexample under simple ledger only; no physical cost, universal lower bound or nonlinear transport.",
+            "observation_control": "V3 exact independent reconstruction; h unchanged through eligible conversion",
+            "obstacles": [
+              "7 original rows incomplete",
+              "no scheduled execution measurement",
+              "only preliminary V2 reviewer"
+            ],
+            "operations": [
+              "exact rational matrix power",
+              "rank and native eligibility screen",
+              "forced H",
+              "cached H_next H_prev^-1",
+              "fine fallback"
+            ],
+            "performance": "68/75 compiler rows independently upheld; no measured execution economics; illustrative scalar warm constant compiled 5r+6 vs fine 10r, alternating compiled 16r vs fine 15r",
+            "precision_resources": "Original 10M exhausted; max normalized 586 bits; synthesis no new run",
+            "representations": [
+              "original fine state",
+              "powered full matrix",
+              "native diagonal cell retention",
+              "full-linear retention",
+              "fixed-h triangular coordinate transition"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Corrected fixed-readout exact cell-first realization, not an economic theorem.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+              }
+            ],
+            "retry_conditions": [
+              "Separate accepted bounded continuation claim; actual independent V2 provenance or park/referral"
+            ],
+            "substrate": "Finite rational linear cell-first maps, fixed h readout, equal state dimension"
+          }
+        ],
+        "category": "exploration",
+        "commit": "5fef04250855cab6b432f75e75b086746038e208",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "VISITOR-clocklstm26-20261213-81b463",
+          "W1",
+          "W2"
+        ],
+        "decision": "continue",
+        "decision_changed": "Independent reconstruction resolves the finite compiler census; focused low-dimensional execution cohort directly tests amortization and conversion rather than spending new budget on the original large compiler suffix.",
+        "limitations": "Analytical scalar model only; excludes setup, verification, special coefficient savings, dispatch, bit costs and actual timing. Seven original classifications and every original execution schedule unfinished. No new solver run, nonlinear, training, global optimality or novel theorem. Upstream assessment retained not independently reconstructed.",
+        "outcome": "reviewed-upheld-finite-evidence-focused-transition-cost-continuation",
+        "report_path": "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "V3 upholds 68/75 exact compiler rows, 128 conjugacies and 12 failed wrong-G controls; no executed schedule economics. Fixed-readout transitions preserve h exactly, but can reverse warm cost preference: scalar model constant stride2 5r+6 vs fine 10r and dense 6r; alternating [1,2] compiled 16r vs fine 15r and mixed powered 11r. Freeze a focused cost continuation.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
@@ -31314,7 +31487,40 @@
         "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RESULT.json"
       ],
       "target_task": "review:CADENCE-fixed-readout-clock"
+    },
+    {
+      "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V3",
+        "VISITOR-clocklstm26-20261213-81b463",
+        "W1",
+        "W2"
+      ],
+      "created_at": "2026-12-16T23:06:52.727101Z",
+      "generation": 0,
+      "id": "CADENCE-clock-switching-economics",
+      "kind": "investigation",
+      "owner": null,
+      "program": "cadence",
+      "recovery": [],
+      "result": null,
+      "scope": "Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08a160f9ef5042bac0c9095f036:ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/{REPORT.md,RESULT.json,audit.py}. Research method method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 catalog 13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6, definition b50ccff952b8e854c670a2a951e7d3225da4a151, proof 7fc056f69568bff9a42f2cc824f6186c34a2d3d9, correction 27f557b42971f63ca35dc90ff5ad25b86c37ee19; both exchange contracts. Freeze fixture order source scalar damped, source scalar alias, source coupled stable 2x2, generated m=2 coupled uniform F and generated m=2 coupled mixed F from original proposal. Use exact original matrices. For each fixture Dprime choices original D=I/2 for all clocks and alternating 1/2,1/3 (scalar uses 1/2, explicitly retain duplicate), in that order; k=1,2,4. Schedules constant k=2 repeated r=1,2,6,7,16, then [1,2] repeated same r, then [2,4] repeated same r, then constant k=4 repeated same r. Initial states zero, each basis in order, ones; preserve complete matched prefix in frozen order. Compare A direct fine native in original coordinates; B unrestricted powered matrix with original native step at k1; C native compiled with fallback to fine for ineligible stride; D enlarged full-linear compiled with fine fallback on rank obstruction. For C/D compare direct cached triangular H_next H_prev^-1 conversion to decode/encode via original coordinates; retain h unchanged when legal; H1 identity when Dprime equals original D, charge nonidentity conversion otherwise. For fallback decode to original then fine, reencode only on next eligible stride; no silent omission. Each route must agree with exact direct oracle at block readouts and final reconstructed original state, check conjugacies and inverse maps before use; reject incorrect G=E for noncommuting Dprime. Isolate per-arm cold preparation (including exact power, classification, H, inverse, conversion matrices), warm repeat of same schedule with cached coefficients only, application, conversion, fallback, final reconstruction, verification, input and storage. Charge preparation once per distinct key per arm, not free prior artifact; charge failed attempts and warm cache acquisition/lookup separately; record keying, never cache outputs. Include simple coefficient-agnostic add/mul model for scalar constant and alternating [1,2] control with no zero or identity-coefficient skips except identity H1, compare report thresholds r2 and r7 and warm reversal, separately from actual rational meter with optimization disclosed. Report exact rational integer widths, named precharged operations and payload sizes, not physical timing or bit complexity. Preserve seven original incomplete classifications and original execution schedule as debt; this is a new smaller cohort, not suffix completion. V2 sole preliminary independent candidate subject to actual contribution/alias and admission; V1/V3 excluded. No global optimality, nonlinear extension, external deployment, paid compute or architecture repair.",
+      "status": "ready",
+      "stop": "Hard cumulative 10,000,000 named logical primitives precharged; conservative 128 MiB payload and 8192-bit numerator/denominator cap with preoperation guard; stop on first unexplained oracle disagreement or cohort completion. Preserve partial cursor and charges; no paid compute, deployment or scope expansion.",
+      "success": "Reproducible matched execution comparisons or exact stopped prefix, full-state and readout agreement, measured cold/warm costs separately including conversion and fallback; test scalar model and identify counterexample or precise reason untested, preserve partial costs and changed belief.",
+      "target_commit": "5fef04250855cab6b432f75e75b086746038e208",
+      "target_paths": [
+        "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
+        "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-16T23:03:53.717663Z"
+  "updated_at": "2026-12-16T23:06:52.727101Z"
 }
