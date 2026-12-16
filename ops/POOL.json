@@ -8826,6 +8826,16 @@
       "task_id": "REED-reciprocal-read-frontier",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T22:47:33.332805Z",
+      "id": "V3-CADENCE-complete-985084f9",
+      "revision": 381,
+      "source_commit": "7c71028406734bfffab14aaf8125e2da3d8f0892",
+      "source_path": "ops/commands/V3-CADENCE-complete-985084f9.json",
+      "task_id": "review:CADENCE-fixed-readout-clock",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -16359,6 +16369,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-CADENCE-complete-985084f9": {
+      "command_blob": "95b9ea12a9aa6996806c4b4640a7f351fbf8b541",
+      "fingerprint": "076964a5c8a44420edf2fd33719e1237dae4b5a28f437b56423eeb7d63032457",
+      "id": "V3-CADENCE-complete-985084f9",
+      "recorded_at": "2026-12-16T22:47:33.332805Z",
+      "response": {
+        "result_commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
+        "status": "completed",
+        "task_id": "review:CADENCE-fixed-readout-clock"
+      },
+      "revision": 381,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7c71028406734bfffab14aaf8125e2da3d8f0892",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-GRAFT-progressive-claim-17eea9b5": {
       "command_blob": "ad330a9ff28385885d32ba65dc112bcfce3df8cc",
       "fingerprint": "dcbe2c7cda1a03611734c5019ce8f9552a9f9b4d35389e84b26cee1ead978fea",
@@ -17237,7 +17263,7 @@
       "worker": "V3"
     }
   },
-  "revision": 380,
+  "revision": 381,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31049,8 +31075,26 @@
     },
     {
       "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-CADENCE-d4f73d79",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RECONSTRUCTION.md",
+              "commit": "3401a7d97315b69afff90b84e6abf279b538d846"
+            }
+          ],
+          "claimed_at": "2026-12-16T21:45:05.902992Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T22:47:33.332805Z",
+          "expires_at": "2026-12-16T23:16:42.608109Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T21:46:42.608109Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-16T22:47:33.332805Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -31064,25 +31108,36 @@
       "generation": 1,
       "id": "review:CADENCE-fixed-readout-clock",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-CADENCE-d4f73d79",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RECONSTRUCTION.md",
-            "commit": "3401a7d97315b69afff90b84e6abf279b538d846"
-          }
-        ],
-        "claimed_at": "2026-12-16T21:45:05.902992Z",
-        "expires_at": "2026-12-16T23:16:42.608109Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T21:46:42.608109Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "cadence",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T22:47:33.332805Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "VISITOR-clocklstm26-20261213-81b463",
+          "W1",
+          "W2"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite rational linear fixtures, fixed observed coordinates, same state dimension, deterministic prefix. Seven rows incomplete. No timed execution, measured RSS, nonlinear or training claim.",
+        "outcome": "Scoped compiler census and hard stop upheld. Amortization and mixed-clock economics remain unmeasured.",
+        "report_path": "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md",
+        "result_path": "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RESULT.json",
+        "retry_condition": "Separate authorization and a frozen budget for matched constant and mixed execution schedules including fallback, conversion and warm-cache costs.",
+        "summary": "Verified 68 of 75 frozen compiler classifications and every recorded E, H and G. 52 native, 12 full-only, four rank-obstructed; 128 exact realizations and 12 failed noncommuting substitutions. No target execution-cost benchmark was reached.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
@@ -31186,7 +31241,40 @@
       "target_paths": [
         "ops/commands/E2-propose-REED-reciprocal-read-frontier-r379-20261216.json"
       ]
+    },
+    {
+      "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V1",
+        "V3",
+        "VISITOR-clocklstm26-20261213-81b463",
+        "W1",
+        "W2"
+      ],
+      "created_at": "2026-12-16T22:47:33.332805Z",
+      "generation": 0,
+      "id": "synthesis:review:CADENCE-fixed-readout-clock",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "cadence",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
+      "target_paths": [
+        "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md",
+        "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RESULT.json"
+      ],
+      "target_task": "review:CADENCE-fixed-readout-clock"
     }
   ],
-  "updated_at": "2026-12-16T22:28:27.405577Z"
+  "updated_at": "2026-12-16T22:47:33.332805Z"
 }
