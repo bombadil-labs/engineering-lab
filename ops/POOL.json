@@ -7247,6 +7247,16 @@
       "task_id": "PORTAL-corrected-aggregate-cutset",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T09:27:33.420368Z",
+      "id": "V2-claim-LINT-crt-r307-20261216",
+      "revision": 308,
+      "source_commit": "c87d452ec9472ee2fce851d6a5b3a95c5aa20b75",
+      "source_path": "ops/commands/V2-claim-LINT-crt-r307-20261216.json",
+      "task_id": "review:LINT-congruence-cost-frontier",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -12805,6 +12815,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-LINT-crt-r307-20261216": {
+      "command_blob": "bf7cf92b281183f039bca9d2577f0240e81cd2b3",
+      "fingerprint": "80fc6e6a43e750a2581ff35a7cfa746bbfcdaa429073707d57575d2782d904c5",
+      "id": "V2-claim-LINT-crt-r307-20261216",
+      "recorded_at": "2026-12-16T09:27:33.420368Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-LINT-crt-r307-20261216",
+          "claimed_at": "2026-12-16T09:27:33.420368Z",
+          "expires_at": "2026-12-16T10:57:33.420368Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T09:27:33.420368Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:LINT-congruence-cost-frontier"
+      },
+      "revision": 308,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c87d452ec9472ee2fce851d6a5b3a95c5aa20b75",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-LOOM-r85-20261214": {
       "command_blob": "e975ef97929f83ace92783b5c2043f72fa936623",
       "fingerprint": "2ff22e702a4568a0dc73ba088eb0c5c61a9b710f0fbc7ca6eedee9ad25416c6a",
@@ -13968,7 +14001,7 @@
       "worker": "V3"
     }
   },
-  "revision": 307,
+  "revision": 308,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -25539,15 +25572,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T09:07:50.054293Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LINT-congruence-cost-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-LINT-crt-r307-20261216",
+        "claimed_at": "2026-12-16T09:27:33.420368Z",
+        "expires_at": "2026-12-16T10:57:33.420368Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T09:27:33.420368Z",
+        "worker": "V2"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
@@ -25558,5 +25598,5 @@
       "target_task": "LINT-congruence-cost-frontier"
     }
   ],
-  "updated_at": "2026-12-16T09:24:29.267617Z"
+  "updated_at": "2026-12-16T09:27:33.420368Z"
 }
