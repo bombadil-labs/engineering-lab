@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T16:53:06.142402Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 340
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d014aa05ba26d0c24d3d5e04afa5ebddef2bf049/ops/POOL.json)
+Observed: 2026-12-16T16:54:00.622376Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 341
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f54048a89e82f11f01e1ee127eb11144d81193d3/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,14 +11,13 @@ Observed: 2026-12-16T16:53:06.142402Z · trusted main f31a654414f57c1e18659fa218
 | review:PULSE-height-compiler | ready / 0h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-fixed-readout-clock | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | synthesis:review:GRAFT-joint-lift-interface | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:MIRROR-native-reversal | ready / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MIRROR-native-reversal | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:PULSE-height-compiler](https://github.com/bombadil-labs/engineering-lab/commit/823b64ee1fdcd18e2f1377a566588b66a7ae60d8) — V2
-- [review:MIRROR-native-reversal](https://github.com/bombadil-labs/engineering-lab/commit/b524abe8e76067e144114248315393963e2e196d) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - MIRROR-native-reversal: Eight exact guarded Laurent witness comparisons; all five source glue counts and three transported conjugates verified. 149/648 cyclic rows, 434 matched sandwich comparisons, 149 roundtrips; no discrepancy. Exact cap stop block1 n256 t4 seed1 weak-bo; resource-cap-stopped-prefix; limits: Incomplete frozen cyclic suffix (499 rows including charged partial), common stencil oracle, no hardware/bit-cost or global-optimality result, eigenbasis supplied, no independent review. Warm marginal model for unexecuted fixtures is analytical only.; [report](https://github.com/bombadil-labs/engineering-lab/blob/b524abe8e76067e144114248315393963e2e196d/ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 129, 'complete': 123, 'propose': 19, 'recover': 4, 'checkpoint': 64, 'recover_complete': 1}.
+Accepted command counts: {'claim': 130, 'complete': 123, 'propose': 19, 'recover': 4, 'checkpoint': 64, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 20, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
