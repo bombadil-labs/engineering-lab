@@ -6329,6 +6329,16 @@
       "task_id": "review:PRISM-root-policy-frontier",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-16T00:22:54.770715Z",
+      "id": "E2-claim-FACET-augmentation-r265-20261216",
+      "revision": 266,
+      "source_commit": "426738ca6333c5944dfa9004a7c775203736ec97",
+      "source_path": "ops/commands/E2-claim-FACET-augmentation-r265-20261216.json",
+      "task_id": "FACET-minimal-access-augmentation",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -7657,6 +7667,29 @@
       "revision": 34,
       "schema": "engineering-receipt-v1",
       "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-FACET-augmentation-r265-20261216": {
+      "command_blob": "d41e51c7f495151d291079525c4a9695e07bc0c2",
+      "fingerprint": "5c026f6ddd4cea93939ee249d1860c265449921189816dc54601d7f4fc3c0834",
+      "id": "E2-claim-FACET-augmentation-r265-20261216",
+      "recorded_at": "2026-12-16T00:22:54.770715Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-FACET-augmentation-r265-20261216",
+          "claimed_at": "2026-12-16T00:22:54.770715Z",
+          "expires_at": "2026-12-16T01:52:54.770715Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T00:22:54.770715Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "FACET-minimal-access-augmentation"
+      },
+      "revision": 266,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "426738ca6333c5944dfa9004a7c775203736ec97",
       "status": "accepted",
       "worker": "E2"
     },
@@ -12040,7 +12073,7 @@
       "worker": "V3"
     }
   },
-  "revision": 265,
+  "revision": 266,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22157,15 +22190,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T23:31:27.075842Z",
-      "generation": 0,
+      "generation": 1,
       "id": "FACET-minimal-access-augmentation",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-FACET-augmentation-r265-20261216",
+        "claimed_at": "2026-12-16T00:22:54.770715Z",
+        "expires_at": "2026-12-16T01:52:54.770715Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T00:22:54.770715Z",
+        "worker": "E2"
+      },
       "program": "facet",
       "recovery": [],
       "result": null,
       "scope": "Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order; unit/empty separate controls. Independently reconstruct or replay stored full multiplier vectors with direct native-product oracle. Compare raw complete even b=2,4 signatures to ell mod n/2 (assert exact equivalence), verify all odd b induce same partition as b=1 for each fixed a. For each target build unordered residual conflicting pair universe, candidate a coverage bitsets, exact 0/1/2 minimum fixed permission set by exhaustive raw signature baseline vs pair cover, all ties or deterministic counts/hash and canonical witness; certificate of no smaller set including uncovered pair for every rejected singleton; verify generator bound and max residual class size <=4. Compare fixed {1,2}, best per known fiber, and common permission set for all fibers at each n (no cross-fiber pair; separate target universes). Separately compare adaptive conditional odd queries within full even signature class vs fixed permission: label full signature acquisition cost explicitly n b=2 calls if used; no free runtime preprocessing. For runtime comparison compute exact worst-case call-count/odd-call-count Pareto on original access and minimal fixed permission sets via target-homogeneous recursion with deterministic memoization, or bounded prefix and explicit unresolved search. Include previous fixed two-generator odd baseline, and actual conditional scheme using two even generator queries then conditional odd query(s) (generator residues determine residual candidates but not assumed equal to full even signature: verify). Record (even calls, odd calls, allowed labels, response bits, setup/search/replay) separately, no arbitrary common cost. Test all selected policies on every compatible law; exact collision witnesses for impossible contracts. Include 56 unit-observer and observer-preserving invalid-cocycle controls separately if budget permits. No noise/general group extrapolation. V2 sole preliminary standing independent candidate; actual overlap check required.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard precharge 10M explicit logical primitives and conservative 128 MiB payload or inability to bound; first unresolved discrepancy or cap or frozen schedule complete. Priority all per-fiber permission minima, common sets, then runtime policy optimization. Preserve deterministic cursor and completed rows. No paid compute.",
       "success": "Exact matched permission minima and certificates for finite fibers, comparison to generator baseline and actually priced conditional execution; preserve contrary evidence and partial prefix with no assumption of runtime gain.",
       "target_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
@@ -22251,5 +22291,5 @@
       "target_task": "ANVIL-sparse-path-compiler"
     }
   ],
-  "updated_at": "2026-12-16T00:13:45.282737Z"
+  "updated_at": "2026-12-16T00:22:54.770715Z"
 }
