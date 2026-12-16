@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T21:40:07.718874Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 376
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b07eadbc8ae4a8f0662687d396098c1f3900d209/ops/POOL.json)
+Observed: 2026-12-16T21:45:11.611412Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 377
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a12421f7d9242f2d55f73da4da6f3047fe886987/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,14 +9,13 @@ Observed: 2026-12-16T21:40:07.718874Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 55h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MIRROR-locality-amortization-frontier | running / 2h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | ANCHOR-stationary-retraction | running / 1h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Transfer reviewed documentary method finite-cptp-fixed-space-retraction revision method:ca833546af2907f1346622a8909af767176f75fdf51ab3fbc0a306302fe2a6c4, research-lab@cde9c72ed99f5687ca5e5e0f2abced13a001f144:lab/factory/knowledge/METHODS.json, defini |
-| review:CADENCE-fixed-readout-clock | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:CADENCE-fixed-readout-clock | running / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SPAN-quadratic-inverse-encoding | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact defini |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:CADENCE-fixed-readout-clock](https://github.com/bombadil-labs/engineering-lab/commit/f566d8eb4415aa4fdd3b50b01318b723fc81931f) — V2, V3
 
 ## Recent evidence, decisions and negative results
 - CADENCE-fixed-readout-clock: 68/75 frozen fixture-clock rows, 52 native, 12 full-only, 4 rank obstruction; 128 exact completed conjugacy arms, 12/12 wrong noncommuting G=E rejected. Hard resource stop m8 coupled uniform k=8. No constant/mixed execution schedule evaluated.; resource-cap-stopped-prefix; limits: 7 classification rows incomplete including partial; no cold/warm execution, transition or amortization evidence; named logical visits not bit complexity or physical time; no RSS measurement; shared exact arithmetic; Node CLI not separately invoked; n; [report](https://github.com/bombadil-labs/engineering-lab/blob/f566d8eb4415aa4fdd3b50b01318b723fc81931f/ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/REPORT.md).
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 143, 'complete': 135, 'propose': 21, 'recover': 4, 'checkpoint': 72, 'recover_complete': 1}.
+Accepted command counts: {'claim': 144, 'complete': 135, 'propose': 21, 'recover': 4, 'checkpoint': 72, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 15, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
