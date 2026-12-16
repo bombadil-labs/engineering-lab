@@ -7159,6 +7159,16 @@
       "task_id": "LINT-congruence-cost-frontier",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T08:27:35.931166Z",
+      "id": "E2-checkpoint-PORTAL-corrected-controls-r304-20261216",
+      "revision": 305,
+      "source_commit": "3b113e08b4b9a06e4dd500b5253d85edce7c478d",
+      "source_path": "ops/commands/E2-checkpoint-PORTAL-corrected-controls-r304-20261216.json",
+      "task_id": "PORTAL-corrected-aggregate-cutset",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -8656,6 +8666,39 @@
       "source_commit": "6ee556e7ada7dfbf3e21fe66aad87e115e0fb7b4",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E2-checkpoint-PORTAL-corrected-controls-r304-20261216": {
+      "command_blob": "61a3be4d58adb06fed81b2b13e2df8a00012f951",
+      "fingerprint": "815027215d313375125f903f27e49aaabb1ee689098788d812013b2453229ce6",
+      "id": "E2-checkpoint-PORTAL-corrected-controls-r304-20261216",
+      "recorded_at": "2026-12-16T08:27:35.931166Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-PORTAL-corrected-r300-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/MANIFEST-CHECKPOINT.md",
+              "commit": "adda6f9bff5d22be3dd2240df998a60d4381c5d0"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/SYNTHETIC-CHECKPOINT.md",
+              "commit": "e6af1fad067d8ef474c0e3607fb4d55d0b9e401f"
+            }
+          ],
+          "claimed_at": "2026-12-16T07:21:07.388360Z",
+          "expires_at": "2026-12-16T09:57:35.931166Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T08:27:35.931166Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 305,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3b113e08b4b9a06e4dd500b5253d85edce7c478d",
+      "status": "accepted",
+      "worker": "E2"
     },
     "E2-checkpoint-PORTAL-corrected-manifest-r301-20261216": {
       "command_blob": "6ce8b88c2e3f8be755110675190a0fe6319a10b2",
@@ -13794,7 +13837,7 @@
       "worker": "V3"
     }
   },
-  "revision": 304,
+  "revision": 305,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -25211,12 +25254,16 @@
           {
             "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/MANIFEST-CHECKPOINT.md",
             "commit": "adda6f9bff5d22be3dd2240df998a60d4381c5d0"
+          },
+          {
+            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/SYNTHETIC-CHECKPOINT.md",
+            "commit": "e6af1fad067d8ef474c0e3607fb4d55d0b9e401f"
           }
         ],
         "claimed_at": "2026-12-16T07:21:07.388360Z",
-        "expires_at": "2026-12-16T08:53:18.294324Z",
+        "expires_at": "2026-12-16T09:57:35.931166Z",
         "generation": 1,
-        "progress_at": "2026-12-16T07:23:18.294324Z",
+        "progress_at": "2026-12-16T08:27:35.931166Z",
         "worker": "E2"
       },
       "program": "portal",
@@ -25262,5 +25309,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T08:11:31.079507Z"
+  "updated_at": "2026-12-16T08:27:35.931166Z"
 }
