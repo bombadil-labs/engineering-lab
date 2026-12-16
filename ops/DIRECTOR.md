@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T16:04:23.823672Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 335
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/753ac9e17f55aee61419579ea58848205b7b8970/ops/POOL.json)
+Observed: 2026-12-16T16:17:54.024483Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 336
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fd38ebdf5caac497cf6c420bf0570a5dd09e6cd2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 49h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GRAFT-joint-lift-interface | running / 4h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PORTAL-corrected-aggregate-cutset | ready / 3h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PORTAL-corrected-aggregate-cutset | running / 3h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | MIRROR-native-reversal | running / 2h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Source transfer: reviewed Research catalog bombadil-labs/research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb split-laurent-native-reversal-g |
 | review:PULSE-height-compiler | ready / 0h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -16,7 +16,6 @@ Observed: 2026-12-16T16:04:23.823672Z · trusted main f31a654414f57c1e18659fa218
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:PORTAL-corrected-aggregate-cutset](https://github.com/bombadil-labs/engineering-lab/commit/e0583d3ed7062ef17029bfe50cb6763c9dad2e63) — V1
 - [review:PULSE-height-compiler](https://github.com/bombadil-labs/engineering-lab/commit/823b64ee1fdcd18e2f1377a566588b66a7ae60d8) — V2
 
 ## Recent evidence, decisions and negative results
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 128, 'complete': 121, 'propose': 18, 'recover': 4, 'checkpoint': 63, 'recover_complete': 1}.
+Accepted command counts: {'claim': 129, 'complete': 121, 'propose': 18, 'recover': 4, 'checkpoint': 63, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 13, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
