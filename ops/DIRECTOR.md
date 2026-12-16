@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T14:16:14.487456Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 328
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/45fdaf89d8a97adb92ad498bf362ef90b2c5142c/ops/POOL.json)
+Observed: 2026-12-16T14:37:44.155345Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 328
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/180adaa65521608756ac10a708d997e36cd08cf8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 47h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 48h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GRAFT-joint-lift-interface | running / 2h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PORTAL-corrected-aggregate-cutset | ready / 1h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PORTAL-corrected-aggregate-cutset | ready / 2h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PULSE-height-compiler | running / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Source transfer only: Research Lab RINGADDR26-A1 author 728cd31948eb0c6edeb292b46472c0407de694eb:lab/factory/work/RINGADDR26-A1/W3-RINGADDR26-recovery-20261216-r2237/REPORT.md; reviewed f475d0fab7fc1557ff3de0386cb8571dad58ff81:lab/factory/reviews/RIN |
-| MIRROR-native-reversal | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Source transfer: reviewed Research catalog bombadil-labs/research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb split-laurent-native-reversal-g |
+| MIRROR-native-reversal | running / 1h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Source transfer: reviewed Research catalog bombadil-labs/research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb split-laurent-native-reversal-g |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
