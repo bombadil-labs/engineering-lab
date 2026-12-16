@@ -4793,5 +4793,60 @@
     "source_commit": "870f1f8590ea657ade48eb017908794db3ec800f",
     "source_task": "synthesis:review:PULSE-height-compiler",
     "substrate": "GF2 cyclic N=2^k nilpotent E=(I+S)^a"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/coupled-n64.json",
+      "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/elementary-k1-n64.json",
+      "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/locality.cjs"
+    ],
+    "dependencies": [
+      "supplied reviewed native witnesses",
+      "fixed forward kernel",
+      "eligible boundary actuators"
+    ],
+    "desired_capability": "Exact reverse-time exercise on a restricted forward native kernel with priced witness selection",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "cold setup erases warm advantage",
+      "larger marginal slope defeats amortization",
+      "radius cap excludes reversing witness"
+    ],
+    "id": "MIRROR-locality-amortization-frontier",
+    "limitations": "Finite frozen prefix, analytical slope only beyond measured t, no physical or globally optimal claim",
+    "observation_control": "Exact Laurent inverse/reversal/involution guards; separate direct oracle and forward roundtrip; separate warm/cold execution",
+    "obstacles": [
+      "225 incomplete new rows",
+      "independent review",
+      "unmeasured physical communication"
+    ],
+    "operations": [
+      "exact inverse",
+      "weak reversing sandwich",
+      "strong involutory sandwich",
+      "radius and interface guard"
+    ],
+    "performance": "Coupled warm crossover t14; k1 effective 120960 vs direct 83328 warm visits over six rows; k1 analytical no crossover",
+    "precision_resources": "Exact GF5; cap 10M named logical visits exhausted",
+    "representations": [
+      "GF5 three-track Laurent matrices",
+      "cyclic track-major states"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Reviewed native Laurent reversal criterion consumed in engineering",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb"
+      }
+    ],
+    "retry_conditions": [
+      "Independent review and newly authorized continuation"
+    ],
+    "review_verdict": null,
+    "source_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
+    "source_task": "MIRROR-locality-amortization-frontier",
+    "substrate": "Declared radius caps and inverse-capable or distinct/same forward-only actuators"
   }
 ]
