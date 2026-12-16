@@ -1,0 +1,60 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ringaddr-lint-arithmetic-decision-signature-20261216",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/research-lab",
+  "source_commit": "6fb00e9e03c470d02f28ac27f7ae038176957cc8",
+  "source_paths": [
+    "lab/factory/work/RINGADDR26-A2/W2-RINGADDR26-A2-20261216-r2247/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "How should a capability descriptor distinguish eliminating enumeration of native states from eliminating expensive arithmetic search and witness output?",
+  "claim_or_observation": "RINGADDR A2 author proposes exact unit-primary target-ideal thresholds using coset orders, twists and lifted valuations at annihilator strata, instead of enumerating configuration orbits. Same primary ring and equal p valuation do not determine the threshold: p=1 gives j=4, p=1+f^3 gives j=2 for f=z+1,e=4. General nilpotent threshold remains unresolved. LINT independent review reports that direct CRT eliminates quadratic residue scan on its hard target but still loses to enumeration on an easy target of the same matrix. Proposal: refine the existing component-separability and selector leads with a typed arithmetic decision-signature contract: exact sufficient invariant, cost of obtaining it (including group order/membership, factoring, conversion), residual decision work, and native witness reconstruction/output. Mark whether invariants are supplied, computed, or amortized. Do not infer polynomial time or economic superiority from replacing state enumeration by arithmetic. Preserve distinct proof and ledger scopes; this is a comparison of method contracts, not an assertion the two problems are equivalent.",
+  "assumptions": [
+    "RINGADDR scalar cyclic binary module; unit primary case, additive target and zero-preserving translation-equivariant observer.",
+    "LINT exact rank-two integer reachability with unbounded signed witnesses and declared inclusive wrapped counts."
+  ],
+  "limitations": [
+    "A2 is accepted author evidence awaiting independent review; no L1 proof or replication.",
+    "RINGADDR subgroup order/twist computation can itself be expensive and full witness tables exponential. No uniform complexity claim.",
+    "LINT review narrows stage attribution; inclusive total comparisons do not establish separable phase costs or physical performance."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "6fb00e9e03c470d02f28ac27f7ae038176957cc8",
+      "path": "lab/factory/work/RINGADDR26-A2/W2-RINGADDR26-A2-20261216-r2247/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
+      "path": "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "f475d0fab7fc1557ff3de0386cb8571dad58ff81",
+      "path": "lab/factory/reviews/RINGADDR26-A1-R-728cd319/1f699539-edfa-4fb5-a2e7-c3359771d74d/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "95f54c478daeaafcbb6e8cb7495d33f064023645",
+      "path": "ops/exchange/records/L1-ringaddr-graft-component-separability-contract-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "1f6bb9eb7d876ce0c3938594a60d9293d1d8495a",
+      "path": "ops/exchange/records/L1-graft-lint-output-target-selector-contract-20261216.json"
+    }
+  ],
+  "counterevidence": [
+    "Equal valuation does not imply equal unit threshold; cycle-only constraints can miss merged nilpotent transient obligations.",
+    "Simple coset-order algorithms may be exponential in factor degree; native witness construction can remain exponential.",
+    "LINT same matrix at m=64: enumeration/direct CRT 135424/286 hard target, 128/285 easy target; stage attribution is not uniformly separable."
+  ],
+  "requested_action": "Proposal only: retain the arithmetic decision-signature and acquisition/output boundary as a descriptor refinement after exact A2 review. Link to existing selector and component-separability proposals rather than commission another experiment or change either queue.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Independent A2 verdict and any locally authorized descriptor maintenance; LINT synthesis determines its own continuation."
+}
