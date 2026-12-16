@@ -4294,5 +4294,74 @@
     "source_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
     "source_task": "synthesis:review:LINT-congruence-cost-frontier",
     "substrate": "Fixed labelled 2x3 integer matrix and signed unbounded coefficients"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/controls-ae.json",
+      "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/geometry-ae.json",
+      "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-prefix80.json",
+      "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n8.json",
+      "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n10.json"
+    ],
+    "dependencies": [
+      "certified equality contraction",
+      "nonnegative integer weights",
+      "objective-preserving aggregation",
+      "signed balance",
+      "original replay"
+    ],
+    "desired_capability": "Exact anchored binary parity recourse and cost-sensitive choice of equivalent representations",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Deletion may increase leaves and cost over adaptive D.",
+      "Verification can reverse relative economics; cap stops frozen prefix."
+    ],
+    "id": "PORTAL-ternary-cutset",
+    "limitations": "Finite deterministic 140/200 matched prefix, 60 unfinished including charged partial n10-s5-o0; n10 seeds 1–4 only, n12 untested. Shared contracted conditional oracle, no independent review or uncontracted geometry exhaustive enumeration. Named logical counts, not physical timing/RSS or general scaling. Branch setup not fully phase-isolated; duplicate memoization analytical only. Selector not implemented; cap exhausted. No new task or paid compute.",
+    "observation_control": "Anchor=1, original protected XOR replay, exact integer objective, matched witness contract",
+    "obstacles": [
+      "Cost-sensitive selector untested",
+      "60 random labels unresolved",
+      "Independent review needed"
+    ],
+    "operations": [
+      "ternary hitting set",
+      "pointwise aggregation",
+      "signed BFS",
+      "certified deletion",
+      "conditional min-cut",
+      "original replay"
+    ],
+    "performance": "140 matched labels, C/D/E nonconditional 476658/370040/347816; 928/514/390 terminal cuts. E wins vs D 34/140; n10-s1-o3 E 16 vs D 8 leaves. No general speed claim.",
+    "precision_resources": "Exact integer costs; 10M named logical primitives exhausted; complete arm and conditional totals in report.",
+    "representations": [
+      "original incidence",
+      "certified equality quotient",
+      "aggregated signed residual",
+      "negative-cycle deletion set"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Charge setup, enumeration, cut, witness and verification.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Distinguish raw from objective-equivalent obstruction and test sufficiency of cost-selector representation.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "Fresh bounded resource grant and independent coverage; preserve exact frozen cursor or declare a new held-out population."
+    ],
+    "review_verdict": null,
+    "source_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
+    "source_task": "PORTAL-corrected-aggregate-cutset",
+    "substrate": "Finite synthetic, geometric and frozen deterministic binary incidence"
   }
 ]
