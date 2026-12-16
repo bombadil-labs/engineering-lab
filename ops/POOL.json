@@ -8521,6 +8521,16 @@
       "task_id": "CADENCE-fixed-readout-clock",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T19:47:14.018597Z",
+      "id": "V3-GRAFT-progressive-complete-2b4f1e8d",
+      "revision": 368,
+      "source_commit": "8d127527d7c467f4c31b0246259a6231091a2b7e",
+      "source_path": "ops/commands/V3-GRAFT-progressive-complete-2b4f1e8d.json",
+      "task_id": "review:GRAFT-progressive-witness-protocol",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -15834,6 +15844,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-GRAFT-progressive-complete-2b4f1e8d": {
+      "command_blob": "d7649e75cb5e8c1038106975a47022a922e950f5",
+      "fingerprint": "861c92532930e94a34dbed081bc4cd61496676f2bf3e4505e3660b9c2f1a186f",
+      "id": "V3-GRAFT-progressive-complete-2b4f1e8d",
+      "recorded_at": "2026-12-16T19:47:14.018597Z",
+      "response": {
+        "result_commit": "277df97c33f2f075e25460074723e52280ee3c2a",
+        "status": "completed",
+        "task_id": "review:GRAFT-progressive-witness-protocol"
+      },
+      "revision": 368,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8d127527d7c467f4c31b0246259a6231091a2b7e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-GRAFT-progressive-stage1-17eea9b5": {
       "command_blob": "489b3352f3e575371c7ba8b66676b7ba9dcb2a53",
       "fingerprint": "530fdef43f8a4437182bba4499749b8fa78bceec789f3c8512c57e36b4fce9ff",
@@ -16673,7 +16699,7 @@
       "worker": "V3"
     }
   },
-  "revision": 367,
+  "revision": 368,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -30034,8 +30060,26 @@
     },
     {
       "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-GRAFT-progressive-17eea9b5",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/RECONSTRUCTION.md",
+              "commit": "30de1a61c75a97478ca6dcfdff04b3f746fbefa8"
+            }
+          ],
+          "claimed_at": "2026-12-16T18:49:23.821405Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T19:47:14.018597Z",
+          "expires_at": "2026-12-16T20:20:55.501330Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T18:50:55.501330Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T19:47:14.018597Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -30050,25 +30094,37 @@
       "generation": 1,
       "id": "review:GRAFT-progressive-witness-protocol",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-GRAFT-progressive-17eea9b5",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/RECONSTRUCTION.md",
-            "commit": "30de1a61c75a97478ca6dcfdff04b3f746fbefa8"
-          }
-        ],
-        "claimed_at": "2026-12-16T18:49:23.821405Z",
-        "expires_at": "2026-12-16T20:20:55.501330Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T18:50:55.501330Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "graft",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T19:47:14.018597Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "277df97c33f2f075e25460074723e52280ee3c2a",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "123 groups incomplete including one interrupted; deterministic order, known expected frame schema, simulated messages, no hardware latency or RSS measurement. Complete seeded projection differs from measured protocol prefix.",
+        "outcome": "The measured framed-byte rankings and the exact progressive split stand. Absolute isolated operation counts require correction.",
+        "report_path": "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/REPORT.md",
+        "result_path": "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/RESULT.json",
+        "retry_condition": "Correct isolated accounting labels or numbers before reusing absolute costs. A new budget and protocol are needed to measure additional cases.",
+        "summary": "Confirmed all 303 matched groups' decisions, witnesses and framing counts. Corrected the isolated-operation table: its arm totals include 45,945 interleaved audit checks.",
+        "verdict": "narrowed",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
@@ -30122,7 +30178,41 @@
         "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/RESULT.json"
       ],
       "target_task": "MIRROR-locality-amortization-frontier"
+    },
+    {
+      "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T19:47:14.018597Z",
+      "generation": 0,
+      "id": "synthesis:review:GRAFT-progressive-witness-protocol",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "graft",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "277df97c33f2f075e25460074723e52280ee3c2a",
+      "target_paths": [
+        "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/REPORT.md",
+        "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/RESULT.json"
+      ],
+      "target_task": "review:GRAFT-progressive-witness-protocol"
     }
   ],
-  "updated_at": "2026-12-16T19:45:47.887232Z"
+  "updated_at": "2026-12-16T19:47:14.018597Z"
 }
