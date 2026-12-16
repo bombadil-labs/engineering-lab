@@ -8926,6 +8926,16 @@
       "task_id": "REED-reciprocal-read-frontier",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T23:27:58.876474Z",
+      "id": "V2-recover-MIRROR-locality-r384-20261216",
+      "revision": 385,
+      "source_commit": "6738ed4802ca9e89fa719db469e55a80697c2c7a",
+      "source_path": "ops/commands/V2-recover-MIRROR-locality-r384-20261216.json",
+      "task_id": "review:MIRROR-locality-amortization-frontier",
+      "type": "recover",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -16401,6 +16411,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-recover-MIRROR-locality-r384-20261216": {
+      "command_blob": "2f98a3702f34b1a98cf9a4b763a0645257bf99d8",
+      "fingerprint": "a534b43be1544de36b1821393de1c567de5d5572f8871b4357b25ad5890991a2",
+      "id": "V2-recover-MIRROR-locality-r384-20261216",
+      "recorded_at": "2026-12-16T23:27:58.876474Z",
+      "response": {
+        "saved_paths": 5,
+        "status": "ready",
+        "task_id": "review:MIRROR-locality-amortization-frontier"
+      },
+      "revision": 385,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6738ed4802ca9e89fa719db469e55a80697c2c7a",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V3-ANVIL-1055ee0e-claim": {
       "command_blob": "92bbe4278e3176651cec13e299d1e016d5e447bc",
       "fingerprint": "da5bb30837db843fe8f43cd12e35ff73f943162638082bb8091690e8e14c57a0",
@@ -17415,7 +17441,7 @@
       "worker": "V3"
     }
   },
-  "revision": 384,
+  "revision": 385,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -30934,40 +30960,75 @@
     },
     {
       "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-MIRROR-locality-r363-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/RECONSTRUCTION.md",
+              "commit": "600d662adc5910ee557576bf16b9b9ca017bc155"
+            }
+          ],
+          "claimed_at": "2026-12-16T19:33:48.182325Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-16T23:27:58.876474Z",
+          "expires_at": "2026-12-16T21:05:49.925663Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T19:35:49.925663Z",
+          "recovered_by": "V2",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E1",
         "E2",
         "E3",
+        "V2",
         "V3",
         "W1",
         "W2",
         "W3"
       ],
       "created_at": "2026-12-16T19:22:34.811745Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:MIRROR-locality-amortization-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-MIRROR-locality-r363-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/RECONSTRUCTION.md",
-            "commit": "600d662adc5910ee557576bf16b9b9ca017bc155"
-          }
-        ],
-        "claimed_at": "2026-12-16T19:33:48.182325Z",
-        "expires_at": "2026-12-16T21:05:49.925663Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T19:35:49.925663Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "mirror",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V2-MIRROR-locality-r363-20261216",
+          "final_result": false,
+          "head": "6738ed4802ca9e89fa719db469e55a80697c2c7a",
+          "lane": "ops/commands-v2",
+          "paths": [
+            {
+              "path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/RECONSTRUCTION.md",
+              "sha": "74559e470258cf024ce684b2107aad2c81bf9c9f"
+            },
+            {
+              "path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/audit-ledger.cjs",
+              "sha": "0b507dce9da30d20433bc8018a038d1f0c0d1e70"
+            },
+            {
+              "path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/audit-ledger.json",
+              "sha": "f0d8a3a3cc5721b3857a7b43d1c3a716a6106ef4"
+            },
+            {
+              "path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/reconstruct.cjs",
+              "sha": "fa9c04e391cfe4bd41fb75a4b8629d31cfa88e34"
+            },
+            {
+              "path": "ops/runs/review:MIRROR-locality-amortization-frontier/V2-MIRROR-locality-r363-20261216/reconstruction.json",
+              "sha": "69c17d3d34e1b63003bf71afa7daaad924882f7f"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
@@ -31562,5 +31623,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T23:25:21.449495Z"
+  "updated_at": "2026-12-16T23:27:58.876474Z"
 }
