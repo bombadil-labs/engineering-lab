@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T20:45:23.908352Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 372
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c38bed7acaa9862e45f5b83443df36642e9371f4/ops/POOL.json)
+Observed: 2026-12-16T21:08:35.475085Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 373
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c8ca8eb2a08a3f8961b205cc7cc443a786f345f3/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 54h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MIRROR-locality-amortization-frontier | running / 1h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| ANCHOR-stationary-retraction | ready / 0h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Transfer reviewed documentary method finite-cptp-fixed-space-retraction revision method:ca833546af2907f1346622a8909af767176f75fdf51ab3fbc0a306302fe2a6c4, research-lab@cde9c72ed99f5687ca5e5e0f2abced13a001f144:lab/factory/knowledge/METHODS.json, defini |
+| ANCHOR-stationary-retraction | running / 0h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Transfer reviewed documentary method finite-cptp-fixed-space-retraction revision method:ca833546af2907f1346622a8909af767176f75fdf51ab3fbc0a306302fe2a6c4, research-lab@cde9c72ed99f5687ca5e5e0f2abced13a001f144:lab/factory/knowledge/METHODS.json, defini |
 | review:CADENCE-fixed-readout-clock | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 141, 'complete': 135, 'propose': 20, 'recover': 4, 'checkpoint': 71, 'recover_complete': 1}.
+Accepted command counts: {'claim': 142, 'complete': 135, 'propose': 20, 'recover': 4, 'checkpoint': 71, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 15, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
