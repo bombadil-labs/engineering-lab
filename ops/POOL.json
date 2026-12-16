@@ -3677,6 +3677,64 @@
       "source_commit": "c0d7e12497e4e84f676c77b1cdc8dd609fc2cb74",
       "source_task": "ANVIL-sparse-path-compiler",
       "substrate": "Rule 90 finite-local quadratic full shift, r16 tested; prior ring controls separate"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/replay.cjs",
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/ledger.json",
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/verify.cjs",
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/verification.json"
+      ],
+      "dependencies": [
+        "reviewed QUANDFIB generator coverage",
+        "stored full law vectors",
+        "noiseless labels",
+        "independent review"
+      ],
+      "desired_capability": "Construct minimal target-specific augmentation of an observational instrument and separately optimize actual acquisition",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "treating permission as actual observation",
+        "free signature acquisition",
+        "assuming universal odd-call reduction",
+        "arbitrary stabilizer freedom"
+      ],
+      "id": "FACET-01-minimal-instrument",
+      "limitations": "Finite stored-law replay, canonical minimal permission set only, no measured physical economics.",
+      "observation_control": "Fixed odd permission labels vs actual odd/even calls; full even signature costs n calls or two verified generator calls.",
+      "obstacles": [
+        "26 law fibers require two odd calls",
+        "no general or noisy model proof"
+      ],
+      "operations": [
+        "exact residual pair cover",
+        "raw augmented signature enumeration",
+        "odd-budget minimax dynamic programming",
+        "raw policy replay"
+      ],
+      "performance": "42 fibers, 84 exact fronts matched for unrestricted vs canonical minimum permission; common {2} comm, {1,2} law; 11 one-even/one-odd mixed cases.",
+      "precision_resources": "6,302,207 precharged logical units; exact response width; no physical timings/RSS.",
+      "representations": [
+        "complete raw response signature",
+        "residual conflicting-pair bitset",
+        "target-homogeneous law subset"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Residual conflicting-pair cover is a constructive dual to summary collision; distinguish target permission adequacy from acquisition economics.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "V2 reconstruct exact finite result independently; if no independent coverage, park."
+      ],
+      "review_verdict": null,
+      "source_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
+      "source_task": "FACET-minimal-access-augmentation",
+      "substrate": "Known nonunit labelled affine group-law fibers n=8,16,32,64"
     }
   ],
   "events": [
@@ -6339,6 +6397,16 @@
       "task_id": "FACET-minimal-access-augmentation",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T00:26:54.128107Z",
+      "id": "E2-complete-FACET-augmentation-r266-20261216",
+      "revision": 267,
+      "source_commit": "4896c627789884e1c375473e351cd78e16cadade",
+      "source_path": "ops/commands/E2-complete-FACET-augmentation-r266-20261216.json",
+      "task_id": "FACET-minimal-access-augmentation",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -8261,6 +8329,22 @@
       "revision": 35,
       "schema": "engineering-receipt-v1",
       "source_commit": "2b1de83c917b612f6e690fa98d1aebf5de23dca7",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-FACET-augmentation-r266-20261216": {
+      "command_blob": "994d5c3a8e968235cab0b63887a64d186827c8a0",
+      "fingerprint": "5d92c19bbe18dbb8730d4edf5f615f68c8b17b1e1d79da4acd3c70475959a8f6",
+      "id": "E2-complete-FACET-augmentation-r266-20261216",
+      "recorded_at": "2026-12-16T00:26:54.128107Z",
+      "response": {
+        "result_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
+        "status": "completed",
+        "task_id": "FACET-minimal-access-augmentation"
+      },
+      "revision": 267,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4896c627789884e1c375473e351cd78e16cadade",
       "status": "accepted",
       "worker": "E2"
     },
@@ -12073,7 +12157,7 @@
       "worker": "V3"
     }
   },
-  "revision": 266,
+  "revision": 267,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22178,8 +22262,20 @@
     },
     {
       "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-FACET-augmentation-r265-20261216",
+          "claimed_at": "2026-12-16T00:22:54.770715Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T00:26:54.128107Z",
+          "expires_at": "2026-12-16T01:52:54.770715Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T00:22:54.770715Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T00:26:54.128107Z",
       "contributors": [
         "E2",
         "E3",
@@ -22193,19 +22289,89 @@
       "generation": 1,
       "id": "FACET-minimal-access-augmentation",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-FACET-augmentation-r265-20261216",
-        "claimed_at": "2026-12-16T00:22:54.770715Z",
-        "expires_at": "2026-12-16T01:52:54.770715Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T00:22:54.770715Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "facet",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T00:26:54.128107Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/replay.cjs",
+              "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/ledger.json",
+              "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/verify.cjs",
+              "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/verification.json"
+            ],
+            "dependencies": [
+              "reviewed QUANDFIB generator coverage",
+              "stored full law vectors",
+              "noiseless labels",
+              "independent review"
+            ],
+            "desired_capability": "Construct minimal target-specific augmentation of an observational instrument and separately optimize actual acquisition",
+            "failure_modes": [
+              "treating permission as actual observation",
+              "free signature acquisition",
+              "assuming universal odd-call reduction",
+              "arbitrary stabilizer freedom"
+            ],
+            "id": "FACET-01-minimal-instrument",
+            "limitations": "Finite stored-law replay, canonical minimal permission set only, no measured physical economics.",
+            "observation_control": "Fixed odd permission labels vs actual odd/even calls; full even signature costs n calls or two verified generator calls.",
+            "obstacles": [
+              "26 law fibers require two odd calls",
+              "no general or noisy model proof"
+            ],
+            "operations": [
+              "exact residual pair cover",
+              "raw augmented signature enumeration",
+              "odd-budget minimax dynamic programming",
+              "raw policy replay"
+            ],
+            "performance": "42 fibers, 84 exact fronts matched for unrestricted vs canonical minimum permission; common {2} comm, {1,2} law; 11 one-even/one-odd mixed cases.",
+            "precision_resources": "6,302,207 precharged logical units; exact response width; no physical timings/RSS.",
+            "representations": [
+              "complete raw response signature",
+              "residual conflicting-pair bitset",
+              "target-homogeneous law subset"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Residual conflicting-pair cover is a constructive dual to summary collision; distinguish target permission adequacy from acquisition economics.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "V2 reconstruct exact finite result independently; if no independent coverage, park."
+            ],
+            "substrate": "Known nonunit labelled affine group-law fibers n=8,16,32,64"
+          }
+        ],
+        "category": "continuation",
+        "commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite exact stored-law replay, not independent enumeration of laws or empty cuts. Canonical minimum set only for runtime comparison, not all tied sets. Logical counters heterogeneous; product/assertion pooled, physical RSS/time unmeasured. No noisy/general group or universal label formula proof. First payload guard refused pre-execution, corrected from 32 to 40 based on largest 36-law source fiber.",
+        "outcome": "complete-finite-nonempty-permission-and-runtime-frontier-with-counterevidence",
+        "report_path": "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/REPORT.md",
+        "result_path": "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 42 fibers, 254 laws, 531 residual target-pair instances; raw and pair-cover minima match. Common comm permission {2}, law {1,2}. 84 unrestricted vs canonical minimum-permission worst-total/odd-budget fronts match; 11 mixed comm fibers need one even and one odd call, no two-odd need; 26 exact-law fibers need two odd calls. Two-even generators equal full even partition, but pre-acquisition worsens total costs. 56 unit controls and invalid flip checked.",
+        "worker": "E2"
+      },
       "scope": "Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order; unit/empty separate controls. Independently reconstruct or replay stored full multiplier vectors with direct native-product oracle. Compare raw complete even b=2,4 signatures to ell mod n/2 (assert exact equivalence), verify all odd b induce same partition as b=1 for each fixed a. For each target build unordered residual conflicting pair universe, candidate a coverage bitsets, exact 0/1/2 minimum fixed permission set by exhaustive raw signature baseline vs pair cover, all ties or deterministic counts/hash and canonical witness; certificate of no smaller set including uncovered pair for every rejected singleton; verify generator bound and max residual class size <=4. Compare fixed {1,2}, best per known fiber, and common permission set for all fibers at each n (no cross-fiber pair; separate target universes). Separately compare adaptive conditional odd queries within full even signature class vs fixed permission: label full signature acquisition cost explicitly n b=2 calls if used; no free runtime preprocessing. For runtime comparison compute exact worst-case call-count/odd-call-count Pareto on original access and minimal fixed permission sets via target-homogeneous recursion with deterministic memoization, or bounded prefix and explicit unresolved search. Include previous fixed two-generator odd baseline, and actual conditional scheme using two even generator queries then conditional odd query(s) (generator residues determine residual candidates but not assumed equal to full even signature: verify). Record (even calls, odd calls, allowed labels, response bits, setup/search/replay) separately, no arbitrary common cost. Test all selected policies on every compatible law; exact collision witnesses for impossible contracts. Include 56 unit-observer and observer-preserving invalid-cocycle controls separately if budget permits. No noise/general group extrapolation. V2 sole preliminary standing independent candidate; actual overlap check required.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard precharge 10M explicit logical primitives and conservative 128 MiB payload or inability to bound; first unresolved discrepancy or cap or frozen schedule complete. Priority all per-fiber permission minima, common sets, then runtime policy optimization. Preserve deterministic cursor and completed rows. No paid compute.",
       "success": "Exact matched permission minima and certificates for finite fibers, comparison to generator baseline and actually priced conditional execution; preserve contrary evidence and partial prefix with no assumption of runtime gain.",
       "target_commit": "71614453f1bc1c251fc7d65f5c84fda0492082fe",
@@ -22289,7 +22455,39 @@
         "ops/runs/ANVIL-sparse-path-compiler/E1-ANVIL-sparse-r261-20261216/RESULT.json"
       ],
       "target_task": "ANVIL-sparse-path-compiler"
+    },
+    {
+      "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T00:26:54.128107Z",
+      "generation": 0,
+      "id": "review:FACET-minimal-access-augmentation",
+      "kind": "review",
+      "owner": null,
+      "program": "facet",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
+      "target_paths": [
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/REPORT.md",
+        "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/RESULT.json"
+      ],
+      "target_task": "FACET-minimal-access-augmentation"
     }
   ],
-  "updated_at": "2026-12-16T00:22:54.770715Z"
+  "updated_at": "2026-12-16T00:26:54.128107Z"
 }
