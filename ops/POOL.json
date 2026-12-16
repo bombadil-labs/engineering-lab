@@ -8313,6 +8313,16 @@
       "task_id": "GRAFT-progressive-witness-protocol",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T18:49:23.821405Z",
+      "id": "V3-GRAFT-progressive-claim-17eea9b5",
+      "revision": 359,
+      "source_commit": "5132469e70fddd43c1b066537a9851d834cfb045",
+      "source_path": "ops/commands/V3-GRAFT-progressive-claim-17eea9b5.json",
+      "task_id": "review:GRAFT-progressive-witness-protocol",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -15444,6 +15454,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-GRAFT-progressive-claim-17eea9b5": {
+      "command_blob": "ad330a9ff28385885d32ba65dc112bcfce3df8cc",
+      "fingerprint": "dcbe2c7cda1a03611734c5019ce8f9552a9f9b4d35389e84b26cee1ead978fea",
+      "id": "V3-GRAFT-progressive-claim-17eea9b5",
+      "recorded_at": "2026-12-16T18:49:23.821405Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-GRAFT-progressive-17eea9b5",
+          "claimed_at": "2026-12-16T18:49:23.821405Z",
+          "expires_at": "2026-12-16T20:19:23.821405Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T18:49:23.821405Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:GRAFT-progressive-witness-protocol"
+      },
+      "revision": 359,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5132469e70fddd43c1b066537a9851d834cfb045",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-HEM-d40f9711-checkpoint": {
       "command_blob": "03e0bcb60e8e20882593cefc42b6805363313b8b",
       "fingerprint": "053227746a0c728a62e3bc93535f91b2a9fd4dc1875df1904f5262ec42cd2b15",
@@ -16254,7 +16287,7 @@
       "worker": "V3"
     }
   },
-  "revision": 358,
+  "revision": 359,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -29439,15 +29472,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T18:47:03.650013Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:GRAFT-progressive-witness-protocol",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-GRAFT-progressive-17eea9b5",
+        "claimed_at": "2026-12-16T18:49:23.821405Z",
+        "expires_at": "2026-12-16T20:19:23.821405Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T18:49:23.821405Z",
+        "worker": "V3"
+      },
       "program": "graft",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
@@ -29458,5 +29498,5 @@
       "target_task": "GRAFT-progressive-witness-protocol"
     }
   ],
-  "updated_at": "2026-12-16T18:47:03.650013Z"
+  "updated_at": "2026-12-16T18:49:23.821405Z"
 }
