@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-15T23:55:00.310367Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 261
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/224bed9bc8a4fc386a081c08210d62112af41984/ops/POOL.json)
+Observed: 2026-12-16T00:09:42.109983Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 262
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/aeb74f90bb247f9bdb3da6af41635f8bfeac9135/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 33h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| ANVIL-sparse-path-compiler | ready / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Read immutable author 2721be1cbef700ec83c70ef647c6af4673c9848a replay.cjs/ledger/REPORT, V2 review e36c6087b0b55d3d94047d258a627d2b0e460563 and this synthesis. Full shift only for new D; preserve existing ring evidence separately. D compiles each exa |
-| review:LINT-matched-construction | running / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| ANVIL-sparse-path-compiler | running / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Read immutable author 2721be1cbef700ec83c70ef647c6af4673c9848a replay.cjs/ledger/REPORT, V2 review e36c6087b0b55d3d94047d258a627d2b0e460563 and this synthesis. Full shift only for new D; preserve existing ring evidence separately. D compiles each exa |
+| review:LINT-matched-construction | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | FACET-minimal-access-augmentation | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order;  |
 | review:PRISM-root-policy-frontier | ready / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 106, 'complete': 102, 'propose': 14, 'recover': 2, 'checkpoint': 36, 'recover_complete': 1}.
+Accepted command counts: {'claim': 107, 'complete': 102, 'propose': 14, 'recover': 2, 'checkpoint': 36, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 17, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
