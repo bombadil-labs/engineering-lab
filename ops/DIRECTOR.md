@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T16:55:38.066440Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 342
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/79e9520c9bb74dfba20b197d2e8fa3c691c01db4/ops/POOL.json)
+Observed: 2026-12-16T17:07:52.312659Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 343
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8c9dbc61053714bd5df60f445fbdb80b3a0abe81/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 50h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PORTAL-corrected-aggregate-cutset | running / 4h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PULSE-height-compiler | ready / 0h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PULSE-height-compiler | ready / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-fixed-readout-clock | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
-| synthesis:review:GRAFT-joint-lift-interface | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:GRAFT-joint-lift-interface | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:MIRROR-native-reversal | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 130, 'complete': 123, 'propose': 19, 'recover': 4, 'checkpoint': 65, 'recover_complete': 1}.
+Accepted command counts: {'claim': 131, 'complete': 123, 'propose': 19, 'recover': 4, 'checkpoint': 65, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 20, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
