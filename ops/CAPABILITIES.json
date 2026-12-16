@@ -4236,5 +4236,63 @@
     "source_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
     "source_task": "GRAFT-joint-lift-interface",
     "substrate": "Two homogeneous binary linear constraint services with fixed coordinate projection"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md"
+    ],
+    "dependencies": [
+      "retained exact integer inputs",
+      "matched output contract",
+      "independent review coverage"
+    ],
+    "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "m2 direct enumeration dominates both cold targets; no adaptive gain.",
+      "m64 direct CRT is cheaper on hard target, enumeration on easy; best fixed CRT is robust once hard fraction exceeds 157/135295.",
+      "At equal mixture even perfect selector has only 78.5 units/query headroom before feature/dispatch charges; at pure mixtures zero.",
+      "Two determinant-one rows favor enumeration under arithmetic-only p49; phase attribution differs across routes."
+    ],
+    "id": "LINT-01-integer-reachability",
+    "limitations": "Analytical sensitivity on reviewed cold two-target family only; no new benchmark, no independent ledger replacement, no bit-cost or physical measurement. 100 workload rows, 99 distinct matrices. Stage costs not uniformly separable. Exchange documentation lookup 404; inherited contract reference only, no exchange record. Original census and bounded-box debt retained.",
+    "observation_control": "Matched verified witnesses; cold per-query setup reset; two-target mixture, inclusive wrapped counts; separate repeated workload.",
+    "obstacles": [
+      "all V1-V3 inherited",
+      "selector overhead unmeasured",
+      "original census and box debt",
+      "phase attribution not uniform"
+    ],
+    "operations": [
+      "membership",
+      "compilation",
+      "construction",
+      "replay",
+      "analytical selection headroom"
+    ],
+    "performance": "Reviewed 49-query C/D/E 453528/691367/926894 across 100 workload rows. m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285. Analytical max mean adaptive headroom 156.818 units/query over best fixed D/E; equal mixture 78.5.",
+    "precision_resources": "Exact integer outputs, author max wrapped magnitude 19 bits; no new benchmark or physical costs.",
+    "representations": [
+      "retained integer matrix",
+      "tracked triangular integer basis",
+      "Cramer residues",
+      "linear congruences and CRT"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Retained exact integer data permits arithmetic certification; embedded method reread, original definition not reread. New selector economics is an analytical lead only.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+      }
+    ],
+    "retry_conditions": [
+      "Director-authorized genuinely independent review coverage, or a trusted exact claim-specific provenance adjudication that preserves all historical contributors and establishes actual eligible independence; then fresh admission. Freeze a selector on separate training targets and a held-out mixed target/workload schedule with known and unknown horizon, matched witnesses, charged feature extraction, dispatch, setup/cache switching, and inclusive wrapped cost vectors; compare fixed C/D/E and clairvoyant lower bound; report regret and counterexamples. Retain 1431 original census matrices and 11 coefficient-box controls as separate debt."
+    ],
+    "review_verdict": null,
+    "source_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+    "source_task": "synthesis:review:LINT-congruence-cost-frontier",
+    "substrate": "Fixed labelled 2x3 integer matrix and signed unbounded coefficients"
   }
 ]
