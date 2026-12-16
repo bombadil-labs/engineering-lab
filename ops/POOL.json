@@ -8101,6 +8101,16 @@
       "task_id": "synthesis:review:PORTAL-corrected-aggregate-cutset",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T17:32:07.167563Z",
+      "id": "V2-checkpoint-PULSE-r348-20261216",
+      "revision": 349,
+      "source_commit": "04a09b9ddc21c56f6265b45ef23fb2ed442615f9",
+      "source_path": "ops/commands/V2-checkpoint-PULSE-r348-20261216.json",
+      "task_id": "review:PULSE-height-compiler",
+      "type": "checkpoint",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -14350,6 +14360,35 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-checkpoint-PULSE-r348-20261216": {
+      "command_blob": "978c0c6d672504891d28fff604cc2bf1d1d8a557",
+      "fingerprint": "e12f5fe0588320547440a4a27cbfbe60dfe6a12bec525af752c7141b92a96ddb",
+      "id": "V2-checkpoint-PULSE-r348-20261216",
+      "recorded_at": "2026-12-16T17:32:07.167563Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-PULSE-r346-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PULSE-height-compiler/V2-PULSE-r346-20261216/RECONSTRUCTION.md",
+              "commit": "93275ba41b4c70f16b9ad3e7441629c24e545d9b"
+            }
+          ],
+          "claimed_at": "2026-12-16T17:30:24.741447Z",
+          "expires_at": "2026-12-16T19:02:07.167563Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:32:07.167563Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:PULSE-height-compiler"
+      },
+      "revision": 349,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "04a09b9ddc21c56f6265b45ef23fb2ed442615f9",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-checkpoint-SPLICE-reentry-r201-20261215": {
       "command_blob": "19b748993a4cf584b933ef45d48d64afb624b45f",
       "fingerprint": "371e211b46593da7a3d79dfaf85f1c742bd6ad76ff26c3299d9d63a613c47d0d",
@@ -15822,7 +15861,7 @@
       "worker": "V3"
     }
   },
-  "revision": 348,
+  "revision": 349,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28262,10 +28301,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V2-PULSE-r346-20261216",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:PULSE-height-compiler/V2-PULSE-r346-20261216/RECONSTRUCTION.md",
+            "commit": "93275ba41b4c70f16b9ad3e7441629c24e545d9b"
+          }
+        ],
         "claimed_at": "2026-12-16T17:30:24.741447Z",
-        "expires_at": "2026-12-16T19:00:24.741447Z",
+        "expires_at": "2026-12-16T19:02:07.167563Z",
         "generation": 1,
-        "progress_at": "2026-12-16T17:30:24.741447Z",
+        "progress_at": "2026-12-16T17:32:07.167563Z",
         "worker": "V2"
       },
       "program": "pulse",
@@ -28639,5 +28684,5 @@
       "target_task": "review:PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T17:31:12.552535Z"
+  "updated_at": "2026-12-16T17:32:07.167563Z"
 }
