@@ -1,0 +1,199 @@
+{
+  "task_id": "review:LINT-matched-construction",
+  "attempt_id": "V3-LINT-2b3d9290",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
+  "reviewed_target_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
+  "contributors": [
+    "CURATOR",
+    "E1",
+    "E2",
+    "V1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "summary": "Independent integer witnesses and decisions agree on the 2,450 matched queries and 44,933 suffix queries. Matched C loses 45/50 at seven and wins 50/50 at 49 under both tested counting conventions. Final seven-query unmatched advantage reverses under alternate weights.",
+  "limitations": "Exact frozen populations and 1/7/49 prefixes only. Matched and suffix overlap. 1,431 matrices and 11 controls omitted. Stored matched rows lack decision strings; recovered them by instrumented supplied-code replay. Overlapping counters and asymmetric access charges prevent a model-independent primitive cost conclusion. No physical timing/RSS.",
+  "outcome": "Finite correctness upheld; costs narrowed to specified operation weights and the tested output contract.",
+  "evidence_class": "Staged independent constructive reconstruction; complete continuation decision comparison; supplied-code replay and cost sensitivity audit.",
+  "commands_executed": [
+    "Applied the accepted independent Python reconstruction to original matrices, verified every positive certificate and compared per-target decisions on both suffixes and instrumented matched replay.",
+    "Replayed matched.js, suffix-777.js and suffix-1277.js in V8; compared all parsed JSON fields to immutable results.",
+    "Zero-weighted four named operation categories over identical completed rows, rechecked prefix totals and per-matrix outcomes."
+  ],
+  "replay_paths": [
+    "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RECONSTRUCTION.md",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/matched.js",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/matched-results.json",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-777.js",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-777-results.json",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-1277.js",
+    "ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/suffix-1277-results.json"
+  ],
+  "resource_cost": "Bounded local Python and V8 audit on the author's completed rows. No paid compute. Author's reported budget and reviewer replay are separate.",
+  "counterevidence": [
+    "Compiled construction loses on all 50 one-query matrices and 45/50 seven-query matrices.",
+    "Final seven-query unmatched C/B advantage reverses from 421938/423154 to 420425/361639 with unchanged outputs and altered category weights.",
+    "20 matched-sample exact positives outside [-3,3]^3; 26 earlier suffix misses and zero later selected misses.",
+    "Absolute primitive accounting omits direct tuple writes and uses flat compiled basis reads. Preflight does not prove next-matrix cost."
+  ],
+  "changed_belief": "Matched crossover direction survives the explicit sensitivity check, while the marginal seven-query unmatched advantage does not.",
+  "retry_condition": "A stronger resource claim requires a disjoint symmetric ledger and matched outputs. The omitted census requires fresh admission.",
+  "invocation_uuid": "42bf7233-15c9-4112-bc44-5aeb03a14fdc",
+  "first_recorded_clock": "2026-12-16T00:51:30Z",
+  "source_pins": {
+    "review_target": "7cf08cec10c33d7943f401be0df093b96cad24d7",
+    "frozen_contract": "14773e2db639e89b404118faf1555703b8e07025",
+    "reconstruction": "aade5a307e31c587b4c035a5dae53ba29722b6cb",
+    "accepted_stage1": "e4b72737ca2dfe8310d2a7dedbe860e46fd4eb7e",
+    "pool": "ac4dc847edad61fb3abe7712f64d48811ecfbccf",
+    "target": "14773e2db639e89b404118faf1555703b8e07025",
+    "matched_checkpoint": "0ebb631f0749923babbbf7209a379b7a42858ed2",
+    "suffix_checkpoint": "78fe4f2c04d6b23918f29e8012918b228bb7a9b6",
+    "source": "d10106dc96f40b948e3862d94d32046b552f6346",
+    "results": "6f37fb1649db6892db89e35779f860137c0e4949",
+    "report": "99f196dc28924ac2ce3a208fb6b3a885862424d3"
+  },
+  "matched_cost": {
+    "1": {
+      "B": 10468,
+      "Ca": 36871,
+      "Cw": 38576,
+      "D": 5914,
+      "membership": [
+        0,
+        0,
+        50
+      ],
+      "constructive": [
+        0,
+        0,
+        50
+      ]
+    },
+    "7": {
+      "B": 51842,
+      "Ca": 40463,
+      "Cw": 50968,
+      "D": 36161,
+      "membership": [
+        50,
+        0,
+        0
+      ],
+      "constructive": [
+        5,
+        0,
+        45
+      ]
+    },
+    "49": {
+      "B": 335600,
+      "Ca": 65906,
+      "Cw": 146536,
+      "D": 247642,
+      "membership": [
+        50,
+        0,
+        0
+      ],
+      "constructive": [
+        50,
+        0,
+        0
+      ]
+    }
+  },
+  "matched_sensitivity": {
+    "1": {
+      "B": 8882,
+      "Ca": 36680,
+      "Cw": 38385,
+      "D": 5544,
+      "membership": [
+        0,
+        0,
+        50
+      ],
+      "constructive": [
+        0,
+        0,
+        50
+      ]
+    },
+    "7": {
+      "B": 43929,
+      "Ca": 40272,
+      "Cw": 50777,
+      "D": 33686,
+      "membership": [
+        50,
+        0,
+        0
+      ],
+      "constructive": [
+        5,
+        0,
+        45
+      ]
+    },
+    "49": {
+      "B": 286356,
+      "Ca": 65715,
+      "Cw": 146345,
+      "D": 231430,
+      "membership": [
+        50,
+        0,
+        0
+      ],
+      "constructive": [
+        50,
+        0,
+        0
+      ]
+    }
+  },
+  "suffix_sensitivity_seven": [
+    [
+      500,
+      {
+        "B": 444879,
+        "Ca": 407086,
+        "Cw": 557566,
+        "member": [
+          500,
+          0,
+          0
+        ],
+        "constructiveUnmatched": [
+          38,
+          0,
+          462
+        ]
+      }
+    ],
+    [
+      417,
+      {
+        "B": 361639,
+        "Ca": 334900,
+        "Cw": 420425,
+        "member": [
+          417,
+          0,
+          0
+        ],
+        "constructiveUnmatched": [
+          159,
+          0,
+          258
+        ]
+      }
+    ]
+  ]
+}
