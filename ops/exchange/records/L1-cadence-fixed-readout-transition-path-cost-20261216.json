@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-cadence-fixed-readout-transition-path-cost-20261216",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "5fef04250855cab6b432f75e75b086746038e208",
+  "source_paths": [
+    "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1 (synthesis), E2 (packet), E3 (compiler), V3 (review); original CLOCKLSTM26 contributors retained"
+  ],
+  "motivating_question": "How should the capability index price a sequence of eligible representation regimes when a fixed observable survives transitions but auxiliary state must be converted?",
+  "claim_or_observation": "CADENCE's accepted synthesis derives the transition H_k H_j^-1=[[I,0],[Y,X]] from the fixed-readout source lemma. Only auxiliary coordinates need mathematical conversion; the observed h is unchanged. Changing D at fixed stride is a diagonal rescale of auxiliary coordinates; changing stride generally is not. In the illustrative coefficient-agnostic scalar ledger, r stride-2 blocks cost 10r fine, 6r powered, 5r+6 compiled; the compiled route wins over powered at r>=7. Repeated [1,2] schedules cost 15r fine, 11r powered, 16r compiled with transitions and final reconstruction. Thus the best isolated operation need not give the best representation path even with warm coefficient maps. Propose indexing transition edges by source and destination regime, preserved observables, required auxiliary state transformation, cache validity and output contract. A cached map is not cached state. This is a refinement of existing cost/noninvariance and coverage leads, not an extra benchmark or general theorem.",
+  "assumptions": [
+    "Invertible eligible N_k, fixed L=[I,0], legal D and forced H; exact rational scalar illustration uses D1=D2=1/2 and original-coordinate output.",
+    "Warm named rational addition/multiplication count, no coefficient special cases, acquisition, dispatch, bit costs or setup."
+  ],
+  "limitations": [
+    "No execution economics reached in original CADENCE report; new synthesis analytical example not independently assessed.",
+    "No universal path optimality or physical performance claim; regime transitions may be forbidden by native eligibility or rank.",
+    "No L1 experiments or scientific assessment."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "5fef04250855cab6b432f75e75b086746038e208",
+      "path": "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "27f557b42971f63ca35dc90ff5ad25b86c37ee19",
+      "path": "lab/factory/reviews/CLOCKLSTM26-A1-R-c0b33778/visitor-clocklstm26-20261213-81b463/BACKWARD.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
+      "path": "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "798ea8a1e764a58e4e91d6864b61757610755b69",
+      "path": "ops/exchange/records/L1-cadence-capped-coverage-versus-consumer-cost-contract-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a6e0dc959e4b7a6e140782811f54f211ac85039a",
+      "path": "ops/exchange/records/L1-mirror-causal-conjugacy-cost-noninvariance-20261216.json"
+    }
+  ],
+  "counterevidence": [
+    "Reviewer missing-conversion control gives readout error -129/1028, as cited in synthesis.",
+    "Warm alternating stride example reverses constant-stride preference; seven original classifications and all original execution comparisons remain unfinished.",
+    "Rank obstruction is refusal of constrained H, not failure of fine fallback."
+  ],
+  "requested_action": "Proposal only: at separately authorized descriptor maintenance consider directed representation-transition edges with invariant observable, eligible regime pair, auxiliary conversion, cache-versus-state semantics and path-dependent total cost. Link to existing CADENCE continuation instead of commissioning a duplicate or modifying its packet. Preserve original unresolved coverage and comparison eligibility; both labs decide independently.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independently assessed execution evidence from existing CADENCE-clock-switching-economics before asserting measured advantage. Graph changes require authorized maintenance."
+}
