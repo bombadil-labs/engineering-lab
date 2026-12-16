@@ -8111,6 +8111,16 @@
       "task_id": "review:PULSE-height-compiler",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-16T17:39:27.390483Z",
+      "id": "E3-claim-GRAFT-progressive-r349-20261216",
+      "revision": 350,
+      "source_commit": "a43cdf8aea3cdc244456eacd75cc29a813d927b5",
+      "source_path": "ops/commands/E3-claim-GRAFT-progressive-r349-20261216.json",
+      "task_id": "GRAFT-progressive-witness-protocol",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -11903,6 +11913,29 @@
       "revision": 242,
       "schema": "engineering-receipt-v1",
       "source_commit": "5b5292a6026c680f9de2b3de7651bfcf015e3ef4",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-GRAFT-progressive-r349-20261216": {
+      "command_blob": "00f7f3029b0461669aa1a195427c8f8248e004ba",
+      "fingerprint": "5bcc74781518f218538ef13fdde8b9c2b92d6888406d37ed9522a88326f87525",
+      "id": "E3-claim-GRAFT-progressive-r349-20261216",
+      "recorded_at": "2026-12-16T17:39:27.390483Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-GRAFT-progressive-r349-20261216",
+          "claimed_at": "2026-12-16T17:39:27.390483Z",
+          "expires_at": "2026-12-16T19:09:27.390483Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:39:27.390483Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "GRAFT-progressive-witness-protocol"
+      },
+      "revision": 350,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a43cdf8aea3cdc244456eacd75cc29a813d927b5",
       "status": "accepted",
       "worker": "E3"
     },
@@ -15861,7 +15894,7 @@
       "worker": "V3"
     }
   },
-  "revision": 349,
+  "revision": 350,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28539,15 +28572,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T17:10:03.537010Z",
-      "generation": 0,
+      "generation": 1,
       "id": "GRAFT-progressive-witness-protocol",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-GRAFT-progressive-r349-20261216",
+        "claimed_at": "2026-12-16T17:39:27.390483Z",
+        "expires_at": "2026-12-16T19:09:27.390483Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T17:39:27.390483Z",
+        "worker": "E3"
+      },
       "program": "graft",
       "recovery": [],
       "result": null,
       "scope": "Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRAFT-joint-lift-interface/V2-GRAFT-r331-20261216/{REPORT.md,RESULT.json}; research proof bac17d4791113f733a5a082630959c12cc6347f3, review e3da1e90fcd693906d9a18abc190955f2b5af70a, catalog 98988c2cc8114daefe690f61e7797b3b4ed64d63 method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7 and both exchange contracts. Retain all original ancestry. Fixed f(x,y)=x, two services, same deterministic local lift and shared canonical K basis as author. Freeze original seven explicit controls then original 64 d=h=4 seed fixtures in order, all 16 x ascending (controls use own d,h); preserve zero and repeated generators. Verify original pairwise/triple negative control separately, no three-party protocol claim. Compare direct enumeration oracle and isolated C full-lift decision, D quotient decision then full-lift retransmission, D' quotient decision then pivot-coordinate complement only; same exact local rejection, compatibility and requested common-witness contract, same original membership replay. Checker retains each successful local syndrome with query ID until witness decision; D' recovers original local lifts by canonical pivot reconstruction, not requery or unrestricted access to local bases. Exhaustively verify split inverse for all hidden bit vectors for each fixture, q=0 and q=h controls; verify wrong/missing pivot and corrupted message rejection by explicit length/format checks, do not assert error-detection or authenticity for arbitrary valid-bit corruption. Witness demand after compatibility decision: none; every fourth jointly feasible query by success ordinal starting at zero; every jointly feasible query; repeat full x order 1 then 4 times per fixture for each demand schedule, independently cold setup; warm repetitions reuse exact compiled data but not query answers. Compare C/D/D' logical payload under author conventions and one explicit byte serialization: every directed message has one-byte type, two-byte unsigned big-endian query ordinal (setup reserved 65535), two-byte unsigned big-endian payload bit count, followed by packed bits (low bit first, zero padding), strictly parsed. Setup basis/rank encoding length and dimensions explicit; both locals send vertical bases to checker for all arms; checker sends common K basis to each local only for D/D'; each query sent to both, each local replies flag plus full h or q bits if feasible; checker returns decision bit to caller (same in all arms, log separately if outside legacy model); on successful demanded witness C uses retained lifts, D/D' send request to both then respective full/complement payloads, no frame elision for q=h; checker sends h-bit common witness to both. Include local basis storage and deterministic kernel decomposition, compile and message request/delivery, parser/serializer, retained state/cache and reconstruction, independent exact membership oracle verification separately from isolated arms; no implicit sharing or free prior state. Preserve actual bit/byte and directed frame counts, per-arm named adds/XOR/bit visits, comparisons, stored bits/coefficients, including setup and frame overhead; separately report audit counts. Compare against same fixed protocols and record negative q=0 and byte rounding cases; no selector implementation needed. No network transmission, privacy, physical performance or general optimality claim. V3 sole preliminary reviewer subject to exact actual overlap; V1,V2 excluded. If this continuation consumes final review path, park next synthesis absent authorized coverage.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard cumulative 10000000 precharged named logical primitives and conservative 128 MiB payload; first unexplained oracle disagreement or frozen schedule completion. Preserve partial charges and cursor. No paid compute or external deployment.",
       "success": "Exact split bijection and common-lift witness reconstruction, every matched decision/witness validated on frozen complete population or charged prefix; real serialized byte counts with strict roundtrip, isolated cost ledgers, verify projected 398-bit reduction on complete legacy all-witness 64-row pass if reached, preserve counterexamples and framing reversals. Distinguish original payload projection from actual framed costs and test whether retaining information pays.",
       "target_commit": "66536f098c48b5e901663dc1ff0f82472ed786e6",
@@ -28684,5 +28724,5 @@
       "target_task": "review:PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T17:32:07.167563Z"
+  "updated_at": "2026-12-16T17:39:27.390483Z"
 }
