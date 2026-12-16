@@ -6417,6 +6417,16 @@
       "task_id": "PORTAL-ternary-cutset",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T00:55:41.381994Z",
+      "id": "V3-LINT-complete-42bf7233",
+      "revision": 269,
+      "source_commit": "84cab421d26c319e7e7d80f41855382f13cbff7e",
+      "source_path": "ops/commands/V3-LINT-complete-42bf7233.json",
+      "task_id": "review:LINT-matched-construction",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -11724,6 +11734,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-LINT-complete-42bf7233": {
+      "command_blob": "6729ee752d3747b14097ba3abbebc16a86a32f45",
+      "fingerprint": "1f927272c2ee2adef58bb77e40336123955fae5dfa5afc6e2614c1a49d1d2dc2",
+      "id": "V3-LINT-complete-42bf7233",
+      "recorded_at": "2026-12-16T00:55:41.381994Z",
+      "response": {
+        "result_commit": "15240818edc4c49bf0e14d581ca536983319a6a0",
+        "status": "completed",
+        "task_id": "review:LINT-matched-construction"
+      },
+      "revision": 269,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "84cab421d26c319e7e7d80f41855382f13cbff7e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-LOOM-frontier-825bd7aa-checkpoint": {
       "command_blob": "7316a03561f6af292273b8a40542de3fca9ba113",
       "fingerprint": "9d77eba51950bdda8dd7ebbea60fc780804658767eeacf802d34dbbd0139d9e6",
@@ -12182,7 +12208,7 @@
       "worker": "V3"
     }
   },
-  "revision": 268,
+  "revision": 269,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22122,8 +22148,26 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-LINT-2b3d9290",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RECONSTRUCTION.md",
+              "commit": "aade5a307e31c587b4c035a5dae53ba29722b6cb"
+            }
+          ],
+          "claimed_at": "2026-12-15T23:53:18.568032Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T00:55:41.381994Z",
+          "expires_at": "2026-12-16T01:24:55.417759Z",
+          "generation": 1,
+          "progress_at": "2026-12-15T23:54:55.417759Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T00:55:41.381994Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -22136,25 +22180,35 @@
       "generation": 1,
       "id": "review:LINT-matched-construction",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-LINT-2b3d9290",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RECONSTRUCTION.md",
-            "commit": "aade5a307e31c587b4c035a5dae53ba29722b6cb"
-          }
-        ],
-        "claimed_at": "2026-12-15T23:53:18.568032Z",
-        "expires_at": "2026-12-16T01:24:55.417759Z",
-        "generation": 1,
-        "progress_at": "2026-12-15T23:54:55.417759Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T00:55:41.381994Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "15240818edc4c49bf0e14d581ca536983319a6a0",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "V1",
+          "V3",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Exact frozen populations and 1/7/49 prefixes only. Matched and suffix overlap. 1,431 matrices and 11 controls omitted. Stored matched rows lack decision strings; recovered them by instrumented supplied-code replay. Overlapping counters and asymmetric access charges prevent a model-independent primitive cost conclusion. No physical timing/RSS.",
+        "outcome": "Finite correctness upheld; costs narrowed to specified operation weights and the tested output contract.",
+        "report_path": "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/REPORT.md",
+        "result_path": "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RESULT.json",
+        "retry_condition": "A stronger resource claim requires a disjoint symmetric ledger and matched outputs. The omitted census requires fresh admission.",
+        "summary": "Independent integer witnesses and decisions agree on the 2,450 matched queries and 44,933 suffix queries. Matched C loses 45/50 at seven and wins 50/50 at 49 under both tested counting conventions. Final seven-query unmatched advantage reverses under alternate weights.",
+        "verdict": "narrowed",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "7cf08cec10c33d7943f401be0df093b96cad24d7",
@@ -22541,7 +22595,39 @@
       "target_paths": [
         "ops/commands/E3-propose-PORTAL-ternary-cutset-r267-20261216.json"
       ]
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "V1",
+        "V3",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T00:55:41.381994Z",
+      "generation": 0,
+      "id": "synthesis:review:LINT-matched-construction",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "15240818edc4c49bf0e14d581ca536983319a6a0",
+      "target_paths": [
+        "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/REPORT.md",
+        "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RESULT.json"
+      ],
+      "target_task": "review:LINT-matched-construction"
     }
   ],
-  "updated_at": "2026-12-16T00:42:48.048040Z"
+  "updated_at": "2026-12-16T00:55:41.381994Z"
 }
