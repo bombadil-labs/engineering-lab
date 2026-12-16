@@ -3793,6 +3793,79 @@
       "source_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
       "source_task": "synthesis:review:LINT-matched-construction",
       "substrate": "Fixed labelled 2D integer outputs and two or three actuators, unbounded signed coefficients"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.js",
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.json",
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.js",
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.json"
+      ],
+      "dependencies": [
+        "Nonnegative integer costs",
+        "certified protection/dominance",
+        "exact parity cancellation",
+        "balanced signed residual",
+        "replay original protection and incidence"
+      ],
+      "desired_capability": "Exact anchored binary parity recourse with localized higher-order defects and replayable witnesses",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Odd signed cycle survives gauge",
+        "Raw parallel sign check overbranches",
+        "Unprotected contraction changes optimum",
+        "Impossible frozen n=4 generator"
+      ],
+      "id": "PORTAL-ternary-cutset",
+      "limitations": "Bounded partial result, frozen random generator impossible; no randomized performance inference, uncontracted triangle enumeration, new solver execution in final wake or independent review. Shared construction, named abstract logical visits only, no physical performance or general tractability claim. Aggregated solver and supplied deletion-set bound analytical only.",
+      "observation_control": "Anchored bit fixed to 1; protected parity or justified dominating finite penalty; exact original incidence replay",
+      "obstacles": [
+        "0/200 random rows",
+        "No independent review",
+        "Aggregate-gauge solver not run",
+        "Physical performance unmeasured"
+      ],
+      "operations": [
+        "equality contraction",
+        "conditioning",
+        "signed consistency and gauge",
+        "min-cut",
+        "original witness replay",
+        "pointwise parallel aggregation (analytical)"
+      ],
+      "performance": "10 synthetic controls and 4 genuine rectangular-port fixtures (2 protection variants) match exact oracles. B/C leaves edge/path/triangle/weighted triangle 4/1,8/1,8/4,8/4 per variant. New pointwise aggregation identity analytically resolves parallel-frustration control with one cut in principle; distinct odd triangle retains frustration. Random census 0/200: impossible n=4 support cardinality; precise restart cursor.",
+      "precision_resources": "287748 named logical visits; cuts and branches rather than physical latency; 2^k*4^d leaf bound for executed C; prospective supplied balanced-deletion bound 2^(k+h)",
+      "representations": [
+        "old triangle incidence",
+        "certified equality quotient",
+        "ternary hitting set",
+        "signed residual graph",
+        "aggregated pair potential"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Matched exact objectives and separate cost",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact residual aggregation and contrary witnesses",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review and separately authorized corrected generator or suffix",
+        "Predeclared additional aggregate-gauge arm"
+      ],
+      "review_verdict": null,
+      "source_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+      "source_task": "PORTAL-ternary-cutset",
+      "substrate": "Fixed supplied-lift finite synthetic parity constraints and genuine degree-three rectangular-port complexes"
     }
   ],
   "events": [
@@ -6614,6 +6687,16 @@
       "source_path": "ops/commands/E3-checkpoint-PORTAL-geometry-r281-20261216.json",
       "task_id": "PORTAL-ternary-cutset",
       "type": "checkpoint",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T03:42:00.965507Z",
+      "id": "E3-complete-PORTAL-partial-r282-20261216",
+      "revision": 283,
+      "source_commit": "37c3713399a6b132f037cfb295949d828494fb6c",
+      "source_path": "ops/commands/E3-complete-PORTAL-partial-r282-20261216.json",
+      "task_id": "PORTAL-ternary-cutset",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -9940,6 +10023,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-PORTAL-partial-r282-20261216": {
+      "command_blob": "3dd5d5fcff90aaea6f1b4aa62a7e984a66e84944",
+      "fingerprint": "011265218248095cd26706af1a10c3739ebfc64c0a58aea2494298187dc3201a",
+      "id": "E3-complete-PORTAL-partial-r282-20261216",
+      "recorded_at": "2026-12-16T03:42:00.965507Z",
+      "response": {
+        "result_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+        "status": "completed",
+        "task_id": "PORTAL-ternary-cutset"
+      },
+      "revision": 283,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "37c3713399a6b132f037cfb295949d828494fb6c",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-PRISM-quotient-r224-20261215": {
       "command_blob": "31283a86ac94f6cef38279b28fa9e5fd6712346e",
       "fingerprint": "ee40272c131fad1346c16b6a88afc82a9119359a6dee8ace3400fd0bd0385383",
@@ -12707,7 +12806,7 @@
       "worker": "V3"
     }
   },
-  "revision": 282,
+  "revision": 283,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23180,8 +23279,30 @@
     },
     {
       "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PORTAL-r275-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/CONTROL-CHECKPOINT.md",
+              "commit": "99888fe61286a234eea5917edb1ede8a0b06ce96"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/GEOMETRY-CHECKPOINT.md",
+              "commit": "1e5fb5abde6789bb613610af7069f94640d13355"
+            }
+          ],
+          "claimed_at": "2026-12-16T01:40:08.737030Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T03:42:00.965507Z",
+          "expires_at": "2026-12-16T04:19:18.378864Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T02:49:18.378864Z",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-16T03:42:00.965507Z",
       "contributors": [
         "E3",
         "V2",
@@ -23193,30 +23314,103 @@
       "generation": 1,
       "id": "PORTAL-ternary-cutset",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-PORTAL-r275-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/CONTROL-CHECKPOINT.md",
-            "commit": "99888fe61286a234eea5917edb1ede8a0b06ce96"
-          },
-          {
-            "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/GEOMETRY-CHECKPOINT.md",
-            "commit": "1e5fb5abde6789bb613610af7069f94640d13355"
-          }
-        ],
-        "claimed_at": "2026-12-16T01:40:08.737030Z",
-        "expires_at": "2026-12-16T04:19:18.378864Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T02:49:18.378864Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "portal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T03:42:00.965507Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.js",
+              "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.json",
+              "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.js",
+              "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.json"
+            ],
+            "dependencies": [
+              "Nonnegative integer costs",
+              "certified protection/dominance",
+              "exact parity cancellation",
+              "balanced signed residual",
+              "replay original protection and incidence"
+            ],
+            "desired_capability": "Exact anchored binary parity recourse with localized higher-order defects and replayable witnesses",
+            "failure_modes": [
+              "Odd signed cycle survives gauge",
+              "Raw parallel sign check overbranches",
+              "Unprotected contraction changes optimum",
+              "Impossible frozen n=4 generator"
+            ],
+            "id": "PORTAL-ternary-cutset",
+            "limitations": "Bounded partial result, frozen random generator impossible; no randomized performance inference, uncontracted triangle enumeration, new solver execution in final wake or independent review. Shared construction, named abstract logical visits only, no physical performance or general tractability claim. Aggregated solver and supplied deletion-set bound analytical only.",
+            "observation_control": "Anchored bit fixed to 1; protected parity or justified dominating finite penalty; exact original incidence replay",
+            "obstacles": [
+              "0/200 random rows",
+              "No independent review",
+              "Aggregate-gauge solver not run",
+              "Physical performance unmeasured"
+            ],
+            "operations": [
+              "equality contraction",
+              "conditioning",
+              "signed consistency and gauge",
+              "min-cut",
+              "original witness replay",
+              "pointwise parallel aggregation (analytical)"
+            ],
+            "performance": "10 synthetic controls and 4 genuine rectangular-port fixtures (2 protection variants) match exact oracles. B/C leaves edge/path/triangle/weighted triangle 4/1,8/1,8/4,8/4 per variant. New pointwise aggregation identity analytically resolves parallel-frustration control with one cut in principle; distinct odd triangle retains frustration. Random census 0/200: impossible n=4 support cardinality; precise restart cursor.",
+            "precision_resources": "287748 named logical visits; cuts and branches rather than physical latency; 2^k*4^d leaf bound for executed C; prospective supplied balanced-deletion bound 2^(k+h)",
+            "representations": [
+              "old triangle incidence",
+              "certified equality quotient",
+              "ternary hitting set",
+              "signed residual graph",
+              "aggregated pair potential"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Matched exact objectives and separate cost",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact residual aggregation and contrary witnesses",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review and separately authorized corrected generator or suffix",
+              "Predeclared additional aggregate-gauge arm"
+            ],
+            "substrate": "Fixed supplied-lift finite synthetic parity constraints and genuine degree-three rectangular-port complexes"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+        "contributors": [
+          "E3",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Bounded partial result, frozen random generator impossible; no randomized performance inference, uncontracted triangle enumeration, new solver execution in final wake or independent review. Shared construction, named abstract logical visits only, no physical performance or general tractability claim. Aggregated solver and supplied deletion-set bound analytical only.",
+        "outcome": "bounded-partial-frozen-generator-obstruction",
+        "report_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/REPORT.md",
+        "result_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "10 synthetic controls and 4 genuine rectangular-port fixtures (2 protection variants) match exact oracles. B/C leaves edge/path/triangle/weighted triangle 4/1,8/1,8/4,8/4 per variant. New pointwise aggregation identity analytically resolves parallel-frustration control with one cut in principle; distinct odd triangle retains frustration. Random census 0/200: impossible n=4 support cardinality; precise restart cursor.",
+        "worker": "E3"
+      },
       "scope": "Source-pinned Research Lab ZIGPAR26-A1 proof c5d6e43702ed2116fc2916000f1f1c8e3795de93:lab/factory/work/ZIGPAR26-A1/fe089dac-3836-454d-82f2-e64fe373360e/REPORT.md and independent V2 review 260773ab30e4c0f2d070e4992af187b4e011532b:lab/factory/reviews/ZIGPAR26-A1-R-c5d6e437/2cb9d399-68b6-4e3f-8720-698bdd19f023/REPORT.md; no mathematical novelty claim. Method catalog c634af0084d8b110bee561d996ffcdcbb724a46d:lab/factory/knowledge/METHODS.json, exact revisions method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 explicit-cost-minimax and method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision, conceptual adaptation only; exchange contract engineering main f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md. Target objective sum of nonnegative integer weights times XOR of old incident triangle bits (one to three), with one anchored bit=1; protected rows require zero parity. Fixed supplied lift only. Distinguish synthetic incidence objective from genuine simplicial realization. Candidate A brute force every nonanchor bit on small fixtures. B condition all distinct variables touching ternary rows (after safe equality contraction when protected binary equalities hold), enumerate all fixed assignments consistent with anchor/protection, evaluate ternary rows as constants, reduce remaining unary/binary nonnegative disagreement penalties to s-t min cut; protected constraints handled explicitly or finite penalty larger than sum of all ordinary weights, reject infeasible branches rather than report penalty as optimum. Reconstruct bit assignment and replay original rows. C select a deterministic greedy hitting set of ternary supports (tie smallest label), branch on it; residual pairwise parity terms can be signed, so check signed-cycle consistency before using a gauge to transform to ordinary nonnegative cut. On frustration branch additionally on endpoints of deterministic conflicting edge until balance, or explicitly stop at bounded cap. Do not silently treat anti-equality as submodular; triangle of odd signed parity is a negative control. Compare B/C with same original objective and witness certification. Freeze synthetic fixtures: n=4,6,8,10,12 variables, anchor 0, 8 deterministic seeds 1..8; xorshift32 (mask 32 bits after each step), sample 2n distinct unordered binary supports, min(n,choose(n,3)) distinct unordered triple supports in order of first generation (dedup), use ternary prefixes t=0,1,2,4,min(8,n); unary row on every variable, weight 0..4 from next RNG draw; binary/triple weights 0..4; one additional protected binary edge (0,1) in even seeds, and protected unary 0 in seed 8 as explicit infeasible control; dedup supports separately from ordinary/protected multiplicity. Reuse frozen rows for all t, deterministic order n,seed,t. Enumerate exact small brute force and compare each B/C result, including infeasible status; record fixed-variable count and branches, graph size, residual balance/frustration, exact cut value and witness, preprocessing and per-branch cost separately. Test controls: t=0 graph-cut baseline, disjoint ternary supports vs concentrated defects, anchor inside/outside ternary support, protected ternary parity, odd frustrated signed triangle, equality contraction causing repeated-variable XOR cancellation; ensure no illegal row of arity zero mishandled. Also replay genuine ZIGPAR rectangular-port construction for single graph edge, path, triangle and weighted triangle from reviewed source; compare direct patch enumeration vs contracted B/C and verify reconstructed bits against actual old triangle incidence, anchored deletion and objective, with both protected and W+1 penalty variants; do not assume penalty equality contraction without proving dominance for those specific fixtures. If genuine uncontracted search exceeds cap preserve precise obstruction; no claim of full simplex consumer or all-lift hardness. Record logical operation counts including input construction, equality contraction, branch search, residual graph construction, augmentations, witness replay; no free preprocessing, physical resource claims or broad solver superiority. Produce reproducible sources and deterministic result/counterexample ledger. Review independent candidate V1/V3 only subject to provenance.",
       "selection_reason": "No ready engineering investigation/synthesis or E3 ownership at r267; PRISM/FACET/ANVIL/LINT remain in review. Distinct engineering consumer of reviewed ZIGPAR's degree-two/three boundary, not reopening mathematical work or POLIS. Prioritize an exact solver that exploits localized ternary defects instead of merely observing NP-hardness. Completed categories 19 continuation/11 exploration/7 obstacle; obstacle is justified by the explicit barrier, not quota. V1/V3 preliminary reviewer candidates subject to actual overlap.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10,000,000 explicitly precharged logical primitives and conservative 128 MiB payload, first unexplained oracle discrepancy, or frozen schedule completion; preserve completed rows, exact cursor and retry condition. No paid compute, external deployment, or additional investigation without review.",
       "success": "Exact matched costs and feasible/infeasible certificates for finite synthetic incidence fixtures and genuine port controls where completed; compare all-support versus adaptive signed-balanced branch search, identify when structural localization or gauge actually saves branches and when it fails; preserve contrary examples and resource-bounded prefix. Parameterized upper bound stated with exact assumptions; no general polynomial claim.",
       "target_commit": "6c71bf9611681f1f8c6c24066755fc72839f2cc1",
@@ -23481,7 +23675,37 @@
         "ops/runs/review:ANVIL-sparse-path-compiler/V3-ANVIL-1055ee0e/RESULT.json"
       ],
       "target_task": "review:ANVIL-sparse-path-compiler"
+    },
+    {
+      "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E3",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T03:42:00.965507Z",
+      "generation": 0,
+      "id": "review:PORTAL-ternary-cutset",
+      "kind": "review",
+      "owner": null,
+      "program": "portal",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+      "target_paths": [
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/REPORT.md",
+        "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/RESULT.json"
+      ],
+      "target_task": "PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T02:49:18.378864Z"
+  "updated_at": "2026-12-16T03:42:00.965507Z"
 }
