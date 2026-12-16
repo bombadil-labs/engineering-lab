@@ -3865,5 +3865,68 @@
     "source_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
     "source_task": "PORTAL-ternary-cutset",
     "substrate": "Fixed supplied-lift finite synthetic parity constraints and genuine degree-three rectangular-port complexes"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:PRISM-root-policy-frontier/E2-PRISM-root-synthesis-retry-r290-20261216/REPORT.md"
+    ],
+    "dependencies": [
+      "exact transition oracle",
+      "fixed interface",
+      "independent coverage"
+    ],
+    "desired_capability": "Root-specific exact fault-tolerant diagnosis with minimum total cost at fixed optimal physical observation depth",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "Greedy ties exact local raw live in all 37 matched prefix roots but six tie-aligned suffix gaps at masks 104,105,106,108,120,232 (14 vs 13).",
+      "Greedy uses 14 fewer terminal entries than exact local at equal live count on aggregate prefix. Slack adds 37 vs greedy and 23 vs local; sufficiently expensive terminals reverse the apparent advantage.",
+      "No live quotient mergers; 80 author rows uncompleted; selected witness quotient is not globally minimal."
+    ],
+    "id": "PRISM-root-policy-frontier",
+    "limitations": "Analytical synthesis of reviewed finite prefix, not a new experiment or review. Aggregate fixed-entry sensitivity only, not per-interface or true bit costs. 80 author interfaces unresolved; six suffix greedy counterexamples independently observed; no live quotient mergers; failed 3M run unavailable, no physical latency/RSS. Scheduler get 404; alternative registration verified; physical invocation ID unavailable. Initial Engineering exchange path 404 corrected.",
+    "observation_control": "at most one adversarial response flip; repeated probes; optimum depth five for 37 matched roots",
+    "obstacles": [
+      "all V1,V2,V3 in inherited contributor set",
+      "80 author interfaces unresolved",
+      "no actual bit-priced optimum"
+    ],
+    "operations": [
+      "minimax",
+      "union frontier DP",
+      "joint action selection",
+      "labelled replay",
+      "weighted cost sensitivity"
+    ],
+    "performance": "Independently upheld 82/82 rows; slack 483 vs greedy/local 518 raw live, terminal counts 333 vs 296/310. Equal-price total probe+child+terminal 1782 vs 1850/1864; 37 init entries each.",
+    "precision_resources": "Fixed per-entry costs only; compilation, verification, memory and latency separate, physical values unknown.",
+    "representations": [
+      "exact two masks",
+      "public-budget frontier",
+      "partial-union mask",
+      "labelled controller table"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Exact summary collision applies only to declared target/domain; frontier dedup is raw objective-specific.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      },
+      {
+        "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Explicit cost minimax: price terminal storage, transitions, init, synthesis and verification separately.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      }
+    ],
+    "retry_conditions": [
+      "Director-authorized independently eligible reviewer for the exact continuation, with preserved E1/E2/E3/V1/V2/V3 history and explicit material-contribution adjudication or separately authorized reviewer; then fresh gateway admission and bounded storage-priced comparison. No standing candidate under current exact policy."
+    ],
+    "review_verdict": null,
+    "source_commit": "94958c2270be2e26335b3f491ad32e1a123502cb",
+    "source_task": "synthesis:review:PRISM-root-policy-frontier",
+    "substrate": "finite four-label nondestructive binary probe interface"
   }
 ]
