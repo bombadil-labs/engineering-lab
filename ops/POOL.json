@@ -3735,6 +3735,64 @@
       "source_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
       "source_task": "FACET-minimal-access-augmentation",
       "substrate": "Known nonunit labelled affine group-law fibers n=8,16,32,64"
+    },
+    {
+      "demonstrations": [
+        "15240818edc4c49bf0e14d581ca536983319a6a0:ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/REPORT.md"
+      ],
+      "dependencies": [
+        "retained exact integer matrix",
+        "fixed ambient lattice",
+        "exact arithmetic",
+        "independent review"
+      ],
+      "desired_capability": "Exact arithmetic reachability and constructive witness under workload-sensitive representation choice",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Gram or rational span misses arithmetic",
+        "bounded box changes feasibility",
+        "cost ranking depends on contract, alternative and weights",
+        "residue enumeration scales with determinant"
+      ],
+      "id": "LINT-01-integer-reachability",
+      "limitations": "Reviewed finite partial evidence; new comparator analytical only; no physical or general-dimension claim.",
+      "observation_control": "Identical decision and explicit witness contract; fixed matrix, varying target and prefix; separate audit",
+      "obstacles": [
+        "1431 original matrices and 11 controls omitted",
+        "symmetric ledger and CRT comparison unexecuted",
+        "sole preliminary reviewer V2"
+      ],
+      "operations": [
+        "integer membership",
+        "basis compilation",
+        "witness construction and replay",
+        "prospective congruence intersection"
+      ],
+      "performance": "Reviewed 2450 matched and 44933 suffix decisions; C/D matched strict wins 0/50, 5/50, 50/50 at 1/7/49 under two tested count weightings; unmatched marginal aggregate reverses.",
+      "precision_resources": "Prior logical ledgers overlap and access charges asymmetric; proposed disjoint cost vector, no physical RSS/latency.",
+      "representations": [
+        "rational span",
+        "rank/minor gcd",
+        "tracked triangular integer basis",
+        "direct Cramer residue scan",
+        "prospective direct linear congruences and CRT"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Retained exact matrix enables arithmetic certification; tracked basis and direct congruence solving are distinct constructive routes. Compare matched output and declared cost vector.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+        }
+      ],
+      "retry_conditions": [
+        "Fresh bounded admission and actual independent review; separate census admission if justified."
+      ],
+      "review_verdict": null,
+      "source_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
+      "source_task": "synthesis:review:LINT-matched-construction",
+      "substrate": "Fixed labelled 2D integer outputs and two or three actuators, unbounded signed coefficients"
     }
   ],
   "events": [
@@ -6437,6 +6495,16 @@
       "task_id": "synthesis:review:LINT-matched-construction",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T01:05:00.385285Z",
+      "id": "E1-complete-LINT-matched-synthesis-r270-20261216",
+      "revision": 271,
+      "source_commit": "70a3a05b8ae9b182d72f160ec85bdf58064e3f81",
+      "source_path": "ops/commands/E1-complete-LINT-matched-synthesis-r270-20261216.json",
+      "task_id": "synthesis:review:LINT-matched-construction",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -7348,6 +7416,22 @@
       "revision": 255,
       "schema": "engineering-receipt-v1",
       "source_commit": "bd7008d4f1c2a0c8075046f33c3986d2e2cf58e6",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LINT-matched-synthesis-r270-20261216": {
+      "command_blob": "dc096a8490183e3d1fe705059469cdd4f6cd7b1f",
+      "fingerprint": "09d6326c7374f6ed90d922cef04f87f1394ce81d980ff8b7af81745d2ee95bb0",
+      "id": "E1-complete-LINT-matched-synthesis-r270-20261216",
+      "recorded_at": "2026-12-16T01:05:00.385285Z",
+      "response": {
+        "result_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
+        "status": "completed",
+        "task_id": "synthesis:review:LINT-matched-construction"
+      },
+      "revision": 271,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "70a3a05b8ae9b182d72f160ec85bdf58064e3f81",
       "status": "accepted",
       "worker": "E1"
     },
@@ -12241,7 +12325,7 @@
       "worker": "V3"
     }
   },
-  "revision": 270,
+  "revision": 271,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22631,8 +22715,20 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LINT-matched-synthesis-r269-20261216",
+          "claimed_at": "2026-12-16T01:02:38.251970Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T01:05:00.385285Z",
+          "expires_at": "2026-12-16T02:32:38.251970Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:02:38.251970Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T01:05:00.385285Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -22646,19 +22742,90 @@
       "generation": 1,
       "id": "synthesis:review:LINT-matched-construction",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-LINT-matched-synthesis-r269-20261216",
-        "claimed_at": "2026-12-16T01:02:38.251970Z",
-        "expires_at": "2026-12-16T02:32:38.251970Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T01:02:38.251970Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T01:05:00.385285Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "15240818edc4c49bf0e14d581ca536983319a6a0:ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/REPORT.md"
+            ],
+            "dependencies": [
+              "retained exact integer matrix",
+              "fixed ambient lattice",
+              "exact arithmetic",
+              "independent review"
+            ],
+            "desired_capability": "Exact arithmetic reachability and constructive witness under workload-sensitive representation choice",
+            "failure_modes": [
+              "Gram or rational span misses arithmetic",
+              "bounded box changes feasibility",
+              "cost ranking depends on contract, alternative and weights",
+              "residue enumeration scales with determinant"
+            ],
+            "id": "LINT-01-integer-reachability",
+            "limitations": "Reviewed finite partial evidence; new comparator analytical only; no physical or general-dimension claim.",
+            "observation_control": "Identical decision and explicit witness contract; fixed matrix, varying target and prefix; separate audit",
+            "obstacles": [
+              "1431 original matrices and 11 controls omitted",
+              "symmetric ledger and CRT comparison unexecuted",
+              "sole preliminary reviewer V2"
+            ],
+            "operations": [
+              "integer membership",
+              "basis compilation",
+              "witness construction and replay",
+              "prospective congruence intersection"
+            ],
+            "performance": "Reviewed 2450 matched and 44933 suffix decisions; C/D matched strict wins 0/50, 5/50, 50/50 at 1/7/49 under two tested count weightings; unmatched marginal aggregate reverses.",
+            "precision_resources": "Prior logical ledgers overlap and access charges asymmetric; proposed disjoint cost vector, no physical RSS/latency.",
+            "representations": [
+              "rational span",
+              "rank/minor gcd",
+              "tracked triangular integer basis",
+              "direct Cramer residue scan",
+              "prospective direct linear congruences and CRT"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Retained exact matrix enables arithmetic certification; tracked basis and direct congruence solving are distinct constructive routes. Compare matched output and declared cost vector.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+              }
+            ],
+            "retry_conditions": [
+              "Fresh bounded admission and actual independent review; separate census admission if justified."
+            ],
+            "substrate": "Fixed labelled 2D integer outputs and two or three actuators, unbounded signed coefficients"
+          }
+        ],
+        "category": "continuation",
+        "commit": "edbd514db43f57fce4067f73a96cc94971bef655",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "V1",
+          "V3",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Do not expand the census merely for coverage: independently reproduced correctness and weight-sensitive economics call for a stronger one-shot comparator and disjoint symmetric cost vectors. Omitted original census remains separate debt.",
+        "limitations": "Synthesis and analytical prospective comparator only; no new numerical experiment. Original 1431 matrices and 11 box controls remain; prior sample overlaps census. Prior ledgers heterogeneous and incomplete; no physical performance, optimal solver, general dimension, or bounded-actuation guarantee. V2 only preliminary standing reviewer.",
+        "outcome": "reviewed-finite-evidence-preserved-stronger-matched-baseline-frozen",
+        "report_path": "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "V3 narrowed LINT: exact matched and suffix feasibility/certificates hold; matched C/D crossover direction survives two weightings, but marginal unmatched C/B advantage reverses. Freeze direct congruence/CRT competitor and disjoint symmetric cost-vector comparison.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "15240818edc4c49bf0e14d581ca536983319a6a0",
@@ -22667,7 +22834,38 @@
         "ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/RESULT.json"
       ],
       "target_task": "review:LINT-matched-construction"
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "V1",
+        "V3",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T01:05:00.385285Z",
+      "generation": 0,
+      "id": "LINT-congruence-cost-frontier",
+      "kind": "investigation",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0:ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/{REPORT.md,RESULT.json}, original frozen proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b and this synthesis. Preserve prior evidence and reviewer credit. Question: does retained tracked-basis compilation still amortize against a stronger direct constructive algorithm with a symmetric, disjoint abstract cost ledger? Compare C tracked triangular integer basis, D original exact on-demand Cramer residue scan, E direct on-demand linear congruences plus generalized CRT. All three receive the identical original labelled 2x3 A and target, return the same decision plus three signed integer coefficients on positive, replay A*z=b under one common verifier; no requirement of identical witnesses. C compiles once and checks both lattice inclusions; D/E do not retain matrix-specific state between queries. E chooses same lexicographically first independent pair i,j and k, d=det(ai,aj), m=abs(d). Solve det(ak,aj)*t=det(b,aj) mod m and det(ai,ak)*t=det(ai,b) mod m. Each equation a*t=c mod m: g=gcd(a,m); if g does not divide c reject; reduce to modulus m/g and use extended gcd inverse (modulus 1 is unrestricted class). Intersect t=r1 mod m1 and t=r2 mod m2: h=gcd(m1,m2), reject if h does not divide r2-r1; otherwise solve (m1/h)*s=(r2-r1)/h mod (m2/h) and choose t=r1+m1*s normalized modulo lcm(m1,m2). Then Cramer quotients of b-t*ak by signed d yield i,j; k=t. No enumeration of determinant residues in E. Rank 1 use same on-demand primitive-line or row-Bezout oracle as D, rank 0 zero target only. Prove correctness and independently verify every positive witness; use original exact determinantal membership B as a checking oracle, not a constructive cost comparator, and record its separate audit charges. Freeze original width-three construction from matched.js, first 50 indices floor(j*3124/49), then 50 omitted-range indices 1694+floor(j*1430/49), j=0..49 (retain duplicates only as separately labelled workloads; do not add to original census). Every matrix all 49 targets in original order and compare every query prefix 1..49; report per-matrix and aggregate crossover, later reversals, rank/positive fraction and determinant size. Store per-target decision string, per-method exact coefficient vector or null, stage cost vectors and input index. Controls after the two samples: rank-zero A all zero, rank-one A=[(2,0),(4,0),(0,0)], rank-two A=[(2,0),(0,2),(1,1)] with targets (0,1),(1,1), and A=[(m,0),(0,m+1),(1,1)] with m=2,8,32,64 and b=(0,1),(0,0); separate cold one-query controls, not merged with census. In the last family lexicographic pair determinant m(m+1), first nonnegative feasible t=m^2 for b=(0,1); tests avoidable residue search. Explicit symmetric disjoint ledger: exactly one charge for each executed algorithmic integer add/sub/mul/exact div/mod/negation/abs, comparison or Boolean test, indexed array/record read, indexed array/record write, and emitted output scalar; count loop index increment/comparison and actual short-circuit tests, no determinant/gcd/iteration composite charges, no implicit tuple reads/writes or flat basis reads. Exclude scalar local register moves, call/return/branch dispatch, allocation headers, fixture creation and report aggregation uniformly; explain this is an abstract logical model, not full machine instructions. Use wrapped operations or auditable explicit pseudo-instructions, separate setup, inclusion-certificate, query/decision, witness construction, output, witness replay and audit; log complete cost vector per method and prefix, compare equal outputs under all-unit weights and arithmetic-only/read-write-only projections, no claim of model-independent scalar cost. For alternative output contracts report separately or omit. Retain operand bit lengths and logical payload; exact integer safety via BigInt or checked safe integers. Freeze precharge and stop before 10M total charged units (including audit) or 128 MiB logical payload or inability to bound; first unresolved mismatch stops with exact row, otherwise preserve completed prefix and next cursor. No paid compute, no physical latency or RSS inference. Original omitted 1431 matrices and 11 box controls remain explicit separate debt, not retrospectively discharged by new sample; do not spend this checkpoint simply expanding B/C census. V2 sole preliminary standing review candidate, subject to actual overlap and fresh admission; do not recruit or assume coverage. Method pin method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0 at 98988c2cc8114daefe690f61e7797b3b4ed64d63, definition 476c69529041663d901384ba968f04acf590a9aa.",
+      "status": "ready",
+      "stop": "Hard precharge 10M charged logical primitives total including audit and 128 MiB logical payload or inability to bound, first unresolved mismatch or frozen schedule completion; no paid compute or physical performance claims.",
+      "success": "Exact matched C/D/E constructive decisions and replayed witnesses, independent B decision check, per-target durable rows and disjoint staged cost vectors, per-prefix crossover and counterevidence on frozen samples/controls; precise partial cursor or blocker.",
+      "target_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
+      "target_paths": [
+        "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/REPORT.md",
+        "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-16T01:02:38.251970Z"
+  "updated_at": "2026-12-16T01:05:00.385285Z"
 }
