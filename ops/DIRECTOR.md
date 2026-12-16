@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T23:25:27.565247Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 384
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d16ce93c14b6f84096b5f401ce468eb035cd91c5/ops/POOL.json)
+Observed: 2026-12-16T23:28:07.000898Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 385
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/00ede1b8ec9e836ee7d9117e316bf214be8f5d91/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 57h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MIRROR-locality-amortization-frontier | running / 4h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MIRROR-locality-amortization-frontier | ready / 4h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SPAN-quadratic-inverse-encoding | running / 1h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact defini |
 | review:ANCHOR-stationary-retraction | ready / 1h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | REED-reciprocal-read-frontier | running / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Research catalog bombadil-labs/research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b; exact definition d135903c864659e5b5fdf23fbf5fdeee288cf8ca |
@@ -17,6 +17,7 @@ Observed: 2026-12-16T23:25:27.565247Z · trusted main f31a654414f57c1e18659fa218
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
+- [review:MIRROR-locality-amortization-frontier](https://github.com/bombadil-labs/engineering-lab/commit/99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3) — V1
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
@@ -34,13 +35,13 @@ Contributor screen only. Check both queues, holds and actual independence before
 ## Review economics
 Review requests: 49; completed verdicts: {'inconclusive': 4, 'upheld': 32, 'narrowed': 10}.
 Ready to winning admission: 44.9 min median (n=46); winning admission to accepted verdict: 57.2 min median (n=46).
-Fenced review attempts: 2.
+Fenced review attempts: 3.
 Ready reviews with no standing candidate: 1.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 146, 'complete': 138, 'propose': 22, 'recover': 4, 'checkpoint': 73, 'recover_complete': 1}.
+Accepted command counts: {'claim': 146, 'complete': 138, 'propose': 22, 'recover': 5, 'checkpoint': 73, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 16, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
