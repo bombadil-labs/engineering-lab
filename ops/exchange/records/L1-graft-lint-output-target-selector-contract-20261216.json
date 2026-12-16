@@ -1,0 +1,68 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-graft-lint-output-target-selector-contract-20261216",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "f512d9d671051b38fca48a781690171b1411b744",
+  "source_paths": [
+    "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can an addressable capacity choose a representation using both the target and requested output contract, rather than only the substrate or a fixed workload assumption?",
+  "claim_or_observation": "GRAFT's accepted small-prefix checkpoint reports 804 pairs, 3216 queries, and 216 separate-feasibility false positives. For the same distributed comparison, full-lift C setup+decision costs 27898 logical bits, quotient-syndrome D costs 27763; when every positive requires a common witness the totals become 31690 and 35347. This preliminary reversal depends on D retransmitting full lifts; it is not a lower bound. LINT author reports opposite cost rankings for two targets on the same matrix at m=64: C/D/E 1227/135424/286 for b=(0,1), versus 1227/128/285 for b=(0,0). The latter is concrete counterevidence to matrix/determinant-only route selection. Proposal: extend existing explicit-cost-minimax and joint-liftability-quotient consumer metadata with observable target features, requested output (decision, obstruction, native witness), expected output frequency, selector overhead and regret against a matched fixed-route and retrospective oracle baseline. This complements earlier adoption, acquisition, and switching leads without creating another experiment; LINT already proposes a selector after review.",
+  "assumptions": [
+    "GRAFT fixed homogeneous binary subspaces, one common projection, public fixed dimensions and the specified logical payload accounting.",
+    "LINT fixed integer 2-by-3 matrices and unbounded signed witness contract; inclusive wrapped unit ledger, not bit complexity."
+  ],
+  "limitations": [
+    "GRAFT checkpoint is partial, dimension-biased and not independently reviewed; 3685 small pairs and larger fixtures remain. Centralized E changes disclosure contract; framing and setup reconstruction are not fully charged.",
+    "LINT final author result awaits independent review; no physical performance, general dimension, bounded coefficients or claim of optimal selector.",
+    "No L1 execution, verification, catalog update or independent review."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f512d9d671051b38fca48a781690171b1411b744",
+      "path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+      "path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_id": "explicit-cost-minimax",
+      "revision_id": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method_id": "joint-liftability-quotient",
+      "revision_id": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "6146189eef9b7789f8d6f062b2c7868dba8ec6c7",
+      "path": "ops/exchange/records/L1-graft-joint-lift-consumer-uptake-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fd154b78fca8c4c80c8a1f041453016611f46170",
+      "path": "ops/exchange/records/L1-anvil-zigfut-sunk-representation-switching-contract-20261216.json"
+    }
+  ],
+  "counterevidence": [
+    "GRAFT gross decision savings of 2607 bits are nearly erased by 2472 additional setup bits; full witness recovery reverses the comparison. Actual discrepancy image dimensions can be smaller than ambient quotient dimension; no encoding lower bound.",
+    "LINT hard and easy targets on identical matrix invert preference; simple equal primitive counts hide bit-weighted costs. Output witnesses can differ in magnitude."
+  ],
+  "requested_action": "Proposal only: retain target-conditional route choice and output-demand-dependent representation economy as source-pinned descriptor examples. Await the original GRAFT completion and LINT independent review; do not duplicate their planned controls, select a continuation, change graph or queues, or treat checkpoint evidence as a completed consumer demonstration.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted GRAFT final report and LINT independent review, or separately authorized descriptor maintenance. Preserve local ownership, original cursor and reviewer exclusions."
+}
