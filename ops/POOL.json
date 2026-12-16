@@ -7696,6 +7696,16 @@
       "task_id": "review:GRAFT-joint-lift-interface",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-16T15:42:38.514098Z",
+      "id": "E3-checkpoint-MIRROR-conjugates-r333-20261216",
+      "revision": 334,
+      "source_commit": "8ceabf2a2c9af7681110327c3c51e51a4ceced9c",
+      "source_path": "ops/commands/E3-checkpoint-MIRROR-conjugates-r333-20261216.json",
+      "task_id": "MIRROR-native-reversal",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -10925,6 +10935,43 @@
       "revision": 311,
       "schema": "engineering-receipt-v1",
       "source_commit": "97cfed5f00c4fcb9c7c8b966320c8547fc843932",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-checkpoint-MIRROR-conjugates-r333-20261216": {
+      "command_blob": "40f33097feeb5e9402443bcc4bb89da2ecbe3f48",
+      "fingerprint": "e902ad602a0a53187663299439d6dd2c3d3008dc5a21c2bb340e532c728bafc5",
+      "id": "E3-checkpoint-MIRROR-conjugates-r333-20261216",
+      "recorded_at": "2026-12-16T15:42:38.514098Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-MIRROR-r325-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/GLUE-CHECKPOINT.md",
+              "commit": "58675f68100fc12fe992630f26a78ced515f1744"
+            },
+            {
+              "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/LIFT-CHECKPOINT.md",
+              "commit": "01f806e81b4c2f0c827a54626f36fa82875efd68"
+            },
+            {
+              "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/CONJUGATE-CHECKPOINT.md",
+              "commit": "10b53c198c1e71db2347cb4cba101b8c9d60370a"
+            }
+          ],
+          "claimed_at": "2026-12-16T13:47:36.113630Z",
+          "expires_at": "2026-12-16T17:12:38.514098Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T15:42:38.514098Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "MIRROR-native-reversal"
+      },
+      "revision": 334,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8ceabf2a2c9af7681110327c3c51e51a4ceced9c",
       "status": "accepted",
       "worker": "E3"
     },
@@ -15084,7 +15131,7 @@
       "worker": "V3"
     }
   },
-  "revision": 333,
+  "revision": 334,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27228,12 +27275,16 @@
           {
             "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/LIFT-CHECKPOINT.md",
             "commit": "01f806e81b4c2f0c827a54626f36fa82875efd68"
+          },
+          {
+            "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/CONJUGATE-CHECKPOINT.md",
+            "commit": "10b53c198c1e71db2347cb4cba101b8c9d60370a"
           }
         ],
         "claimed_at": "2026-12-16T13:47:36.113630Z",
-        "expires_at": "2026-12-16T16:12:14.750139Z",
+        "expires_at": "2026-12-16T17:12:38.514098Z",
         "generation": 1,
-        "progress_at": "2026-12-16T14:42:14.750139Z",
+        "progress_at": "2026-12-16T15:42:38.514098Z",
         "worker": "E3"
       },
       "program": "mirror",
@@ -27250,5 +27301,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T15:37:46.175799Z"
+  "updated_at": "2026-12-16T15:42:38.514098Z"
 }
