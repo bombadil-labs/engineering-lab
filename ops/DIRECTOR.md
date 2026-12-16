@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T11:41:08.937894Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 316
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/117e2eaaa8b2d11d72372d1b4751bd5348a9985e/ops/POOL.json)
+Observed: 2026-12-16T12:11:20.776259Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 317
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/093c6eb04045e6fc19cb7e7f33d7e3f19ef0296b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 45h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PORTAL-corrected-aggregate-cutset | running / 5h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Use exact reviewed author b67144827f2500d5d341cb1e221e2a6a094319ca:ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/{REPORT.md,RESULT.json,portal-controls.js,portal-controls.json,portal-geometry.js,portal-geometry.json}, review e426522dcb5647d1 |
-| synthesis:review:LINT-congruence-cost-frontier | ready / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:LINT-congruence-cost-frontier | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:GRAFT-joint-lift-interface | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 123, 'complete': 118, 'propose': 16, 'recover': 3, 'checkpoint': 55, 'recover_complete': 1}.
+Accepted command counts: {'claim': 124, 'complete': 118, 'propose': 16, 'recover': 3, 'checkpoint': 55, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 12, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
