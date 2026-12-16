@@ -6407,6 +6407,16 @@
       "task_id": "FACET-minimal-access-augmentation",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T00:42:48.048040Z",
+      "id": "E3-propose-PORTAL-ternary-cutset-r267-20261216",
+      "revision": 268,
+      "source_commit": "6c71bf9611681f1f8c6c24066755fc72839f2cc1",
+      "source_path": "ops/commands/E3-propose-PORTAL-ternary-cutset-r267-20261216.json",
+      "task_id": "PORTAL-ternary-cutset",
+      "type": "propose",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -9756,6 +9766,21 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-propose-PORTAL-ternary-cutset-r267-20261216": {
+      "command_blob": "a8cf348a16b55d3773a474b94194433dfb69d90c",
+      "fingerprint": "bdf007566dd902c9b51919f0fcf1c04e6d77b94aa290b3ec1435c95ab4c1feeb",
+      "id": "E3-propose-PORTAL-ternary-cutset-r267-20261216",
+      "recorded_at": "2026-12-16T00:42:48.048040Z",
+      "response": {
+        "status": "ready",
+        "task_id": "PORTAL-ternary-cutset"
+      },
+      "revision": 268,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6c71bf9611681f1f8c6c24066755fc72839f2cc1",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-propose-SPLICE-guarded-kernel-r141-20261215": {
       "command_blob": "d8868d50ad6c0de9fd7a0653d5cd985bf4c2349a",
       "fingerprint": "ef28992fa08672bb87b70d69b56660bf5e58b0f523010a4e50f9d29bcc11a163",
@@ -12157,7 +12182,7 @@
       "worker": "V3"
     }
   },
-  "revision": 267,
+  "revision": 268,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22487,7 +22512,36 @@
         "ops/runs/FACET-minimal-access-augmentation/E2-FACET-augmentation-r265-20261216/RESULT.json"
       ],
       "target_task": "FACET-minimal-access-augmentation"
+    },
+    {
+      "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E3",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T00:42:48.048040Z",
+      "generation": 0,
+      "id": "PORTAL-ternary-cutset",
+      "kind": "investigation",
+      "owner": null,
+      "program": "portal",
+      "recovery": [],
+      "result": null,
+      "scope": "Source-pinned Research Lab ZIGPAR26-A1 proof c5d6e43702ed2116fc2916000f1f1c8e3795de93:lab/factory/work/ZIGPAR26-A1/fe089dac-3836-454d-82f2-e64fe373360e/REPORT.md and independent V2 review 260773ab30e4c0f2d070e4992af187b4e011532b:lab/factory/reviews/ZIGPAR26-A1-R-c5d6e437/2cb9d399-68b6-4e3f-8720-698bdd19f023/REPORT.md; no mathematical novelty claim. Method catalog c634af0084d8b110bee561d996ffcdcbb724a46d:lab/factory/knowledge/METHODS.json, exact revisions method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9 explicit-cost-minimax and method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision, conceptual adaptation only; exchange contract engineering main f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md. Target objective sum of nonnegative integer weights times XOR of old incident triangle bits (one to three), with one anchored bit=1; protected rows require zero parity. Fixed supplied lift only. Distinguish synthetic incidence objective from genuine simplicial realization. Candidate A brute force every nonanchor bit on small fixtures. B condition all distinct variables touching ternary rows (after safe equality contraction when protected binary equalities hold), enumerate all fixed assignments consistent with anchor/protection, evaluate ternary rows as constants, reduce remaining unary/binary nonnegative disagreement penalties to s-t min cut; protected constraints handled explicitly or finite penalty larger than sum of all ordinary weights, reject infeasible branches rather than report penalty as optimum. Reconstruct bit assignment and replay original rows. C select a deterministic greedy hitting set of ternary supports (tie smallest label), branch on it; residual pairwise parity terms can be signed, so check signed-cycle consistency before using a gauge to transform to ordinary nonnegative cut. On frustration branch additionally on endpoints of deterministic conflicting edge until balance, or explicitly stop at bounded cap. Do not silently treat anti-equality as submodular; triangle of odd signed parity is a negative control. Compare B/C with same original objective and witness certification. Freeze synthetic fixtures: n=4,6,8,10,12 variables, anchor 0, 8 deterministic seeds 1..8; xorshift32 (mask 32 bits after each step), sample 2n distinct unordered binary supports, min(n,choose(n,3)) distinct unordered triple supports in order of first generation (dedup), use ternary prefixes t=0,1,2,4,min(8,n); unary row on every variable, weight 0..4 from next RNG draw; binary/triple weights 0..4; one additional protected binary edge (0,1) in even seeds, and protected unary 0 in seed 8 as explicit infeasible control; dedup supports separately from ordinary/protected multiplicity. Reuse frozen rows for all t, deterministic order n,seed,t. Enumerate exact small brute force and compare each B/C result, including infeasible status; record fixed-variable count and branches, graph size, residual balance/frustration, exact cut value and witness, preprocessing and per-branch cost separately. Test controls: t=0 graph-cut baseline, disjoint ternary supports vs concentrated defects, anchor inside/outside ternary support, protected ternary parity, odd frustrated signed triangle, equality contraction causing repeated-variable XOR cancellation; ensure no illegal row of arity zero mishandled. Also replay genuine ZIGPAR rectangular-port construction for single graph edge, path, triangle and weighted triangle from reviewed source; compare direct patch enumeration vs contracted B/C and verify reconstructed bits against actual old triangle incidence, anchored deletion and objective, with both protected and W+1 penalty variants; do not assume penalty equality contraction without proving dominance for those specific fixtures. If genuine uncontracted search exceeds cap preserve precise obstruction; no claim of full simplex consumer or all-lift hardness. Record logical operation counts including input construction, equality contraction, branch search, residual graph construction, augmentations, witness replay; no free preprocessing, physical resource claims or broad solver superiority. Produce reproducible sources and deterministic result/counterexample ledger. Review independent candidate V1/V3 only subject to provenance.",
+      "selection_reason": "No ready engineering investigation/synthesis or E3 ownership at r267; PRISM/FACET/ANVIL/LINT remain in review. Distinct engineering consumer of reviewed ZIGPAR's degree-two/three boundary, not reopening mathematical work or POLIS. Prioritize an exact solver that exploits localized ternary defects instead of merely observing NP-hardness. Completed categories 19 continuation/11 exploration/7 obstacle; obstacle is justified by the explicit barrier, not quota. V1/V3 preliminary reviewer candidates subject to actual overlap.",
+      "status": "ready",
+      "stop": "Hard cumulative 10,000,000 explicitly precharged logical primitives and conservative 128 MiB payload, first unexplained oracle discrepancy, or frozen schedule completion; preserve completed rows, exact cursor and retry condition. No paid compute, external deployment, or additional investigation without review.",
+      "success": "Exact matched costs and feasible/infeasible certificates for finite synthetic incidence fixtures and genuine port controls where completed; compare all-support versus adaptive signed-balanced branch search, identify when structural localization or gauge actually saves branches and when it fails; preserve contrary examples and resource-bounded prefix. Parameterized upper bound stated with exact assumptions; no general polynomial claim.",
+      "target_commit": "6c71bf9611681f1f8c6c24066755fc72839f2cc1",
+      "target_paths": [
+        "ops/commands/E3-propose-PORTAL-ternary-cutset-r267-20261216.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-16T00:26:54.128107Z"
+  "updated_at": "2026-12-16T00:42:48.048040Z"
 }
