@@ -1,0 +1,192 @@
+{
+  "task_id": "review:MIRROR-native-reversal",
+  "attempt_id": "V3-MIRROR-bbef17bf",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "b524abe8e76067e144114248315393963e2e196d",
+  "reviewed_target_commit": "b524abe8e76067e144114248315393963e2e196d",
+  "contributors": [
+    "E2",
+    "E3",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Independent divisibility tests and bounded lift enumeration matched all eight fixture classifications and recorded H minima. Independent cyclic replay matched all 434 completed-case sandwich outputs and 149 roundtrips, plus one comparison on the partial case.",
+  "outcome": "Feasibility and bounded objective upheld. First-to-selected savings on block1 coexist with higher cost than direct inversion.",
+  "limitations": "149/648 target cyclic cases complete across two fixtures. The exponent window and H-only objective bound the selection claim. Weight and primitive counts do not establish physical performance or measured RSS.",
+  "evidence_class": "Staged algebraic reconstruction of the triangular controls; independent implementation of the all-fixture divisibility and bounded-weight test and finite cyclic replay; target source and ledger inspection.",
+  "commands_executed": [
+    "Prior checkpoint executed the documented Python unit count and weak-only impulse checks.",
+    "Executed audit(glue,lifts,conjugates,cyclic) and replayPrefix(lifts,conjugates,cyclic) in local V8 on the four frozen outputs. The Node wrapper is supplied for replay."
+  ],
+  "replay_paths": [
+    "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RECONSTRUCTION.md",
+    "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/audit.cjs",
+    "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/glue-prefix.json",
+    "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/lift-prefix.json",
+    "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/conjugate-prefix.json",
+    "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/cyclic-prefix.json"
+  ],
+  "resource_cost": "Local bounded JavaScript audit and previous Python control. Target uses 10,000,000 cumulative logical visits, including the 61,998 partial row. Reviewer work is outside that ledger. No paid compute.",
+  "counterevidence": [
+    "block4+2z has 200 weak residue actions and no strong witness.",
+    "Pure swap on coupled passes the negative-root check but fails at the positive root.",
+    "For 68 completed block1 rows, the selected witness costs 61.69% more than direct inversion; equal selected operation counts conceal radii 10 and 1.",
+    "Six fixtures have no completed target cyclic measurements. The 499 incomplete cases include the partially executed row."
+  ],
+  "changed_belief": "The source calculation for the triangular pair extends to computational confirmation of the bounded claims across all eight fixtures. Algebraic feasibility survives the transported examples while direct-versus-forward operation slopes can reverse.",
+  "retry_condition": "Further measured comparison requires a new authorized budget, exact restart cursor and explicit treatment of the charged partial row.",
+  "source_pins": {
+    "research_main": "77a56ed6fe0c357e8678e14078b336ea39a00a1e",
+    "engineering_main": "f31a654414f57c1e18659fa218fbfc64c67af429",
+    "research_pool": "0838b01280045491b2711bd29a9107faa0c47187",
+    "engineering_pool": "7529c1460afab95f443bdb9babaafe3ad3906512",
+    "proposal": "0f4f5e0bda8e2a4eea84dc46a380e8c863eb04f1",
+    "upstream_definition": "33cff1151829161ffab37207fd2635141cad1390",
+    "upstream_proof": "f5bf21b30d04717cde0591b75da0859f139b6e0e",
+    "upstream_assessment": "7a4e4200f3c663d3d5ab7e2d4484fe477deb6136",
+    "review_target": "b524abe8e76067e144114248315393963e2e196d",
+    "staged_reconstruction": "2ce6ea7f3683a5cebe795856bc72d711be006e7a"
+  },
+  "invocation_uuid": "48119f84-087d-4c40-b2df-8fbba6067525",
+  "first_recorded_clock": "2026-12-16T17:45:01Z",
+  "verified": {
+    "fixtures": [
+      {
+        "name": "diag",
+        "weak": [
+          1600,
+          7056,
+          3
+        ],
+        "strong": [
+          80,
+          168,
+          3
+        ]
+      },
+      {
+        "name": "block1",
+        "weak": [
+          200,
+          884,
+          5
+        ],
+        "strong": [
+          40,
+          84,
+          5
+        ]
+      },
+      {
+        "name": "block4+2z",
+        "weak": [
+          200,
+          880,
+          8
+        ],
+        "strong": [
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "name": "coupled",
+        "pureSwap": {
+          "plusValue": false,
+          "plusDerivative": false,
+          "minusValue": true
+        },
+        "weak": [
+          10,
+          45,
+          6
+        ],
+        "strong": [
+          20,
+          42,
+          6
+        ]
+      },
+      {
+        "name": "conjugate",
+        "weak": [
+          10,
+          45,
+          9
+        ],
+        "strong": [
+          20,
+          42,
+          9
+        ]
+      },
+      {
+        "name": "elementary-k1",
+        "weak": [
+          10,
+          45,
+          8
+        ],
+        "strong": [
+          20,
+          42,
+          8
+        ]
+      },
+      {
+        "name": "elementary-k4",
+        "weak": [
+          10,
+          45,
+          8
+        ],
+        "strong": [
+          20,
+          42,
+          8
+        ]
+      },
+      {
+        "name": "elementary-k16",
+        "weak": [
+          10,
+          45,
+          8
+        ],
+        "strong": [
+          20,
+          42,
+          8
+        ]
+      }
+    ],
+    "totals": {
+      "diag": {
+        "direct": 952560,
+        "weak-first": 1224720,
+        "strong-first": 1224720
+      },
+      "block1": {
+        "direct": 428336,
+        "weak-first": 738512,
+        "weak-bounded": 692560,
+        "strong-first": 738512,
+        "strong-bounded": 692560
+      }
+    },
+    "completed": 149,
+    "expected": 648,
+    "comparisons": 434,
+    "partial": 61998,
+    "total": 10000000,
+    "matches": 434,
+    "roundtrips": 149,
+    "partialMatches": 1
+  }
+}
