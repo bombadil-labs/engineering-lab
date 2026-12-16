@@ -4237,6 +4237,64 @@
       "source_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
       "source_task": "GRAFT-joint-lift-interface",
       "substrate": "Two homogeneous binary linear constraint services with fixed coordinate projection"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md"
+      ],
+      "dependencies": [
+        "retained exact integer inputs",
+        "matched output contract",
+        "independent review coverage"
+      ],
+      "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "m2 direct enumeration dominates both cold targets; no adaptive gain.",
+        "m64 direct CRT is cheaper on hard target, enumeration on easy; best fixed CRT is robust once hard fraction exceeds 157/135295.",
+        "At equal mixture even perfect selector has only 78.5 units/query headroom before feature/dispatch charges; at pure mixtures zero.",
+        "Two determinant-one rows favor enumeration under arithmetic-only p49; phase attribution differs across routes."
+      ],
+      "id": "LINT-01-integer-reachability",
+      "limitations": "Analytical sensitivity on reviewed cold two-target family only; no new benchmark, no independent ledger replacement, no bit-cost or physical measurement. 100 workload rows, 99 distinct matrices. Stage costs not uniformly separable. Exchange documentation lookup 404; inherited contract reference only, no exchange record. Original census and bounded-box debt retained.",
+      "observation_control": "Matched verified witnesses; cold per-query setup reset; two-target mixture, inclusive wrapped counts; separate repeated workload.",
+      "obstacles": [
+        "all V1-V3 inherited",
+        "selector overhead unmeasured",
+        "original census and box debt",
+        "phase attribution not uniform"
+      ],
+      "operations": [
+        "membership",
+        "compilation",
+        "construction",
+        "replay",
+        "analytical selection headroom"
+      ],
+      "performance": "Reviewed 49-query C/D/E 453528/691367/926894 across 100 workload rows. m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285. Analytical max mean adaptive headroom 156.818 units/query over best fixed D/E; equal mixture 78.5.",
+      "precision_resources": "Exact integer outputs, author max wrapped magnitude 19 bits; no new benchmark or physical costs.",
+      "representations": [
+        "retained integer matrix",
+        "tracked triangular integer basis",
+        "Cramer residues",
+        "linear congruences and CRT"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Retained exact integer data permits arithmetic certification; embedded method reread, original definition not reread. New selector economics is an analytical lead only.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+        }
+      ],
+      "retry_conditions": [
+        "Director-authorized genuinely independent review coverage, or a trusted exact claim-specific provenance adjudication that preserves all historical contributors and establishes actual eligible independence; then fresh admission. Freeze a selector on separate training targets and a held-out mixed target/workload schedule with known and unknown horizon, matched witnesses, charged feature extraction, dispatch, setup/cache switching, and inclusive wrapped cost vectors; compare fixed C/D/E and clairvoyant lower bound; report regret and counterexamples. Retain 1431 original census matrices and 11 coefficient-box controls as separate debt."
+      ],
+      "review_verdict": null,
+      "source_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+      "source_task": "synthesis:review:LINT-congruence-cost-frontier",
+      "substrate": "Fixed labelled 2x3 integer matrix and signed unbounded coefficients"
     }
   ],
   "events": [
@@ -7419,6 +7477,16 @@
       "task_id": "review:GRAFT-joint-lift-interface",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-16T12:13:25.535468Z",
+      "id": "E1-complete-LINT-synthesis-r318-20261216",
+      "revision": 319,
+      "source_commit": "868b05652d2596e9960bad4df7f3ffd2335fab65",
+      "source_path": "ops/commands/E1-complete-LINT-synthesis-r318-20261216.json",
+      "task_id": "synthesis:review:LINT-congruence-cost-frontier",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -8621,6 +8689,22 @@
       "revision": 228,
       "schema": "engineering-receipt-v1",
       "source_commit": "6a88270965ae38c639f4073d93e570a763251689",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LINT-synthesis-r318-20261216": {
+      "command_blob": "e7a1954302e72f2227dc9c68c1831742880b879f",
+      "fingerprint": "bcd2bca1b894cddc9050e345180119e9a0167331fa3d322c49fe8c859e298adf",
+      "id": "E1-complete-LINT-synthesis-r318-20261216",
+      "recorded_at": "2026-12-16T12:13:25.535468Z",
+      "response": {
+        "result_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+        "status": "completed",
+        "task_id": "synthesis:review:LINT-congruence-cost-frontier"
+      },
+      "revision": 319,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "868b05652d2596e9960bad4df7f3ffd2335fab65",
       "status": "accepted",
       "worker": "E1"
     },
@@ -14441,7 +14525,7 @@
       "worker": "V3"
     }
   },
-  "revision": 318,
+  "revision": 319,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26183,8 +26267,20 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LINT-synthesis-r316-20261216",
+          "claimed_at": "2026-12-16T12:11:12.570087Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T12:13:25.535468Z",
+          "expires_at": "2026-12-16T13:41:12.570087Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T12:11:12.570087Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T12:13:25.535468Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -26199,19 +26295,91 @@
       "generation": 1,
       "id": "synthesis:review:LINT-congruence-cost-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-LINT-synthesis-r316-20261216",
-        "claimed_at": "2026-12-16T12:11:12.570087Z",
-        "expires_at": "2026-12-16T13:41:12.570087Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T12:11:12.570087Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T12:13:25.535468Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md"
+            ],
+            "dependencies": [
+              "retained exact integer inputs",
+              "matched output contract",
+              "independent review coverage"
+            ],
+            "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+            "failure_modes": [
+              "m2 direct enumeration dominates both cold targets; no adaptive gain.",
+              "m64 direct CRT is cheaper on hard target, enumeration on easy; best fixed CRT is robust once hard fraction exceeds 157/135295.",
+              "At equal mixture even perfect selector has only 78.5 units/query headroom before feature/dispatch charges; at pure mixtures zero.",
+              "Two determinant-one rows favor enumeration under arithmetic-only p49; phase attribution differs across routes."
+            ],
+            "id": "LINT-01-integer-reachability",
+            "limitations": "Analytical sensitivity on reviewed cold two-target family only; no new benchmark, no independent ledger replacement, no bit-cost or physical measurement. 100 workload rows, 99 distinct matrices. Stage costs not uniformly separable. Exchange documentation lookup 404; inherited contract reference only, no exchange record. Original census and bounded-box debt retained.",
+            "observation_control": "Matched verified witnesses; cold per-query setup reset; two-target mixture, inclusive wrapped counts; separate repeated workload.",
+            "obstacles": [
+              "all V1-V3 inherited",
+              "selector overhead unmeasured",
+              "original census and box debt",
+              "phase attribution not uniform"
+            ],
+            "operations": [
+              "membership",
+              "compilation",
+              "construction",
+              "replay",
+              "analytical selection headroom"
+            ],
+            "performance": "Reviewed 49-query C/D/E 453528/691367/926894 across 100 workload rows. m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285. Analytical max mean adaptive headroom 156.818 units/query over best fixed D/E; equal mixture 78.5.",
+            "precision_resources": "Exact integer outputs, author max wrapped magnitude 19 bits; no new benchmark or physical costs.",
+            "representations": [
+              "retained integer matrix",
+              "tracked triangular integer basis",
+              "Cramer residues",
+              "linear congruences and CRT"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Retained exact integer data permits arithmetic certification; embedded method reread, original definition not reread. New selector economics is an analytical lead only.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+              }
+            ],
+            "retry_conditions": [
+              "Director-authorized genuinely independent review coverage, or a trusted exact claim-specific provenance adjudication that preserves all historical contributors and establishes actual eligible independence; then fresh admission. Freeze a selector on separate training targets and a held-out mixed target/workload schedule with known and unknown horizon, matched witnesses, charged feature extraction, dispatch, setup/cache switching, and inclusive wrapped cost vectors; compare fixed C/D/E and clairvoyant lower bound; report regret and counterexamples. Retain 1431 original census matrices and 11 coefficient-box controls as separate debt."
+            ],
+            "substrate": "Fixed labelled 2x3 integer matrix and signed unbounded coefficients"
+          }
+        ],
+        "category": "continuation",
+        "commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "V1",
+          "V2",
+          "V3",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "Large worst-case misdispatch cost is not equivalent to large adaptive economic opportunity. Best robust fixed comparator can leave very small feature/selection overhead headroom. All V1-V3 inherited; no applicable trusted claim adjudication, so park rather than evade provenance.",
+        "limitations": "Analytical sensitivity on reviewed cold two-target family only; no new benchmark, no independent ledger replacement, no bit-cost or physical measurement. 100 workload rows, 99 distinct matrices. Stage costs not uniformly separable. Exchange documentation lookup 404; inherited contract reference only, no exchange record. Original census and bounded-box debt retained.",
+        "outcome": "reviewed-narrowed-finite-evidence-parked-selector-overhead-obstruction",
+        "report_path": "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/RESULT.json",
+        "retry_condition": "Director-authorized genuinely independent review coverage, or a trusted exact claim-specific provenance adjudication that preserves all historical contributors and establishes actual eligible independence; then fresh admission. Freeze a selector on separate training targets and a held-out mixed target/workload schedule with known and unknown horizon, matched witnesses, charged feature extraction, dispatch, setup/cache switching, and inclusive wrapped cost vectors; compare fixed C/D/E and clairvoyant lower bound; report regret and counterexamples. Retain 1431 original census matrices and 11 coefficient-box controls as separate debt.",
+        "summary": "Park LINT pending independent review coverage. Reviewed exact constructive correctness and inclusive finite costs retained. New analytical bound: on cold hard/easy mixture m64, best fixed D/E switches at hard fraction 157/135295 (~0.116%); even an oracle has at most 156.818 mean wrapped units/query savings over best fixed, only 78.5 at equal mixture.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
@@ -26259,5 +26427,5 @@
       "target_task": "GRAFT-joint-lift-interface"
     }
   ],
-  "updated_at": "2026-12-16T12:12:49.859496Z"
+  "updated_at": "2026-12-16T12:13:25.535468Z"
 }
