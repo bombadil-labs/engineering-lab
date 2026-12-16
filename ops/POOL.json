@@ -7921,6 +7921,16 @@
       "task_id": "review:MIRROR-native-reversal",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T17:07:44.454762Z",
+      "id": "E1-claim-GRAFT-synthesis-r342-20261216",
+      "revision": 343,
+      "source_commit": "8565cc8e5a349acfe7f34e80ef2ccb7671e19ad8",
+      "source_path": "ops/commands/E1-claim-GRAFT-synthesis-r342-20261216.json",
+      "task_id": "synthesis:review:GRAFT-joint-lift-interface",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -8436,6 +8446,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-GRAFT-synthesis-r342-20261216": {
+      "command_blob": "00a6cf441fade928d1401650c304592c041a99e0",
+      "fingerprint": "4ff1c7feb0ec9e2e395643ddf1ec6aa61e4a7c67a151fbc41d8d5add6e255e39",
+      "id": "E1-claim-GRAFT-synthesis-r342-20261216",
+      "recorded_at": "2026-12-16T17:07:44.454762Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-GRAFT-synthesis-r342-20261216",
+          "claimed_at": "2026-12-16T17:07:44.454762Z",
+          "expires_at": "2026-12-16T18:37:44.454762Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:07:44.454762Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:GRAFT-joint-lift-interface"
+      },
+      "revision": 343,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8565cc8e5a349acfe7f34e80ef2ccb7671e19ad8",
       "status": "accepted",
       "worker": "E1"
     },
@@ -15525,7 +15558,7 @@
       "worker": "V3"
     }
   },
-  "revision": 342,
+  "revision": 343,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27993,15 +28026,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T16:29:01.101752Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:GRAFT-joint-lift-interface",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-GRAFT-synthesis-r342-20261216",
+        "claimed_at": "2026-12-16T17:07:44.454762Z",
+        "expires_at": "2026-12-16T18:37:44.454762Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T17:07:44.454762Z",
+        "worker": "E1"
+      },
       "program": "graft",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "a48bbc5c40ebef49524267f4f404f71b6c4e738b",
@@ -28055,5 +28095,5 @@
       "target_task": "MIRROR-native-reversal"
     }
   ],
-  "updated_at": "2026-12-16T16:55:31.869220Z"
+  "updated_at": "2026-12-16T17:07:44.454762Z"
 }
