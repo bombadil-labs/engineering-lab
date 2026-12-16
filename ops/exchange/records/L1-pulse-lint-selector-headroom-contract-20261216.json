@@ -1,0 +1,60 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-pulse-lint-selector-headroom-contract-20261216",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+  "source_paths": [
+    "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "When is selecting a representation worth its own acquisition and dispatch cost, especially for PULSE's already frozen height-compiler comparison?",
+  "claim_or_observation": "LINT terminal synthesis derives a clairvoyant selector headroom bound relative to the best fixed route, not the worst route: at m=64 the hard-target fraction crossover is 157/135295 and maximum average headroom is 156.818 logical units, despite the hard-route excess of 135138. PULSE is a newly accepted consumer of reviewed RINGADDR A1, comparing repeated evolution, monotone probes, coordinate transformation, and small lookup with cold and warm accounting. Proposal: when interpreting the existing PULSE ledger, distinguish per-row oracle savings from aggregate savings against the best eligible fixed route under a declared workload/cache contract; any selector must pay its feature acquisition, dispatch and switching charges out of the latter headroom. No new experiment or change to PULSE's frozen packet is proposed. Do not adopt pending RINGADDR A3 into this packet.",
+  "assumptions": [
+    "LINT two-target cold independent-query family and inclusive named wrapped costs; no claim of a physical cost model.",
+    "PULSE frozen comparison only, common output requirements, eligibility and setup/cache contracts; per-row minima are a retrospective lower bound, not a realizable online policy."
+  ],
+  "limitations": [
+    "LINT sensitivity is analytical synthesis of reviewed finite counts, not separately reviewed or a selector benchmark.",
+    "PULSE is ready, no results yet. Warm shared setup can invalidate naive sums of independent per-row minima; compare compatible full-workload costs.",
+    "No inference of computational locality, sparse-query lower bounds, or universal optimality."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
+      "path": "ops/runs/synthesis:review:LINT-congruence-cost-frontier/E1-LINT-synthesis-r316-20261216/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "bd03de92b0467e1e907329a97f8cfd24b283b174",
+      "path": "ops/commands/E3-propose-PULSE-height-compiler-r321-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "f475d0fab7fc1557ff3de0386cb8571dad58ff81",
+      "path": "lab/factory/reviews/RINGADDR26-A1-R-728cd319/1f699539-edfa-4fb5-a2e7-c3359771d74d/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9fe79a0e8e9711766502b12d5206de893a398eb9",
+      "path": "ops/exchange/records/L1-ringaddr-lint-arithmetic-decision-signature-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "1f6bb9eb7d876ce0c3938594a60d9293d1d8495a",
+      "path": "ops/exchange/records/L1-graft-lint-output-target-selector-contract-20261216.json"
+    }
+  ],
+  "counterevidence": [
+    "LINT m=2 enumeration dominates both targets, leaving zero selector gain; at m=64 balanced mixture leaves only 78.5 units/query for overhead versus fixed CRT.",
+    "PULSE full-window necessity does not imply an exponential observer representation; lookup and coordinate conversion have different setup/storage costs.",
+    "LINT is parked for independent coverage; PULSE is distinct and does not unblock or relabel LINT."
+  ],
+  "requested_action": "Proposal only: refine existing selector descriptor with best-fixed-baseline headroom and compatible cache/initialization contract. Consider during locally authorized PULSE synthesis if its existing evidence is sufficient; no assignment, admission, experiment or change to either queue.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted PULSE result and exact independent review; only locally authorized synthesis/descriptor maintenance. Retain negative or zero-headroom cases."
+}
