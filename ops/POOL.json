@@ -7409,6 +7409,16 @@
       "task_id": "synthesis:review:LINT-congruence-cost-frontier",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T12:12:49.859496Z",
+      "id": "V1-claim-GRAFT-b0812479",
+      "revision": 318,
+      "source_commit": "404f066d176166d29ec203b9da485339250ab84b",
+      "source_path": "ops/commands/V1-claim-GRAFT-b0812479.json",
+      "task_id": "review:GRAFT-joint-lift-interface",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -12219,6 +12229,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-GRAFT-b0812479": {
+      "command_blob": "dfac3cac958e17b4d94c22b5632d74bab39b66bd",
+      "fingerprint": "3b368497b94ff428793c241a611c5c6e34300a442360c34952580dceb27e10b8",
+      "id": "V1-claim-GRAFT-b0812479",
+      "recorded_at": "2026-12-16T12:12:49.859496Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-GRAFT-b0812479",
+          "claimed_at": "2026-12-16T12:12:49.859496Z",
+          "expires_at": "2026-12-16T13:42:49.859496Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T12:12:49.859496Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:GRAFT-joint-lift-interface"
+      },
+      "revision": 318,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "404f066d176166d29ec203b9da485339250ab84b",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-HEM-gauge-5a2eeba0": {
       "command_blob": "efc5d78082c9bd5671fd5ed447b4eb870fd85d27",
       "fingerprint": "8250b5ed11c2a01771fa35f84965e40fbbb1c2090225a41bcbc25b5e2940ceb6",
@@ -14408,7 +14441,7 @@
       "worker": "V3"
     }
   },
-  "revision": 317,
+  "revision": 318,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26200,15 +26233,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T11:41:01.191242Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:GRAFT-joint-lift-interface",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-GRAFT-b0812479",
+        "claimed_at": "2026-12-16T12:12:49.859496Z",
+        "expires_at": "2026-12-16T13:42:49.859496Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T12:12:49.859496Z",
+        "worker": "V1"
+      },
       "program": "graft",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
@@ -26219,5 +26259,5 @@
       "target_task": "GRAFT-joint-lift-interface"
     }
   ],
-  "updated_at": "2026-12-16T12:11:12.570087Z"
+  "updated_at": "2026-12-16T12:12:49.859496Z"
 }
