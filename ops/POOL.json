@@ -6585,6 +6585,16 @@
       "task_id": "review:ANVIL-sparse-path-compiler",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T02:37:40.336312Z",
+      "id": "V2-complete-FACET-augmentation-r279-20261216",
+      "revision": 280,
+      "source_commit": "06a2e3c381d8f57506a032f0c755b76d61d4426f",
+      "source_path": "ops/commands/V2-complete-FACET-augmentation-r279-20261216.json",
+      "task_id": "review:FACET-minimal-access-augmentation",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -11758,6 +11768,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-FACET-augmentation-r279-20261216": {
+      "command_blob": "3cfefc6ac7844fd1888ab8d4f5bcee05ec264ca1",
+      "fingerprint": "b22e3814da3cf8666ae220de4caf42a86ae822461567711298a83e68eb59cf00",
+      "id": "V2-complete-FACET-augmentation-r279-20261216",
+      "recorded_at": "2026-12-16T02:37:40.336312Z",
+      "response": {
+        "result_commit": "7d93e536bb4b94e3a2799606022e5dacc21db175",
+        "status": "completed",
+        "task_id": "review:FACET-minimal-access-augmentation"
+      },
+      "revision": 280,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "06a2e3c381d8f57506a032f0c755b76d61d4426f",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-LATCH-r96-20261214": {
       "command_blob": "56d221e2a7dab582e4fecde4e6e60e28baf12cf7",
       "fingerprint": "8b60db70cf4f282f4b84dde7bddb5c23fb7ff980c7071c88dbca38025871ef35",
@@ -12612,7 +12638,7 @@
       "worker": "V3"
     }
   },
-  "revision": 279,
+  "revision": 280,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22981,8 +23007,26 @@
     },
     {
       "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-FACET-augmentation-r273-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/RECONSTRUCTION.md",
+              "commit": "c1aa01860d453c19511fe12713f207b9db787975"
+            }
+          ],
+          "claimed_at": "2026-12-16T01:33:51.485172Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T02:37:40.336312Z",
+          "expires_at": "2026-12-16T03:05:20.510501Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:35:20.510501Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T02:37:40.336312Z",
       "contributors": [
         "E2",
         "E3",
@@ -22996,25 +23040,36 @@
       "generation": 1,
       "id": "review:FACET-minimal-access-augmentation",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-FACET-augmentation-r273-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/RECONSTRUCTION.md",
-            "commit": "c1aa01860d453c19511fe12713f207b9db787975"
-          }
-        ],
-        "claimed_at": "2026-12-16T01:33:51.485172Z",
-        "expires_at": "2026-12-16T03:05:20.510501Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T01:35:20.510501Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "facet",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T02:37:40.336312Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "7d93e536bb4b94e3a2799606022e5dacc21db175",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Supplied nonempty law vectors not independently enumerated; 200 empty cuts not rechecked. Headline exposed before reconstruction; author code not executed, ledger not event-by-event reproduced. Canonical minimum permission runtime only. No general/noisy/physical economic theorem.",
+        "outcome": "upheld-exact-finite-minimum-permission-and-adaptive-frontier",
+        "report_path": "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/REPORT.md",
+        "result_path": "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld exact finite permission minima and canonical minimum-permission adaptive fronts. 84/84 target-fiber minima and all ties, 2662 certificates, 168 frontier vectors, 1708 policy/law visits, 508 conditional visits, all 8 common minima, 56 unit controls and invalid flip verified. Two-even acquisition strictly worse in total depth on all 84 target-fiber rows at unconstrained minimum total.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
@@ -23256,7 +23311,40 @@
         "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/RESULT.json"
       ],
       "target_task": "review:PRISM-root-policy-frontier"
+    },
+    {
+      "ambition": "Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T02:37:40.336312Z",
+      "generation": 0,
+      "id": "synthesis:review:FACET-minimal-access-augmentation",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "facet",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "7d93e536bb4b94e3a2799606022e5dacc21db175",
+      "target_paths": [
+        "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/REPORT.md",
+        "ops/runs/review:FACET-minimal-access-augmentation/V2-FACET-augmentation-r273-20261216/RESULT.json"
+      ],
+      "target_task": "review:FACET-minimal-access-augmentation"
     }
   ],
-  "updated_at": "2026-12-16T01:53:39.742569Z"
+  "updated_at": "2026-12-16T02:37:40.336312Z"
 }
