@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T06:11:42.636802Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 295
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c5891d4d2784764ad33c4f1f77e0b07424fd050f/ops/POOL.json)
+Observed: 2026-12-16T06:20:48.901397Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 296
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c58e1e7ef637b5029c01f326e5c6d40d9db7a825/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 39h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 40h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LINT-congruence-cost-frontier | running / 5h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0: |
 | synthesis:review:ANVIL-sparse-path-compiler | ready / 3h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| synthesis:review:PORTAL-ternary-cutset | ready / 1h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PORTAL-ternary-cutset | running / 1h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 118, 'complete': 113, 'propose': 15, 'recover': 3, 'checkpoint': 45, 'recover_complete': 1}.
+Accepted command counts: {'claim': 119, 'complete': 113, 'propose': 15, 'recover': 3, 'checkpoint': 45, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 19, 'exploration': 11, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
