@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T00:13:52.578386Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 265
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/bbffa9cdf2ef3d4e88ee6ffee1bf85a549132394/ops/POOL.json)
+Observed: 2026-12-16T00:23:02.841322Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 266
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/dec6b04da3e06e226a74d3fa0b7ecd2d51853f74/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 33h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 34h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LINT-matched-construction | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| FACET-minimal-access-augmentation | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order;  |
+| FACET-minimal-access-augmentation | running / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Read exact author 799ba21356d1588f5fd9f78c6230bf06f8f698b8, review cd79fb28300e3a0ec2993353cbdd838ce6a5406d, this synthesis, and pinned QUANDFIB source/review. All 42 original nontrivial labelled fibers, n=8,16,32,64 in original deterministic order;  |
 | review:PRISM-root-policy-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANVIL-sparse-path-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 108, 'complete': 103, 'propose': 14, 'recover': 2, 'checkpoint': 37, 'recover_complete': 1}.
+Accepted command counts: {'claim': 109, 'complete': 103, 'propose': 14, 'recover': 2, 'checkpoint': 37, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 18, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
