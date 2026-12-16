@@ -4849,6 +4849,62 @@
       "source_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
       "source_task": "MIRROR-locality-amortization-frontier",
       "substrate": "Declared radius caps and inverse-capable or distinct/same forward-only actuators"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:GRAFT-progressive-witness-protocol/E1-GRAFT-progressive-synthesis-r368-20261216/REPORT.md"
+      ],
+      "dependencies": [
+        "canonical shared K",
+        "fixed projection",
+        "explicit header and payload rounding",
+        "local-success and witness-demand counts"
+      ],
+      "desired_capability": "Exact common-lift decision with progressive witness recovery and priced retention/framing",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "byte rounding eliminates bit savings",
+        "setup and request frames",
+        "reconstruction overhead",
+        "valid corruption undetected"
+      ],
+      "id": "GRAFT-progressive-witness-protocol",
+      "limitations": "New byte formula conditional on same framing, not a new measured result or physical cost claim.",
+      "observation_control": "Matched local success and witness demand; no free shared state; explicit cold setup",
+      "obstacles": [
+        "123 groups unfinished",
+        "all standing reviewers in lineage",
+        "larger width and real transport untested"
+      ],
+      "operations": [
+        "canonical GF2 split/join",
+        "frame serialization",
+        "retained query state",
+        "conditional byte frontier"
+      ],
+      "performance": "Reviewed 303 matched groups: C 371767 bytes, Dprime 396317 bytes. Conditional byte delta S-L*b+W*P; h<=7 cannot win under contract.",
+      "precision_resources": "Corrected isolated visits C 2850083, Dprime 3462167; no new solver budget; projection only for wider widths",
+      "representations": [
+        "full local lift",
+        "quotient syndrome plus pivot complement",
+        "five-byte-header packed frames"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact fixed-map joint liftability quotient; separate representational compression from substrate granularity economics.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+        }
+      ],
+      "retry_conditions": [
+        "Genuinely independent reviewer coverage or exact trusted claim-specific provenance adjudication for GRAFT, plus fresh bounded budget for larger widths/batching; preserve unfinished suffix."
+      ],
+      "review_verdict": null,
+      "source_commit": "a02224e89b6e71cafa6f2ce97525a67e513f3bd2",
+      "source_task": "synthesis:review:GRAFT-progressive-witness-protocol",
+      "substrate": "Two homogeneous binary linear services under fixed framing contract"
     }
   ],
   "events": [
@@ -8541,6 +8597,16 @@
       "task_id": "synthesis:review:GRAFT-progressive-witness-protocol",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T20:12:25.007761Z",
+      "id": "E1-complete-GRAFT-progressive-synthesis-r369-20261216",
+      "revision": 370,
+      "source_commit": "59326b9939390d1f3032fbba53679a804e7c7197",
+      "source_path": "ops/commands/E1-complete-GRAFT-progressive-synthesis-r369-20261216.json",
+      "task_id": "synthesis:review:GRAFT-progressive-witness-protocol",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -9829,6 +9895,22 @@
       "revision": 46,
       "schema": "engineering-receipt-v1",
       "source_commit": "d5f58e7156076ff6d224145e3c7247295fdcd6f5",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-GRAFT-progressive-synthesis-r369-20261216": {
+      "command_blob": "52b303e24fc9d45ce4219b0887b1f7160a824dcb",
+      "fingerprint": "84a52d2b6870ac138d295cb842c95dc86a0906ffa0430dc5b0b349459e6940a4",
+      "id": "E1-complete-GRAFT-progressive-synthesis-r369-20261216",
+      "recorded_at": "2026-12-16T20:12:25.007761Z",
+      "response": {
+        "result_commit": "a02224e89b6e71cafa6f2ce97525a67e513f3bd2",
+        "status": "completed",
+        "task_id": "synthesis:review:GRAFT-progressive-witness-protocol"
+      },
+      "revision": 370,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "59326b9939390d1f3032fbba53679a804e7c7197",
       "status": "accepted",
       "worker": "E1"
     },
@@ -16732,7 +16814,7 @@
       "worker": "V3"
     }
   },
-  "revision": 369,
+  "revision": 370,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -30214,8 +30296,20 @@
     },
     {
       "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-GRAFT-progressive-synthesis-r368-20261216",
+          "claimed_at": "2026-12-16T20:10:05.865779Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T20:12:25.007761Z",
+          "expires_at": "2026-12-16T21:40:05.865779Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T20:10:05.865779Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T20:12:25.007761Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -30231,19 +30325,90 @@
       "generation": 1,
       "id": "synthesis:review:GRAFT-progressive-witness-protocol",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-GRAFT-progressive-synthesis-r368-20261216",
-        "claimed_at": "2026-12-16T20:10:05.865779Z",
-        "expires_at": "2026-12-16T21:40:05.865779Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T20:10:05.865779Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "graft",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T20:12:25.007761Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:GRAFT-progressive-witness-protocol/E1-GRAFT-progressive-synthesis-r368-20261216/REPORT.md"
+            ],
+            "dependencies": [
+              "canonical shared K",
+              "fixed projection",
+              "explicit header and payload rounding",
+              "local-success and witness-demand counts"
+            ],
+            "desired_capability": "Exact common-lift decision with progressive witness recovery and priced retention/framing",
+            "failure_modes": [
+              "byte rounding eliminates bit savings",
+              "setup and request frames",
+              "reconstruction overhead",
+              "valid corruption undetected"
+            ],
+            "id": "GRAFT-progressive-witness-protocol",
+            "limitations": "New byte formula conditional on same framing, not a new measured result or physical cost claim.",
+            "observation_control": "Matched local success and witness demand; no free shared state; explicit cold setup",
+            "obstacles": [
+              "123 groups unfinished",
+              "all standing reviewers in lineage",
+              "larger width and real transport untested"
+            ],
+            "operations": [
+              "canonical GF2 split/join",
+              "frame serialization",
+              "retained query state",
+              "conditional byte frontier"
+            ],
+            "performance": "Reviewed 303 matched groups: C 371767 bytes, Dprime 396317 bytes. Conditional byte delta S-L*b+W*P; h<=7 cannot win under contract.",
+            "precision_resources": "Corrected isolated visits C 2850083, Dprime 3462167; no new solver budget; projection only for wider widths",
+            "representations": [
+              "full local lift",
+              "quotient syndrome plus pivot complement",
+              "five-byte-header packed frames"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact fixed-map joint liftability quotient; separate representational compression from substrate granularity economics.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+              }
+            ],
+            "retry_conditions": [
+              "Genuinely independent reviewer coverage or exact trusted claim-specific provenance adjudication for GRAFT, plus fresh bounded budget for larger widths/batching; preserve unfinished suffix."
+            ],
+            "substrate": "Two homogeneous binary linear services under fixed framing contract"
+          }
+        ],
+        "category": "continuation",
+        "commit": "a02224e89b6e71cafa6f2ce97525a67e513f3bd2",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "Algebraic compression survives but framed communication economics depend on byte boundaries, cold setup and witness demand. Preserve conditional frontier instead of extrapolating bit savings. All V1-V3 inherited; no exact adjudication.",
+        "limitations": "Analytical byte frontier derived from frozen protocol; no new solver/transport or larger-width execution, physical timing, RSS, general optimality or independently reviewed new frontier. 123 groups unfinished including partial; 19176 interrupted visits not itemized. Upstream proof and review pins retained, not freshly reconstructed.",
+        "outcome": "reviewed-narrowed-finite-evidence-parked-framing-frontier",
+        "report_path": "ops/runs/synthesis:review:GRAFT-progressive-witness-protocol/E1-GRAFT-progressive-synthesis-r368-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:GRAFT-progressive-witness-protocol/E1-GRAFT-progressive-synthesis-r368-20261216/RESULT.json",
+        "retry_condition": "Genuinely independent reviewer coverage or exact trusted claim-specific provenance adjudication for GRAFT, plus fresh bounded budget for larger widths/batching; preserve unfinished suffix.",
+        "summary": "V3 narrowed and upheld all 303 matched framed groups. Corrected aggregate C/D/Dprime bytes 371767/396371/396317, isolated visits 2850083/3376692/3462167. Exact conditional framing frontier Dprime-C=S-L*b+W*P; no advantage at h<=7 with unchanged protocol, possible larger-width advantage only after setup/demand break-even. Park for review coverage.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "277df97c33f2f075e25460074723e52280ee3c2a",
@@ -30254,5 +30419,5 @@
       "target_task": "review:GRAFT-progressive-witness-protocol"
     }
   ],
-  "updated_at": "2026-12-16T20:10:05.865779Z"
+  "updated_at": "2026-12-16T20:12:25.007761Z"
 }
