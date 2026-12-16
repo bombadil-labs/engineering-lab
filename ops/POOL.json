@@ -8936,6 +8936,16 @@
       "task_id": "review:MIRROR-locality-amortization-frontier",
       "type": "recover",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-16T23:28:37.111870Z",
+      "id": "E2-checkpoint-REED-classification-r385-20261216",
+      "revision": 386,
+      "source_commit": "6a5db048e76f77171512fe67d7f7ed498c158c3f",
+      "source_path": "ops/commands/E2-checkpoint-REED-classification-r385-20261216.json",
+      "task_id": "REED-reciprocal-read-frontier",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -11101,6 +11111,35 @@
       "revision": 312,
       "schema": "engineering-receipt-v1",
       "source_commit": "a5381cec3dcd9ec4fe26d836464065da59a267ce",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-REED-classification-r385-20261216": {
+      "command_blob": "dbaaa1735dec034306e35f41edffd4f213a81749",
+      "fingerprint": "f46d3af8b78a2d070bb8a875b30b9b2817c4fc7caa4bccbcaa3dc4b5e5c4a1d1",
+      "id": "E2-checkpoint-REED-classification-r385-20261216",
+      "recorded_at": "2026-12-16T23:28:37.111870Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-REED-r383-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/CLASSIFICATION-CHECKPOINT.md",
+              "commit": "bcd5e289f5f5066558fcf424a9125c30ad598061"
+            }
+          ],
+          "claimed_at": "2026-12-16T23:25:21.449495Z",
+          "expires_at": "2026-12-17T00:58:37.111870Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T23:28:37.111870Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "REED-reciprocal-read-frontier"
+      },
+      "revision": 386,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a5db048e76f77171512fe67d7f7ed498c158c3f",
       "status": "accepted",
       "worker": "E2"
     },
@@ -17441,7 +17480,7 @@
       "worker": "V3"
     }
   },
-  "revision": 385,
+  "revision": 386,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31443,10 +31482,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E2-REED-r383-20261216",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/CLASSIFICATION-CHECKPOINT.md",
+            "commit": "bcd5e289f5f5066558fcf424a9125c30ad598061"
+          }
+        ],
         "claimed_at": "2026-12-16T23:25:21.449495Z",
-        "expires_at": "2026-12-17T00:55:21.449495Z",
+        "expires_at": "2026-12-17T00:58:37.111870Z",
         "generation": 1,
-        "progress_at": "2026-12-16T23:25:21.449495Z",
+        "progress_at": "2026-12-16T23:28:37.111870Z",
         "worker": "E2"
       },
       "program": "reed",
@@ -31623,5 +31668,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T23:27:58.876474Z"
+  "updated_at": "2026-12-16T23:28:37.111870Z"
 }
