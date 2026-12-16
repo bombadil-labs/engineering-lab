@@ -1,0 +1,4151 @@
+{
+  "schema": "mirror-cyclic-v1",
+  "prior": 1525978,
+  "charged": 10000000,
+  "cap": 10000000,
+  "stop": "budget",
+  "cursor": {
+    "fixture": "block1",
+    "n": 256,
+    "t": 4,
+    "kind": "seed1",
+    "phase": "weak-bounded"
+  },
+  "setup": [
+    {
+      "fixture": "diag",
+      "counts": {
+        "coefficient_setup": 15
+      },
+      "arms": [
+        "weak-first",
+        "strong-first"
+      ]
+    },
+    {
+      "fixture": "block1",
+      "counts": {
+        "coefficient_setup": 41
+      },
+      "arms": [
+        "weak-first",
+        "weak-bounded",
+        "strong-first",
+        "strong-bounded"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2112
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2112
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2112
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2112
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2112
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2448
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2448
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2448
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 240,
+        "weak-first": 720,
+        "strong-first": 720
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 240,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 384,
+        "read": 384,
+        "field_mul": 384,
+        "field_add": 384,
+        "write": 384,
+        "equality": 144
+      },
+      "charged": 2448
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 4992
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 4992
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 4992
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 4992
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 4992
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "seed1",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 5328
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "seed2",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 5328
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "seed3",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 5328
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 4,
+      "kind": "seed4",
+      "arms": {
+        "direct": 960,
+        "weak-first": 1440,
+        "strong-first": 1440
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 960,
+        "read": 960,
+        "field_mul": 960,
+        "field_add": 960,
+        "write": 960,
+        "equality": 144
+      },
+      "charged": 5328
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "zero",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16512
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "hot0",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16512
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "hot1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16512
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "hot2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16512
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "ones",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 48,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16512
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "seed1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16848
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "seed2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16848
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "seed3",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16848
+    },
+    {
+      "fixture": "diag",
+      "n": 16,
+      "t": 16,
+      "kind": "seed4",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 4320,
+        "strong-first": 4320
+      },
+      "checks": 2,
+      "input": 384,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 3264,
+        "read": 3264,
+        "field_mul": 3264,
+        "field_add": 3264,
+        "write": 3264,
+        "equality": 144
+      },
+      "charged": 16848
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 8448
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 8448
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 8448
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 8448
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 8448
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 9792
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 9792
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 9792
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 960,
+        "weak-first": 2880,
+        "strong-first": 2880
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 960,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 1536,
+        "read": 1536,
+        "field_mul": 1536,
+        "field_add": 1536,
+        "write": 1536,
+        "equality": 576
+      },
+      "charged": 9792
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 19968
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 19968
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 19968
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 19968
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 19968
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "seed1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 21312
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "seed2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 21312
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "seed3",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 21312
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 4,
+      "kind": "seed4",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 5760,
+        "strong-first": 5760
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 3840,
+        "read": 3840,
+        "field_mul": 3840,
+        "field_add": 3840,
+        "write": 3840,
+        "equality": 576
+      },
+      "charged": 21312
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "zero",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 66048
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "hot0",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 66048
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "hot1",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 66048
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "hot2",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 66048
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "ones",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 192,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 66048
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "seed1",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 67392
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "seed2",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 67392
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "seed3",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 67392
+    },
+    {
+      "fixture": "diag",
+      "n": 64,
+      "t": 16,
+      "kind": "seed4",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 17280,
+        "strong-first": 17280
+      },
+      "checks": 2,
+      "input": 1536,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 13056,
+        "read": 13056,
+        "field_mul": 13056,
+        "field_add": 13056,
+        "write": 13056,
+        "equality": 576
+      },
+      "charged": 67392
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 33792
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 33792
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 33792
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 33792
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 33792
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 39168
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 39168
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 39168
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 3840,
+        "weak-first": 11520,
+        "strong-first": 11520
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 3840,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 6144,
+        "read": 6144,
+        "field_mul": 6144,
+        "field_add": 6144,
+        "write": 6144,
+        "equality": 2304
+      },
+      "charged": 39168
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 79872
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 79872
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 79872
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 79872
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 79872
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "seed1",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 85248
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "seed2",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 85248
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "seed3",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 85248
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 4,
+      "kind": "seed4",
+      "arms": {
+        "direct": 15360,
+        "weak-first": 23040,
+        "strong-first": 23040
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 15360,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 15360,
+        "read": 15360,
+        "field_mul": 15360,
+        "field_add": 15360,
+        "write": 15360,
+        "equality": 2304
+      },
+      "charged": 85248
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "zero",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 264192
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "hot0",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 264192
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "hot1",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 264192
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "hot2",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 264192
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "ones",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 768,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 264192
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "seed1",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 269568
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "seed2",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 269568
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "seed3",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 269568
+    },
+    {
+      "fixture": "diag",
+      "n": 256,
+      "t": 16,
+      "kind": "seed4",
+      "arms": {
+        "direct": 61440,
+        "weak-first": 69120,
+        "strong-first": 69120
+      },
+      "checks": 2,
+      "input": 6144,
+      "roundtripExecution": 61440,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 52224,
+        "read": 52224,
+        "field_mul": 52224,
+        "field_add": 52224,
+        "write": 52224,
+        "equality": 2304
+      },
+      "charged": 269568
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5312
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5312
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5312
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5312
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5312
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5648
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5648
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5648
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 304,
+        "weak-first": 1168,
+        "weak-bounded": 1040,
+        "strong-first": 1168,
+        "strong-bounded": 1040
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 304,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 1088,
+        "read": 1088,
+        "field_mul": 1088,
+        "field_add": 1088,
+        "write": 672,
+        "equality": 240
+      },
+      "charged": 5648
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 10784
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 10784
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 10784
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 10784
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 10784
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "seed1",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 11120
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "seed2",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 11120
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "seed3",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 11120
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 4,
+      "kind": "seed4",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 2080,
+        "weak-bounded": 1952,
+        "strong-first": 2080,
+        "strong-bounded": 1952
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 2240,
+        "read": 2240,
+        "field_mul": 2240,
+        "field_add": 2240,
+        "write": 1536,
+        "equality": 240
+      },
+      "charged": 11120
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "zero",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 32672
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "hot0",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 32672
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "hot1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 32672
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "hot2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 32672
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "ones",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 48,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 32672
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "seed1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 33008
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "seed2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 33008
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "seed3",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 33008
+    },
+    {
+      "fixture": "block1",
+      "n": 16,
+      "t": 16,
+      "kind": "seed4",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 5728,
+        "weak-bounded": 5600,
+        "strong-first": 5728,
+        "strong-bounded": 5600
+      },
+      "checks": 4,
+      "input": 384,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 288,
+        "rng_mod": 48,
+        "input_write": 48,
+        "wrap": 6848,
+        "read": 6848,
+        "field_mul": 6848,
+        "field_add": 6848,
+        "write": 4992,
+        "equality": 240
+      },
+      "charged": 33008
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 21248
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 21248
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 21248
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 21248
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 21248
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 22592
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 22592
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 22592
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 1216,
+        "weak-first": 4672,
+        "weak-bounded": 4160,
+        "strong-first": 4672,
+        "strong-bounded": 4160
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 1216,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 4352,
+        "read": 4352,
+        "field_mul": 4352,
+        "field_add": 4352,
+        "write": 2688,
+        "equality": 960
+      },
+      "charged": 22592
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 43136
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 43136
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 43136
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 43136
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 43136
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "seed1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 44480
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "seed2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 44480
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "seed3",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 44480
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 4,
+      "kind": "seed4",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 8320,
+        "weak-bounded": 7808,
+        "strong-first": 8320,
+        "strong-bounded": 7808
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 8960,
+        "read": 8960,
+        "field_mul": 8960,
+        "field_add": 8960,
+        "write": 6144,
+        "equality": 960
+      },
+      "charged": 44480
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "zero",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 130688
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "hot0",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 130688
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "hot1",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 130688
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "hot2",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 130688
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "ones",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 192,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 130688
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "seed1",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 132032
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "seed2",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 132032
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "seed3",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 132032
+    },
+    {
+      "fixture": "block1",
+      "n": 64,
+      "t": 16,
+      "kind": "seed4",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 22912,
+        "weak-bounded": 22400,
+        "strong-first": 22912,
+        "strong-bounded": 22400
+      },
+      "checks": 4,
+      "input": 1536,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 1152,
+        "rng_mod": 192,
+        "input_write": 192,
+        "wrap": 27392,
+        "read": 27392,
+        "field_mul": 27392,
+        "field_add": 27392,
+        "write": 19968,
+        "equality": 960
+      },
+      "charged": 132032
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "zero",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 84992
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "hot0",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 84992
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "hot1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 84992
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "hot2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 84992
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "ones",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 84992
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "seed1",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 6144,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 90368
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "seed2",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 6144,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 90368
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "seed3",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 6144,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 90368
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 1,
+      "kind": "seed4",
+      "arms": {
+        "direct": 4864,
+        "weak-first": 18688,
+        "weak-bounded": 16640,
+        "strong-first": 18688,
+        "strong-bounded": 16640
+      },
+      "checks": 4,
+      "input": 6144,
+      "roundtripExecution": 4864,
+      "roundtrip": true,
+      "counts": {
+        "rng_shift_xor": 4608,
+        "rng_mod": 768,
+        "input_write": 768,
+        "wrap": 17408,
+        "read": 17408,
+        "field_mul": 17408,
+        "field_add": 17408,
+        "write": 10752,
+        "equality": 3840
+      },
+      "charged": 90368
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 4,
+      "kind": "zero",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 33280,
+        "weak-bounded": 31232,
+        "strong-first": 33280,
+        "strong-bounded": 31232
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 35840,
+        "read": 35840,
+        "field_mul": 35840,
+        "field_add": 35840,
+        "write": 24576,
+        "equality": 3840
+      },
+      "charged": 172544
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 4,
+      "kind": "hot0",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 33280,
+        "weak-bounded": 31232,
+        "strong-first": 33280,
+        "strong-bounded": 31232
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 35840,
+        "read": 35840,
+        "field_mul": 35840,
+        "field_add": 35840,
+        "write": 24576,
+        "equality": 3840
+      },
+      "charged": 172544
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 4,
+      "kind": "hot1",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 33280,
+        "weak-bounded": 31232,
+        "strong-first": 33280,
+        "strong-bounded": 31232
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 35840,
+        "read": 35840,
+        "field_mul": 35840,
+        "field_add": 35840,
+        "write": 24576,
+        "equality": 3840
+      },
+      "charged": 172544
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 4,
+      "kind": "hot2",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 33280,
+        "weak-bounded": 31232,
+        "strong-first": 33280,
+        "strong-bounded": 31232
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 35840,
+        "read": 35840,
+        "field_mul": 35840,
+        "field_add": 35840,
+        "write": 24576,
+        "equality": 3840
+      },
+      "charged": 172544
+    },
+    {
+      "fixture": "block1",
+      "n": 256,
+      "t": 4,
+      "kind": "ones",
+      "arms": {
+        "direct": 19456,
+        "weak-first": 33280,
+        "weak-bounded": 31232,
+        "strong-first": 33280,
+        "strong-bounded": 31232
+      },
+      "checks": 4,
+      "input": 768,
+      "roundtripExecution": 19456,
+      "roundtrip": true,
+      "counts": {
+        "input_write": 768,
+        "wrap": 35840,
+        "read": 35840,
+        "field_mul": 35840,
+        "field_add": 35840,
+        "write": 24576,
+        "equality": 3840
+      },
+      "charged": 172544
+    }
+  ],
+  "partial": {
+    "fixture": "block1",
+    "n": 256,
+    "t": 4,
+    "kind": "seed1",
+    "arms": {
+      "direct": 19456,
+      "weak-first": 33280
+    },
+    "checks": 1,
+    "input": 6144,
+    "counts": {
+      "rng_shift_xor": 4608,
+      "rng_mod": 768,
+      "input_write": 768,
+      "wrap": 11767,
+      "read": 11767,
+      "field_mul": 11767,
+      "field_add": 11767,
+      "write": 8018,
+      "equality": 768
+    },
+    "charged": 61998
+  },
+  "ledger": {
+    "coefficient_setup": 56,
+    "input_write": 45216,
+    "wrap": 1676471,
+    "read": 1676471,
+    "field_mul": 1676471,
+    "field_add": 1676471,
+    "write": 1422578,
+    "equality": 168576,
+    "rng_shift_xor": 112896,
+    "rng_mod": 18816
+  },
+  "grouped": {
+    "diag": {
+      "rows": 81,
+      "checks": 162,
+      "roundtrips": 81,
+      "arms": {
+        "direct": 952560,
+        "weak-first": 1224720,
+        "strong-first": 1224720
+      },
+      "byT": {
+        "1": {
+          "rows": 27,
+          "arms": {
+            "direct": 45360,
+            "weak-first": 136080,
+            "strong-first": 136080
+          }
+        },
+        "4": {
+          "rows": 27,
+          "arms": {
+            "direct": 181440,
+            "weak-first": 272160,
+            "strong-first": 272160
+          }
+        },
+        "16": {
+          "rows": 27,
+          "arms": {
+            "direct": 725760,
+            "weak-first": 816480,
+            "strong-first": 816480
+          }
+        }
+      }
+    },
+    "block1": {
+      "rows": 68,
+      "checks": 272,
+      "roundtrips": 68,
+      "arms": {
+        "direct": 428336,
+        "weak-first": 738512,
+        "weak-bounded": 692560,
+        "strong-first": 738512,
+        "strong-bounded": 692560
+      },
+      "byT": {
+        "1": {
+          "rows": 27,
+          "arms": {
+            "direct": 57456,
+            "weak-first": 220752,
+            "weak-bounded": 196560,
+            "strong-first": 220752,
+            "strong-bounded": 196560
+          }
+        },
+        "4": {
+          "rows": 23,
+          "arms": {
+            "direct": 152000,
+            "weak-first": 260000,
+            "weak-bounded": 244000,
+            "strong-first": 260000,
+            "strong-bounded": 244000
+          }
+        },
+        "16": {
+          "rows": 18,
+          "arms": {
+            "direct": 218880,
+            "weak-first": 257760,
+            "weak-bounded": 252000,
+            "strong-first": 257760,
+            "strong-bounded": 252000
+          }
+        }
+      }
+    }
+  },
+  "completed": 149,
+  "expected": 648,
+  "checkCount": 434,
+  "roundtrips": 149
+}
