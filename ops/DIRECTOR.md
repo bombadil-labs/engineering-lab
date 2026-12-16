@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T18:21:20.581959Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 355
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6c93b6039d493dcecc92105d0170039f698a3347/ops/POOL.json)
+Observed: 2026-12-16T18:23:20.836391Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 356
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/33d1ad2fc624107258c33f344331520c87bb53ae/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 52h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PULSE-height-compiler | running / 2h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| CADENCE-fixed-readout-clock | ready / 1h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
+| CADENCE-fixed-readout-clock | ready / 2h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | GRAFT-progressive-witness-protocol | running / 1h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRA |
 | MIRROR-locality-amortization-frontier | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Use exact author b524abe8e76067e144114248315393963e2e196d:ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/{lift-prefix.json,conjugate-prefix.json,cyclic-prefix.json,mirror-cyclic.js,REPORT.md,RESULT.json} and V3 review e79d3ed28c0a83c55a46209 |
 
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 136, 'complete': 128, 'propose': 19, 'recover': 4, 'checkpoint': 67, 'recover_complete': 1}.
+Accepted command counts: {'claim': 136, 'complete': 128, 'propose': 19, 'recover': 4, 'checkpoint': 68, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 20, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
