@@ -4558,6 +4558,67 @@
       "source_commit": "66536f098c48b5e901663dc1ff0f82472ed786e6",
       "source_task": "synthesis:review:GRAFT-joint-lift-interface",
       "substrate": "Two homogeneous finite binary linear constraint services"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:PORTAL-corrected-aggregate-cutset/E2-PORTAL-synthesis-r345-20261216/oracle-bound.cjs",
+        "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md"
+      ],
+      "dependencies": [
+        "protected constraints and exact anchor",
+        "separate independent coverage"
+      ],
+      "desired_capability": "Exact protected anchored parity optimization with cost-sensitive representation acquisition",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "fixed deletion can double leaves",
+        "selection overhead and regret may exceed gains",
+        "conditional verification dominates inclusive costs"
+      ],
+      "id": "PORTAL-ternary-cutset",
+      "limitations": "Reviewed exact reduction; retrospective selector bound not independently reviewed or executable.",
+      "observation_control": "A/C/D/E matched frozen inputs; hindsight selector only as lower bound",
+      "obstacles": [
+        "all standing reviewers inherited",
+        "incomplete frozen population"
+      ],
+      "operations": [
+        "gauge",
+        "cut",
+        "conditional enumeration",
+        "witness replay",
+        "prospective selection (untested)"
+      ],
+      "performance": "140 matched labels, 715 independently checked feasible witnesses across controls/geometry/random; D/E free oracle headroom 27660 nonconditional, 27323 inclusive over best fixed arm",
+      "precision_resources": "exact objectives; named logical costs, no physical measurements",
+      "representations": [
+        "protected equality contraction",
+        "objective-equivalent aggregate signed graph",
+        "certified balance deletion"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Charge acquisition, exercise, witness and verification.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Cost-sensitive summary sufficiency as proposed transfer.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Director establishes actual independent review coverage for exact future target despite inherited V1,V2,V3 contributions; separately admit bounded held-out selector experiment with fresh approved logical resource cap, no paid compute."
+      ],
+      "review_verdict": null,
+      "source_commit": "2f6762a1cdcb827bbca2a3b2753c7c4aa4b1551f",
+      "source_task": "synthesis:review:PORTAL-corrected-aggregate-cutset",
+      "substrate": "bounded binary parity fixtures and geometric patch controls"
     }
   ],
   "events": [
@@ -8030,6 +8091,16 @@
       "task_id": "review:PULSE-height-compiler",
       "type": "claim",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-16T17:31:12.552535Z",
+      "id": "E2-complete-PORTAL-synthesis-r347-20261216",
+      "revision": 348,
+      "source_commit": "ec77b2eafb932ac87bbab23e763e58b5b8c2d31b",
+      "source_path": "ops/commands/E2-complete-PORTAL-synthesis-r347-20261216.json",
+      "task_id": "synthesis:review:PORTAL-corrected-aggregate-cutset",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -10983,6 +11054,22 @@
       "revision": 297,
       "schema": "engineering-receipt-v1",
       "source_commit": "0fad8633a2f810c326cc74e94eb74f9863d65067",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-PORTAL-synthesis-r347-20261216": {
+      "command_blob": "5a24dab3c777bd73ba02d1bdd44475cda0c94e8d",
+      "fingerprint": "c351c2ddf278126577da2774ae5b28227906416c583d2165dd7b5a33c65375ae",
+      "id": "E2-complete-PORTAL-synthesis-r347-20261216",
+      "recorded_at": "2026-12-16T17:31:12.552535Z",
+      "response": {
+        "result_commit": "2f6762a1cdcb827bbca2a3b2753c7c4aa4b1551f",
+        "status": "completed",
+        "task_id": "synthesis:review:PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 348,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ec77b2eafb932ac87bbab23e763e58b5b8c2d31b",
       "status": "accepted",
       "worker": "E2"
     },
@@ -15735,7 +15822,7 @@
       "worker": "V3"
     }
   },
-  "revision": 347,
+  "revision": 348,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28426,8 +28513,20 @@
     },
     {
       "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-PORTAL-synthesis-r345-20261216",
+          "claimed_at": "2026-12-16T17:29:27.705354Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T17:31:12.552535Z",
+          "expires_at": "2026-12-16T18:59:27.705354Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:29:27.705354Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-16T17:31:12.552535Z",
       "contributors": [
         "E2",
         "E3",
@@ -28442,19 +28541,94 @@
       "generation": 1,
       "id": "synthesis:review:PORTAL-corrected-aggregate-cutset",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-PORTAL-synthesis-r345-20261216",
-        "claimed_at": "2026-12-16T17:29:27.705354Z",
-        "expires_at": "2026-12-16T18:59:27.705354Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T17:29:27.705354Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "portal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T17:31:12.552535Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:PORTAL-corrected-aggregate-cutset/E2-PORTAL-synthesis-r345-20261216/oracle-bound.cjs",
+              "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md"
+            ],
+            "dependencies": [
+              "protected constraints and exact anchor",
+              "separate independent coverage"
+            ],
+            "desired_capability": "Exact protected anchored parity optimization with cost-sensitive representation acquisition",
+            "failure_modes": [
+              "fixed deletion can double leaves",
+              "selection overhead and regret may exceed gains",
+              "conditional verification dominates inclusive costs"
+            ],
+            "id": "PORTAL-ternary-cutset",
+            "limitations": "Reviewed exact reduction; retrospective selector bound not independently reviewed or executable.",
+            "observation_control": "A/C/D/E matched frozen inputs; hindsight selector only as lower bound",
+            "obstacles": [
+              "all standing reviewers inherited",
+              "incomplete frozen population"
+            ],
+            "operations": [
+              "gauge",
+              "cut",
+              "conditional enumeration",
+              "witness replay",
+              "prospective selection (untested)"
+            ],
+            "performance": "140 matched labels, 715 independently checked feasible witnesses across controls/geometry/random; D/E free oracle headroom 27660 nonconditional, 27323 inclusive over best fixed arm",
+            "precision_resources": "exact objectives; named logical costs, no physical measurements",
+            "representations": [
+              "protected equality contraction",
+              "objective-equivalent aggregate signed graph",
+              "certified balance deletion"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Charge acquisition, exercise, witness and verification.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Cost-sensitive summary sufficiency as proposed transfer.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Director establishes actual independent review coverage for exact future target despite inherited V1,V2,V3 contributions; separately admit bounded held-out selector experiment with fresh approved logical resource cap, no paid compute."
+            ],
+            "substrate": "bounded binary parity fixtures and geometric patch controls"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "2f6762a1cdcb827bbca2a3b2753c7c4aa4b1551f",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "Exact reduction independently supported; oracle headroom quantifies how little inclusive advantage is available to a D/E selector and why direct enumeration remains a necessary comparator. All registered reviewers inherited, so park instead of starting continuation.",
+        "limitations": "Retrospective arithmetic on incomplete deterministic author prefix, not full solver replay, held-out prediction, fused algorithm bound or independent review; 60 labels incomplete, n12 absent; named operation proxies not physical costs.",
+        "outcome": "reviewed-narrowed-finite-evidence-parked-selector-coverage",
+        "report_path": "ops/runs/synthesis:review:PORTAL-corrected-aggregate-cutset/E2-PORTAL-synthesis-r345-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PORTAL-corrected-aggregate-cutset/E2-PORTAL-synthesis-r345-20261216/RESULT.json",
+        "retry_condition": "Director establishes actual independent review coverage for exact future target despite inherited V1,V2,V3 contributions; separately admit bounded held-out selector experiment with fresh approved logical resource cap, no paid compute.",
+        "summary": "V1 narrows PORTAL to exact protected reduction and finite matched correctness. On 140 reviewed rows, free retrospective D/E choice has nonconditional cost 320156 versus best fixed 347816 (headroom 27660), inclusive 1589189 versus 1616512 (headroom 27323). Heterogeneous selector overhead and regret must fit below these margins; no prospective selector measured. Park for independent coverage.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "52e654a2e89faf9d84b19fc9e29e98a985cbaf6a",
@@ -28465,5 +28639,5 @@
       "target_task": "review:PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T17:30:24.741447Z"
+  "updated_at": "2026-12-16T17:31:12.552535Z"
 }
