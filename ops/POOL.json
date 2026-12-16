@@ -7901,6 +7901,16 @@
       "task_id": "MIRROR-native-reversal",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T16:53:53.461975Z",
+      "id": "V3-MIRROR-claim-bbef17bf-b",
+      "revision": 341,
+      "source_commit": "10d2d71714b3ebfa9c6a924f8b5499a723150f90",
+      "source_path": "ops/commands/V3-MIRROR-claim-bbef17bf-b.json",
+      "task_id": "review:MIRROR-native-reversal",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -14995,6 +15005,29 @@
       "status": "rejected",
       "worker": "V3"
     },
+    "V3-MIRROR-claim-bbef17bf-b": {
+      "command_blob": "87098e17452fa600d099ae82a7649c041c63e7f0",
+      "fingerprint": "cc274160467933a3440fad751fbb9bd85f427b34e0ecc3c0f23e880022281cf4",
+      "id": "V3-MIRROR-claim-bbef17bf-b",
+      "recorded_at": "2026-12-16T16:53:53.461975Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-MIRROR-bbef17bf",
+          "claimed_at": "2026-12-16T16:53:53.461975Z",
+          "expires_at": "2026-12-16T18:23:53.461975Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T16:53:53.461975Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:MIRROR-native-reversal"
+      },
+      "revision": 341,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "10d2d71714b3ebfa9c6a924f8b5499a723150f90",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MOSAIC-local-98ecd661-checkpoint": {
       "command_blob": "899a8dcbf8f43b6f55a0a038993d6a2ff80104f5",
       "fingerprint": "2e80f2f1fbd778ec6d82664ca24267066de7abdbdce46bddc7007c4aad0a8474",
@@ -15453,7 +15486,7 @@
       "worker": "V3"
     }
   },
-  "revision": 340,
+  "revision": 341,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27951,15 +27984,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T16:48:52.458188Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:MIRROR-native-reversal",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-MIRROR-bbef17bf",
+        "claimed_at": "2026-12-16T16:53:53.461975Z",
+        "expires_at": "2026-12-16T18:23:53.461975Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T16:53:53.461975Z",
+        "worker": "V3"
+      },
       "program": "mirror",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b524abe8e76067e144114248315393963e2e196d",
@@ -27970,5 +28010,5 @@
       "target_task": "MIRROR-native-reversal"
     }
   ],
-  "updated_at": "2026-12-16T16:48:52.458188Z"
+  "updated_at": "2026-12-16T16:53:53.461975Z"
 }
