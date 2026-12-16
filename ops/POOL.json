@@ -6758,6 +6758,16 @@
       "task_id": "LINT-congruence-cost-frontier",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T05:21:52.614758Z",
+      "id": "E2-recover-PRISM-root-synthesis-r289-20261216",
+      "revision": 290,
+      "source_commit": "1944fee1dd3aad4bb7d560cd761d19acc208bcde",
+      "source_path": "ops/commands/E2-recover-PRISM-root-synthesis-r289-20261216.json",
+      "task_id": "synthesis:review:PRISM-root-policy-frontier",
+      "type": "recover",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -9263,6 +9273,22 @@
       "revision": 125,
       "schema": "engineering-receipt-v1",
       "source_commit": "137e6ab4a293a547dee822a5202437b7650b8b60",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-recover-PRISM-root-synthesis-r289-20261216": {
+      "command_blob": "3563eefefc68ac7bbed2594ad9b15521b4f993b9",
+      "fingerprint": "774413ff89e0291915761fd0635bbe776f642537dcf1375ecb6e42645b4a0f83",
+      "id": "E2-recover-PRISM-root-synthesis-r289-20261216",
+      "recorded_at": "2026-12-16T05:21:52.614758Z",
+      "response": {
+        "saved_paths": 0,
+        "status": "ready",
+        "task_id": "synthesis:review:PRISM-root-policy-frontier"
+      },
+      "revision": 290,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1944fee1dd3aad4bb7d560cd761d19acc208bcde",
       "status": "accepted",
       "worker": "E2"
     },
@@ -13031,7 +13057,7 @@
       "worker": "V3"
     }
   },
-  "revision": 289,
+  "revision": 290,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23815,7 +23841,19 @@
     },
     {
       "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-PRISM-root-synthesis-r272-20261216",
+          "claimed_at": "2026-12-16T01:24:39.311725Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-16T05:21:52.614758Z",
+          "expires_at": "2026-12-16T02:54:39.311725Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:24:39.311725Z",
+          "recovered_by": "E2",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E1",
@@ -23826,22 +23864,23 @@
         "V3"
       ],
       "created_at": "2026-12-16T01:16:57.341873Z",
-      "generation": 1,
+      "generation": 2,
       "id": "synthesis:review:PRISM-root-policy-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-PRISM-root-synthesis-r272-20261216",
-        "claimed_at": "2026-12-16T01:24:39.311725Z",
-        "expires_at": "2026-12-16T02:54:39.311725Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T01:24:39.311725Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "prism",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E2-PRISM-root-synthesis-r272-20261216",
+          "final_result": false,
+          "head": "1944fee1dd3aad4bb7d560cd761d19acc208bcde",
+          "lane": "ops/commands-e2",
+          "paths": []
+        }
+      ],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "ready",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
@@ -24020,5 +24059,5 @@
       "target_task": "review:PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T05:09:46.178030Z"
+  "updated_at": "2026-12-16T05:21:52.614758Z"
 }
