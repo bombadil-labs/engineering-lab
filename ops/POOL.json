@@ -3866,6 +3866,69 @@
       "source_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
       "source_task": "PORTAL-ternary-cutset",
       "substrate": "Fixed supplied-lift finite synthetic parity constraints and genuine degree-three rectangular-port complexes"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:PRISM-root-policy-frontier/E2-PRISM-root-synthesis-retry-r290-20261216/REPORT.md"
+      ],
+      "dependencies": [
+        "exact transition oracle",
+        "fixed interface",
+        "independent coverage"
+      ],
+      "desired_capability": "Root-specific exact fault-tolerant diagnosis with minimum total cost at fixed optimal physical observation depth",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Greedy ties exact local raw live in all 37 matched prefix roots but six tie-aligned suffix gaps at masks 104,105,106,108,120,232 (14 vs 13).",
+        "Greedy uses 14 fewer terminal entries than exact local at equal live count on aggregate prefix. Slack adds 37 vs greedy and 23 vs local; sufficiently expensive terminals reverse the apparent advantage.",
+        "No live quotient mergers; 80 author rows uncompleted; selected witness quotient is not globally minimal."
+      ],
+      "id": "PRISM-root-policy-frontier",
+      "limitations": "Analytical synthesis of reviewed finite prefix, not a new experiment or review. Aggregate fixed-entry sensitivity only, not per-interface or true bit costs. 80 author interfaces unresolved; six suffix greedy counterexamples independently observed; no live quotient mergers; failed 3M run unavailable, no physical latency/RSS. Scheduler get 404; alternative registration verified; physical invocation ID unavailable. Initial Engineering exchange path 404 corrected.",
+      "observation_control": "at most one adversarial response flip; repeated probes; optimum depth five for 37 matched roots",
+      "obstacles": [
+        "all V1,V2,V3 in inherited contributor set",
+        "80 author interfaces unresolved",
+        "no actual bit-priced optimum"
+      ],
+      "operations": [
+        "minimax",
+        "union frontier DP",
+        "joint action selection",
+        "labelled replay",
+        "weighted cost sensitivity"
+      ],
+      "performance": "Independently upheld 82/82 rows; slack 483 vs greedy/local 518 raw live, terminal counts 333 vs 296/310. Equal-price total probe+child+terminal 1782 vs 1850/1864; 37 init entries each.",
+      "precision_resources": "Fixed per-entry costs only; compilation, verification, memory and latency separate, physical values unknown.",
+      "representations": [
+        "exact two masks",
+        "public-budget frontier",
+        "partial-union mask",
+        "labelled controller table"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact summary collision applies only to declared target/domain; frontier dedup is raw objective-specific.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        },
+        {
+          "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Explicit cost minimax: price terminal storage, transitions, init, synthesis and verification separately.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        }
+      ],
+      "retry_conditions": [
+        "Director-authorized independently eligible reviewer for the exact continuation, with preserved E1/E2/E3/V1/V2/V3 history and explicit material-contribution adjudication or separately authorized reviewer; then fresh gateway admission and bounded storage-priced comparison. No standing candidate under current exact policy."
+      ],
+      "review_verdict": null,
+      "source_commit": "94958c2270be2e26335b3f491ad32e1a123502cb",
+      "source_task": "synthesis:review:PRISM-root-policy-frontier",
+      "substrate": "finite four-label nondestructive binary probe interface"
     }
   ],
   "events": [
@@ -6778,6 +6841,16 @@
       "task_id": "synthesis:review:PRISM-root-policy-frontier",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T05:24:22.697385Z",
+      "id": "E2-complete-PRISM-root-synthesis-retry-r291-20261216",
+      "revision": 292,
+      "source_commit": "1238f05a5fa20b9238761ff86cceb4fb66d9d00e",
+      "source_path": "ops/commands/E2-complete-PRISM-root-synthesis-retry-r291-20261216.json",
+      "task_id": "synthesis:review:PRISM-root-policy-frontier",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -9090,6 +9163,22 @@
       "revision": 72,
       "schema": "engineering-receipt-v1",
       "source_commit": "a06054dcd1fb3a9cd6db7fe1a9e1a2b15a3485aa",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-PRISM-root-synthesis-retry-r291-20261216": {
+      "command_blob": "2dcc1e52e5bd17c3de48152a2484209312ff60ab",
+      "fingerprint": "4104bcabe9475157d36168df7c9358604f12d876766a32f5ac5e43da7f7b0774",
+      "id": "E2-complete-PRISM-root-synthesis-retry-r291-20261216",
+      "recorded_at": "2026-12-16T05:24:22.697385Z",
+      "response": {
+        "result_commit": "94958c2270be2e26335b3f491ad32e1a123502cb",
+        "status": "completed",
+        "task_id": "synthesis:review:PRISM-root-policy-frontier"
+      },
+      "revision": 292,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1238f05a5fa20b9238761ff86cceb4fb66d9d00e",
       "status": "accepted",
       "worker": "E2"
     },
@@ -13090,7 +13179,7 @@
       "worker": "V3"
     }
   },
-  "revision": 291,
+  "revision": 292,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23885,9 +23974,20 @@
           "progress_at": "2026-12-16T01:24:39.311725Z",
           "recovered_by": "E2",
           "worker": "E2"
+        },
+        {
+          "attempt_id": "E2-PRISM-root-synthesis-retry-r290-20261216",
+          "claimed_at": "2026-12-16T05:22:45.375819Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T05:24:22.697385Z",
+          "expires_at": "2026-12-16T06:52:45.375819Z",
+          "generation": 3,
+          "progress_at": "2026-12-16T05:22:45.375819Z",
+          "worker": "E2"
         }
       ],
       "category": "continuation",
+      "completed_at": "2026-12-16T05:24:22.697385Z",
       "contributors": [
         "E1",
         "E2",
@@ -23900,14 +24000,7 @@
       "generation": 3,
       "id": "synthesis:review:PRISM-root-policy-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-PRISM-root-synthesis-retry-r290-20261216",
-        "claimed_at": "2026-12-16T05:22:45.375819Z",
-        "expires_at": "2026-12-16T06:52:45.375819Z",
-        "generation": 3,
-        "progress_at": "2026-12-16T05:22:45.375819Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [
         {
@@ -23918,9 +24011,91 @@
           "paths": []
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T05:24:22.697385Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:PRISM-root-policy-frontier/E2-PRISM-root-synthesis-retry-r290-20261216/REPORT.md"
+            ],
+            "dependencies": [
+              "exact transition oracle",
+              "fixed interface",
+              "independent coverage"
+            ],
+            "desired_capability": "Root-specific exact fault-tolerant diagnosis with minimum total cost at fixed optimal physical observation depth",
+            "failure_modes": [
+              "Greedy ties exact local raw live in all 37 matched prefix roots but six tie-aligned suffix gaps at masks 104,105,106,108,120,232 (14 vs 13).",
+              "Greedy uses 14 fewer terminal entries than exact local at equal live count on aggregate prefix. Slack adds 37 vs greedy and 23 vs local; sufficiently expensive terminals reverse the apparent advantage.",
+              "No live quotient mergers; 80 author rows uncompleted; selected witness quotient is not globally minimal."
+            ],
+            "id": "PRISM-root-policy-frontier",
+            "limitations": "Analytical synthesis of reviewed finite prefix, not a new experiment or review. Aggregate fixed-entry sensitivity only, not per-interface or true bit costs. 80 author interfaces unresolved; six suffix greedy counterexamples independently observed; no live quotient mergers; failed 3M run unavailable, no physical latency/RSS. Scheduler get 404; alternative registration verified; physical invocation ID unavailable. Initial Engineering exchange path 404 corrected.",
+            "observation_control": "at most one adversarial response flip; repeated probes; optimum depth five for 37 matched roots",
+            "obstacles": [
+              "all V1,V2,V3 in inherited contributor set",
+              "80 author interfaces unresolved",
+              "no actual bit-priced optimum"
+            ],
+            "operations": [
+              "minimax",
+              "union frontier DP",
+              "joint action selection",
+              "labelled replay",
+              "weighted cost sensitivity"
+            ],
+            "performance": "Independently upheld 82/82 rows; slack 483 vs greedy/local 518 raw live, terminal counts 333 vs 296/310. Equal-price total probe+child+terminal 1782 vs 1850/1864; 37 init entries each.",
+            "precision_resources": "Fixed per-entry costs only; compilation, verification, memory and latency separate, physical values unknown.",
+            "representations": [
+              "exact two masks",
+              "public-budget frontier",
+              "partial-union mask",
+              "labelled controller table"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact summary collision applies only to declared target/domain; frontier dedup is raw objective-specific.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              },
+              {
+                "commit": "34f69a276fae6de7bf5d11108f78b7d4b72eb098",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Explicit cost minimax: price terminal storage, transitions, init, synthesis and verification separately.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              }
+            ],
+            "retry_conditions": [
+              "Director-authorized independently eligible reviewer for the exact continuation, with preserved E1/E2/E3/V1/V2/V3 history and explicit material-contribution adjudication or separately authorized reviewer; then fresh gateway admission and bounded storage-priced comparison. No standing candidate under current exact policy."
+            ],
+            "substrate": "finite four-label nondestructive binary probe interface"
+          }
+        ],
+        "category": "continuation",
+        "commit": "94958c2270be2e26335b3f491ad32e1a123502cb",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision": "park",
+        "decision_changed": "Reviewed raw-node gain and suffix greedy gaps justify a true storage-priced objective, not more raw-node census. Aggregate weighted cost can reverse the gain. All three standing reviewers are in inherited history and no exact PRISM adjudication exists; preserve findings and park instead of creating an unreviewable continuation.",
+        "limitations": "Analytical synthesis of reviewed finite prefix, not a new experiment or review. Aggregate fixed-entry sensitivity only, not per-interface or true bit costs. 80 author interfaces unresolved; six suffix greedy counterexamples independently observed; no live quotient mergers; failed 3M run unavailable, no physical latency/RSS. Scheduler get 404; alternative registration verified; physical invocation ID unavailable. Initial Engineering exchange path 404 corrected.",
+        "outcome": "reviewed-evidence-synthesis-parked-for-independent-coverage",
+        "report_path": "ops/runs/synthesis:review:PRISM-root-policy-frontier/E2-PRISM-root-synthesis-retry-r290-20261216/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PRISM-root-policy-frontier/E2-PRISM-root-synthesis-retry-r290-20261216/RESULT.json",
+        "retry_condition": "Director-authorized independently eligible reviewer for the exact continuation, with preserved E1/E2/E3/V1/V2/V3 history and explicit material-contribution adjudication or separately authorized reviewer; then fresh gateway admission and bounded storage-priced comparison. No standing candidate under current exact policy.",
+        "summary": "Park PRISM pending independent coverage. V1 upholds 82/82 submitted rows and five objectives; 37 matched feasible roots. Slack reduces raw live 518→483 versus greedy/local, but terminals rise 296/310→333. Aggregate priced entry sensitivity: slack beats greedy iff terminal-to-probe/child entry price <105/37; beats local iff <105/23, with equal init; no universal storage optimum.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
@@ -24099,5 +24274,5 @@
       "target_task": "review:PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T05:22:45.375819Z"
+  "updated_at": "2026-12-16T05:24:22.697385Z"
 }
