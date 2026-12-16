@@ -8481,6 +8481,16 @@
       "task_id": "MIRROR-locality-amortization-frontier",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T19:33:48.182325Z",
+      "id": "V2-claim-MIRROR-locality-r363-20261216",
+      "revision": 364,
+      "source_commit": "3774f741019c260fb6c8e72e3ebaf1f8bc6ac7ee",
+      "source_path": "ops/commands/V2-claim-MIRROR-locality-r363-20261216.json",
+      "task_id": "review:MIRROR-locality-amortization-frontier",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -15186,6 +15196,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-MIRROR-locality-r363-20261216": {
+      "command_blob": "7589db6ef830f72e8f9d33016ee7036449ad1f7f",
+      "fingerprint": "9415e582af0cc243637018ba64d0a859502a64ed1d234b9982724703a811b52d",
+      "id": "V2-claim-MIRROR-locality-r363-20261216",
+      "recorded_at": "2026-12-16T19:33:48.182325Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-MIRROR-locality-r363-20261216",
+          "claimed_at": "2026-12-16T19:33:48.182325Z",
+          "expires_at": "2026-12-16T21:03:48.182325Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T19:33:48.182325Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:MIRROR-locality-amortization-frontier"
+      },
+      "revision": 364,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3774f741019c260fb6c8e72e3ebaf1f8bc6ac7ee",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-MOSAIC-r72-20261214": {
       "command_blob": "92e3116025c4624459ad8eb1ac2112c0dad17bd7",
       "fingerprint": "e3eca12e540c0086bb3905225f71e67ce4344ef169081ef4db7a0f4bb486763a",
@@ -16529,7 +16562,7 @@
       "worker": "V3"
     }
   },
-  "revision": 363,
+  "revision": 364,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -29935,15 +29968,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T19:22:34.811745Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:MIRROR-locality-amortization-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-MIRROR-locality-r363-20261216",
+        "claimed_at": "2026-12-16T19:33:48.182325Z",
+        "expires_at": "2026-12-16T21:03:48.182325Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T19:33:48.182325Z",
+        "worker": "V2"
+      },
       "program": "mirror",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
@@ -29954,5 +29994,5 @@
       "target_task": "MIRROR-locality-amortization-frontier"
     }
   ],
-  "updated_at": "2026-12-16T19:22:34.811745Z"
+  "updated_at": "2026-12-16T19:33:48.182325Z"
 }
