@@ -1,0 +1,60 @@
+{
+  "task_id": "review:PORTAL-ternary-cutset",
+  "attempt_id": "V3-PORTAL-76d9cafc",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+  "reviewed_target_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+  "contributors": [
+    "E3",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Upheld the partial target: 10 synthetic optima and all 252 conditional cut minima verified, 28 original-incidence patch costs and all 16 geometric solver optima verified. Geometric optima 0, 0, 1, 2. The frozen random census stopped before generation, 0/200.",
+  "outcome": "Finite exact solver and geometry controls upheld; census obstructed by specification.",
+  "limitations": "No random rows, general solver efficiency, uncontracted triangle enumeration, full homology consumer, new hardness claim or physical measurement.",
+  "evidence_class": "Independent Walsh-transform and direct objective enumeration, branch certificates, independent reconstruction of finite port incidence, analytical dominance argument and supplied-code replay.",
+  "commands_executed": [
+    "Replayed portal-controls.js and portal-geometry.js in V8 and compared complete parsed outputs.",
+    "Ran staged Python transform oracle on ten pinned fixtures; checked all optimal assignments returned and all 252 B/C conditional minima against exhaustive anchored branch enumeration.",
+    "Rebuilt all rectangular patches and face incidence in Python; checked connectivity, 28 patch objectives, 16 triangle witnesses and 76 cut-leaf costs."
+  ],
+  "replay_paths": [
+    "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/RECONSTRUCTION.md",
+    "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.js",
+    "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-controls.json",
+    "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.js",
+    "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/portal-geometry.json"
+  ],
+  "resource_cost": "Bounded local Python and V8 checks, no paid compute. Supplied ledgers reproduced 287748 named visits; these exclude reviewer work.",
+  "counterevidence": [
+    "The n=4 grid is impossible and no random row was executed.",
+    "Without either protection or W+1 penalties, the anchored singleton attains zero in both positive geometric cases.",
+    "Parallel and odd-cycle rows both cost 3. Parallel aggregation removes the first gauge conflict algebraically; it does not remove the second. No aggregated-arm speed measurement."
+  ],
+  "changed_belief": "Independent per-branch checks and a rebuild of the original geometry support the selected deterministic controls. The census gap comes from its frozen inputs, not a solver discrepancy.",
+  "retry_condition": "Freshly authorize and freeze corrected support count or later suffix before drawing random fixtures.",
+  "source_pins": {
+    "canonical": "969aaf9b7f2863b08f7de8001e66d0346a27272f",
+    "proposal": "6c71bf9611681f1f8c6c24066755fc72839f2cc1",
+    "control_checkpoint": "99888fe61286a234eea5917edb1ede8a0b06ce96",
+    "control_source": "0ad751ed6011227c9f97d1f634de6d539a607144",
+    "control_output": "b90f7ccdb11d3f332a2cdd5e042fbcca54e48342",
+    "geometry_checkpoint": "1e5fb5abde6789bb613610af7069f94640d13355",
+    "geometry_source": "052768faada7ba84978b59314d071bff9ada0c1e",
+    "geometry_output": "7b4e188a671bfb28557ada8c306dff1c915c9639",
+    "research_proof": "c5d6e43702ed2116fc2916000f1f1c8e3795de93",
+    "research_review": "260773ab30e4c0f2d070e4992af187b4e011532b",
+    "exchange": "f31a654414f57c1e18659fa218fbfc64c67af429",
+    "review_target": "b67144827f2500d5d341cb1e221e2a6a094319ca",
+    "reconstruction": "3f7e6e05e62d6ff06602d83ee1977db69c5688de",
+    "claim": "f1e37a4b961ac0351c7001f7743e82caf4b40d97"
+  },
+  "invocation_uuid": "184b009e-c567-46e1-9957-021557298633",
+  "first_recorded_clock": "2026-12-16T04:45:33Z"
+}
