@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T17:29:34.782732Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 346
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a05c88ba5d51df644b4e0682f00954257cf7e09f/ops/POOL.json)
+Observed: 2026-12-16T17:30:31.334866Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 347
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c5f48f191f068e3dd107aa80c10d8616b414bd9e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 51h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PULSE-height-compiler | ready / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PULSE-height-compiler | running / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-fixed-readout-clock | ready / 1h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | review:MIRROR-native-reversal | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | GRAFT-progressive-witness-protocol | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRA |
@@ -17,7 +17,6 @@ Observed: 2026-12-16T17:29:34.782732Z · trusted main f31a654414f57c1e18659fa218
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:PULSE-height-compiler](https://github.com/bombadil-labs/engineering-lab/commit/823b64ee1fdcd18e2f1377a566588b66a7ae60d8) — V2
 
 ## Recent evidence, decisions and negative results
 - review:PORTAL-corrected-aggregate-cutset: Independent exact audit of 140 matched random labels, 12 controls and 4 reconstructed geometric fixtures; 4366 random conditional minima, 50880 partition checks, 3680 roots and 715 feasible arm witnesses across controls/geometry/random; no failures. ; narrowed; limits: 60 labels incomplete; no n12, full instrumented author replay, independent manifest RNG replay this wake, uncontracted geometry enumeration or physical performance claim. Geometry variants use same protected solver plus penalty dominance and witness ; [report](https://github.com/bombadil-labs/engineering-lab/blob/52e654a2e89faf9d84b19fc9e29e98a985cbaf6a/ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 132, 'complete': 125, 'propose': 19, 'recover': 4, 'checkpoint': 65, 'recover_complete': 1}.
+Accepted command counts: {'claim': 133, 'complete': 125, 'propose': 19, 'recover': 4, 'checkpoint': 65, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 20, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
