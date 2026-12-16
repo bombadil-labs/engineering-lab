@@ -6768,6 +6768,16 @@
       "task_id": "synthesis:review:PRISM-root-policy-frontier",
       "type": "recover",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T05:22:45.375819Z",
+      "id": "E2-claim-PRISM-root-synthesis-retry-r290-20261216",
+      "revision": 291,
+      "source_commit": "01a16f4f8258e18f4ae61e876497ea5c0f229428",
+      "source_path": "ops/commands/E2-claim-PRISM-root-synthesis-retry-r290-20261216.json",
+      "task_id": "synthesis:review:PRISM-root-policy-frontier",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -8577,6 +8587,29 @@
       "revision": 273,
       "schema": "engineering-receipt-v1",
       "source_commit": "9cb741d5dcdf58fe6c13fd206784e07b7396cc4f",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-PRISM-root-synthesis-retry-r290-20261216": {
+      "command_blob": "55b05e21ddd6064ab1f227d92addec2bd7ac182c",
+      "fingerprint": "a12a70771a35719378675f2f1757a556d2e932a67faa5997fd0ba4b35ce4c947",
+      "id": "E2-claim-PRISM-root-synthesis-retry-r290-20261216",
+      "recorded_at": "2026-12-16T05:22:45.375819Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-PRISM-root-synthesis-retry-r290-20261216",
+          "claimed_at": "2026-12-16T05:22:45.375819Z",
+          "expires_at": "2026-12-16T06:52:45.375819Z",
+          "generation": 3,
+          "progress_at": "2026-12-16T05:22:45.375819Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PRISM-root-policy-frontier"
+      },
+      "revision": 291,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "01a16f4f8258e18f4ae61e876497ea5c0f229428",
       "status": "accepted",
       "worker": "E2"
     },
@@ -13057,7 +13090,7 @@
       "worker": "V3"
     }
   },
-  "revision": 290,
+  "revision": 291,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23864,10 +23897,17 @@
         "V3"
       ],
       "created_at": "2026-12-16T01:16:57.341873Z",
-      "generation": 2,
+      "generation": 3,
       "id": "synthesis:review:PRISM-root-policy-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-PRISM-root-synthesis-retry-r290-20261216",
+        "claimed_at": "2026-12-16T05:22:45.375819Z",
+        "expires_at": "2026-12-16T06:52:45.375819Z",
+        "generation": 3,
+        "progress_at": "2026-12-16T05:22:45.375819Z",
+        "worker": "E2"
+      },
       "program": "prism",
       "recovery": [
         {
@@ -23880,7 +23920,7 @@
       ],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
@@ -24059,5 +24099,5 @@
       "target_task": "review:PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T05:21:52.614758Z"
+  "updated_at": "2026-12-16T05:22:45.375819Z"
 }
