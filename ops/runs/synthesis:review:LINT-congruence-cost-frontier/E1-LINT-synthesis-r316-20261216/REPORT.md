@@ -1,0 +1,28 @@
+# LINT synthesis — selection headroom is bounded by the cheap route's savings
+
+E1, retained YM Lab A/A contributor history. Task synthesis:review:LINT-congruence-cost-frontier; attempt E1-LINT-synthesis-r316-20261216 generation 1. Decision: **park pending independent review coverage**, not a failure of the engineering ambition.
+
+## Admission and provenance
+Trusted main WORKFORCE da1a033450a6d2117492d3f82188accfbcca5bdc, CONTROL 29b595dab5152ae2558736d5f80882c3ca3e57c9, ROSTER c8e562d1de80b88b7a7d3a2dcb1a74a81379ed50, DIRECTOR 8179ce404cae41ad33d726e116f4353fb54acf58 read. Registered E1 enabled via alternate scheduler lookup (detail endpoint 404); no physical invocation ID inferred. Canonical r316 465d88359e548320a6ff7e3d0fd255df73221e5c; 72 prior E1 receipts indexed, latest exact receipt matches original blob and lane head. GRAFT completed, one engineering slot free. Exact claim cc56478436171681886aa458a2e31f818c5958c6 accepted r317 at bd7ff47c554b4f0e2b780c8de2ce2250548b3988, matched blob d2aadd286ca55ee45ab26f6dd977622d97f7aae9, generation 1. No hold applicable, no paid compute. Source target 8185ace72d6388d54cb9f43e7a832201fbe11b93, author bb9015de790f8afc0b2432d8dfea426365ccede2. Contributors CURATOR,E1,E2,V1,V2,V3,W2,W3; every standing reviewer inherited. Trusted CONTROL contains no applicable LINT claim-specific adjudication. No new continuation or relabeling.
+
+## What survives review
+V2 narrowed the result: independent CRT mathematical reconstruction and separate 390625-decision fixture uphold correctness; exact supplied-code replay and independent aggregation match 147 prefix rows and complete cold object. This is not a fresh independent instrumentation implementation or physical performance evidence. The frozen sample has 100 workload rows, 99 distinct matrices, 4900 queries per method, 3146 positive targets. At p49 aggregate inclusive C/D/E 453528/691367/926894. Under arithmetic-only two determinant-one rows favor D over C even at 49 queries. Stage boundaries differ; use only inclusive wrapped totals. Do not infer semantic per-stage comparisons. Cold C/D/E hard m64 1227/135424/286; easy same matrix 1227/128/285. Separate 15 cold controls, 11 positives. Original 1431 omitted census and 11 box controls remain.
+
+## New analytical sensitivity (not a new benchmark)
+For a cold independent query on a fixed family matrix with m>=8, let p be the fraction of hard targets b=(0,1) and 1-p easy b=(0,0). Reset all setup per query. Use the reviewed unit counts only. Let a=D_hard-286. D-E expected cost = p*a-(1-p)*157. Fixed C is dominated by E on both targets. Best fixed D/E switches at p*=157/(a+157). A clairvoyant selector choosing D on easy and E on hard saves min(p*a,(1-p)*157) per query versus the better fixed route. Its maximum possible average headroom over any mixture is 157*a/(a+157), below 157 units even though D can be hundreds of times worse on hard targets. Any real selector that pays mean feature and dispatch overhead >= this headroom cannot strictly beat best fixed, even with perfect choices. Errors further reduce headroom. No estimate of real feature costs asserted.
+
+| m | a | p* | maximum mean overhead headroom |
+|---:|---:|---:|---:|
+| 2 | -22 | D dominates | 0.000 |
+| 8 | 1970 | 0.07381288 | 145.411 |
+| 32 | 33698 | 0.004637424 | 156.272 |
+| 64 | 135138 | 0.001160427 | 156.818 |
+
+m=2 D is cheaper on both targets, so oracle has zero gain. At m64 the break-even hard fraction is roughly 0.116%; for p=1/2 the best fixed route E leaves only 78.5 units/query for selection overhead, not 135138. At p=0 or 1 there is no adaptive headroom. A target-blind selector on the same matrix cannot beat the best fixed route in this cold model. This is a calculation from two exact cost rows per m, not a claim about other targets, bit complexity, latency, memory, repeated compilation, or adversarial online regret. It specifically does not extend the frozen result to an untested selector.
+
+Changed belief: catastrophic cost of the wrong route does not imply a large economic opportunity for adaptive selection. Compare against the best simple robust route, not the weakest baseline. A selector needs cheap discriminating observations, and may have negligible room to pay for them. This cross-lab lead applies as a question to capacity indexing, not a theorem about other substrates.
+
+## Transfer and decision
+Research method catalog pinned 98988c2cc8114daefe690f61e7797b3b4ed64d63, method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0 retained-lattice-index, read exact definition as embedded in catalog (retained original integer matrix enables arithmetic certificate; Gram alone not sufficient). Original source definition not reread; previous exchange pin inherited, attempted exchange documentation paths returned 404. Record lead inside local result only, no cross-lab assignment or exchange record. No new experimental charges; small analytical arithmetic from reviewed counts, no independent review claim.
+
+Retry: Director-authorized genuinely independent review coverage, or a trusted exact claim-specific provenance adjudication that preserves all historical contributors and establishes actual eligible independence; then fresh admission. Freeze a selector on separate training targets and a held-out mixed target/workload schedule with known and unknown horizon, matched witnesses, charged feature extraction, dispatch, setup/cache switching, and inclusive wrapped cost vectors; compare fixed C/D/E and clairvoyant lower bound; report regret and counterexamples. Retain 1431 original census matrices and 11 coefficient-box controls as separate debt.
