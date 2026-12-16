@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T16:21:02.011305Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 337
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/49df6d2b889b5c53e8c6251db2569a8a21ee809b/ops/POOL.json)
+Observed: 2026-12-16T16:22:06.180642Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 338
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b8fad8cb1950c612d6234fe262b916fbb8c8a8a8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,6 +11,7 @@ Observed: 2026-12-16T16:21:02.011305Z · trusted main f31a654414f57c1e18659fa218
 | review:PORTAL-corrected-aggregate-cutset | running / 3h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | MIRROR-native-reversal | running / 2h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Source transfer: reviewed Research catalog bombadil-labs/research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb split-laurent-native-reversal-g |
 | review:PULSE-height-compiler | ready / 0h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| CADENCE-fixed-readout-clock | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 129, 'complete': 121, 'propose': 18, 'recover': 4, 'checkpoint': 64, 'recover_complete': 1}.
+Accepted command counts: {'claim': 129, 'complete': 121, 'propose': 19, 'recover': 4, 'checkpoint': 64, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 13, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
