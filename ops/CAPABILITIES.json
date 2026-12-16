@@ -5023,5 +5023,65 @@
     "source_commit": "f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62",
     "source_task": "ANCHOR-stationary-retraction",
     "substrate": "Explicit finite classical column-stochastic matrix, exact rational arithmetic"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
+      "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/REPORT.md"
+    ],
+    "dependencies": [
+      "invertible target and Q",
+      "legal E for native",
+      "correct G=Dprime^-1 E Dprime",
+      "explicit stride/step keyed conversions"
+    ],
+    "desired_capability": "Exact coarse-clock fixed-readout cell-first realization and switching between eligible clock regimes",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "rank aliasing",
+      "noncommuting naive G=E",
+      "skipping conversion",
+      "switching overhead exceeding saved update"
+    ],
+    "id": "CADENCE-fixed-readout-clock",
+    "limitations": "Finite reviewed compiler evidence, analytical cost counterexample under simple ledger only; no physical cost, universal lower bound or nonlinear transport.",
+    "observation_control": "V3 exact independent reconstruction; h unchanged through eligible conversion",
+    "obstacles": [
+      "7 original rows incomplete",
+      "no scheduled execution measurement",
+      "only preliminary V2 reviewer"
+    ],
+    "operations": [
+      "exact rational matrix power",
+      "rank and native eligibility screen",
+      "forced H",
+      "cached H_next H_prev^-1",
+      "fine fallback"
+    ],
+    "performance": "68/75 compiler rows independently upheld; no measured execution economics; illustrative scalar warm constant compiled 5r+6 vs fine 10r, alternating compiled 16r vs fine 15r",
+    "precision_resources": "Original 10M exhausted; max normalized 586 bits; synthesis no new run",
+    "representations": [
+      "original fine state",
+      "powered full matrix",
+      "native diagonal cell retention",
+      "full-linear retention",
+      "fixed-h triangular coordinate transition"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Corrected fixed-readout exact cell-first realization, not an economic theorem.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+      }
+    ],
+    "retry_conditions": [
+      "Separate accepted bounded continuation claim; actual independent V2 provenance or park/referral"
+    ],
+    "review_verdict": null,
+    "source_commit": "5fef04250855cab6b432f75e75b086746038e208",
+    "source_task": "synthesis:review:CADENCE-fixed-readout-clock",
+    "substrate": "Finite rational linear cell-first maps, fixed h readout, equal state dimension"
   }
 ]
