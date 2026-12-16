@@ -7032,6 +7032,16 @@
       "task_id": "synthesis:review:PORTAL-ternary-cutset",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T06:38:18.594142Z",
+      "id": "E3-claim-ANVIL-synthesis-r297-20261216",
+      "revision": 298,
+      "source_commit": "1fade9dd9a381ab81002f41a07172fc64c15b66a",
+      "source_path": "ops/commands/E3-claim-ANVIL-synthesis-r297-20261216.json",
+      "task_id": "synthesis:review:ANVIL-sparse-path-compiler",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -9879,6 +9889,29 @@
       "revision": 254,
       "schema": "engineering-receipt-v1",
       "source_commit": "6df264ae9ca7dbe4e40f291adcf604b708704edf",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-claim-ANVIL-synthesis-r297-20261216": {
+      "command_blob": "3cd453626a1f6bdd719da934eda58545b81256a9",
+      "fingerprint": "b431b8f762f0d075cf4ea8c1d4a76d5d3c081c08396f08c1a796f394d4a05dcb",
+      "id": "E3-claim-ANVIL-synthesis-r297-20261216",
+      "recorded_at": "2026-12-16T06:38:18.594142Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-ANVIL-synthesis-r297-20261216",
+          "claimed_at": "2026-12-16T06:38:18.594142Z",
+          "expires_at": "2026-12-16T08:08:18.594142Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T06:38:18.594142Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:ANVIL-sparse-path-compiler"
+      },
+      "revision": 298,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1fade9dd9a381ab81002f41a07172fc64c15b66a",
       "status": "accepted",
       "worker": "E3"
     },
@@ -13475,7 +13508,7 @@
       "worker": "V3"
     }
   },
-  "revision": 297,
+  "revision": 298,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -24551,15 +24584,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T02:46:24.166297Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:ANVIL-sparse-path-compiler",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-ANVIL-synthesis-r297-20261216",
+        "claimed_at": "2026-12-16T06:38:18.594142Z",
+        "expires_at": "2026-12-16T08:08:18.594142Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T06:38:18.594142Z",
+        "worker": "E3"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "843fe1f820f5b0545a700e28cf7d1f2659a91db5",
@@ -24801,5 +24841,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T06:22:25.951612Z"
+  "updated_at": "2026-12-16T06:38:18.594142Z"
 }
