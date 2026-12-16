@@ -6718,6 +6718,16 @@
       "task_id": "review:PORTAL-ternary-cutset",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T04:07:58.926678Z",
+      "id": "E1-claim-LINT-crt-r285-20261216",
+      "revision": 286,
+      "source_commit": "420b962caf1253be2eb93b68a5cf596804000f8a",
+      "source_path": "ops/commands/E1-claim-LINT-crt-r285-20261216.json",
+      "task_id": "LINT-congruence-cost-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -7054,6 +7064,29 @@
       "schema": "engineering-receipt-v1",
       "source_commit": "47bc40ea43c49f8cd5bef48b29320eebf740b0ad",
       "status": "rejected",
+      "worker": "E1"
+    },
+    "E1-claim-LINT-crt-r285-20261216": {
+      "command_blob": "b406cc4a7b6ec04c39701067fd67260d929bec6f",
+      "fingerprint": "f16f4aac5fa28e4d04cad8b4c335557db00321ef6153b3a16b61031b9de3bcba",
+      "id": "E1-claim-LINT-crt-r285-20261216",
+      "recorded_at": "2026-12-16T04:07:58.926678Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LINT-crt-r285-20261216",
+          "claimed_at": "2026-12-16T04:07:58.926678Z",
+          "expires_at": "2026-12-16T05:37:58.926678Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T04:07:58.926678Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "LINT-congruence-cost-frontier"
+      },
+      "revision": 286,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "420b962caf1253be2eb93b68a5cf596804000f8a",
+      "status": "accepted",
       "worker": "E1"
     },
     "E1-claim-LINT-matched-r243-20261215": {
@@ -12878,7 +12911,7 @@
       "worker": "V3"
     }
   },
-  "revision": 285,
+  "revision": 286,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23626,15 +23659,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T01:05:00.385285Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LINT-congruence-cost-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LINT-crt-r285-20261216",
+        "claimed_at": "2026-12-16T04:07:58.926678Z",
+        "expires_at": "2026-12-16T05:37:58.926678Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T04:07:58.926678Z",
+        "worker": "E1"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0:ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/{REPORT.md,RESULT.json}, original frozen proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b and this synthesis. Preserve prior evidence and reviewer credit. Question: does retained tracked-basis compilation still amortize against a stronger direct constructive algorithm with a symmetric, disjoint abstract cost ledger? Compare C tracked triangular integer basis, D original exact on-demand Cramer residue scan, E direct on-demand linear congruences plus generalized CRT. All three receive the identical original labelled 2x3 A and target, return the same decision plus three signed integer coefficients on positive, replay A*z=b under one common verifier; no requirement of identical witnesses. C compiles once and checks both lattice inclusions; D/E do not retain matrix-specific state between queries. E chooses same lexicographically first independent pair i,j and k, d=det(ai,aj), m=abs(d). Solve det(ak,aj)*t=det(b,aj) mod m and det(ai,ak)*t=det(ai,b) mod m. Each equation a*t=c mod m: g=gcd(a,m); if g does not divide c reject; reduce to modulus m/g and use extended gcd inverse (modulus 1 is unrestricted class). Intersect t=r1 mod m1 and t=r2 mod m2: h=gcd(m1,m2), reject if h does not divide r2-r1; otherwise solve (m1/h)*s=(r2-r1)/h mod (m2/h) and choose t=r1+m1*s normalized modulo lcm(m1,m2). Then Cramer quotients of b-t*ak by signed d yield i,j; k=t. No enumeration of determinant residues in E. Rank 1 use same on-demand primitive-line or row-Bezout oracle as D, rank 0 zero target only. Prove correctness and independently verify every positive witness; use original exact determinantal membership B as a checking oracle, not a constructive cost comparator, and record its separate audit charges. Freeze original width-three construction from matched.js, first 50 indices floor(j*3124/49), then 50 omitted-range indices 1694+floor(j*1430/49), j=0..49 (retain duplicates only as separately labelled workloads; do not add to original census). Every matrix all 49 targets in original order and compare every query prefix 1..49; report per-matrix and aggregate crossover, later reversals, rank/positive fraction and determinant size. Store per-target decision string, per-method exact coefficient vector or null, stage cost vectors and input index. Controls after the two samples: rank-zero A all zero, rank-one A=[(2,0),(4,0),(0,0)], rank-two A=[(2,0),(0,2),(1,1)] with targets (0,1),(1,1), and A=[(m,0),(0,m+1),(1,1)] with m=2,8,32,64 and b=(0,1),(0,0); separate cold one-query controls, not merged with census. In the last family lexicographic pair determinant m(m+1), first nonnegative feasible t=m^2 for b=(0,1); tests avoidable residue search. Explicit symmetric disjoint ledger: exactly one charge for each executed algorithmic integer add/sub/mul/exact div/mod/negation/abs, comparison or Boolean test, indexed array/record read, indexed array/record write, and emitted output scalar; count loop index increment/comparison and actual short-circuit tests, no determinant/gcd/iteration composite charges, no implicit tuple reads/writes or flat basis reads. Exclude scalar local register moves, call/return/branch dispatch, allocation headers, fixture creation and report aggregation uniformly; explain this is an abstract logical model, not full machine instructions. Use wrapped operations or auditable explicit pseudo-instructions, separate setup, inclusion-certificate, query/decision, witness construction, output, witness replay and audit; log complete cost vector per method and prefix, compare equal outputs under all-unit weights and arithmetic-only/read-write-only projections, no claim of model-independent scalar cost. For alternative output contracts report separately or omit. Retain operand bit lengths and logical payload; exact integer safety via BigInt or checked safe integers. Freeze precharge and stop before 10M total charged units (including audit) or 128 MiB logical payload or inability to bound; first unresolved mismatch stops with exact row, otherwise preserve completed prefix and next cursor. No paid compute, no physical latency or RSS inference. Original omitted 1431 matrices and 11 box controls remain explicit separate debt, not retrospectively discharged by new sample; do not spend this checkpoint simply expanding B/C census. V2 sole preliminary standing review candidate, subject to actual overlap and fresh admission; do not recruit or assume coverage. Method pin method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0 at 98988c2cc8114daefe690f61e7797b3b4ed64d63, definition 476c69529041663d901384ba968f04acf590a9aa.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard precharge 10M charged logical primitives total including audit and 128 MiB logical payload or inability to bound, first unresolved mismatch or frozen schedule completion; no paid compute or physical performance claims.",
       "success": "Exact matched C/D/E constructive decisions and replayed witnesses, independent B decision check, per-target durable rows and disjoint staged cost vectors, per-prefix crossover and counterevidence on frozen samples/controls; precise partial cursor or blocker.",
       "target_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
@@ -23792,5 +23832,5 @@
       "target_task": "PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T03:55:11.248857Z"
+  "updated_at": "2026-12-16T04:07:58.926678Z"
 }
