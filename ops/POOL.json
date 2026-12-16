@@ -4905,6 +4905,64 @@
       "source_commit": "a02224e89b6e71cafa6f2ce97525a67e513f3bd2",
       "source_task": "synthesis:review:GRAFT-progressive-witness-protocol",
       "substrate": "Two homogeneous binary linear services under fixed framing contract"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-prefix.js",
+        "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-suffix.js",
+        "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/compiler-suffix.json"
+      ],
+      "dependencies": [
+        "invertible Q",
+        "legal diagonal retention for native alphabet",
+        "correct G=Dprime^-1 E Dprime"
+      ],
+      "desired_capability": "Exact coarse-clock linear cell-first realization under fixed observed coordinates",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "rank aliasing",
+        "off-diagonal effective retention",
+        "noncommuting naive G=E",
+        "exact construction resource ceiling"
+      ],
+      "id": "CADENCE-fixed-readout-clock",
+      "limitations": "Finite deterministic prefix; not evidence of physical speed, clock transition economics, or nonlinear LSTM closure",
+      "observation_control": "Exact fixed readout and invertible forced H; both legal Dprime controls",
+      "obstacles": [
+        "7 rows incomplete",
+        "all cold/warm constant/mixed schedule tests outstanding",
+        "independent review"
+      ],
+      "operations": [
+        "exact rational power",
+        "rank test Q",
+        "effective retention E",
+        "forced coordinate conjugacy"
+      ],
+      "performance": "68/75 classification rows; 128 exact conjugacy checks; no execution economy measured",
+      "precision_resources": "10M precharged logical visits; max normalized 586 bits; no physical timing",
+      "representations": [
+        "fine-step cell-first matrix",
+        "powered block matrix",
+        "diagonal retention",
+        "full-linear retention"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Corrected exact fixed-readout cell-first realization; backward-observation forced coordinates",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+        }
+      ],
+      "retry_conditions": [
+        "Independent scoped review and separately authorized bounded followup; no automatic resource renewal"
+      ],
+      "review_verdict": null,
+      "source_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+      "source_task": "CADENCE-fixed-readout-clock",
+      "substrate": "Finite rational linear cell-first update, fixed h readout"
     }
   ],
   "events": [
@@ -8617,6 +8675,16 @@
       "task_id": "ANCHOR-stationary-retraction",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T20:45:16.568779Z",
+      "id": "E3-complete-CADENCE-r371-20261216",
+      "revision": 372,
+      "source_commit": "5ef940d5441bbf09dcf606e5eefa08e9c8a13bde",
+      "source_path": "ops/commands/E3-complete-CADENCE-r371-20261216.json",
+      "task_id": "CADENCE-fixed-readout-clock",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -13210,6 +13278,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-CADENCE-r371-20261216": {
+      "command_blob": "94eadbbc74703106ba111b447d73e419ff94e653",
+      "fingerprint": "b0461c6d1fdb4acad93f346864e68d8850f95fd7da5807b379cddc910f5c19d3",
+      "id": "E3-complete-CADENCE-r371-20261216",
+      "recorded_at": "2026-12-16T20:45:16.568779Z",
+      "response": {
+        "result_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+        "status": "completed",
+        "task_id": "CADENCE-fixed-readout-clock"
+      },
+      "revision": 372,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5ef940d5441bbf09dcf606e5eefa08e9c8a13bde",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-FACET-augmentation-synthesis-r293-20261216": {
       "command_blob": "97575b352af4754241405a36b27d7e3152cb283a",
       "fingerprint": "3d2fe6bf245e8f26c6d0156004c3578b65da5f139a6ab58a97c9f078cc3d26c3",
@@ -16839,7 +16923,7 @@
       "worker": "V3"
     }
   },
-  "revision": 371,
+  "revision": 372,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -29337,8 +29421,26 @@
     },
     {
       "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-CADENCE-r365-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/COMPILER-CHECKPOINT.md",
+              "commit": "f4f4ffd2842d51d7e49d7ec243b2806ce2036d41"
+            }
+          ],
+          "claimed_at": "2026-12-16T19:43:50.833458Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T20:45:16.568779Z",
+          "expires_at": "2026-12-16T21:15:47.887232Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T19:45:47.887232Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-16T20:45:16.568779Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -29351,26 +29453,90 @@
       "generation": 1,
       "id": "CADENCE-fixed-readout-clock",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-CADENCE-r365-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/COMPILER-CHECKPOINT.md",
-            "commit": "f4f4ffd2842d51d7e49d7ec243b2806ce2036d41"
-          }
-        ],
-        "claimed_at": "2026-12-16T19:43:50.833458Z",
-        "expires_at": "2026-12-16T21:15:47.887232Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T19:45:47.887232Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "cadence",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T20:45:16.568779Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-prefix.js",
+              "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-suffix.js",
+              "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/compiler-suffix.json"
+            ],
+            "dependencies": [
+              "invertible Q",
+              "legal diagonal retention for native alphabet",
+              "correct G=Dprime^-1 E Dprime"
+            ],
+            "desired_capability": "Exact coarse-clock linear cell-first realization under fixed observed coordinates",
+            "failure_modes": [
+              "rank aliasing",
+              "off-diagonal effective retention",
+              "noncommuting naive G=E",
+              "exact construction resource ceiling"
+            ],
+            "id": "CADENCE-fixed-readout-clock",
+            "limitations": "Finite deterministic prefix; not evidence of physical speed, clock transition economics, or nonlinear LSTM closure",
+            "observation_control": "Exact fixed readout and invertible forced H; both legal Dprime controls",
+            "obstacles": [
+              "7 rows incomplete",
+              "all cold/warm constant/mixed schedule tests outstanding",
+              "independent review"
+            ],
+            "operations": [
+              "exact rational power",
+              "rank test Q",
+              "effective retention E",
+              "forced coordinate conjugacy"
+            ],
+            "performance": "68/75 classification rows; 128 exact conjugacy checks; no execution economy measured",
+            "precision_resources": "10M precharged logical visits; max normalized 586 bits; no physical timing",
+            "representations": [
+              "fine-step cell-first matrix",
+              "powered block matrix",
+              "diagonal retention",
+              "full-linear retention"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Corrected exact fixed-readout cell-first realization; backward-observation forced coordinates",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+              }
+            ],
+            "retry_conditions": [
+              "Independent scoped review and separately authorized bounded followup; no automatic resource renewal"
+            ],
+            "substrate": "Finite rational linear cell-first update, fixed h readout"
+          }
+        ],
+        "category": "exploration",
+        "commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V1",
+          "VISITOR-clocklstm26-20261213-81b463",
+          "W1",
+          "W2"
+        ],
+        "decision_changed": "",
+        "limitations": "7 classification rows incomplete including partial; no cold/warm execution, transition or amortization evidence; named logical visits not bit complexity or physical time; no RSS measurement; shared exact arithmetic; Node CLI not separately invoked; no nonlinear LSTM claim or independent review.",
+        "outcome": "resource-cap-stopped-prefix",
+        "report_path": "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/REPORT.md",
+        "result_path": "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "68/75 frozen fixture-clock rows, 52 native, 12 full-only, 4 rank obstruction; 128 exact completed conjugacy arms, 12/12 wrong noncommuting G=E rejected. Hard resource stop m8 coupled uniform k=8. No constant/mixed execution schedule evaluated.",
+        "worker": "E3"
+      },
       "scope": "Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff952b8e854c670a2a951e7d3225da4a151:lab/factory/cultivation/runs/maint:CURATOR-open-f5bfcaeb-b39c-8327-b074-93be4f35ff9a-r1964/b1cce58a-3f3e-408c-8b15-a316cb377a0d/METHODS.json, assessment 56430f4a9ad46f18773ff8de0437013977a0f8eb7824bf9f56719a50859f10e2 (origin 56441f8bd1bbda0f1e1bdaecc7fa8ed76ffdac72). Source proof 7fc056f69568bff9a42f2cc824f6186c34a2d3d9:lab/factory/work/CLOCKLSTM26-A1/W1-CLOCKLSTM26-A1-8ef4c3d1-9bc1-4f42-a62b-12a374e98c25/ARGUMENT.md and correction 27f557b42971f63ca35dc90ff5ad25b86c37ee19:lab/factory/reviews/CLOCKLSTM26-A1-R-c0b33778/visitor-clocklstm26-20261213-81b463/BACKWARD.md. Both exchange contracts retrieved (Engineering exchange/README.md, Research ops/exchange/README.md); catalog match not validation. Freeze rational fixtures ordered: source scalar damped, scalar alias U=0, coupled stable 2x2; then m=2,4,8 in order, each with D=I/2, B diagonal -1/2, or B=-I/2 plus symmetric nearest-neighbor 1/8, each crossed with F=I/2 or alternating 1/2,1/3 (diagonal B first, uniform F first); retain duplicates. Exact M=[[I+DB,DF],[B,F]], delta=1. For each fixture and k=1,2,4,8,16 compute N=M^k, rank Q and A,E using corrected formula; compare direct repeated fine native updates, powered full matrix, native compiled cell-first (only if Q invertible and E legal diagonal), corrected full-linear retention G=Dprime^-1 E Dprime (if Q invertible); use Dprime=I/2 and nonuniform diagonal alternating 1/2,1/3 as separate controls. Verify HN=Mprime H, inverse H, fixed h rows, and original source counterexamples exactly; deliberately test incorrect G=E on noncommuting Dprime as negative control. Rank-deficient Q must refuse both compiled same-dimension alphabets; direct fallback remains valid. No new architecture repair for singular Q. Freeze execution schedules: constant blocks k repeated 1,4,16 times for each k, then sequences [1,2,4,8,16] repeated 1,4,16 times and [2,1,2,1] repeated 1,4,16 times; per fixture initial states zero, each standard basis vector in order, all ones. Exact rational arithmetic, compare all readouts and reconstruct final full original state; for mixed compiled schedule explicitly charge H_next H_prev^-1 or decode/encode fallback, including failed eligibility and cache construction; contrast cold and warm cache for identical schedule with no free precomputation. Price actual counted rational adds/muls/divisions, zero tests, matrix construction/inversion, per-step coefficient visits, transitions, readout and reconstruction; record maximum numerator/denominator bit length and stored coefficients separately, no unit-cost-as-bit-complexity claim. Compare unrestricted substrate vs native-only cell-first interface vs enlarged full-linear cell-first interface; powered full matrix only when permitted. Do not claim nonlinear LSTM transport, training, physical speed, global minimality or novel source theorem. Source stability claims only for source controls; generated examples are exact algebra fixtures. No independent review by engineers.",
       "selection_reason": "One free investigation slot at exact revision 337; no ready investigation or synthesis; E2 owns none, prior 73 commands reconciled. New independent engineering transfer rather than evading parked ancestry. Continuation/exploration/obstacle completed counts 20/13/9. Distinct from MIRROR (spatial reversal), PULSE (observer compression) and parked selector studies: fixed-readout clock-change compilation and representation conversion between different clock steps, including a rank obstruction. Source contributors preserved; preliminary V2/V3 coverage subject to actual overlap and admission.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10,000,000 named logical primitive operations, precharged before each operation; conservative 128 MiB payload and 8192-bit numerator/denominator cap (stop before an operation if a conservative bit-growth bound exceeds cap); first unexplained oracle mismatch or frozen schedule completion. Preserve partial charges and exact cursor. No paid compute, external deployment, scope expansion, or unbounded search.",
       "success": "Replayable exact compiler or precise obstruction, source controls and correction reproduced; all feasible matched outputs exact, rejected arms explicitly categorized; a charged cold/warm constant and mixed-clock comparison on the frozen prefix, including transition overhead, rank fallback, noncommuting output-step counterexample and changed belief. Retain negative outcomes and exact cost ledgers; if cap prevents completion report exact prefix and partial charges.",
       "target_commit": "5e70f1d9cc30436695d679e9e05fc777a24f6846",
@@ -30470,7 +30636,39 @@
       "target_paths": [
         "ops/commands/E2-propose-ANCHOR-stationary-retraction-r370-20261216.json"
       ]
+    },
+    {
+      "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V1",
+        "VISITOR-clocklstm26-20261213-81b463",
+        "W1",
+        "W2"
+      ],
+      "created_at": "2026-12-16T20:45:16.568779Z",
+      "generation": 0,
+      "id": "review:CADENCE-fixed-readout-clock",
+      "kind": "review",
+      "owner": null,
+      "program": "cadence",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+      "target_paths": [
+        "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/REPORT.md",
+        "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/RESULT.json"
+      ],
+      "target_task": "CADENCE-fixed-readout-clock"
     }
   ],
-  "updated_at": "2026-12-16T20:25:41.908894Z"
+  "updated_at": "2026-12-16T20:45:16.568779Z"
 }
