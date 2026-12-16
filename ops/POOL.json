@@ -7297,6 +7297,16 @@
       "task_id": "PORTAL-corrected-aggregate-cutset",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T10:39:19.803995Z",
+      "id": "V2-complete-LINT-crt-r312-20261216",
+      "revision": 313,
+      "source_commit": "219f182b0fbad873430cf7e23c13d6dadfcb82c1",
+      "source_path": "ops/commands/V2-complete-LINT-crt-r312-20261216.json",
+      "task_id": "review:LINT-congruence-cost-frontier",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -13241,6 +13251,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-LINT-crt-r312-20261216": {
+      "command_blob": "fce4e9f47fd27546ef7e38f8575bffd929c7d0ae",
+      "fingerprint": "a615adf0a1ae13826d8e48689621bc3c5a5a0270a8ca1ac9c0a4dbd51d844852",
+      "id": "V2-complete-LINT-crt-r312-20261216",
+      "recorded_at": "2026-12-16T10:39:19.803995Z",
+      "response": {
+        "result_commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
+        "status": "completed",
+        "task_id": "review:LINT-congruence-cost-frontier"
+      },
+      "revision": 313,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "219f182b0fbad873430cf7e23c13d6dadfcb82c1",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-LOOM-r87-20261214": {
       "command_blob": "6c35444a4ff387b315d345d57207c50b68677946",
       "fingerprint": "37557d7c067bda5447a89fe853fe87e80b6fed6e3b5cb20d43217ffbd7a0d07a",
@@ -14163,7 +14189,7 @@
       "worker": "V3"
     }
   },
-  "revision": 312,
+  "revision": 313,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -25739,8 +25765,26 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-LINT-crt-r307-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/RECONSTRUCTION.md",
+              "commit": "fb766d150607cc3a25cdc77bf2f56f82d1e58a21"
+            }
+          ],
+          "claimed_at": "2026-12-16T09:27:33.420368Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T10:39:19.803995Z",
+          "expires_at": "2026-12-16T10:58:58.927630Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T09:28:58.927630Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T10:39:19.803995Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -25754,25 +25798,36 @@
       "generation": 1,
       "id": "review:LINT-congruence-cost-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-LINT-crt-r307-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/RECONSTRUCTION.md",
-            "commit": "fb766d150607cc3a25cdc77bf2f56f82d1e58a21"
-          }
-        ],
-        "claimed_at": "2026-12-16T09:27:33.420368Z",
-        "expires_at": "2026-12-16T10:58:58.927630Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T09:28:58.927630Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T10:39:19.803995Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "V1",
+          "V2",
+          "V3",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Independent 390625-decision fixture is separate from frozen workload. Supplied-code replay not independent reimplementation of ledger; every persisted sample row shard was not independently compared, Node helper not executed. Semantic phase boundaries not exact, no physical or bit-cost economics, no universal/optimal route or bounded coefficient claim. Original census and box-control debt unchanged. Metadata visible during provenance screening.",
+        "outcome": "completed-scoped-review",
+        "report_path": "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/REPORT.md",
+        "result_path": "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/RESULT.json",
+        "retry_condition": "If stage-specific economics are needed, predeclare common semantic attribution or restrict comparisons to inclusive counts. Future frozen selector with feature/selection overhead against fixed routes and oracle only via authorized synthesis; retain original census debt.",
+        "summary": "Independent CRT reconstruction upheld; six exact supplied-code replays and independent aggregation match all 147 prefix rows and complete cold-control object. Narrow to inclusive wrapped-operation counts: stage attribution not uniformly separable. Same-matrix cold hard/easy targets defeat determinant-only choice. 100 workload entries, 99 distinct matrices per frozen duplicate allowance.",
+        "verdict": "narrowed",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
@@ -25781,7 +25836,40 @@
         "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/RESULT.json"
       ],
       "target_task": "LINT-congruence-cost-frontier"
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "V1",
+        "V2",
+        "V3",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T10:39:19.803995Z",
+      "generation": 0,
+      "id": "synthesis:review:LINT-congruence-cost-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "8185ace72d6388d54cb9f43e7a832201fbe11b93",
+      "target_paths": [
+        "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/REPORT.md",
+        "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/RESULT.json"
+      ],
+      "target_task": "review:LINT-congruence-cost-frontier"
     }
   ],
-  "updated_at": "2026-12-16T10:21:29.956593Z"
+  "updated_at": "2026-12-16T10:39:19.803995Z"
 }
