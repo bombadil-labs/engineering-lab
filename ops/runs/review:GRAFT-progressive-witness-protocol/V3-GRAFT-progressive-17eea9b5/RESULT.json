@@ -1,0 +1,175 @@
+{
+  "task_id": "review:GRAFT-progressive-witness-protocol",
+  "attempt_id": "V3-GRAFT-progressive-17eea9b5",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+  "reviewed_target_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+  "contributors": [
+    "CURATOR",
+    "E1",
+    "E3",
+    "V1",
+    "V2",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "summary": "Confirmed all 303 matched groups' decisions, witnesses and framing counts. Corrected the isolated-operation table: its arm totals include 45,945 interleaved audit checks.",
+  "outcome": "The measured framed-byte rankings and the exact progressive split stand. Absolute isolated operation counts require correction.",
+  "limitations": "123 groups incomplete including one interrupted; deterministic order, known expected frame schema, simulated messages, no hardware latency or RSS measurement. Complete seeded projection differs from measured protocol prefix.",
+  "evidence_class": "Staged independent reconstruction, direct original-span oracle and independent per-frame accounting, supplied-code replay, and source/ledger inspection.",
+  "commands_executed": [
+    "Prior accepted stage ran reconstruct() on seven controls and 64 seeded fixtures in V8.",
+    "Ran audit(split,run) against immutable split and protocol records, including complete arms of partial group.",
+    "Replayed runGraftProtocol() and recursively compared every field with the committed ledger. Replayed graftSplitCheckpoint() and matched statistics."
+  ],
+  "replay_paths": [
+    "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/RECONSTRUCTION.md",
+    "ops/runs/review:GRAFT-progressive-witness-protocol/V3-GRAFT-progressive-17eea9b5/audit.cjs",
+    "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/graft-split.js",
+    "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/split-prefix.json",
+    "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/graft-protocol.js",
+    "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/protocol-ledger.json"
+  ],
+  "counterevidence": [
+    "C beats Dprime on serialized bytes in every completed group. Dprime ties D on 291/303.",
+    "Absolute tabulated operation totals include 15,315 audit assertions per arm. The group-level correction does not change any matched relative ranking.",
+    "19,176 interrupted arm-local visits are recoverable only as an aggregate residual."
+  ],
+  "resource_cost": "Local in-memory finite checks and bounded source replays. Submitted target capped at 10,000,000 named visits with 9,999,991 consumed. No paid compute.",
+  "changed_belief": "Independent full-population payload prediction survives framing on a smaller scale. Measured costs favor full lifts, while inspection separates actual arm work from validation overhead.",
+  "retry_condition": "Correct isolated accounting labels or numbers before reusing absolute costs. A new budget and protocol are needed to measure additional cases.",
+  "source_pins": {
+    "canonical": "7aedc195e47b78acfbee2048619342d7ea80bba4",
+    "parent": "66536f098c48b5e901663dc1ff0f82472ed786e6",
+    "split": "020d0bfa429b4641df99b0dfa2e8d98823aa7ba2",
+    "source": "6ebf555ef86989250cdb8a1e0b370e6dbff70157",
+    "ledger": "88803f7b538512f223fe076e8eb1278b831167ed",
+    "research_proof": "bac17d4791113f733a5a082630959c12cc6347f3",
+    "research_review": "e3da1e90fcd693906d9a18abc190955f2b5af70a",
+    "review_target": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+    "staged_reconstruction": "30de1a61c75a97478ca6dcfdff04b3f746fbefa8",
+    "engineering_main": "f31a654414f57c1e18659fa218fbfc64c67af429",
+    "research_main": "6201c816a848404744d12536bdba0eff50bea6e3",
+    "engineering_pool": "249a609f21cce24307c8bea31ee9aa17795c2383",
+    "research_pool": "7087608576d0ee8ae5df2284b2958f5d560cecfb"
+  },
+  "verification": {
+    "groups": {
+      "none/1": {
+        "groups": 51,
+        "isolated": [
+          202539,
+          241958,
+          241958
+        ],
+        "reported": [
+          203340,
+          242759,
+          242759
+        ],
+        "seedBits": 0,
+        "seedBytes": 0
+      },
+      "none/4": {
+        "groups": 51,
+        "isolated": [
+          727020,
+          835802,
+          835802
+        ],
+        "reported": [
+          730224,
+          839006,
+          839006
+        ],
+        "seedBits": 0,
+        "seedBytes": 0
+      },
+      "fourth/1": {
+        "groups": 51,
+        "isolated": [
+          209156,
+          254459,
+          259801
+        ],
+        "reported": [
+          210185,
+          255488,
+          260830
+        ],
+        "seedBits": 138,
+        "seedBytes": 4
+      },
+      "fourth/4": {
+        "groups": 50,
+        "isolated": [
+          725885,
+          845689,
+          858987
+        ],
+        "reported": [
+          729561,
+          849365,
+          862663
+        ],
+        "seedBits": 272,
+        "seedBytes": 6
+      },
+      "all/1": {
+        "groups": 50,
+        "isolated": [
+          213188,
+          265405,
+          278772
+        ],
+        "reported": [
+          214509,
+          266726,
+          280093
+        ],
+        "seedBits": 272,
+        "seedBytes": 6
+      },
+      "all/4": {
+        "groups": 50,
+        "isolated": [
+          772295,
+          933379,
+          986847
+        ],
+        "reported": [
+          777579,
+          938663,
+          992131
+        ],
+        "seedBits": 1088,
+        "seedBytes": 24
+      }
+    },
+    "queries": 11871,
+    "demand": 861,
+    "over": 303,
+    "saved": 12,
+    "tied": 291,
+    "includedAudit": 45945,
+    "unitemized": 19176,
+    "stop": {
+      "message": "Error: CAP",
+      "cursor": {
+        "fixture": "seed44",
+        "mode": "fourth",
+        "reps": 4,
+        "arm": "Dprime",
+        "rep": 3,
+        "x": 6
+      }
+    }
+  },
+  "invocation_uuid": "2b4f1e8d-bda0-4100-b798-7f29d46f4627",
+  "first_recorded_clock": "2026-12-16 19:44:29 UTC"
+}
