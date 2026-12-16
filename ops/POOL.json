@@ -8020,6 +8020,16 @@
       "task_id": "synthesis:review:PORTAL-corrected-aggregate-cutset",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T17:30:24.741447Z",
+      "id": "V2-claim-PULSE-r346-20261216",
+      "revision": 347,
+      "source_commit": "c874761d6121adca17abceb1b64e0e4336760b59",
+      "source_path": "ops/commands/V2-claim-PULSE-r346-20261216.json",
+      "task_id": "review:PULSE-height-compiler",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -14581,6 +14591,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-PULSE-r346-20261216": {
+      "command_blob": "b180b8056041931b3d1e88b575abe01a42e9c3a3",
+      "fingerprint": "293675dc6726c1de8e12b21ba25d25e3f77c98ecaccd4f4ab8678f9f7cf23cb8",
+      "id": "V2-claim-PULSE-r346-20261216",
+      "recorded_at": "2026-12-16T17:30:24.741447Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-PULSE-r346-20261216",
+          "claimed_at": "2026-12-16T17:30:24.741447Z",
+          "expires_at": "2026-12-16T19:00:24.741447Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:30:24.741447Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:PULSE-height-compiler"
+      },
+      "revision": 347,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c874761d6121adca17abceb1b64e0e4336760b59",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-SPLICE-reentry-r200-20261215": {
       "command_blob": "00dc8f2979050e4869e53e4a546a5ff2bbdbc472",
       "fingerprint": "0111c06ce288111987082178c6ccacb8e498dad86194c64d4036e40130bbcb6a",
@@ -15702,7 +15735,7 @@
       "worker": "V3"
     }
   },
-  "revision": 346,
+  "revision": 347,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28137,15 +28170,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T16:04:16.398615Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PULSE-height-compiler",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-PULSE-r346-20261216",
+        "claimed_at": "2026-12-16T17:30:24.741447Z",
+        "expires_at": "2026-12-16T19:00:24.741447Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T17:30:24.741447Z",
+        "worker": "V2"
+      },
       "program": "pulse",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "823b64ee1fdcd18e2f1377a566588b66a7ae60d8",
@@ -28425,5 +28465,5 @@
       "target_task": "review:PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T17:29:27.705354Z"
+  "updated_at": "2026-12-16T17:30:24.741447Z"
 }
