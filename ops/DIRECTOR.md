@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T19:22:46.004571Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 363
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/915cc370b747856317cd51628da5ef16f6f316e4/ops/POOL.json)
+Observed: 2026-12-16T19:33:53.140955Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 364
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a2d5a6920ec70a0b0fd5b54e951d15d90685a347/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-16T19:22:46.004571Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 53h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-fixed-readout-clock | ready / 3h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | review:GRAFT-progressive-witness-protocol | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MIRROR-locality-amortization-frontier | ready / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MIRROR-locality-amortization-frontier | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:MIRROR-locality-amortization-frontier](https://github.com/bombadil-labs/engineering-lab/commit/99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3) — V1, V2
 
 ## Recent evidence, decisions and negative results
 - MIRROR-locality-amortization-frontier: 27/252 frozen complete rows, 270 exact arm comparisons, 27 roundtrips, no discrepancy. Coupled crossover warm t14, cold advantage t17 observed. Elementary-k1 six complete rows show effective sandwich 45.16% more warm execution visits than direct; lar; resource-cap-stopped-prefix; limits: 225 new rows incomplete including partial; original 499 incomplete separate. No k4/k16, block1 or weak-only new execution. Shared evaluator, no independent review, physical cost, global optimum, measured RSS or nonlinear result. All-t k1 economics an; [report](https://github.com/bombadil-labs/engineering-lab/blob/99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3/ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 138, 'complete': 132, 'propose': 19, 'recover': 4, 'checkpoint': 69, 'recover_complete': 1}.
+Accepted command counts: {'claim': 139, 'complete': 132, 'propose': 19, 'recover': 4, 'checkpoint': 69, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
