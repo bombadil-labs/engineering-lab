@@ -4794,6 +4794,61 @@
       "source_commit": "870f1f8590ea657ade48eb017908794db3ec800f",
       "source_task": "synthesis:review:PULSE-height-compiler",
       "substrate": "GF2 cyclic N=2^k nilpotent E=(I+S)^a"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/coupled-n64.json",
+        "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/elementary-k1-n64.json",
+        "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/locality.cjs"
+      ],
+      "dependencies": [
+        "supplied reviewed native witnesses",
+        "fixed forward kernel",
+        "eligible boundary actuators"
+      ],
+      "desired_capability": "Exact reverse-time exercise on a restricted forward native kernel with priced witness selection",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "cold setup erases warm advantage",
+        "larger marginal slope defeats amortization",
+        "radius cap excludes reversing witness"
+      ],
+      "id": "MIRROR-locality-amortization-frontier",
+      "limitations": "Finite frozen prefix, analytical slope only beyond measured t, no physical or globally optimal claim",
+      "observation_control": "Exact Laurent inverse/reversal/involution guards; separate direct oracle and forward roundtrip; separate warm/cold execution",
+      "obstacles": [
+        "225 incomplete new rows",
+        "independent review",
+        "unmeasured physical communication"
+      ],
+      "operations": [
+        "exact inverse",
+        "weak reversing sandwich",
+        "strong involutory sandwich",
+        "radius and interface guard"
+      ],
+      "performance": "Coupled warm crossover t14; k1 effective 120960 vs direct 83328 warm visits over six rows; k1 analytical no crossover",
+      "precision_resources": "Exact GF5; cap 10M named logical visits exhausted",
+      "representations": [
+        "GF5 three-track Laurent matrices",
+        "cyclic track-major states"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Reviewed native Laurent reversal criterion consumed in engineering",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review and newly authorized continuation"
+      ],
+      "review_verdict": null,
+      "source_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
+      "source_task": "MIRROR-locality-amortization-frontier",
+      "substrate": "Declared radius caps and inverse-capable or distinct/same forward-only actuators"
     }
   ],
   "events": [
@@ -8416,6 +8471,16 @@
       "task_id": "synthesis:review:PULSE-height-compiler",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T19:22:34.811745Z",
+      "id": "E2-complete-MIRROR-locality-r362-20261216",
+      "revision": 363,
+      "source_commit": "732850c69888493c58d64b671677b79cc2cdf451",
+      "source_path": "ops/commands/E2-complete-MIRROR-locality-r362-20261216.json",
+      "task_id": "MIRROR-locality-amortization-frontier",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -11403,6 +11468,22 @@
       "revision": 139,
       "schema": "engineering-receipt-v1",
       "source_commit": "7ca395450c45a31fd84235fccaf7989cae86b955",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-MIRROR-locality-r362-20261216": {
+      "command_blob": "426b6413a43462eee9bc09b9bcd4138458ca91a8",
+      "fingerprint": "34836797870f370c2f83d221e5e9078539bcbac6e02841d37175d59cdaf8a679",
+      "id": "E2-complete-MIRROR-locality-r362-20261216",
+      "recorded_at": "2026-12-16T19:22:34.811745Z",
+      "response": {
+        "result_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
+        "status": "completed",
+        "task_id": "MIRROR-locality-amortization-frontier"
+      },
+      "revision": 363,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "732850c69888493c58d64b671677b79cc2cdf451",
       "status": "accepted",
       "worker": "E2"
     },
@@ -16448,7 +16529,7 @@
       "worker": "V3"
     }
   },
-  "revision": 362,
+  "revision": 363,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -29542,8 +29623,26 @@
     },
     {
       "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-MIRROR-locality-r354-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/COUPLED-CHECKPOINT.md",
+              "commit": "fa1e9b7d543d78623fe90ac721ea4e952dac8613"
+            }
+          ],
+          "claimed_at": "2026-12-16T18:21:13.346048Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T19:22:34.811745Z",
+          "expires_at": "2026-12-16T19:53:13.584743Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T18:23:13.584743Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T19:22:34.811745Z",
       "contributors": [
         "E1",
         "E2",
@@ -29557,25 +29656,86 @@
       "generation": 1,
       "id": "MIRROR-locality-amortization-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-MIRROR-locality-r354-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/COUPLED-CHECKPOINT.md",
-            "commit": "fa1e9b7d543d78623fe90ac721ea4e952dac8613"
-          }
-        ],
-        "claimed_at": "2026-12-16T18:21:13.346048Z",
-        "expires_at": "2026-12-16T19:53:13.584743Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T18:23:13.584743Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "mirror",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T19:22:34.811745Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/coupled-n64.json",
+              "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/elementary-k1-n64.json",
+              "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/locality.cjs"
+            ],
+            "dependencies": [
+              "supplied reviewed native witnesses",
+              "fixed forward kernel",
+              "eligible boundary actuators"
+            ],
+            "desired_capability": "Exact reverse-time exercise on a restricted forward native kernel with priced witness selection",
+            "failure_modes": [
+              "cold setup erases warm advantage",
+              "larger marginal slope defeats amortization",
+              "radius cap excludes reversing witness"
+            ],
+            "id": "MIRROR-locality-amortization-frontier",
+            "limitations": "Finite frozen prefix, analytical slope only beyond measured t, no physical or globally optimal claim",
+            "observation_control": "Exact Laurent inverse/reversal/involution guards; separate direct oracle and forward roundtrip; separate warm/cold execution",
+            "obstacles": [
+              "225 incomplete new rows",
+              "independent review",
+              "unmeasured physical communication"
+            ],
+            "operations": [
+              "exact inverse",
+              "weak reversing sandwich",
+              "strong involutory sandwich",
+              "radius and interface guard"
+            ],
+            "performance": "Coupled warm crossover t14; k1 effective 120960 vs direct 83328 warm visits over six rows; k1 analytical no crossover",
+            "precision_resources": "Exact GF5; cap 10M named logical visits exhausted",
+            "representations": [
+              "GF5 three-track Laurent matrices",
+              "cyclic track-major states"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Reviewed native Laurent reversal criterion consumed in engineering",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review and newly authorized continuation"
+            ],
+            "substrate": "Declared radius caps and inverse-capable or distinct/same forward-only actuators"
+          }
+        ],
+        "category": "continuation",
+        "commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "225 new rows incomplete including partial; original 499 incomplete separate. No k4/k16, block1 or weak-only new execution. Shared evaluator, no independent review, physical cost, global optimum, measured RSS or nonlinear result. All-t k1 economics analytical from exact stencil weights.",
+        "outcome": "resource-cap-stopped-prefix",
+        "report_path": "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/REPORT.md",
+        "result_path": "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/RESULT.json",
+        "retry_condition": "Independent scoped review first; new authorized admission/budget for incomplete k1 t14 zero onward, then k4/k16 and remaining frozen cohort. Preserve original debt separately.",
+        "summary": "27/252 frozen complete rows, 270 exact arm comparisons, 27 roundtrips, no discrepancy. Coupled crossover warm t14, cold advantage t17 observed. Elementary-k1 six complete rows show effective sandwich 45.16% more warm execution visits than direct; larger marginal slope proves no model crossover. Radius2 effective vs radius3 first; radius1 neither sandwich. Cap stopped during k1 t14 zero strong-effective warm.",
+        "worker": "E2"
+      },
       "scope": "Use exact author b524abe8e76067e144114248315393963e2e196d:ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/{lift-prefix.json,conjugate-prefix.json,cyclic-prefix.json,mirror-cyclic.js,REPORT.md,RESULT.json} and V3 review e79d3ed28c0a83c55a46209ef6ce680883bc67b7:ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/{REPORT.md,RESULT.json,audit.cjs}; retain contributors. Research method method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb at 13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6, definition 33cff1151829161ffab37207fd2635141cad1390, proof f5bf21b30d04717cde0591b75da0859f139b6e0e and assessment 7a4e4200f3c663d3d5ab7e2d4484fe477deb6136; exchange contracts. Freeze fixture order coupled, elementary-k1, elementary-k4, elementary-k16, block1, block4+2z. n=64 first, then 128 if cap permits; t=[1,13,14,17,18,20,32] ascending; each row input zero, impulse track0 site0, deterministic seed1 from original cyclic generator, in that order. Retain duplicates. Compare direct Fi repeated, weak first and effective, strong first and effective (effective chosen only if strictly smaller H weight; deduplicate identical witnesses explicitly); all exact GF5 cyclic outputs, direct and forward roundtrip checks and original Laurent identities before execution. Strong absent is explicit ineligibility; no substitute. Forward-only distinct/same actuator and inverse-capable alternatives; separately screen each arm against max per-application Laurent radius caps 1,2,5,17 and unrestricted. Do not fold stencil exponents before screening. Forward, inverse, H and Hi each must be permitted where used; oracle unrestricted, charged separately. Explicitly measure per-arm n(4w+3) execution visits and coefficient setup, guard, verification, input, storage and partial charges; warm reuse exact compiled stencil but not query answers; cold includes per-arm coefficient setup and guard; imported witness discovery/search costs separately sourced, not reexecuted nor treated as zero-cost discovery. Verify analytical thresholds at coupled t13/14, k4/k16 t17/18, no k1 crossover; under cap5 distinguish k4/k16 despite same unrestricted cost, and block1 first/weak/strong tradeoff. Compare actual execution counts with model; preserve any aliasing or format mismatch; no physical network, time, bit complexity, global minimum, selector or nonlinear claim. New cohort, NOT completing old suffix: 499 original incomplete including charged partial remain debt. V1/V2 preliminary independent coverage subject to actual overlap; V3 excluded.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10000000 named logical primitives precharged before operation; conservative 128 MiB payload; first unexplained oracle mismatch or frozen cohort completion. Preserve exact partial cursor and charges; no paid compute or external deployment.",
       "success": "Exact guard and cyclic agreement or precise obstruction on frozen complete or charged prefix, actual separate cold/warm ledger and eligibility matrix; falsify or confirm threshold predictions when reached, record contrary examples, no conflation of setup or locality with physical runtime.",
       "target_commit": "e0c1acd9f7bf0f57fbd2b0496fbb0cf105245381",
@@ -29760,7 +29920,39 @@
         "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/RESULT.json"
       ],
       "target_task": "GRAFT-progressive-witness-protocol"
+    },
+    {
+      "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T19:22:34.811745Z",
+      "generation": 0,
+      "id": "review:MIRROR-locality-amortization-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "mirror",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
+      "target_paths": [
+        "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/REPORT.md",
+        "ops/runs/MIRROR-locality-amortization-frontier/E2-MIRROR-locality-r354-20261216/RESULT.json"
+      ],
+      "target_task": "MIRROR-locality-amortization-frontier"
     }
   ],
-  "updated_at": "2026-12-16T19:09:28.095638Z"
+  "updated_at": "2026-12-16T19:22:34.811745Z"
 }
