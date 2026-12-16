@@ -4557,5 +4557,66 @@
     "source_commit": "66536f098c48b5e901663dc1ff0f82472ed786e6",
     "source_task": "synthesis:review:GRAFT-joint-lift-interface",
     "substrate": "Two homogeneous finite binary linear constraint services"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:PORTAL-corrected-aggregate-cutset/E2-PORTAL-synthesis-r345-20261216/oracle-bound.cjs",
+      "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md"
+    ],
+    "dependencies": [
+      "protected constraints and exact anchor",
+      "separate independent coverage"
+    ],
+    "desired_capability": "Exact protected anchored parity optimization with cost-sensitive representation acquisition",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "fixed deletion can double leaves",
+      "selection overhead and regret may exceed gains",
+      "conditional verification dominates inclusive costs"
+    ],
+    "id": "PORTAL-ternary-cutset",
+    "limitations": "Reviewed exact reduction; retrospective selector bound not independently reviewed or executable.",
+    "observation_control": "A/C/D/E matched frozen inputs; hindsight selector only as lower bound",
+    "obstacles": [
+      "all standing reviewers inherited",
+      "incomplete frozen population"
+    ],
+    "operations": [
+      "gauge",
+      "cut",
+      "conditional enumeration",
+      "witness replay",
+      "prospective selection (untested)"
+    ],
+    "performance": "140 matched labels, 715 independently checked feasible witnesses across controls/geometry/random; D/E free oracle headroom 27660 nonconditional, 27323 inclusive over best fixed arm",
+    "precision_resources": "exact objectives; named logical costs, no physical measurements",
+    "representations": [
+      "protected equality contraction",
+      "objective-equivalent aggregate signed graph",
+      "certified balance deletion"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Charge acquisition, exercise, witness and verification.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+      },
+      {
+        "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Cost-sensitive summary sufficiency as proposed transfer.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+      }
+    ],
+    "retry_conditions": [
+      "Director establishes actual independent review coverage for exact future target despite inherited V1,V2,V3 contributions; separately admit bounded held-out selector experiment with fresh approved logical resource cap, no paid compute."
+    ],
+    "review_verdict": null,
+    "source_commit": "2f6762a1cdcb827bbca2a3b2753c7c4aa4b1551f",
+    "source_task": "synthesis:review:PORTAL-corrected-aggregate-cutset",
+    "substrate": "bounded binary parity fixtures and geometric patch controls"
   }
 ]
