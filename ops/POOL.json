@@ -6525,6 +6525,16 @@
       "task_id": "synthesis:review:PRISM-root-policy-frontier",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T01:33:51.485172Z",
+      "id": "V2-claim-FACET-augmentation-r273-20261216",
+      "revision": 274,
+      "source_commit": "515112b6f3e3d10322432539d83d96969b15683d",
+      "source_path": "ops/commands/V2-claim-FACET-augmentation-r273-20261216.json",
+      "task_id": "review:FACET-minimal-access-augmentation",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -11350,6 +11360,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-FACET-augmentation-r273-20261216": {
+      "command_blob": "d61a8237ff3d86a2101f147bd6e17e24b8873735",
+      "fingerprint": "d67f2a552bc1c5c49d62d75530ef627d54a2146e6e228748cb31ab376297b46a",
+      "id": "V2-claim-FACET-augmentation-r273-20261216",
+      "recorded_at": "2026-12-16T01:33:51.485172Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-FACET-augmentation-r273-20261216",
+          "claimed_at": "2026-12-16T01:33:51.485172Z",
+          "expires_at": "2026-12-16T03:03:51.485172Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:33:51.485172Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:FACET-minimal-access-augmentation"
+      },
+      "revision": 274,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "515112b6f3e3d10322432539d83d96969b15683d",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-LATCH-r94-20261214": {
       "command_blob": "f2aac61ee0c59cb7b2e15fcbfaff6cd13f9ebec2",
       "fingerprint": "b5f250e531e7ffed0bb40c501064599dc8bc8bcf719245d014586527a1ac358a",
@@ -12384,7 +12417,7 @@
       "worker": "V3"
     }
   },
-  "revision": 273,
+  "revision": 274,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22752,15 +22785,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T00:26:54.128107Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:FACET-minimal-access-augmentation",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-FACET-augmentation-r273-20261216",
+        "claimed_at": "2026-12-16T01:33:51.485172Z",
+        "expires_at": "2026-12-16T03:03:51.485172Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T01:33:51.485172Z",
+        "worker": "V2"
+      },
       "program": "facet",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "8e88b456fe17be890e4f5f9e131034703728ca8a",
@@ -22991,5 +23031,5 @@
       "target_task": "review:PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-16T01:24:39.311725Z"
+  "updated_at": "2026-12-16T01:33:51.485172Z"
 }
