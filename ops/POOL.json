@@ -7626,6 +7626,16 @@
       "task_id": "MIRROR-native-reversal",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T13:49:18.429548Z",
+      "id": "E3-checkpoint-MIRROR-glue-r326-20261216",
+      "revision": 327,
+      "source_commit": "3c7fcc27b315914e5a082d4ee70e56f55c235dce",
+      "source_path": "ops/commands/E3-checkpoint-MIRROR-glue-r326-20261216.json",
+      "task_id": "MIRROR-native-reversal",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -10785,6 +10795,35 @@
       "revision": 311,
       "schema": "engineering-receipt-v1",
       "source_commit": "97cfed5f00c4fcb9c7c8b966320c8547fc843932",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-checkpoint-MIRROR-glue-r326-20261216": {
+      "command_blob": "155e0f8304cc66ab39af5611c1c02fcb941c68f0",
+      "fingerprint": "615cfb1bf5efa8890f85c0ab496143021fb311dd1406dd1de29afe97c5afd212",
+      "id": "E3-checkpoint-MIRROR-glue-r326-20261216",
+      "recorded_at": "2026-12-16T13:49:18.429548Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-MIRROR-r325-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/GLUE-CHECKPOINT.md",
+              "commit": "58675f68100fc12fe992630f26a78ced515f1744"
+            }
+          ],
+          "claimed_at": "2026-12-16T13:47:36.113630Z",
+          "expires_at": "2026-12-16T15:19:18.429548Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T13:49:18.429548Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "MIRROR-native-reversal"
+      },
+      "revision": 327,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3c7fcc27b315914e5a082d4ee70e56f55c235dce",
       "status": "accepted",
       "worker": "E3"
     },
@@ -14814,7 +14853,7 @@
       "worker": "V3"
     }
   },
-  "revision": 326,
+  "revision": 327,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26906,10 +26945,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E3-MIRROR-r325-20261216",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/GLUE-CHECKPOINT.md",
+            "commit": "58675f68100fc12fe992630f26a78ced515f1744"
+          }
+        ],
         "claimed_at": "2026-12-16T13:47:36.113630Z",
-        "expires_at": "2026-12-16T15:17:36.113630Z",
+        "expires_at": "2026-12-16T15:19:18.429548Z",
         "generation": 1,
-        "progress_at": "2026-12-16T13:47:36.113630Z",
+        "progress_at": "2026-12-16T13:49:18.429548Z",
         "worker": "E3"
       },
       "program": "mirror",
@@ -26926,5 +26971,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T13:47:36.113630Z"
+  "updated_at": "2026-12-16T13:49:18.429548Z"
 }
