@@ -8000,6 +8000,16 @@
       "task_id": "synthesis:review:GRAFT-joint-lift-interface",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T17:11:04.469882Z",
+      "id": "V1-complete-PORTAL-r343-32645559",
+      "revision": 345,
+      "source_commit": "bf5f63d0cb2cc29e943ece61bb74cee5963a0529",
+      "source_path": "ops/commands/V1-complete-PORTAL-r343-32645559.json",
+      "task_id": "review:PORTAL-corrected-aggregate-cutset",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -13753,6 +13763,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-PORTAL-r343-32645559": {
+      "command_blob": "79f52ad66c6674aa37fda0c358c739176b6147c2",
+      "fingerprint": "ceed080afde426da81783d9bba71ced03c9b8c87c739ca9b27d2ae2e0be548c1",
+      "id": "V1-complete-PORTAL-r343-32645559",
+      "recorded_at": "2026-12-16T17:11:04.469882Z",
+      "response": {
+        "result_commit": "52e654a2e89faf9d84b19fc9e29e98a985cbaf6a",
+        "status": "completed",
+        "task_id": "review:PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 345,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bf5f63d0cb2cc29e943ece61bb74cee5963a0529",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-PRISM-root-ae410c68": {
       "command_blob": "3c2591d241b19891529be15fb2c26f1d8add885a",
       "fingerprint": "26960c4feb14df3c30dbf363a6239039d49ba5f3c9cb3d822453643246efb3b7",
@@ -15643,7 +15669,7 @@
       "worker": "V3"
     }
   },
-  "revision": 344,
+  "revision": 345,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27708,8 +27734,26 @@
     },
     {
       "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-PORTAL-r335-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/RECONSTRUCTION.md",
+              "commit": "9355a903c0328ee85a3295320891660f2b626efa"
+            }
+          ],
+          "claimed_at": "2026-12-16T16:17:48.593604Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T17:11:04.469882Z",
+          "expires_at": "2026-12-16T17:50:54.153481Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T16:20:54.153481Z",
+          "worker": "V1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-16T17:11:04.469882Z",
       "contributors": [
         "E2",
         "E3",
@@ -27723,25 +27767,36 @@
       "generation": 1,
       "id": "review:PORTAL-corrected-aggregate-cutset",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-PORTAL-r335-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/RECONSTRUCTION.md",
-            "commit": "9355a903c0328ee85a3295320891660f2b626efa"
-          }
-        ],
-        "claimed_at": "2026-12-16T16:17:48.593604Z",
-        "expires_at": "2026-12-16T17:50:54.153481Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T16:20:54.153481Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "portal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T17:11:04.469882Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "52e654a2e89faf9d84b19fc9e29e98a985cbaf6a",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "60 labels incomplete; no n12, full instrumented author replay, independent manifest RNG replay this wake, uncontracted geometry enumeration or physical performance claim. Geometry variants use same protected solver plus penalty dominance and witness checks. Certificate graph checked as supplied; exact leaf audit separate. Cost ledger arithmetic verified, not all individual author charges.",
+        "outcome": "bounded-independent-review-complete",
+        "report_path": "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md",
+        "result_path": "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent exact audit of 140 matched random labels, 12 controls and 4 reconstructed geometric fixtures; 4366 random conditional minima, 50880 partition checks, 3680 roots and 715 feasible arm witnesses across controls/geometry/random; no failures. Uphold scoped exact reduction; narrow cost claim to finite recorded prefix, no universal fixed-deletion dominance.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
@@ -28295,7 +28350,40 @@
         "ops/runs/synthesis:review:GRAFT-joint-lift-interface/E1-GRAFT-synthesis-r342-20261216/REPORT.md",
         "ops/runs/synthesis:review:GRAFT-joint-lift-interface/E1-GRAFT-synthesis-r342-20261216/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T17:11:04.469882Z",
+      "generation": 0,
+      "id": "synthesis:review:PORTAL-corrected-aggregate-cutset",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "portal",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "52e654a2e89faf9d84b19fc9e29e98a985cbaf6a",
+      "target_paths": [
+        "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/REPORT.md",
+        "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/RESULT.json"
+      ],
+      "target_task": "review:PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T17:10:03.537010Z"
+  "updated_at": "2026-12-16T17:11:04.469882Z"
 }
