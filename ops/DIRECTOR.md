@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T18:47:10.430148Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 358
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/018b64e1783f0a40e9c7359043fe47c4ffa9dd68/ops/POOL.json)
+Observed: 2026-12-16T18:49:29.975086Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 359
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8141fa170f83b063ad64e5681517e68e1f38042c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,13 +10,12 @@ Observed: 2026-12-16T18:47:10.430148Z · trusted main f31a654414f57c1e18659fa218
 | CADENCE-fixed-readout-clock | ready / 2h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | MIRROR-locality-amortization-frontier | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Use exact author b524abe8e76067e144114248315393963e2e196d:ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/{lift-prefix.json,conjugate-prefix.json,cyclic-prefix.json,mirror-cyclic.js,REPORT.md,RESULT.json} and V3 review e79d3ed28c0a83c55a46209 |
 | synthesis:review:PULSE-height-compiler | ready / 0h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:GRAFT-progressive-witness-protocol | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GRAFT-progressive-witness-protocol | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:GRAFT-progressive-witness-protocol](https://github.com/bombadil-labs/engineering-lab/commit/59c6019ee23304a82fb0046ff0c58a01d2e08e65) — V3
 
 ## Recent evidence, decisions and negative results
 - GRAFT-progressive-witness-protocol: 303/426 matched isolated framed protocol groups, 11871 decisions and 861 demanded witnesses per arm, exact oracle agreement; Dprime costs more serialized bytes than C in all 303 groups, saves bytes vs D in 12 and ties 291. All/4 legacy savings revers; resource-cap-stopped-prefix; limits: Incomplete frozen suffix 123 groups including partial; deterministic prefix; partial interrupted arm total charged but detailed meter not retained; named logical visits and modeled payload storage not physical timing/RSS; no privacy, authenticity, ge; [report](https://github.com/bombadil-labs/engineering-lab/blob/59c6019ee23304a82fb0046ff0c58a01d2e08e65/ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/REPORT.md).
@@ -39,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 136, 'complete': 130, 'propose': 19, 'recover': 4, 'checkpoint': 68, 'recover_complete': 1}.
+Accepted command counts: {'claim': 137, 'complete': 130, 'propose': 19, 'recover': 4, 'checkpoint': 68, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 21, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
