@@ -1,0 +1,150 @@
+{
+  "task_id": "LINT-congruence-cost-frontier",
+  "attempt_id": "E1-LINT-crt-r285-20261216",
+  "worker": "E1",
+  "target_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
+  "contributors": [
+    "CURATOR",
+    "E1",
+    "E2",
+    "V1",
+    "V3",
+    "W2",
+    "W3"
+  ],
+  "summary": "Frozen 100-matrix sample and 15 separate cold controls completed. 4900 sample decisions per method and 15 cold, 3146+11 positives, 9438+33 distinct-schedule certificates replayed, no disagreement. C amortizes over repetitive sample; direct CRT wins cold hard determinant family at m>=8 while enumeration wins easy target on identical matrix.",
+  "limitations": "Finite deterministic sample; original 1431 matrices and 11 box controls remain; abstract ledger requires independent audit; no physical timing/RSS, bit-weighted costs, bounded coefficients, general dimension or optimality claim. Research definition fetch failed; existing exchange pin retained.",
+  "outcome": "frozen-schedule-complete",
+  "evidence_class": "Executed finite exact constructive comparison with separate membership oracle and abstract cost vectors; author evidence pending independent review",
+  "commands_executed": [
+    "Read trusted main controls, pinned canonical r305, lane inventory, exact original claim and last checkpoint receipts; verified registration and prior terminal execution, target synthesis and previous checkpoint.",
+    "Adapted pinned sample driver to cold controls; executed twice in V8 via Function with final console.log replaced by return; saved exact source and JSON, both executions charged.",
+    "Reread research method catalog; original definition fetch failed; prior exchange contract retained."
+  ],
+  "replay_paths": [
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-prefix5-corrected.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-sample5-29.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-sample30-49.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-sample50-74.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-sample75-99.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-all100-aggregate.json",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls.js",
+    "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls-results.json"
+  ],
+  "resource_cost": "397548 new (198774 x2); 3528307 cumulative / 10000000, precharged; max new 19-bit magnitude, 11399-character cold JSON, existing serialized artifacts <4 MiB, no paid compute; physical memory/latency unknown.",
+  "counterevidence": [
+    "At one query C loses all 100 sampled matrices under unit accounting; two determinant-one matrices retain D arithmetic advantage at 49.",
+    "Cold m=2 hard target D264 < E286 < C1227; m=8,32,64 hard target E286 < C1227 < D2256/33984/135424.",
+    "Same m=64 matrix easy b=(0,0) D128 < E285 < C1227; determinant alone cannot choose best route.",
+    "Different valid coefficient magnitudes, no bounded-actuation guarantee; abstract count not bit or physical cost."
+  ],
+  "changed_belief": "Direct CRT removes avoidable residue scan for hard targets but not uniformly cheapest even at high determinant. Select by matrix, target and workload; price vector and selector cost matter.",
+  "retry_condition": "Independent V2 review subject to actual overlap and exact admission; then test a frozen cheap selector against fixed routes and clairvoyant oracle with overhead, preserve census debt.",
+  "source_pins": {
+    "pool": "43e8be63dc535fb380ed557eeeed54d3ea847aae",
+    "target": "edbd514db43f57fce4067f73a96cc94971bef655",
+    "prior_aggregate": "514e7f912ead06d7dbfadc4aa8210bfc921af239",
+    "prior_checkpoints": [
+      {
+        "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-prefix5.md",
+        "commit": "82346a89bc2cb8f754347325e22e619a81baa57b"
+      },
+      {
+        "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample5-29.md",
+        "commit": "b5fd67fa60da6de8e7de27be582092825735cf2c"
+      },
+      {
+        "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample30-49.md",
+        "commit": "362d0171f6686b320fe972ba1d8b2105c0f369f2"
+      },
+      {
+        "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample50-74.md",
+        "commit": "69715e0dd231ebcaf128c62276b4dbdd0eab07ae"
+      },
+      {
+        "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample75-99.md",
+        "commit": "8c66ec62cfd27eb56db13ddbba6114442dea604b"
+      }
+    ],
+    "source": "aa2f9c16d37f8f9f26f3a8a109af79e92abab04f",
+    "results": "b985a204e7aa94de473c6116bae6234d0bc7b78e"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0",
+      "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed."
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "LINT-01-integer-reachability",
+      "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+      "representations": [
+        "retained integer matrix",
+        "tracked triangular integer basis",
+        "Cramer residues",
+        "linear congruences and CRT"
+      ],
+      "operations": [
+        "membership",
+        "compilation",
+        "construction",
+        "replay",
+        "prospective selection"
+      ],
+      "substrate": "fixed labelled 2x3 integer matrix and signed unbounded coefficients",
+      "observation_control": "matched decision plus verified witness; cold controls distinct from repeated samples; cost vector and separate B audit",
+      "performance": "49 queries C/D/E 453528/691367/926894 across 100 matrices; m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285",
+      "precision_resources": "3528307 charged units including duplicate controls; 19-bit max new magnitude; no physical measures",
+      "dependencies": [
+        "retained exact integer inputs",
+        "output contract",
+        "independent review"
+      ],
+      "demonstrations": [
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-all100-aggregate.json",
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls-results.json"
+      ],
+      "failure_modes": [
+        "determinant-only route selection",
+        "scalar cost collapse",
+        "bounded witness constraints",
+        "unmeasured bit complexity"
+      ],
+      "obstacles": [
+        "independent ledger audit",
+        "original census debt",
+        "selector overhead untested"
+      ],
+      "retry_conditions": [
+        "independent review then bounded selector test"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0",
+          "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed."
+        }
+      ],
+      "limitations": "finite author evidence, not independent or physical benchmark"
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0",
+        "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed."
+      },
+      "claim": "Selector among equivalent exact realization routes is a candidate higher-order capacity. Hard and easy targets on identical matrix reverse direct-route ordering; test selection overhead and regret.",
+      "disposition": "Lead only; no assignment."
+    }
+  ]
+}
