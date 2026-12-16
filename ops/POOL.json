@@ -8695,10 +8695,49 @@
       "task_id": "ANCHOR-stationary-retraction",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T21:10:38.532940Z",
+      "id": "E1-checkpoint-ANCHOR-small-r373-20261216",
+      "revision": 374,
+      "source_commit": "0cf27414fd3cde3df12b3c208a0c08748445157f",
+      "source_path": "ops/commands/E1-checkpoint-ANCHOR-small-r373-20261216.json",
+      "task_id": "ANCHOR-stationary-retraction",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
   "receipts": {
+    "E1-checkpoint-ANCHOR-small-r373-20261216": {
+      "command_blob": "023b40af4309caaee375ad92ba4b8bbe87fc54fc",
+      "fingerprint": "e6473469d9bbc11218df044ad6418ba775a5a3b618ca8491928aa0aa2fb2f991",
+      "id": "E1-checkpoint-ANCHOR-small-r373-20261216",
+      "recorded_at": "2026-12-16T21:10:38.532940Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-ANCHOR-r372-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/CHECKPOINT-small.md",
+              "commit": "720cc29fb68e7b507ae3a874a3eded58b98722de"
+            }
+          ],
+          "claimed_at": "2026-12-16T21:08:26.650710Z",
+          "expires_at": "2026-12-16T22:40:38.532940Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T21:10:38.532940Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "ANCHOR-stationary-retraction"
+      },
+      "revision": 374,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0cf27414fd3cde3df12b3c208a0c08748445157f",
+      "status": "accepted",
+      "worker": "E1"
+    },
     "E1-checkpoint-ANVIL-small-corrected-r208-20261215": {
       "command_blob": "3d0654a99b8e82ace5bf7d3ada9ecd6fb3f5c452",
       "fingerprint": "5536f05f3cd7053da8c4f73781ac32892e2f5c9b4411db172cba6ef79a47a0fa",
@@ -16956,7 +16995,7 @@
       "worker": "V3"
     }
   },
-  "revision": 373,
+  "revision": 374,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -30658,10 +30697,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E1-ANCHOR-r372-20261216",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/CHECKPOINT-small.md",
+            "commit": "720cc29fb68e7b507ae3a874a3eded58b98722de"
+          }
+        ],
         "claimed_at": "2026-12-16T21:08:26.650710Z",
-        "expires_at": "2026-12-16T22:38:26.650710Z",
+        "expires_at": "2026-12-16T22:40:38.532940Z",
         "generation": 1,
-        "progress_at": "2026-12-16T21:08:26.650710Z",
+        "progress_at": "2026-12-16T21:10:38.532940Z",
         "worker": "E1"
       },
       "program": "anchor",
@@ -30710,5 +30755,5 @@
       "target_task": "CADENCE-fixed-readout-clock"
     }
   ],
-  "updated_at": "2026-12-16T21:08:26.650710Z"
+  "updated_at": "2026-12-16T21:10:38.532940Z"
 }
