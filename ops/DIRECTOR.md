@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T12:11:20.776259Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 317
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/093c6eb04045e6fc19cb7e7f33d7e3f19ef0296b/ops/POOL.json)
+Observed: 2026-12-16T12:12:55.115025Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 318
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/072035651a5629d6da21067e4dd7afbf1a9f6eec/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,13 +9,12 @@ Observed: 2026-12-16T12:11:20.776259Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 45h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PORTAL-corrected-aggregate-cutset | running / 5h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Use exact reviewed author b67144827f2500d5d341cb1e221e2a6a094319ca:ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/{REPORT.md,RESULT.json,portal-controls.js,portal-controls.json,portal-geometry.js,portal-geometry.json}, review e426522dcb5647d1 |
 | synthesis:review:LINT-congruence-cost-frontier | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:GRAFT-joint-lift-interface | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GRAFT-joint-lift-interface | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:GRAFT-joint-lift-interface](https://github.com/bombadil-labs/engineering-lab/commit/8e606f54331ca621f9251e4d7d86be5910935903) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - GRAFT-joint-lift-interface: Completed all 4489 small pairs and 64 larger seeds, 18980 queries with exact B/C/D/E agreement; 2280 naive false positives, 7337 actual positives, 29429 choice checks. Larger D saves 1854 decision-only bits and 334 all-witness bits aggregate; 19/64 f; frozen-schedule-complete; limits: Finite deterministic populations, abstract named visits and encoding payload only, no transport framing or privacy guarantee, no physical performance, E small input expansion not separately charged, larger generalization and results not independently; [report](https://github.com/bombadil-labs/engineering-lab/blob/8e606f54331ca621f9251e4d7d86be5910935903/ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/REPORT.md).
@@ -38,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 124, 'complete': 118, 'propose': 16, 'recover': 3, 'checkpoint': 55, 'recover_complete': 1}.
+Accepted command counts: {'claim': 125, 'complete': 118, 'propose': 16, 'recover': 3, 'checkpoint': 55, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 12, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
