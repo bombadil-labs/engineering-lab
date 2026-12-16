@@ -6555,6 +6555,16 @@
       "task_id": "PORTAL-ternary-cutset",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T01:42:26.483984Z",
+      "id": "E3-checkpoint-PORTAL-controls-r276-20261216",
+      "revision": 277,
+      "source_commit": "fb9d0ce4e09f85ad20779e2d375f95e4d887e193",
+      "source_path": "ops/commands/E3-checkpoint-PORTAL-controls-r276-20261216.json",
+      "task_id": "PORTAL-ternary-cutset",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -8992,6 +9002,35 @@
       "revision": 243,
       "schema": "engineering-receipt-v1",
       "source_commit": "eb5ebb8c68c95a19b96107cfffcdb1f1bab6a849",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-checkpoint-PORTAL-controls-r276-20261216": {
+      "command_blob": "2c23e8d12a23c662d1b9410926a3a5126b9524c5",
+      "fingerprint": "3a64872fcb66eebfc108f4c37a7d49c421762593be02f8a23c2b91aa6a41aed1",
+      "id": "E3-checkpoint-PORTAL-controls-r276-20261216",
+      "recorded_at": "2026-12-16T01:42:26.483984Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-PORTAL-r275-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/CONTROL-CHECKPOINT.md",
+              "commit": "99888fe61286a234eea5917edb1ede8a0b06ce96"
+            }
+          ],
+          "claimed_at": "2026-12-16T01:40:08.737030Z",
+          "expires_at": "2026-12-16T03:12:26.483984Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:42:26.483984Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "PORTAL-ternary-cutset"
+      },
+      "revision": 277,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fb9d0ce4e09f85ad20779e2d375f95e4d887e193",
       "status": "accepted",
       "worker": "E3"
     },
@@ -12489,7 +12528,7 @@
       "worker": "V3"
     }
   },
-  "revision": 276,
+  "revision": 277,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22905,10 +22944,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E3-PORTAL-r275-20261216",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/CONTROL-CHECKPOINT.md",
+            "commit": "99888fe61286a234eea5917edb1ede8a0b06ce96"
+          }
+        ],
         "claimed_at": "2026-12-16T01:40:08.737030Z",
-        "expires_at": "2026-12-16T03:10:08.737030Z",
+        "expires_at": "2026-12-16T03:12:26.483984Z",
         "generation": 1,
-        "progress_at": "2026-12-16T01:40:08.737030Z",
+        "progress_at": "2026-12-16T01:42:26.483984Z",
         "worker": "E3"
       },
       "program": "portal",
@@ -23116,5 +23161,5 @@
       "target_task": "review:PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-16T01:40:08.737030Z"
+  "updated_at": "2026-12-16T01:42:26.483984Z"
 }
