@@ -7911,6 +7911,16 @@
       "task_id": "review:MIRROR-native-reversal",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T16:55:31.869220Z",
+      "id": "V3-MIRROR-bbef17bf-stage1",
+      "revision": 342,
+      "source_commit": "a740626112567482cd2834409a7ad12c67af6be2",
+      "source_path": "ops/commands/V3-MIRROR-bbef17bf-stage1.json",
+      "task_id": "review:MIRROR-native-reversal",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -14993,6 +15003,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-MIRROR-bbef17bf-stage1": {
+      "command_blob": "0706931afa4dd1ceea1a3f4d62018feb4145d69f",
+      "fingerprint": "c036f00ef246e64a41757ab856a5951f95a1886df81e5f789da94d8b5dac98cd",
+      "id": "V3-MIRROR-bbef17bf-stage1",
+      "recorded_at": "2026-12-16T16:55:31.869220Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-MIRROR-bbef17bf",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RECONSTRUCTION.md",
+              "commit": "2ce6ea7f3683a5cebe795856bc72d711be006e7a"
+            }
+          ],
+          "claimed_at": "2026-12-16T16:53:53.461975Z",
+          "expires_at": "2026-12-16T18:25:31.869220Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T16:55:31.869220Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:MIRROR-native-reversal"
+      },
+      "revision": 342,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a740626112567482cd2834409a7ad12c67af6be2",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MIRROR-claim-bbef17bf": {
       "command_blob": "50155ba2dc131d8060bb8be63f39e8761a80de0b",
       "fingerprint": "91d6b83090a2b502727cb29f09321c0030218613a46a3d9dda4dfa7716071d8a",
@@ -15486,7 +15525,7 @@
       "worker": "V3"
     }
   },
-  "revision": 341,
+  "revision": 342,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27989,10 +28028,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-MIRROR-bbef17bf",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RECONSTRUCTION.md",
+            "commit": "2ce6ea7f3683a5cebe795856bc72d711be006e7a"
+          }
+        ],
         "claimed_at": "2026-12-16T16:53:53.461975Z",
-        "expires_at": "2026-12-16T18:23:53.461975Z",
+        "expires_at": "2026-12-16T18:25:31.869220Z",
         "generation": 1,
-        "progress_at": "2026-12-16T16:53:53.461975Z",
+        "progress_at": "2026-12-16T16:55:31.869220Z",
         "worker": "V3"
       },
       "program": "mirror",
@@ -28010,5 +28055,5 @@
       "target_task": "MIRROR-native-reversal"
     }
   ],
-  "updated_at": "2026-12-16T16:53:53.461975Z"
+  "updated_at": "2026-12-16T16:55:31.869220Z"
 }
