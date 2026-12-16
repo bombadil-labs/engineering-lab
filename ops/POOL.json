@@ -7788,6 +7788,16 @@
       "task_id": "PULSE-height-compiler",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T16:17:48.593604Z",
+      "id": "V1-claim-PORTAL-r335-20261216T161550Z",
+      "revision": 336,
+      "source_commit": "3d787c36475af948f20c06bfdcb732efe8bfdec3",
+      "source_path": "ops/commands/V1-claim-PORTAL-r335-20261216T161550Z.json",
+      "task_id": "review:PORTAL-corrected-aggregate-cutset",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -13141,6 +13151,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-PORTAL-r335-20261216T161550Z": {
+      "command_blob": "3d1d661fb47664bba000a5a1a819b28e16ea8508",
+      "fingerprint": "d04680a0c7f2a9c93c10759bdb7cc908d7e3f3f94ea81bd2db35384ea6b21161",
+      "id": "V1-claim-PORTAL-r335-20261216T161550Z",
+      "recorded_at": "2026-12-16T16:17:48.593604Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-PORTAL-r335-20261216",
+          "claimed_at": "2026-12-16T16:17:48.593604Z",
+          "expires_at": "2026-12-16T17:47:48.593604Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T16:17:48.593604Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 336,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3d787c36475af948f20c06bfdcb732efe8bfdec3",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-PRISM-root-r263-20261216": {
       "command_blob": "3f7b29592c72a3f4c64c1599a8b48c7024bb5e4e",
       "fingerprint": "5bf5f5b6ae8c803f0539091c5a0da15dee05d653a632dc8b5d74831b00f115e5",
@@ -15229,7 +15262,7 @@
       "worker": "V3"
     }
   },
-  "revision": 335,
+  "revision": 336,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -27279,15 +27312,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T12:27:22.268100Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PORTAL-corrected-aggregate-cutset",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-PORTAL-r335-20261216",
+        "claimed_at": "2026-12-16T16:17:48.593604Z",
+        "expires_at": "2026-12-16T17:47:48.593604Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T16:17:48.593604Z",
+        "worker": "V1"
+      },
       "program": "portal",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
@@ -27529,5 +27569,5 @@
       "target_task": "PULSE-height-compiler"
     }
   ],
-  "updated_at": "2026-12-16T16:04:16.398615Z"
+  "updated_at": "2026-12-16T16:17:48.593604Z"
 }
