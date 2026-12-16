@@ -8131,6 +8131,16 @@
       "task_id": "GRAFT-progressive-witness-protocol",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T17:50:31.212836Z",
+      "id": "V3-MIRROR-complete-48119f84",
+      "revision": 352,
+      "source_commit": "5be49c1645b5d178863e6df3ae9de2d6759d214b",
+      "source_path": "ops/commands/V3-MIRROR-complete-48119f84.json",
+      "task_id": "review:MIRROR-native-reversal",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -15475,6 +15485,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-MIRROR-complete-48119f84": {
+      "command_blob": "820f577950c4f2a86917e1859d3989796d093cfd",
+      "fingerprint": "a8aa878bc10c22e7b1cfccb94d4a05c2b242b31036d53804bc9ff3684f3853a2",
+      "id": "V3-MIRROR-complete-48119f84",
+      "recorded_at": "2026-12-16T17:50:31.212836Z",
+      "response": {
+        "result_commit": "e79d3ed28c0a83c55a46209ef6ce680883bc67b7",
+        "status": "completed",
+        "task_id": "review:MIRROR-native-reversal"
+      },
+      "revision": 352,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5be49c1645b5d178863e6df3ae9de2d6759d214b",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MOSAIC-local-98ecd661-checkpoint": {
       "command_blob": "899a8dcbf8f43b6f55a0a038993d6a2ff80104f5",
       "fingerprint": "2e80f2f1fbd778ec6d82664ca24267066de7abdbdce46bddc7007c4aad0a8474",
@@ -15933,7 +15959,7 @@
       "worker": "V3"
     }
   },
-  "revision": 351,
+  "revision": 352,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28555,8 +28581,26 @@
     },
     {
       "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-MIRROR-bbef17bf",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RECONSTRUCTION.md",
+              "commit": "2ce6ea7f3683a5cebe795856bc72d711be006e7a"
+            }
+          ],
+          "claimed_at": "2026-12-16T16:53:53.461975Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T17:50:31.212836Z",
+          "expires_at": "2026-12-16T18:25:31.869220Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T16:55:31.869220Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-16T17:50:31.212836Z",
       "contributors": [
         "E2",
         "E3",
@@ -28568,25 +28612,34 @@
       "generation": 1,
       "id": "review:MIRROR-native-reversal",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-MIRROR-bbef17bf",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RECONSTRUCTION.md",
-            "commit": "2ce6ea7f3683a5cebe795856bc72d711be006e7a"
-          }
-        ],
-        "claimed_at": "2026-12-16T16:53:53.461975Z",
-        "expires_at": "2026-12-16T18:25:31.869220Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T16:55:31.869220Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "mirror",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T17:50:31.212836Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "e79d3ed28c0a83c55a46209ef6ce680883bc67b7",
+        "contributors": [
+          "E2",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "149/648 target cyclic cases complete across two fixtures. The exponent window and H-only objective bound the selection claim. Weight and primitive counts do not establish physical performance or measured RSS.",
+        "outcome": "Feasibility and bounded objective upheld. First-to-selected savings on block1 coexist with higher cost than direct inversion.",
+        "report_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/REPORT.md",
+        "result_path": "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RESULT.json",
+        "retry_condition": "Further measured comparison requires a new authorized budget, exact restart cursor and explicit treatment of the charged partial row.",
+        "summary": "Independent divisibility tests and bounded lift enumeration matched all eight fixture classifications and recorded H minima. Independent cyclic replay matched all 434 completed-case sandwich outputs and 149 roundtrips, plus one comparison on the partial case.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b524abe8e76067e144114248315393963e2e196d",
@@ -28767,7 +28820,38 @@
         "ops/runs/review:PORTAL-corrected-aggregate-cutset/V1-PORTAL-r335-20261216/RESULT.json"
       ],
       "target_task": "review:PORTAL-corrected-aggregate-cutset"
+    },
+    {
+      "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T17:50:31.212836Z",
+      "generation": 0,
+      "id": "synthesis:review:MIRROR-native-reversal",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "mirror",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "e79d3ed28c0a83c55a46209ef6ce680883bc67b7",
+      "target_paths": [
+        "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/REPORT.md",
+        "ops/runs/review:MIRROR-native-reversal/V3-MIRROR-bbef17bf/RESULT.json"
+      ],
+      "target_task": "review:MIRROR-native-reversal"
     }
   ],
-  "updated_at": "2026-12-16T17:41:40.437848Z"
+  "updated_at": "2026-12-16T17:50:31.212836Z"
 }
