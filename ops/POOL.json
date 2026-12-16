@@ -6738,6 +6738,16 @@
       "task_id": "LINT-congruence-cost-frontier",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T04:47:57.743311Z",
+      "id": "V3-PORTAL-complete-184b009e",
+      "revision": 288,
+      "source_commit": "9d8555714ca8027298895bc75c82f9ed8e091352",
+      "source_path": "ops/commands/V3-PORTAL-complete-184b009e.json",
+      "task_id": "review:PORTAL-ternary-cutset",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -12640,6 +12650,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-PORTAL-complete-184b009e": {
+      "command_blob": "be4021cee5906ee4daf8a0deeac808a812616d73",
+      "fingerprint": "7ca6e6a503918be149870efc00344d442f318623ecf3f70487507096b68fc599",
+      "id": "V3-PORTAL-complete-184b009e",
+      "recorded_at": "2026-12-16T04:47:57.743311Z",
+      "response": {
+        "result_commit": "e426522dcb5647d10fae05c156352fec3f8338a1",
+        "status": "completed",
+        "task_id": "review:PORTAL-ternary-cutset"
+      },
+      "revision": 288,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9d8555714ca8027298895bc75c82f9ed8e091352",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-PRISM-3cda7c6b-claim": {
       "command_blob": "7a40970d5955f8737414979e5e530aee5acae52c",
       "fingerprint": "d0c1ee29012b5afd4475e0c14c1a8ef0ced73fef4a88f7745b6f52c30471f01a",
@@ -12962,7 +12988,7 @@
       "worker": "V3"
     }
   },
-  "revision": 287,
+  "revision": 288,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23847,8 +23873,26 @@
     },
     {
       "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-PORTAL-76d9cafc",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/RECONSTRUCTION.md",
+              "commit": "3f7e6e05e62d6ff06602d83ee1977db69c5688de"
+            }
+          ],
+          "claimed_at": "2026-12-16T03:53:36.528184Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T04:47:57.743311Z",
+          "expires_at": "2026-12-16T05:25:11.248857Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T03:55:11.248857Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-16T04:47:57.743311Z",
       "contributors": [
         "E3",
         "V2",
@@ -23860,25 +23904,34 @@
       "generation": 1,
       "id": "review:PORTAL-ternary-cutset",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-PORTAL-76d9cafc",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/RECONSTRUCTION.md",
-            "commit": "3f7e6e05e62d6ff06602d83ee1977db69c5688de"
-          }
-        ],
-        "claimed_at": "2026-12-16T03:53:36.528184Z",
-        "expires_at": "2026-12-16T05:25:11.248857Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T03:55:11.248857Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "portal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T04:47:57.743311Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "e426522dcb5647d10fae05c156352fec3f8338a1",
+        "contributors": [
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "No random rows, general solver efficiency, uncontracted triangle enumeration, full homology consumer, new hardness claim or physical measurement.",
+        "outcome": "Finite exact solver and geometry controls upheld; census obstructed by specification.",
+        "report_path": "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/REPORT.md",
+        "result_path": "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/RESULT.json",
+        "retry_condition": "Freshly authorize and freeze corrected support count or later suffix before drawing random fixtures.",
+        "summary": "Upheld the partial target: 10 synthetic optima and all 252 conditional cut minima verified, 28 original-incidence patch costs and all 16 geometric solver optima verified. Geometric optima 0, 0, 1, 2. The frozen random census stopped before generation, 0/200.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
@@ -23887,7 +23940,38 @@
         "ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/RESULT.json"
       ],
       "target_task": "PORTAL-ternary-cutset"
+    },
+    {
+      "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T04:47:57.743311Z",
+      "generation": 0,
+      "id": "synthesis:review:PORTAL-ternary-cutset",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "portal",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "e426522dcb5647d10fae05c156352fec3f8338a1",
+      "target_paths": [
+        "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/REPORT.md",
+        "ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/RESULT.json"
+      ],
+      "target_task": "review:PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T04:10:44.899368Z"
+  "updated_at": "2026-12-16T04:47:57.743311Z"
 }
