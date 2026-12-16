@@ -4674,6 +4674,63 @@
       "source_commit": "e0c1acd9f7bf0f57fbd2b0496fbb0cf105245381",
       "source_task": "synthesis:review:MIRROR-native-reversal",
       "substrate": "Three-track split-spectrum Laurent class"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/graft-protocol.js",
+        "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/protocol-ledger.json"
+      ],
+      "dependencies": [
+        "fixed projection",
+        "common canonical K",
+        "strict query ID and rank framing"
+      ],
+      "desired_capability": "Exact common-lift decision with progressive witness recovery and priced retention/framing",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "byte rounding",
+        "setup frames",
+        "retention and reconstruction overhead",
+        "valid corruption undetected"
+      ],
+      "id": "GRAFT-progressive-witness-protocol",
+      "limitations": "Finite deterministic prefix, actual serialized bytes but no real transport or privacy claim",
+      "observation_control": "Matched query/witness contract, independent local compilation, same deterministic query order",
+      "obstacles": [
+        "resource-bounded incomplete suffix",
+        "independent review",
+        "physical costs unmeasured"
+      ],
+      "operations": [
+        "canonical GF2 split/join",
+        "vertical decomposition",
+        "frame encode/decode",
+        "retained query state"
+      ],
+      "performance": "303/426 groups; exact agreement; Dprime byte cost > C in every matched group; Dprime improves D in 12 groups",
+      "precision_resources": "9999991 named visits; explicit frame bytes and logical retained-state estimates",
+      "representations": [
+        "full deterministic lifts",
+        "quotient syndrome",
+        "pivot complement",
+        "strict byte frames"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact fixed-map joint liftability quotient and canonical split",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review; authorized new budget and eligible reviewer for any followup"
+      ],
+      "review_verdict": null,
+      "source_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+      "source_task": "GRAFT-progressive-witness-protocol",
+      "substrate": "Two homogeneous binary linear services with 5-byte message header and byte packing"
     }
   ],
   "events": [
@@ -8246,6 +8303,16 @@
       "task_id": "review:PULSE-height-compiler",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-16T18:47:03.650013Z",
+      "id": "E3-complete-GRAFT-progressive-r357-20261216",
+      "revision": 358,
+      "source_commit": "d42d90e78c2b8492216e50645704bee5ea86057f",
+      "source_path": "ops/commands/E3-complete-GRAFT-progressive-r357-20261216.json",
+      "task_id": "GRAFT-progressive-witness-protocol",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -12710,6 +12777,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-GRAFT-progressive-r357-20261216": {
+      "command_blob": "0fcfac6c69181102532815e4def39264cb219a0c",
+      "fingerprint": "55fae552a322e60a8aacb33fea30c0faee2dedffab1c07e9075184edb53e4eb2",
+      "id": "E3-complete-GRAFT-progressive-r357-20261216",
+      "recorded_at": "2026-12-16T18:47:03.650013Z",
+      "response": {
+        "result_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+        "status": "completed",
+        "task_id": "GRAFT-progressive-witness-protocol"
+      },
+      "revision": 358,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d42d90e78c2b8492216e50645704bee5ea86057f",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-GRAFT-r315-20261216": {
       "command_blob": "a6b7c0efc97d4fc04fcd48e65ef87cb6a6e7019b",
       "fingerprint": "c384c17a419bcbf35acee280ac55d53b3e03aadc60796959796190026ce42978",
@@ -16171,7 +16254,7 @@
       "worker": "V3"
     }
   },
-  "revision": 357,
+  "revision": 358,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28893,8 +28976,26 @@
     },
     {
       "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-GRAFT-progressive-r349-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/SPLIT-CHECKPOINT.md",
+              "commit": "020d0bfa429b4641df99b0dfa2e8d98823aa7ba2"
+            }
+          ],
+          "claimed_at": "2026-12-16T17:39:27.390483Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T18:47:03.650013Z",
+          "expires_at": "2026-12-16T19:11:40.437848Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T17:41:40.437848Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T18:47:03.650013Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -28909,25 +29010,89 @@
       "generation": 1,
       "id": "GRAFT-progressive-witness-protocol",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-GRAFT-progressive-r349-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/SPLIT-CHECKPOINT.md",
-            "commit": "020d0bfa429b4641df99b0dfa2e8d98823aa7ba2"
-          }
-        ],
-        "claimed_at": "2026-12-16T17:39:27.390483Z",
-        "expires_at": "2026-12-16T19:11:40.437848Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T17:41:40.437848Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "graft",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T18:47:03.650013Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/graft-protocol.js",
+              "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/protocol-ledger.json"
+            ],
+            "dependencies": [
+              "fixed projection",
+              "common canonical K",
+              "strict query ID and rank framing"
+            ],
+            "desired_capability": "Exact common-lift decision with progressive witness recovery and priced retention/framing",
+            "failure_modes": [
+              "byte rounding",
+              "setup frames",
+              "retention and reconstruction overhead",
+              "valid corruption undetected"
+            ],
+            "id": "GRAFT-progressive-witness-protocol",
+            "limitations": "Finite deterministic prefix, actual serialized bytes but no real transport or privacy claim",
+            "observation_control": "Matched query/witness contract, independent local compilation, same deterministic query order",
+            "obstacles": [
+              "resource-bounded incomplete suffix",
+              "independent review",
+              "physical costs unmeasured"
+            ],
+            "operations": [
+              "canonical GF2 split/join",
+              "vertical decomposition",
+              "frame encode/decode",
+              "retained query state"
+            ],
+            "performance": "303/426 groups; exact agreement; Dprime byte cost > C in every matched group; Dprime improves D in 12 groups",
+            "precision_resources": "9999991 named visits; explicit frame bytes and logical retained-state estimates",
+            "representations": [
+              "full deterministic lifts",
+              "quotient syndrome",
+              "pivot complement",
+              "strict byte frames"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact fixed-map joint liftability quotient and canonical split",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review; authorized new budget and eligible reviewer for any followup"
+            ],
+            "substrate": "Two homogeneous binary linear services with 5-byte message header and byte packing"
+          }
+        ],
+        "category": "continuation",
+        "commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E3",
+          "V1",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Incomplete frozen suffix 123 groups including partial; deterministic prefix; partial interrupted arm total charged but detailed meter not retained; named logical visits and modeled payload storage not physical timing/RSS; no privacy, authenticity, general optimality or independent review. Engineering exchange README path 404; trusted workforce and prior pin available.",
+        "outcome": "resource-cap-stopped-prefix",
+        "report_path": "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/REPORT.md",
+        "result_path": "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "303/426 matched isolated framed protocol groups, 11871 decisions and 861 demanded witnesses per arm, exact oracle agreement; Dprime costs more serialized bytes than C in all 303 groups, saves bytes vs D in 12 and ties 291. All/4 legacy savings reverse after framing. Resource stop at seed44 fourth/4 Dprime rep3 x6.",
+        "worker": "E3"
+      },
       "scope": "Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRAFT-joint-lift-interface/V2-GRAFT-r331-20261216/{REPORT.md,RESULT.json}; research proof bac17d4791113f733a5a082630959c12cc6347f3, review e3da1e90fcd693906d9a18abc190955f2b5af70a, catalog 98988c2cc8114daefe690f61e7797b3b4ed64d63 method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7 and both exchange contracts. Retain all original ancestry. Fixed f(x,y)=x, two services, same deterministic local lift and shared canonical K basis as author. Freeze original seven explicit controls then original 64 d=h=4 seed fixtures in order, all 16 x ascending (controls use own d,h); preserve zero and repeated generators. Verify original pairwise/triple negative control separately, no three-party protocol claim. Compare direct enumeration oracle and isolated C full-lift decision, D quotient decision then full-lift retransmission, D' quotient decision then pivot-coordinate complement only; same exact local rejection, compatibility and requested common-witness contract, same original membership replay. Checker retains each successful local syndrome with query ID until witness decision; D' recovers original local lifts by canonical pivot reconstruction, not requery or unrestricted access to local bases. Exhaustively verify split inverse for all hidden bit vectors for each fixture, q=0 and q=h controls; verify wrong/missing pivot and corrupted message rejection by explicit length/format checks, do not assert error-detection or authenticity for arbitrary valid-bit corruption. Witness demand after compatibility decision: none; every fourth jointly feasible query by success ordinal starting at zero; every jointly feasible query; repeat full x order 1 then 4 times per fixture for each demand schedule, independently cold setup; warm repetitions reuse exact compiled data but not query answers. Compare C/D/D' logical payload under author conventions and one explicit byte serialization: every directed message has one-byte type, two-byte unsigned big-endian query ordinal (setup reserved 65535), two-byte unsigned big-endian payload bit count, followed by packed bits (low bit first, zero padding), strictly parsed. Setup basis/rank encoding length and dimensions explicit; both locals send vertical bases to checker for all arms; checker sends common K basis to each local only for D/D'; each query sent to both, each local replies flag plus full h or q bits if feasible; checker returns decision bit to caller (same in all arms, log separately if outside legacy model); on successful demanded witness C uses retained lifts, D/D' send request to both then respective full/complement payloads, no frame elision for q=h; checker sends h-bit common witness to both. Include local basis storage and deterministic kernel decomposition, compile and message request/delivery, parser/serializer, retained state/cache and reconstruction, independent exact membership oracle verification separately from isolated arms; no implicit sharing or free prior state. Preserve actual bit/byte and directed frame counts, per-arm named adds/XOR/bit visits, comparisons, stored bits/coefficients, including setup and frame overhead; separately report audit counts. Compare against same fixed protocols and record negative q=0 and byte rounding cases; no selector implementation needed. No network transmission, privacy, physical performance or general optimality claim. V3 sole preliminary reviewer subject to exact actual overlap; V1,V2 excluded. If this continuation consumes final review path, park next synthesis absent authorized coverage.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10000000 precharged named logical primitives and conservative 128 MiB payload; first unexplained oracle disagreement or frozen schedule completion. Preserve partial charges and cursor. No paid compute or external deployment.",
       "success": "Exact split bijection and common-lift witness reconstruction, every matched decision/witness validated on frozen complete population or charged prefix; real serialized byte counts with strict roundtrip, isolated cost ledgers, verify projected 398-bit reduction on complete legacy all-witness 64-row pass if reached, preserve counterexamples and framing reversals. Distinguish original payload projection from actual framed costs and test whether retaining information pays.",
       "target_commit": "66536f098c48b5e901663dc1ff0f82472ed786e6",
@@ -29258,7 +29423,40 @@
         "ops/runs/review:PULSE-height-compiler/V2-PULSE-r346-20261216/RESULT.json"
       ],
       "target_task": "review:PULSE-height-compiler"
+    },
+    {
+      "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E3",
+        "V1",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T18:47:03.650013Z",
+      "generation": 0,
+      "id": "review:GRAFT-progressive-witness-protocol",
+      "kind": "review",
+      "owner": null,
+      "program": "graft",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "59c6019ee23304a82fb0046ff0c58a01d2e08e65",
+      "target_paths": [
+        "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/REPORT.md",
+        "ops/runs/GRAFT-progressive-witness-protocol/E3-GRAFT-progressive-r349-20261216/RESULT.json"
+      ],
+      "target_task": "GRAFT-progressive-witness-protocol"
     }
   ],
-  "updated_at": "2026-12-16T18:33:23.324053Z"
+  "updated_at": "2026-12-16T18:47:03.650013Z"
 }
