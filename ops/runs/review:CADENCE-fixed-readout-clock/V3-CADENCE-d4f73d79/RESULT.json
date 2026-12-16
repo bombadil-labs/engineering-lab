@@ -1,0 +1,63 @@
+{
+  "task_id": "review:CADENCE-fixed-readout-clock",
+  "attempt_id": "V3-CADENCE-d4f73d79",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+  "reviewed_target_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+  "contributors": [
+    "CURATOR",
+    "E2",
+    "E3",
+    "V1",
+    "VISITOR-clocklstm26-20261213-81b463",
+    "W1",
+    "W2",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Verified 68 of 75 frozen compiler classifications and every recorded E, H and G. 52 native, 12 full-only, four rank-obstructed; 128 exact realizations and 12 failed noncommuting substitutions. No target execution-cost benchmark was reached.",
+  "outcome": "Scoped compiler census and hard stop upheld. Amortization and mixed-clock economics remain unmeasured.",
+  "limitations": "Finite rational linear fixtures, fixed observed coordinates, same state dimension, deterministic prefix. Seven rows incomplete. No timed execution, measured RSS, nonlinear or training claim.",
+  "evidence_class": "Staged exact controls, independent SymPy reconstruction of every completed row and arm, supplied-code replay and ledger reconciliation.",
+  "commands_executed": [
+    "Previous accepted checkpoint ran a basis-wide mixed-clock control in SymPy.",
+    "Ran python audit.py prefix.json suffix.json with the two immutable target ledgers.",
+    "Replayed the supplied prefix and suffix JavaScript in V8, comparing both entire parsed outputs with their committed ledgers."
+  ],
+  "replay_paths": [
+    "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/RECONSTRUCTION.md",
+    "ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/audit.py",
+    "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-prefix.js",
+    "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/compiler-prefix.json",
+    "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/cadence-suffix.js",
+    "ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/compiler-suffix.json"
+  ],
+  "resource_cost": "Bounded local Python and V8. Target charged 10,000,000 named visits, including 2,286,791 on the interrupted row. Reviewer computation outside target ledger. No paid compute.",
+  "counterevidence": [
+    "Four alias strides have rank obstruction; a full retention block does not remove it.",
+    "Incorrect G=E fails 12 noncommuting controls. Omitting the mixed-clock conversion causes an exact −129/1028 error in the staged control.",
+    "Zero scheduled cost comparisons reached. Logical feasibility does not settle throughput or amortization."
+  ],
+  "changed_belief": "The three independently reconstructed controls extend to agreement on every completed compiler row. There is still no measured economic preference.",
+  "retry_condition": "Separate authorization and a frozen budget for matched constant and mixed execution schedules including fallback, conversion and warm-cache costs.",
+  "source_pins": {
+    "canonical": "cc5e3ba7eb1764eba262393614c53de26c8e724d",
+    "target": "5e70f1d9cc30436695d679e9e05fc777a24f6846",
+    "prefix": "f4f4ffd2842d51d7e49d7ec243b2806ce2036d41",
+    "suffix_source": "0812c5e4ab3774be160e46ea76cc50e597f2b579",
+    "suffix_ledger": "f6e35b94591f9d1762ed46a98d8aebd1ea093920",
+    "research_proof": "7fc056f69568bff9a42f2cc824f6186c34a2d3d9",
+    "research_correction": "27f557b42971f63ca35dc90ff5ad25b86c37ee19",
+    "method_definition": "b50ccff952b8e854c670a2a951e7d3225da4a151",
+    "review_target": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
+    "reconstruction": "3401a7d97315b69afff90b84e6abf279b538d846",
+    "engineering_main": "f31a654414f57c1e18659fa218fbfc64c67af429",
+    "engineering_pool": "cb0fb0e3acd5b77220f115a123631e74e47927bb",
+    "research_main": "6201c816a848404744d12536bdba0eff50bea6e3",
+    "research_pool": "63c35375737cddc11e2a2483978290dd18ed4d69"
+  },
+  "invocation_uuid": "985084f9-0bf6-4090-8bee-2a16277665f9",
+  "first_recorded_clock": "2026-12-16 22:45:08 UTC"
+}
