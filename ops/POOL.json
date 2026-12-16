@@ -6698,6 +6698,16 @@
       "task_id": "PORTAL-ternary-cutset",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T03:53:36.528184Z",
+      "id": "V3-PORTAL-76d9cafc-claim",
+      "revision": 284,
+      "source_commit": "f1e37a4b961ac0351c7001f7743e82caf4b40d97",
+      "source_path": "ops/commands/V3-PORTAL-76d9cafc-claim.json",
+      "task_id": "review:PORTAL-ternary-cutset",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -12484,6 +12494,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-PORTAL-76d9cafc-claim": {
+      "command_blob": "9fbb73e8c2685ca1e0f3c3ac05eaefb3081d4891",
+      "fingerprint": "74ce7d039079c693f50a1226e68dcf20a97ecbfe2d397afa3ad2cd258274f018",
+      "id": "V3-PORTAL-76d9cafc-claim",
+      "recorded_at": "2026-12-16T03:53:36.528184Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-PORTAL-76d9cafc",
+          "claimed_at": "2026-12-16T03:53:36.528184Z",
+          "expires_at": "2026-12-16T05:23:36.528184Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T03:53:36.528184Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:PORTAL-ternary-cutset"
+      },
+      "revision": 284,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f1e37a4b961ac0351c7001f7743e82caf4b40d97",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-PRISM-3cda7c6b-claim": {
       "command_blob": "7a40970d5955f8737414979e5e530aee5acae52c",
       "fingerprint": "d0c1ee29012b5afd4475e0c14c1a8ef0ced73fef4a88f7745b6f52c30471f01a",
@@ -12806,7 +12839,7 @@
       "worker": "V3"
     }
   },
-  "revision": 283,
+  "revision": 284,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -23688,15 +23721,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T03:42:00.965507Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:PORTAL-ternary-cutset",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-PORTAL-76d9cafc",
+        "claimed_at": "2026-12-16T03:53:36.528184Z",
+        "expires_at": "2026-12-16T05:23:36.528184Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T03:53:36.528184Z",
+        "worker": "V3"
+      },
       "program": "portal",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "b67144827f2500d5d341cb1e221e2a6a094319ca",
@@ -23707,5 +23747,5 @@
       "target_task": "PORTAL-ternary-cutset"
     }
   ],
-  "updated_at": "2026-12-16T03:42:00.965507Z"
+  "updated_at": "2026-12-16T03:53:36.528184Z"
 }
