@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T09:40:54.846200Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 311
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/2bf9ea0cc5e8c90edfcac853fc90d3d75a3ac72b/ops/POOL.json)
+Observed: 2026-12-16T10:21:38.342724Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 312
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/67e8adace6261ae4a88f3384dec7c821c1474f0c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 43h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 44h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PORTAL-corrected-aggregate-cutset | running / 3h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Use exact reviewed author b67144827f2500d5d341cb1e221e2a6a094319ca:ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/{REPORT.md,RESULT.json,portal-controls.js,portal-controls.json,portal-geometry.js,portal-geometry.json}, review e426522dcb5647d1 |
-| GRAFT-joint-lift-interface | running / 1h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Transfer only the fixed-map abelian-group obstruction from Research Lab RH26-B2 author bac17d4791113f733a5a082630959c12cc6347f3:lab/factory/work/RH26-B2/W1-RH26-B2-20261124T1405Z-v1/REPORT.md and independent W3 review e3da1e90fcd693906d9a18abc190955f |
-| review:LINT-congruence-cost-frontier | running / 0h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| GRAFT-joint-lift-interface | running / 2h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Transfer only the fixed-map abelian-group obstruction from Research Lab RH26-B2 author bac17d4791113f733a5a082630959c12cc6347f3:lab/factory/work/RH26-B2/W1-RH26-B2-20261124T1405Z-v1/REPORT.md and independent W3 review e3da1e90fcd693906d9a18abc190955f |
+| review:LINT-congruence-cost-frontier | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 123, 'complete': 116, 'propose': 16, 'recover': 3, 'checkpoint': 52, 'recover_complete': 1}.
+Accepted command counts: {'claim': 123, 'complete': 116, 'propose': 16, 'recover': 3, 'checkpoint': 53, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 11, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
