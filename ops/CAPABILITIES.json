@@ -4116,5 +4116,63 @@
     "source_commit": "527546f05665ada767bc9f095c71eab2972dd630",
     "source_task": "synthesis:review:ANVIL-sparse-path-compiler",
     "substrate": "Finite-local Rule 90 quadratic full shift, reviewed radius-16 finite workload"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-all100-aggregate.json",
+      "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls-results.json"
+    ],
+    "dependencies": [
+      "retained exact integer inputs",
+      "output contract",
+      "independent review"
+    ],
+    "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "determinant-only route selection",
+      "scalar cost collapse",
+      "bounded witness constraints",
+      "unmeasured bit complexity"
+    ],
+    "id": "LINT-01-integer-reachability",
+    "limitations": "finite author evidence, not independent or physical benchmark",
+    "observation_control": "matched decision plus verified witness; cold controls distinct from repeated samples; cost vector and separate B audit",
+    "obstacles": [
+      "independent ledger audit",
+      "original census debt",
+      "selector overhead untested"
+    ],
+    "operations": [
+      "membership",
+      "compilation",
+      "construction",
+      "replay",
+      "prospective selection"
+    ],
+    "performance": "49 queries C/D/E 453528/691367/926894 across 100 matrices; m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285",
+    "precision_resources": "3528307 charged units including duplicate controls; 19-bit max new magnitude; no physical measures",
+    "representations": [
+      "retained integer matrix",
+      "tracked triangular integer basis",
+      "Cramer residues",
+      "linear congruences and CRT"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+      }
+    ],
+    "retry_conditions": [
+      "independent review then bounded selector test"
+    ],
+    "review_verdict": null,
+    "source_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+    "source_task": "LINT-congruence-cost-frontier",
+    "substrate": "fixed labelled 2x3 integer matrix and signed unbounded coefficients"
   }
 ]
