@@ -8141,6 +8141,16 @@
       "task_id": "review:MIRROR-native-reversal",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T18:11:55.904063Z",
+      "id": "E1-claim-MIRROR-synthesis-r352-20261216",
+      "revision": 353,
+      "source_commit": "96e57b8264cf6e6df5b3ad47f5708e78774ec23d",
+      "source_path": "ops/commands/E1-claim-MIRROR-synthesis-r352-20261216.json",
+      "task_id": "synthesis:review:MIRROR-native-reversal",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -8967,6 +8977,29 @@
       "revision": 83,
       "schema": "engineering-receipt-v1",
       "source_commit": "4b46842f993f7973d0c1e912d0bbda47800084e3",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-MIRROR-synthesis-r352-20261216": {
+      "command_blob": "953a9d3108e25da10e4e84e60638810d939d68e8",
+      "fingerprint": "4aa22bddb5ab4dda530179586fd3bb089303679f45d1c8f8068c1f271e3c392a",
+      "id": "E1-claim-MIRROR-synthesis-r352-20261216",
+      "recorded_at": "2026-12-16T18:11:55.904063Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-MIRROR-synthesis-r352-20261216",
+          "claimed_at": "2026-12-16T18:11:55.904063Z",
+          "expires_at": "2026-12-16T19:41:55.904063Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T18:11:55.904063Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:MIRROR-native-reversal"
+      },
+      "revision": 353,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "96e57b8264cf6e6df5b3ad47f5708e78774ec23d",
       "status": "accepted",
       "worker": "E1"
     },
@@ -15959,7 +15992,7 @@
       "worker": "V3"
     }
   },
-  "revision": 352,
+  "revision": 353,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -28834,15 +28867,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T17:50:31.212836Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:MIRROR-native-reversal",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-MIRROR-synthesis-r352-20261216",
+        "claimed_at": "2026-12-16T18:11:55.904063Z",
+        "expires_at": "2026-12-16T19:41:55.904063Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T18:11:55.904063Z",
+        "worker": "E1"
+      },
       "program": "mirror",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "e79d3ed28c0a83c55a46209ef6ce680883bc67b7",
@@ -28853,5 +28893,5 @@
       "target_task": "review:MIRROR-native-reversal"
     }
   ],
-  "updated_at": "2026-12-16T17:50:31.212836Z"
+  "updated_at": "2026-12-16T18:11:55.904063Z"
 }
