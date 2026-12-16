@@ -6505,6 +6505,16 @@
       "task_id": "synthesis:review:LINT-matched-construction",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-16T01:16:57.341873Z",
+      "id": "V1-complete-PRISM-root-ae410c68",
+      "revision": 272,
+      "source_commit": "4c150479c86c18d9b718f254157ed3ed90a57d5c",
+      "source_path": "ops/commands/V1-complete-PRISM-root-ae410c68.json",
+      "task_id": "review:PRISM-root-policy-frontier",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -10871,6 +10881,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-PRISM-root-ae410c68": {
+      "command_blob": "3c2591d241b19891529be15fb2c26f1d8add885a",
+      "fingerprint": "26960c4feb14df3c30dbf363a6239039d49ba5f3c9cb3d822453643246efb3b7",
+      "id": "V1-complete-PRISM-root-ae410c68",
+      "recorded_at": "2026-12-16T01:16:57.341873Z",
+      "response": {
+        "result_commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
+        "status": "completed",
+        "task_id": "review:PRISM-root-policy-frontier"
+      },
+      "revision": 272,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4c150479c86c18d9b718f254157ed3ed90a57d5c",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-PROTEUS-pair-r61-20261214T1708Z": {
       "command_blob": "e86097b73a390015d85c734da78ff7640cdb60d9",
       "fingerprint": "4ea2defa5c5e3db9e623aceda3aad6a7bb51e2a319f4c3693805a683526382cd",
@@ -12325,7 +12351,7 @@
       "worker": "V3"
     }
   },
-  "revision": 271,
+  "revision": 272,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22578,8 +22604,26 @@
     },
     {
       "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-PRISM-root-r263-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/RECONSTRUCTION.md",
+              "commit": "e1b451f470582a97bb13928b9f3e51c79f6d5d5f"
+            }
+          ],
+          "claimed_at": "2026-12-16T00:12:18.010781Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T01:16:57.341873Z",
+          "expires_at": "2026-12-16T01:43:45.282737Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T00:13:45.282737Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T01:16:57.341873Z",
       "contributors": [
         "E1",
         "E2",
@@ -22591,25 +22635,34 @@
       "generation": 1,
       "id": "review:PRISM-root-policy-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-PRISM-root-r263-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/RECONSTRUCTION.md",
-            "commit": "e1b451f470582a97bb13928b9f3e51c79f6d5d5f"
-          }
-        ],
-        "claimed_at": "2026-12-16T00:12:18.010781Z",
-        "expires_at": "2026-12-16T01:43:45.282737Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T00:13:45.282737Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "prism",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T01:16:57.341873Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "decision_changed": "",
+        "limitations": "No universal claim or full author census; selected policy quotient not global quotient optimum. Original accounting reconciled arithmetically, failed 3M attempt unavailable, physical costs unmeasured, author's shared-oracle brute checks not individually rerun.",
+        "outcome": "Scoped independent review upholds submitted bounded partial result",
+        "report_path": "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/REPORT.md",
+        "result_path": "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "82/82 submitted root rows and all five raw objectives independently matched; 1,480 arm-stat and 296 legacy-stat comparisons, 6,196 physical replays, 7,136 branch checks, 30 stored witness controllers, zero unexplained discrepancies. Six suffix greedy gaps persist under author-equivalent state/action tie order. E3 partial prefix only upheld.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "50b6ba4140955297e2e388ac3db37b78ad433a8c",
@@ -22865,7 +22918,38 @@
         "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/REPORT.md",
         "ops/runs/synthesis:review:LINT-matched-construction/E1-LINT-matched-synthesis-r269-20261216/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "created_at": "2026-12-16T01:16:57.341873Z",
+      "generation": 0,
+      "id": "synthesis:review:PRISM-root-policy-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "prism",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "ea086ea34c4590b1fd6b8d3be676bab9901aa602",
+      "target_paths": [
+        "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/REPORT.md",
+        "ops/runs/review:PRISM-root-policy-frontier/V1-PRISM-root-r263-20261216/RESULT.json"
+      ],
+      "target_task": "review:PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-16T01:05:00.385285Z"
+  "updated_at": "2026-12-16T01:16:57.341873Z"
 }
