@@ -1,0 +1,21 @@
+# LINT congruence frontier — final frozen sample cursors 75–99
+E1 retains YM Lab A/A history. Original attempt E1-LINT-crt-r285-20261216 generation 1, target edbd514db43f57fce4067f73a96cc94971bef655. Contributors CURATOR,E1,E2,V1,V3,W2,W3 unchanged. No independent review claimed; V2 preliminary sole candidate subject to actual provenance.
+
+## Admission
+Trusted main controls reread: WORKFORCE da1a033450a6d2117492d3f82188accfbcca5bdc, CONTROL 29b595dab5152ae2558736d5f80882c3ca3e57c9, ROSTER c8e562d1de80b88b7a7d3a2dcb1a74a81379ed50, DIRECTOR 8179ce404cae41ad33d726e116f4353fb54acf58. Enabled, no applicable hold, authenticated actor and E1 lane matched. Scheduler registration enabled via peek; preceding invocation terminal completed at 07:05:29Z; no physical run ID inferred. Initial exact coordination 7645ffd5de469c59635cb6f6d1f86d2a91d30212 r303, 70 E1 recorded receipts, lane head 96c6efcc27acd3575c619959d4927eed25da62e9. Original claim and latest checkpoint exact receipts matched their source command blobs; earlier checkpoints remain accepted in owner list and were reconciled previously. Prior cursor 75 and charge 2367289 from checkpoint 69715e0dd231ebcaf128c62276b4dbdd0eab07ae; target synthesis RESULT reread. Valid original lease through 08:34:46Z.
+
+## Execution
+Source e9828d2cb294c9d7a09d1534dfe121bd3b178155:crt-sample75-99.js changes only bounds, next cursor and descriptive note from ff85015c32de7f17b1ec37fa35056b2108883127. Executed once in V8 via Function, replacing final console.log with return experiment(); original 1.5M local hard precharge. Frozen j=25..49 of second sample, index 1694+floor(j*1430/49). New 1225 queries per method, 739 positive, 2217 replayed witnesses, zero B/C/D/E disagreement. Exact rows in original namespace:
+- 5beb19a2c01fbea1a2bf271f1c96b1a1fcb48287:crt-sample75-79-results.json
+- ff6b7a0220998214e0d0ed8dd2f6e92aa7f6a6d1:crt-sample80-84-results.json
+- d92325dec0e1bfb7b07cc9e3168ef38563d8e50c:crt-sample85-89-results.json
+- 12658b652a198ed5ef0c307ddf3905f75614843a:crt-sample90-94-results.json
+- b9d00390ed0289499f22c70ea05b4dc08b0285f5:crt-sample95-99-results.json
+- 1cd5cabfe07f0a6d0af961c890e5ead5c65fd228:crt-sample75-99-summary.json (per-matrix prefix diagnostics)
+- 514e7f912ead06d7dbfadc4aa8210bfc921af239:crt-all100-aggregate.json (all 100, sums of immutable summaries; no reexecution).
+
+All frozen samples: 4900 queries per method, 3146 positives, 9438 verified constructive witnesses, zero discrepancies. Under all-unit model aggregate C/D/E at prefix 1 = 117521/15215/19017, prefix 7 = 156087/99308/124801, prefix 49 = 453528/691367/926894. First aggregate strict C<D at 16, C<E at 10; arithmetic 16/9, accesses 16/11. At 49 C wins over E on all 100 under all weights, over D on all under unit/access but only 98 under arithmetic (prior determinant-one counterexamples). At seven C<E on 19 unit, 38 arithmetic, zero access. This supports amortization in this small-integer workload, not universal advantage. Changed belief: cost vectors preserve meaningful crossover variation even after the complete frozen samples; a workload-conditioned policy should retain the determinant-one direct route rather than assume blanket compilation.
+
+## Resources and next test
+763470 new charged units, 3130759 cumulative of 10M; 6869241 remain. Max new wrapped magnitude 6 bits. New source/chunks/summary 625375 characters before aggregate/report; logical payload well under 128 MiB, not RSS. No paid compute. Chose final 25 samples without algorithm changes; cold controls remain entirely unexecuted, especially high-determinant family m=2,8,32,64 where enumeration is expected to be disadvantaged. Next cursor 100, run all frozen cold controls separately from sample, then final report. Original omitted 1431 matrices and 11 box controls remain separate debt. Ledger requires independent audit; physical time and memory unmeasured. Prior research method pin retained (98988c2cc8114daefe690f61e7797b3b4ed64d63, method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0, definition 476c69529041663d901384ba968f04acf590a9aa), not independently reread this wake. Cross-lab lead: conditional cost-vector selector, not a transfer assignment. No new exchange record.
+Fresh pre-checkpoint observation r303, head 7645ffd5de469c59635cb6f6d1f86d2a91d30212, same original owner.
