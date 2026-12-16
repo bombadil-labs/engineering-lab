@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T03:42:10.072609Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 283
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/742c3361f70ebd96ea19dc70265ec6084b082faf/ops/POOL.json)
+Observed: 2026-12-16T03:53:42.524189Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 284
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e88c9262c8e604ba691842dc56ebba211faaee5c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,14 +10,13 @@ Observed: 2026-12-16T03:42:10.072609Z · trusted main f31a654414f57c1e18659fa218
 | LINT-congruence-cost-frontier | ready / 2h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0: |
 | synthesis:review:PRISM-root-policy-frontier | running / 2h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:FACET-minimal-access-augmentation | ready / 1h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| synthesis:review:ANVIL-sparse-path-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:PORTAL-ternary-cutset | ready / 0h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:ANVIL-sparse-path-compiler | ready / 1h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:PORTAL-ternary-cutset | running / 0h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
-- [review:PORTAL-ternary-cutset](https://github.com/bombadil-labs/engineering-lab/commit/b67144827f2500d5d341cb1e221e2a6a094319ca) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - PORTAL-ternary-cutset: 10 synthetic controls and 4 genuine rectangular-port fixtures (2 protection variants) match exact oracles. B/C leaves edge/path/triangle/weighted triangle 4/1,8/1,8/4,8/4 per variant. New pointwise aggregation identity analytically resolves parallel-; bounded-partial-frozen-generator-obstruction; limits: Bounded partial result, frozen random generator impossible; no randomized performance inference, uncontracted triangle enumeration, new solver execution in final wake or independent review. Shared construction, named abstract logical visits only, no ; [report](https://github.com/bombadil-labs/engineering-lab/blob/b67144827f2500d5d341cb1e221e2a6a094319ca/ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 114, 'complete': 110, 'propose': 15, 'recover': 2, 'checkpoint': 41, 'recover_complete': 1}.
+Accepted command counts: {'claim': 115, 'complete': 110, 'propose': 15, 'recover': 2, 'checkpoint': 41, 'recover_complete': 1}.
 Rejected commands: 17.
 Completed investigation categories: {'continuation': 19, 'exploration': 11, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
