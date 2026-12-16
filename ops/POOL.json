@@ -6231,6 +6231,16 @@
       "task_id": "review:LINT-matched-construction",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T00:09:35.029501Z",
+      "id": "E1-claim-ANVIL-sparse-r261-20261216",
+      "revision": 262,
+      "source_commit": "53c6e636462b0d2a83817366afd8b9061bd683f0",
+      "source_path": "ops/commands/E1-claim-ANVIL-sparse-r261-20261216.json",
+      "task_id": "ANVIL-sparse-path-compiler",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -6416,6 +6426,29 @@
       "revision": 208,
       "schema": "engineering-receipt-v1",
       "source_commit": "3e189e5bbfb468d86ebcbff1b139988c5d0bf669",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-ANVIL-sparse-r261-20261216": {
+      "command_blob": "edf6d52db45cf6e30a2f6a74b16f430dcc2e3492",
+      "fingerprint": "9efb2820ba53f692811c4916c5fad41a7274c38543a61cf110b64c3e2c7d0ac9",
+      "id": "E1-claim-ANVIL-sparse-r261-20261216",
+      "recorded_at": "2026-12-16T00:09:35.029501Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-ANVIL-sparse-r261-20261216",
+          "claimed_at": "2026-12-16T00:09:35.029501Z",
+          "expires_at": "2026-12-16T01:39:35.029501Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T00:09:35.029501Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "ANVIL-sparse-path-compiler"
+      },
+      "revision": 262,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "53c6e636462b0d2a83817366afd8b9061bd683f0",
       "status": "accepted",
       "worker": "E1"
     },
@@ -11851,7 +11884,7 @@
       "worker": "V3"
     }
   },
-  "revision": 261,
+  "revision": 262,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -21682,15 +21715,22 @@
         "W3"
       ],
       "created_at": "2026-12-15T22:29:21.852822Z",
-      "generation": 0,
+      "generation": 1,
       "id": "ANVIL-sparse-path-compiler",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-ANVIL-sparse-r261-20261216",
+        "claimed_at": "2026-12-16T00:09:35.029501Z",
+        "expires_at": "2026-12-16T01:39:35.029501Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T00:09:35.029501Z",
+        "worker": "E1"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Read immutable author 2721be1cbef700ec83c70ef647c6af4673c9848a replay.cjs/ledger/REPORT, V2 review e36c6087b0b55d3d94047d258a627d2b0e460563 and this synthesis. Full shift only for new D; preserve existing ring evidence separately. D compiles each exact finite incidence component as ordered path (isolates included), with vertex -> component and ordinal, edge ordinal -> source pair. Assert degree<=2, acyclic and every column reproduced. Normalize target sparse support (duplicates cancel); group/sort positions by component, reject odd component with explicit indicator certificate, pair successive marked vertices for even groups to construct disjoint edge intervals [p1,p2),[p3,p4),...; expand into exact labelled observer coefficients for matched constructive outputs, verify direct two-term expansion. Compare A prior dense forest traversal, B independent six-term GF2 elimination, C original scan peel and D sparse path. Freeze priority: r16 missing perturbations 627..629 FIRST, then r16 zero, original prefix/spaced sizes 1,32 and dense image, first 16 perturbations, and sparse endpoint pair controls: on every nontrivial path pair endpoint ordinals (0,1), (0,last), dedup, with output length stratified; for r4,8,16 run original remaining schedule in author order excluding already completed new rows. For r16 positive block compare actual ordered query prefixes 1,16,all when available (zero, original four prefix/spaced, dense, then lex component/endpoint controls). Measure truly standalone cold setup per method including label and pair construction but not cross-checks, then repeated queries. Match input and output contracts: sparse input and dense bitmask input separately; charge representation conversion; answer only, explicit labelled positive witness or negative component/residual certificate, verification and serialization/expanded output separately. Interval output is a separate optional contract, not credited as an explicit witness; verify intervals and expansion. For every matched row check all decisions and direct witnesses; full-shift uniqueness requires equal explicit coefficients on positives. Include an efficient bucket-peel comparison only if budget remains, labelled separately. Count read/write/sort/comparison/XOR/expansion units, certificate sizes, setup/answer/verification, per-query and actual prefix totals; no equal-cost or physical speed assertion. For 627..629 keep exact legacy fixture order and preserve prior row 627 partial cost separately. V3 is sole preliminary independent standing reviewer; check actual overlap before review. Research method pins in synthesis.",
-      "status": "ready",
+      "status": "running",
       "stop": "Precharge hard 10M explicit logical primitives and 128 MiB conservative logical payload or inability to bound; first unresolved correctness mismatch, cap, or schedule completion. Preserve exact completed rows and cursor; no paid compute or physical speed claim.",
       "success": "Reproducible matched full-shift prefix, completion of three missing negatives if budget allows, positive witness economics, sparse path solver exactness and explicit counterevidence; actual setup/1/16/all prefix accounting, separate compressed vs expanded output and dense-input conversion.",
       "target_commit": "724168815c54a723a521307b91a329064f409319",
@@ -21926,5 +21966,5 @@
       "target_task": "PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-15T23:54:55.417759Z"
+  "updated_at": "2026-12-16T00:09:35.029501Z"
 }
