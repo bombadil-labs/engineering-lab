@@ -6427,6 +6427,16 @@
       "task_id": "review:LINT-matched-construction",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T01:02:38.251970Z",
+      "id": "E1-claim-LINT-matched-synthesis-r269-20261216",
+      "revision": 270,
+      "source_commit": "9c5f42465af0eb3676f05a37751984ca917ef0ec",
+      "source_path": "ops/commands/E1-claim-LINT-matched-synthesis-r269-20261216.json",
+      "task_id": "synthesis:review:LINT-matched-construction",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -6773,6 +6783,29 @@
       "revision": 244,
       "schema": "engineering-receipt-v1",
       "source_commit": "d37868c5f2cd21d8dea612b8754db4c868eee17d",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-LINT-matched-synthesis-r269-20261216": {
+      "command_blob": "c3fd54719ae15edc25a22568bcfd795c3280f564",
+      "fingerprint": "7a0039a4fd01308b97dc143cf03282f35483083aff125cffc65f7c6ed73dcee7",
+      "id": "E1-claim-LINT-matched-synthesis-r269-20261216",
+      "recorded_at": "2026-12-16T01:02:38.251970Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-LINT-matched-synthesis-r269-20261216",
+          "claimed_at": "2026-12-16T01:02:38.251970Z",
+          "expires_at": "2026-12-16T02:32:38.251970Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:02:38.251970Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:LINT-matched-construction"
+      },
+      "revision": 270,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9c5f42465af0eb3676f05a37751984ca917ef0ec",
       "status": "accepted",
       "worker": "E1"
     },
@@ -12208,7 +12241,7 @@
       "worker": "V3"
     }
   },
-  "revision": 269,
+  "revision": 270,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22610,15 +22643,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T00:55:41.381994Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:LINT-matched-construction",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-LINT-matched-synthesis-r269-20261216",
+        "claimed_at": "2026-12-16T01:02:38.251970Z",
+        "expires_at": "2026-12-16T02:32:38.251970Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T01:02:38.251970Z",
+        "worker": "E1"
+      },
       "program": "lint",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "15240818edc4c49bf0e14d581ca536983319a6a0",
@@ -22629,5 +22669,5 @@
       "target_task": "review:LINT-matched-construction"
     }
   ],
-  "updated_at": "2026-12-16T00:55:41.381994Z"
+  "updated_at": "2026-12-16T01:02:38.251970Z"
 }
