@@ -7656,6 +7656,16 @@
       "task_id": "MIRROR-native-reversal",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T15:13:40.878672Z",
+      "id": "E1-checkpoint-PULSE-n16-r329-20261216",
+      "revision": 330,
+      "source_commit": "f2eb738b55887f20f91adba9a9216a9e26cbc265",
+      "source_path": "ops/commands/E1-checkpoint-PULSE-n16-r329-20261216.json",
+      "task_id": "PULSE-height-compiler",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -7974,6 +7984,43 @@
       "revision": 224,
       "schema": "engineering-receipt-v1",
       "source_commit": "0a9d9c49758d625488e5ab2fcae5186f9b4c1518",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-PULSE-n16-r329-20261216": {
+      "command_blob": "f91709a37e82bb1586e2ccf6fb70119361e575f8",
+      "fingerprint": "266bbf8108f9dde18b3ffc76cefbd018b84364fd9e0c501a38287db59db55b1f",
+      "id": "E1-checkpoint-PULSE-n16-r329-20261216",
+      "recorded_at": "2026-12-16T15:13:40.878672Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-PULSE-r322-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PULSE-height-compiler/E1-PULSE-r322-20261216/CHECKPOINT-small.md",
+              "commit": "4cb7f795609b25882d4debb2dbdbd4056c5d8f17"
+            },
+            {
+              "checkpoint_path": "ops/runs/PULSE-height-compiler/E1-PULSE-r322-20261216/CHECKPOINT-n8.md",
+              "commit": "3d22a81781a5b8ba2e79d76b6831aa99ed413b7a"
+            },
+            {
+              "checkpoint_path": "ops/runs/PULSE-height-compiler/E1-PULSE-r322-20261216/CHECKPOINT-n16.md",
+              "commit": "d5e704452c85d61ce8e901fefbd5efa367953919"
+            }
+          ],
+          "claimed_at": "2026-12-16T13:04:22.944710Z",
+          "expires_at": "2026-12-16T16:43:40.878672Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T15:13:40.878672Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "PULSE-height-compiler"
+      },
+      "revision": 330,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f2eb738b55887f20f91adba9a9216a9e26cbc265",
       "status": "accepted",
       "worker": "E1"
     },
@@ -14939,7 +14986,7 @@
       "worker": "V3"
     }
   },
-  "revision": 329,
+  "revision": 330,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26998,12 +27045,16 @@
           {
             "checkpoint_path": "ops/runs/PULSE-height-compiler/E1-PULSE-r322-20261216/CHECKPOINT-n8.md",
             "commit": "3d22a81781a5b8ba2e79d76b6831aa99ed413b7a"
+          },
+          {
+            "checkpoint_path": "ops/runs/PULSE-height-compiler/E1-PULSE-r322-20261216/CHECKPOINT-n16.md",
+            "commit": "d5e704452c85d61ce8e901fefbd5efa367953919"
           }
         ],
         "claimed_at": "2026-12-16T13:04:22.944710Z",
-        "expires_at": "2026-12-16T15:46:06.893454Z",
+        "expires_at": "2026-12-16T16:43:40.878672Z",
         "generation": 1,
-        "progress_at": "2026-12-16T14:16:06.893454Z",
+        "progress_at": "2026-12-16T15:13:40.878672Z",
         "worker": "E1"
       },
       "program": "pulse",
@@ -27065,5 +27116,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T14:42:14.750139Z"
+  "updated_at": "2026-12-16T15:13:40.878672Z"
 }
