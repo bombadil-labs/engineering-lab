@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T14:42:25.284869Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 329
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d4fa127896656fa7875453eb50b900e7c8011610/ops/POOL.json)
+Observed: 2026-12-16T15:13:50.489436Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 330
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/68e6f13fb8d0ec95408461095bd0dfcd107f4aac/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-16T14:42:25.284869Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 48h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GRAFT-joint-lift-interface | running / 3h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:PORTAL-corrected-aggregate-cutset | ready / 2h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| PULSE-height-compiler | running / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Source transfer only: Research Lab RINGADDR26-A1 author 728cd31948eb0c6edeb292b46472c0407de694eb:lab/factory/work/RINGADDR26-A1/W3-RINGADDR26-recovery-20261216-r2237/REPORT.md; reviewed f475d0fab7fc1557ff3de0386cb8571dad58ff81:lab/factory/reviews/RIN |
+| PULSE-height-compiler | running / 2h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Source transfer only: Research Lab RINGADDR26-A1 author 728cd31948eb0c6edeb292b46472c0407de694eb:lab/factory/work/RINGADDR26-A1/W3-RINGADDR26-recovery-20261216-r2237/REPORT.md; reviewed f475d0fab7fc1557ff3de0386cb8571dad58ff81:lab/factory/reviews/RIN |
 | MIRROR-native-reversal | running / 1h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Source transfer: reviewed Research catalog bombadil-labs/research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb split-laurent-native-reversal-g |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 127, 'complete': 120, 'propose': 18, 'recover': 3, 'checkpoint': 60, 'recover_complete': 1}.
+Accepted command counts: {'claim': 127, 'complete': 120, 'propose': 18, 'recover': 3, 'checkpoint': 61, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 20, 'exploration': 12, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
