@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T17:32:14.129734Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 349
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/daaa950d4f802df71721a2cf7d6db54eb64583af/ops/POOL.json)
+Observed: 2026-12-16T17:39:33.936794Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 350
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/00dd35bd36e4549d950ba483e56a1666e3574e11/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-16T17:32:14.129734Z · trusted main f31a654414f57c1e18659fa218
 | review:PULSE-height-compiler | running / 1h | Compile exact whole-ring equivariant discrepancy witnesses into compact executable observers with priced state acquisition, setup, and per-state evaluation; distinguish observation width from computational and storage cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-fixed-readout-clock | ready / 1h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | review:MIRROR-native-reversal | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| GRAFT-progressive-witness-protocol | ready / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRA |
+| GRAFT-progressive-witness-protocol | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Use reviewed GRAFT author 8e606f54331ca621f9251e4d7d86be5910935903:ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/{graft-large.js,graft-large.json,REPORT.md,RESULT.json}, review a48bbc5c40ebef49524267f4f404f71b6c4e738b:ops/runs/review:GRA |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 133, 'complete': 126, 'propose': 19, 'recover': 4, 'checkpoint': 66, 'recover_complete': 1}.
+Accepted command counts: {'claim': 134, 'complete': 126, 'propose': 19, 'recover': 4, 'checkpoint': 66, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 20, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
