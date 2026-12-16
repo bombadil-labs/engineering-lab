@@ -4435,5 +4435,68 @@
     "source_commit": "823b64ee1fdcd18e2f1377a566588b66a7ae60d8",
     "source_task": "PULSE-height-compiler",
     "substrate": "Binary cyclic N=2^k, E=(I+S)^a, target H=E"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/mirror-glue.js",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/glue-prefix.json",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/mirror-lifts.js",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/lift-prefix.json",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/mirror-conjugates.js",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/conjugate-prefix.json",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/mirror-cyclic.js",
+      "ops/runs/MIRROR-native-reversal/E3-MIRROR-r325-20261216/cyclic-prefix.json"
+    ],
+    "dependencies": [
+      "supplied primitive eigenbasis",
+      "exact full glue",
+      "declared native actuator eligibility"
+    ],
+    "desired_capability": "Exact reverse-time operation with native forward spatial kernel and admissible pre/post actuators",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "weak-only glue obstruction",
+      "pure reciprocal swap fails coupled glue",
+      "sparsity/locality tradeoff",
+      "economic preference not invariant under conjugacy"
+    ],
+    "id": "MIRROR-native-reversal",
+    "limitations": "Bounded prefix and bounded lift search only; no general eigenbasis discovery, physical performance or nonlinear reversal.",
+    "observation_control": "Exact Laurent inverse, reversal and involution guards; direct oracle equality and shared roundtrip on completed prefix",
+    "obstacles": [
+      "incomplete cyclic suffix",
+      "independent review",
+      "unmeasured communication cost"
+    ],
+    "operations": [
+      "finite stabilizer screening",
+      "exact Laurent lift",
+      "weak and involutory reversing sandwich",
+      "bounded stencil weight optimization"
+    ],
+    "performance": "Diagonal 81 rows direct 952560 vs sandwich 1224720 visits; block1 68 rows direct 428336 vs first 738512 vs selected 692560; weak selected radius 10, strong radius 1. Later fixtures only analytical weight estimates.",
+    "precision_resources": "GF5 exact; 10M named visits exhausted, no timing claim",
+    "representations": [
+      "F5 three-track Laurent stencil",
+      "primitive eigenline coordinates",
+      "finite glue CRT coordinates",
+      "cyclic track-major arrays"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Reviewed split-spectrum native Laurent reversal glue criterion; engineering consumer, not theorem novelty.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:a92cd8dad7a3c6cf9a4121e92869436d8c2bf2520cd8740e85ed75964b1c91cb"
+      }
+    ],
+    "retry_conditions": [
+      "Review and fresh authorized budget for remaining frozen rows"
+    ],
+    "review_verdict": null,
+    "source_commit": "b524abe8e76067e144114248315393963e2e196d",
+    "source_task": "MIRROR-native-reversal",
+    "substrate": "Guarded GL3(F5[z,z^-1]) distinct spectrum z,z^-1,1; exact finite cyclic arrays"
   }
 ]
