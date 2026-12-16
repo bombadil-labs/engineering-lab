@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T19:35:57.838708Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 365
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/026049378948f370ad9514de3579064b1045fde9/ops/POOL.json)
+Observed: 2026-12-16T19:43:59.794758Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 366
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/53564d81eff24c4679589a95db9ec2e043b11bb7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 53h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| CADENCE-fixed-readout-clock | ready / 3h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
+| CADENCE-fixed-readout-clock | running / 3h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use corrected fixed-readout-cell-first-realization method revision method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 in research-lab@13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6:lab/factory/knowledge/METHODS.json, definition b50ccff |
 | review:GRAFT-progressive-witness-protocol | running / 0h | Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MIRROR-locality-amortization-frontier | running / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
@@ -37,7 +37,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 139, 'complete': 132, 'propose': 19, 'recover': 4, 'checkpoint': 70, 'recover_complete': 1}.
+Accepted command counts: {'claim': 140, 'complete': 132, 'propose': 19, 'recover': 4, 'checkpoint': 70, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 14, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
