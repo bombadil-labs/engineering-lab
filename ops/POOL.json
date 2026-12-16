@@ -4175,6 +4175,68 @@
       "source_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
       "source_task": "LINT-congruence-cost-frontier",
       "substrate": "fixed labelled 2x3 integer matrix and signed unbounded coefficients"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-small.js",
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-small-suffix.json",
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-large.js",
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-large.json"
+      ],
+      "dependencies": [
+        "fixed shared projection",
+        "deterministic shared quotient convention",
+        "kernel bases disclosed to compiler",
+        "exact witness reconstruction"
+      ],
+      "desired_capability": "Exact distributed common-lift compatibility decision and reconstructible witness with workload-indexed communication economy",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "independent projected feasibility false positives",
+        "all-witness payload reversals",
+        "pairwise compatibility fails for three services",
+        "equal local kernels do not imply agreement"
+      ],
+      "id": "GRAFT-joint-lift-interface",
+      "limitations": "Finite author evidence only; specified encoding not universal bound; no privacy or physical performance claim.",
+      "observation_control": "Same visible query and explicit shared kernel compiler; matched decision and witness contract, central disclosure separate",
+      "obstacles": [
+        "review pending",
+        "transport and privacy not established",
+        "small E setup expansion not separately priced"
+      ],
+      "operations": [
+        "vertical kernel sum",
+        "canonical GF2 reduction",
+        "syndrome comparison",
+        "kernel decomposition",
+        "membership replay"
+      ],
+      "performance": "18980 exact queries; small 24.073% witness break-even, larger 121.97% extrapolated crossing outside feasible regime; larger 19/64 all-witness fixtures still favor full lifts.",
+      "precision_resources": "2285588 named logical visits; payload bits include setup, queries and optional witness transmission; no measured latency",
+      "representations": [
+        "local GF2 bases",
+        "full deterministic hidden lifts",
+        "canonical quotient syndrome",
+        "central intersection"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Fixed-map compatibility obstruction, exact common lift and null controls",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+        }
+      ],
+      "retry_conditions": [
+        "Independent reconstruction and matched-cost review",
+        "Separately authorized workload-indexed protocol selection"
+      ],
+      "review_verdict": null,
+      "source_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
+      "source_task": "GRAFT-joint-lift-interface",
+      "substrate": "Two homogeneous binary linear constraint services with fixed coordinate projection"
     }
   ],
   "events": [
@@ -7327,6 +7389,16 @@
       "task_id": "PORTAL-corrected-aggregate-cutset",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T11:41:01.191242Z",
+      "id": "E3-complete-GRAFT-r315-20261216",
+      "revision": 316,
+      "source_commit": "f7f9bda337f0690a1e09c5398241864fe7dc99ec",
+      "source_path": "ops/commands/E3-complete-GRAFT-r315-20261216.json",
+      "task_id": "GRAFT-joint-lift-interface",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -11225,6 +11297,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-GRAFT-r315-20261216": {
+      "command_blob": "a6b7c0efc97d4fc04fcd48e65ef87cb6a6e7019b",
+      "fingerprint": "c384c17a419bcbf35acee280ac55d53b3e03aadc60796959796190026ce42978",
+      "id": "E3-complete-GRAFT-r315-20261216",
+      "recorded_at": "2026-12-16T11:41:01.191242Z",
+      "response": {
+        "result_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
+        "status": "completed",
+        "task_id": "GRAFT-joint-lift-interface"
+      },
+      "revision": 316,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f7f9bda337f0690a1e09c5398241864fe7dc99ec",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-LATCH-epoch-r103-20261214": {
       "command_blob": "92ffc30c7caf07d58caf02a660b266010fe14edc",
       "fingerprint": "03f693fc389e03d5ff97c4bb93609bbddfaf9edda2e3f9c9dcb6f6bfc7d2b2ce",
@@ -14287,7 +14375,7 @@
       "worker": "V3"
     }
   },
-  "revision": 315,
+  "revision": 316,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -25825,8 +25913,30 @@
     },
     {
       "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-GRAFT-r309-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CHECKPOINT.md",
+              "commit": "f512d9d671051b38fca48a781690171b1411b744"
+            },
+            {
+              "checkpoint_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CENSUS-CHECKPOINT.md",
+              "commit": "55ec7170ff6e5a4e306ca5ac856b5c868fb2ec7c"
+            }
+          ],
+          "claimed_at": "2026-12-16T09:38:33.005751Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T11:41:01.191242Z",
+          "expires_at": "2026-12-16T12:17:48.983514Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T10:47:48.983514Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-16T11:41:01.191242Z",
       "contributors": [
         "CURATOR",
         "E3",
@@ -25838,30 +25948,92 @@
       "generation": 1,
       "id": "GRAFT-joint-lift-interface",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-GRAFT-r309-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CHECKPOINT.md",
-            "commit": "f512d9d671051b38fca48a781690171b1411b744"
-          },
-          {
-            "checkpoint_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/SMALL-CENSUS-CHECKPOINT.md",
-            "commit": "55ec7170ff6e5a4e306ca5ac856b5c868fb2ec7c"
-          }
-        ],
-        "claimed_at": "2026-12-16T09:38:33.005751Z",
-        "expires_at": "2026-12-16T12:17:48.983514Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T10:47:48.983514Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "graft",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T11:41:01.191242Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-small.js",
+              "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-small-suffix.json",
+              "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-large.js",
+              "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/graft-large.json"
+            ],
+            "dependencies": [
+              "fixed shared projection",
+              "deterministic shared quotient convention",
+              "kernel bases disclosed to compiler",
+              "exact witness reconstruction"
+            ],
+            "desired_capability": "Exact distributed common-lift compatibility decision and reconstructible witness with workload-indexed communication economy",
+            "failure_modes": [
+              "independent projected feasibility false positives",
+              "all-witness payload reversals",
+              "pairwise compatibility fails for three services",
+              "equal local kernels do not imply agreement"
+            ],
+            "id": "GRAFT-joint-lift-interface",
+            "limitations": "Finite author evidence only; specified encoding not universal bound; no privacy or physical performance claim.",
+            "observation_control": "Same visible query and explicit shared kernel compiler; matched decision and witness contract, central disclosure separate",
+            "obstacles": [
+              "review pending",
+              "transport and privacy not established",
+              "small E setup expansion not separately priced"
+            ],
+            "operations": [
+              "vertical kernel sum",
+              "canonical GF2 reduction",
+              "syndrome comparison",
+              "kernel decomposition",
+              "membership replay"
+            ],
+            "performance": "18980 exact queries; small 24.073% witness break-even, larger 121.97% extrapolated crossing outside feasible regime; larger 19/64 all-witness fixtures still favor full lifts.",
+            "precision_resources": "2285588 named logical visits; payload bits include setup, queries and optional witness transmission; no measured latency",
+            "representations": [
+              "local GF2 bases",
+              "full deterministic hidden lifts",
+              "canonical quotient syndrome",
+              "central intersection"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Fixed-map compatibility obstruction, exact common lift and null controls",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7"
+              }
+            ],
+            "retry_conditions": [
+              "Independent reconstruction and matched-cost review",
+              "Separately authorized workload-indexed protocol selection"
+            ],
+            "substrate": "Two homogeneous binary linear constraint services with fixed coordinate projection"
+          }
+        ],
+        "category": "exploration",
+        "commit": "8e606f54331ca621f9251e4d7d86be5910935903",
+        "contributors": [
+          "CURATOR",
+          "E3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite deterministic populations, abstract named visits and encoding payload only, no transport framing or privacy guarantee, no physical performance, E small input expansion not separately charged, larger generalization and results not independently reviewed.",
+        "outcome": "frozen-schedule-complete",
+        "report_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/REPORT.md",
+        "result_path": "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "Completed all 4489 small pairs and 64 larger seeds, 18980 queries with exact B/C/D/E agreement; 2280 naive false positives, 7337 actual positives, 29429 choice checks. Larger D saves 1854 decision-only bits and 334 all-witness bits aggregate; 19/64 fixtures reverse in all-witness mode. Explicit null, positive, and three-service negative controls pass.",
+        "worker": "E3"
+      },
       "scope": "Transfer only the fixed-map abelian-group obstruction from Research Lab RH26-B2 author bac17d4791113f733a5a082630959c12cc6347f3:lab/factory/work/RH26-B2/W1-RH26-B2-20261124T1405Z-v1/REPORT.md and independent W3 review e3da1e90fcd693906d9a18abc190955f2b5af70a:lab/factory/reviews/RH26-B2-R-bac17d47/W3-RH26-B2R-20261124T1545Z-v1/REVIEW.md. Catalog bombadil-labs/research-lab@98988c2cc8114daefe690f61e7797b3b4ed64d63:lab/factory/knowledge/METHODS.json revision method:b4979c97a8ebba2a2cc34787288a05b69faeb1e595ec8142cb278462b73d07e7 joint-liftability-quotient, definition c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1:lab/factory/knowledge/methods/seeds/20261125.json, scoped supported assessment. Source is standard algebra, not novel RH result; new consumer is a distributed binary linear constraint interface, not single integer-actuator reachability (LINT), merge summary (LOOM), or a continuation of any parked investigation. Use exchange/README.md at engineering main f31a654414f57c1e18659fa218fbfc64c67af429 and research ops/exchange/README.md; lead only. Fix V=F2^(d+h), f(x,y)=x, L,M homogeneous linear subspaces representing two services that must agree on the same hidden control y. Each service knows its basis and can return a deterministic local lift of x or reject; checker knows public dimensions and shared compiled vertical kernel sum K=(L intersect ker f)+(M intersect ker f), but does not know local lift functions in the distributed arm. Compare A naive projected feasibility intersection (negative baseline, not a sound certificate), B enumerate all y for each x and directly test membership in both subspaces (oracle), C send both deterministic full h-bit lift coordinates, compare their difference modulo K, and D send their canonical quotient syndromes modulo K using one shared deterministic GF2 row-reduction convention. C/D feasibility must equal B, with rejection certificates for x absent locally or nonzero difference syndrome; for acceptance recover a common y by solving difference as sum of local kernel basis vectors and replay original memberships. Explicitly distinguish decision messages from optional witness-recovery transmission; D may need full local lifts and kernel decompositions for witness, and no claim of bit savings for that mode until charged. Include centralized compiled intersection/image query arm E, with public-data contract distinct from distributed local-data arm, not mispriced as same deployment. Account basis exchange, compilation, query, decision payload and witness payload, duplicate setup, logical primitives and amortization separately; note quotient dimension h-rank(K) is payload of specified encoding, not a lower bound on communication with arbitrary shared knowledge or correlated queries. Exact small population: d=h=2, enumerate all 67 distinct F2^4 subspaces (construct closure from zero by adding vectors, deduplicate canonical sorted masks; verify count by dimensions 1,15,35,15,1), all 4489 ordered pairs and all four x in increasing bitmask order. Larger schedule d=h=4, seeds 1..64, xorshift32 with 32-bit masking after each step (13,17,5); for each seed draw 1+(seed mod 8) low-byte generator vectors for L, then 1+((seed+3) mod 8) for M, allow zero/duplicates, use all 16 x; seed order fixed, no rejection sampling. Controls: nested/zero/injective projection null cases; equal vertical kernels but distinct lift graphs y0=x0 vs y0=0; full K and zero K; positive compatible lifts differing by a nonzero kernel vector; three-service counterexample to unrestricted pairwise gluing (same fixed x=1, y in F2^2, constraints y0=0, y1=0, y0+y1=x, every pair feasible but triple infeasible), replay by direct enumeration and report that two-party quotient cannot simply be applied pairwise to three-party agreement. Record exact obstruction dimension dim(common visible image)-dim(image intersection), false positives, syndrome dimension, reconstruction costs, count and membership witnesses; distinguish all-domain quotient dimension from actual used discrepancy subspace. Test choice independence exhaustively on small fibers or via checked basis argument; preserve counterexamples and any case where setup overwhelms savings. No assumed performance improvement or physical/network latency measurement. Preliminary independent reviewer path V1/V2/V3 subject to actual overlap and inherited provenance check.",
       "selection_reason": "No E3 ownership, prior ANVIL receipt accepted, no ready engineer investigation or synthesis at pinned revision 302. Both execution slots occupied, but only two active investigations against proposal cap five; propose rather than claim. Babel review remains independently blocked; Proteus/Polis completed. Distinct distributed shared-lift consumer of scoped Research Lab method. Completed categories 19 continuation/11 exploration/8 obstacle; exploration is justified by a new consumer, not a quota. No parked result adopted or provenance reset.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10,000,000 named precharged logical operations, conservative 128 MiB payload cap, first unexplained oracle disagreement or frozen schedule completion; charge failed work and preserve exact next cursor, evidence and retry conditions. No paid compute or deployment.",
       "success": "Reproducible exact comparisons on frozen finite schedule or an explicitly stopped prefix, with no unexplained B/C/D/E feasibility differences and replayed common-lift or rejection certificates; quantified naive false positives, actual payload and full setup/query/witness ledgers, verified quotient-dimension identity, and three-service negative control. Identify a real regime in which the new interface is useful or a precise economic/information obstruction, not a novelty claim.",
       "target_commit": "8eb1e87dc9541db66f8dde424bb5d887254f190b",
@@ -25975,7 +26147,37 @@
         "ops/runs/review:LINT-congruence-cost-frontier/V2-LINT-crt-r307-20261216/RESULT.json"
       ],
       "target_task": "review:LINT-congruence-cost-frontier"
+    },
+    {
+      "ambition": "Compile distributed linear constraint interfaces into compact exact common-lift compatibility checks with reconstructible joint witnesses, measuring the communication and setup costs of retaining compatibility information that independent projection discards.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T11:41:01.191242Z",
+      "generation": 0,
+      "id": "review:GRAFT-joint-lift-interface",
+      "kind": "review",
+      "owner": null,
+      "program": "graft",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "8e606f54331ca621f9251e4d7d86be5910935903",
+      "target_paths": [
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/REPORT.md",
+        "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/RESULT.json"
+      ],
+      "target_task": "GRAFT-joint-lift-interface"
     }
   ],
-  "updated_at": "2026-12-16T11:25:50.542309Z"
+  "updated_at": "2026-12-16T11:41:01.191242Z"
 }
