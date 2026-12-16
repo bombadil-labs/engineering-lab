@@ -4295,6 +4295,75 @@
       "source_commit": "5fe9291668fb4fa003fe712766b7ecea0c39ad22",
       "source_task": "synthesis:review:LINT-congruence-cost-frontier",
       "substrate": "Fixed labelled 2x3 integer matrix and signed unbounded coefficients"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/controls-ae.json",
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/geometry-ae.json",
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-prefix80.json",
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n8.json",
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n10.json"
+      ],
+      "dependencies": [
+        "certified equality contraction",
+        "nonnegative integer weights",
+        "objective-preserving aggregation",
+        "signed balance",
+        "original replay"
+      ],
+      "desired_capability": "Exact anchored binary parity recourse and cost-sensitive choice of equivalent representations",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Deletion may increase leaves and cost over adaptive D.",
+        "Verification can reverse relative economics; cap stops frozen prefix."
+      ],
+      "id": "PORTAL-ternary-cutset",
+      "limitations": "Finite deterministic 140/200 matched prefix, 60 unfinished including charged partial n10-s5-o0; n10 seeds 1–4 only, n12 untested. Shared contracted conditional oracle, no independent review or uncontracted geometry exhaustive enumeration. Named logical counts, not physical timing/RSS or general scaling. Branch setup not fully phase-isolated; duplicate memoization analytical only. Selector not implemented; cap exhausted. No new task or paid compute.",
+      "observation_control": "Anchor=1, original protected XOR replay, exact integer objective, matched witness contract",
+      "obstacles": [
+        "Cost-sensitive selector untested",
+        "60 random labels unresolved",
+        "Independent review needed"
+      ],
+      "operations": [
+        "ternary hitting set",
+        "pointwise aggregation",
+        "signed BFS",
+        "certified deletion",
+        "conditional min-cut",
+        "original replay"
+      ],
+      "performance": "140 matched labels, C/D/E nonconditional 476658/370040/347816; 928/514/390 terminal cuts. E wins vs D 34/140; n10-s1-o3 E 16 vs D 8 leaves. No general speed claim.",
+      "precision_resources": "Exact integer costs; 10M named logical primitives exhausted; complete arm and conditional totals in report.",
+      "representations": [
+        "original incidence",
+        "certified equality quotient",
+        "aggregated signed residual",
+        "negative-cycle deletion set"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Charge setup, enumeration, cut, witness and verification.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+        },
+        {
+          "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Distinguish raw from objective-equivalent obstruction and test sufficiency of cost-selector representation.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Fresh bounded resource grant and independent coverage; preserve exact frozen cursor or declare a new held-out population."
+      ],
+      "review_verdict": null,
+      "source_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
+      "source_task": "PORTAL-corrected-aggregate-cutset",
+      "substrate": "Finite synthetic, geometric and frozen deterministic binary incidence"
     }
   ],
   "events": [
@@ -7497,6 +7566,16 @@
       "task_id": "review:GRAFT-joint-lift-interface",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-16T12:27:22.268100Z",
+      "id": "E2-complete-PORTAL-corrected-r320-20261216",
+      "revision": 321,
+      "source_commit": "b364c7aa92ea9af54ddadc97bf9fab7e47a11f5a",
+      "source_path": "ops/commands/E2-complete-PORTAL-corrected-r320-20261216.json",
+      "task_id": "PORTAL-corrected-aggregate-cutset",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -10218,6 +10297,22 @@
       "revision": 72,
       "schema": "engineering-receipt-v1",
       "source_commit": "a06054dcd1fb3a9cd6db7fe1a9e1a2b15a3485aa",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-PORTAL-corrected-r320-20261216": {
+      "command_blob": "b623a9065b3a9e52bc6cbb4be3989e10e6c4c06d",
+      "fingerprint": "bfd262b11d07b2263f3818c069ae25c975fca3acfba67bd52991c47827c78b9c",
+      "id": "E2-complete-PORTAL-corrected-r320-20261216",
+      "recorded_at": "2026-12-16T12:27:22.268100Z",
+      "response": {
+        "result_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
+        "status": "completed",
+        "task_id": "PORTAL-corrected-aggregate-cutset"
+      },
+      "revision": 321,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b364c7aa92ea9af54ddadc97bf9fab7e47a11f5a",
       "status": "accepted",
       "worker": "E2"
     },
@@ -14564,7 +14659,7 @@
       "worker": "V3"
     }
   },
-  "revision": 320,
+  "revision": 321,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -26042,8 +26137,42 @@
     },
     {
       "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-PORTAL-corrected-r300-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/MANIFEST-CHECKPOINT.md",
+              "commit": "adda6f9bff5d22be3dd2240df998a60d4381c5d0"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/SYNTHETIC-CHECKPOINT.md",
+              "commit": "e6af1fad067d8ef474c0e3607fb4d55d0b9e401f"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/GEOMETRY-CHECKPOINT.md",
+              "commit": "082920a60068df34d73dc699d827ed49f92b50dc"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RANDOM-PREFIX80-CHECKPOINT.md",
+              "commit": "9d7428e4942062b426aaca71425b8e33671394b5"
+            },
+            {
+              "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RANDOM-N8-CHECKPOINT.md",
+              "commit": "e0497804e19cb9786b7fd74d83d3e33fb4912607"
+            }
+          ],
+          "claimed_at": "2026-12-16T07:21:07.388360Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T12:27:22.268100Z",
+          "expires_at": "2026-12-16T12:55:50.542309Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T11:25:50.542309Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-16T12:27:22.268100Z",
       "contributors": [
         "E2",
         "E3",
@@ -26057,41 +26186,100 @@
       "generation": 1,
       "id": "PORTAL-corrected-aggregate-cutset",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-PORTAL-corrected-r300-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/MANIFEST-CHECKPOINT.md",
-            "commit": "adda6f9bff5d22be3dd2240df998a60d4381c5d0"
-          },
-          {
-            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/SYNTHETIC-CHECKPOINT.md",
-            "commit": "e6af1fad067d8ef474c0e3607fb4d55d0b9e401f"
-          },
-          {
-            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/GEOMETRY-CHECKPOINT.md",
-            "commit": "082920a60068df34d73dc699d827ed49f92b50dc"
-          },
-          {
-            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RANDOM-PREFIX80-CHECKPOINT.md",
-            "commit": "9d7428e4942062b426aaca71425b8e33671394b5"
-          },
-          {
-            "checkpoint_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RANDOM-N8-CHECKPOINT.md",
-            "commit": "e0497804e19cb9786b7fd74d83d3e33fb4912607"
-          }
-        ],
-        "claimed_at": "2026-12-16T07:21:07.388360Z",
-        "expires_at": "2026-12-16T12:55:50.542309Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T11:25:50.542309Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "portal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T12:27:22.268100Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/controls-ae.json",
+              "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/geometry-ae.json",
+              "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-prefix80.json",
+              "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n8.json",
+              "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/random-n10.json"
+            ],
+            "dependencies": [
+              "certified equality contraction",
+              "nonnegative integer weights",
+              "objective-preserving aggregation",
+              "signed balance",
+              "original replay"
+            ],
+            "desired_capability": "Exact anchored binary parity recourse and cost-sensitive choice of equivalent representations",
+            "failure_modes": [
+              "Deletion may increase leaves and cost over adaptive D.",
+              "Verification can reverse relative economics; cap stops frozen prefix."
+            ],
+            "id": "PORTAL-ternary-cutset",
+            "limitations": "Finite deterministic 140/200 matched prefix, 60 unfinished including charged partial n10-s5-o0; n10 seeds 1–4 only, n12 untested. Shared contracted conditional oracle, no independent review or uncontracted geometry exhaustive enumeration. Named logical counts, not physical timing/RSS or general scaling. Branch setup not fully phase-isolated; duplicate memoization analytical only. Selector not implemented; cap exhausted. No new task or paid compute.",
+            "observation_control": "Anchor=1, original protected XOR replay, exact integer objective, matched witness contract",
+            "obstacles": [
+              "Cost-sensitive selector untested",
+              "60 random labels unresolved",
+              "Independent review needed"
+            ],
+            "operations": [
+              "ternary hitting set",
+              "pointwise aggregation",
+              "signed BFS",
+              "certified deletion",
+              "conditional min-cut",
+              "original replay"
+            ],
+            "performance": "140 matched labels, C/D/E nonconditional 476658/370040/347816; 928/514/390 terminal cuts. E wins vs D 34/140; n10-s1-o3 E 16 vs D 8 leaves. No general speed claim.",
+            "precision_resources": "Exact integer costs; 10M named logical primitives exhausted; complete arm and conditional totals in report.",
+            "representations": [
+              "original incidence",
+              "certified equality quotient",
+              "aggregated signed residual",
+              "negative-cycle deletion set"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Charge setup, enumeration, cut, witness and verification.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:13d029ed1202b329d81532a2035680b5ad69ea8bed8a17e0fd19bd85504df5c9"
+              },
+              {
+                "commit": "c634af0084d8b110bee561d996ffcdcbb724a46d",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Distinguish raw from objective-equivalent obstruction and test sufficiency of cost-selector representation.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Fresh bounded resource grant and independent coverage; preserve exact frozen cursor or declare a new held-out population."
+            ],
+            "substrate": "Finite synthetic, geometric and frozen deterministic binary incidence"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
+        "contributors": [
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite deterministic 140/200 matched prefix, 60 unfinished including charged partial n10-s5-o0; n10 seeds 1–4 only, n12 untested. Shared contracted conditional oracle, no independent review or uncontracted geometry exhaustive enumeration. Named logical counts, not physical timing/RSS or general scaling. Branch setup not fully phase-isolated; duplicate memoization analytical only. Selector not implemented; cap exhausted. No new task or paid compute.",
+        "outcome": "bounded-partial-resource-cap",
+        "report_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/REPORT.md",
+        "result_path": "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RESULT.json",
+        "retry_condition": "",
+        "summary": "Reproduced controls/geometry and compared A–E on 140/200 frozen random labels, 125 feasible, 625 final witnesses and 4366 conditional minima checked, no discrepancy. Exact 10M logical cap stopped at n10-s5-o0 during B. Nonconditional C/D/E 476658/370040/347816; E wins vs D 34/140, yet aggregate 6.01% cheaper. n10-s1-o3 E has 16 vs D 8 cuts, disproving universal leaf reduction. No new solver work after cap.",
+        "worker": "E2"
+      },
       "scope": "Use exact reviewed author b67144827f2500d5d341cb1e221e2a6a094319ca:ops/runs/PORTAL-ternary-cutset/E3-PORTAL-r275-20261216/{REPORT.md,RESULT.json,portal-controls.js,portal-controls.json,portal-geometry.js,portal-geometry.json}, review e426522dcb5647d10fae05c156352fec3f8338a1:ops/runs/review:PORTAL-ternary-cutset/V3-PORTAL-76d9cafc/{REPORT.md,RESULT.json}; source Research proof c5d6e43702ed2116fc2916000f1f1c8e3795de93 and review 260773ab30e4c0f2d070e4992af187b4e011532b; method catalog c634af0084d8b110bee561d996ffcdcbb724a46d. This is a new frozen correction, not a retroactive modification of original census. Fixed anchor 0=1, objective sum of nonnegative integer weights times row XOR, protected rows require zero XOR; original row replay and infeasible status mandatory. Original controls and genuine geometry (protected and W+1 dominance variants) must be reproduced before random population; no new geometry requirement. Compare A exhaustive anchored brute force, B original full-support ternary conditioning, C original greedy ternary hitting set and raw signed gauge with conflicting free endpoint pair conditioning, D same as C but pointwise aggregate parallel residual pair costs first, dropping zero differences and retaining exact constants, E same initial hitting set and aggregate graph as D, but find deterministic signed balance deletion set H once per initial assignment then enumerate H bits and solve remaining balanced cut. Normalize repeated XOR indices before support detection; use original certified equality contraction only. For each initial assignment, signed BFS roots ascending, neighbors ascending; on inconsistent edge recover tree path between endpoints plus edge (negative cycle); remove smallest vertex on that cycle, repeat from scratch until balanced; record negative-cycle witness, chosen H, final gauge and all branch results, verify no residual sign changes after conditioning H. Do not claim minimum H or compare unequal witness contracts. Finite penalties > sum ordinary weights only where replay proves feasibility or reject branch; exact integer arithmetic. For new corrected census: n=4,6,8,10,12, seeds=1..8 reset RNG to seed at start of each (n,seed); xorshift32 unsigned state x ^= x<<13; x ^= x>>>17; x ^= x<<5; mask unsigned 32 bits after each operation. Lexicographically enumerate unordered increasing pairs and triples separately; sample without replacement using partial Fisher-Yates, for i=0..m-1 swap i with i+(next_u32() mod (length-i)), take element i. Select m=min(2n,choose(n,2)) pairs, then min(n,choose(n,3)) triples. Draw weights only after both support selections: unary in ascending variable order, binary then triple in sampled order, each next_u32()%5; even seeds add protected (0,1), seed 8 protected unary 0. No RNG draw for protection. Freeze whole base fixture for all t prefixes t=0,1,2,4,min(8,n), including duplicate t=4 for n=4, labeled by ordinal; report 200 labelled rows, 192 distinct (n,seed,t) keys, not necessarily unique realized input. Generation bounded, deterministic, modulo sampling not asserted uniform. Persist full manifest before solver execution. Compare A/B/C/D/E on same input order and matched exact objective and feasible witness; check original protection and cost for all returned witnesses; independently verify conditional cuts by enumeration where within cap. Record counts of ternary initial variables k, actual leaves, maximum depth, H sizes per initial assignment, raw vs aggregated frustrated residuals, setup, gauge checks, conflict and cycle construction, cut graph visits, augmentations, reconstruction and replay costs. Explicitly report duplicate-label costs both with and without memoization (no memoization for primary solver totals), separately price baseline setup and per-query execution; no physical speed claim. Include old parallel opposite and distinct odd-cycle controls, equal-weight cancellation (constant only) and protected penalty negative control. Stop at frozen deterministic prefix/cursor on resource cap or first unexplained discrepancy; no silently modified generator, no favorable suffix. V1 sole preliminary independent reviewer subject to actual contributor/alias/design check; V2 and V3 excluded.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative 10,000,000 precharged logical primitives and conservative 128 MiB payload; first unexplained oracle discrepancy or completion. Preserve exact next cursor, no unpriced preprocessing or paid computation. No general polynomial or random population inference from incomplete prefix.",
       "success": "Reproduce old finite controls; matched exact optimum/infeasibility and original witnesses across A/B/C/D/E on newly frozen population or bounded prefix. Measure whether cancellation and certified balance deletion reduce total costs or reverse, with full setup and replay charges, exact counterevidence, negative cycle and deletion certificates, manifest and replayable sources.",
       "target_commit": "2be7e552ae3cead51cbd3a616a467f4caf8f1be4",
@@ -26470,7 +26658,39 @@
         "ops/runs/GRAFT-joint-lift-interface/E3-GRAFT-r309-20261216/RESULT.json"
       ],
       "target_task": "GRAFT-joint-lift-interface"
+    },
+    {
+      "ambition": "Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T12:27:22.268100Z",
+      "generation": 0,
+      "id": "review:PORTAL-corrected-aggregate-cutset",
+      "kind": "review",
+      "owner": null,
+      "program": "portal",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "e0583d3ed7062ef17029bfe50cb6763c9dad2e63",
+      "target_paths": [
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/REPORT.md",
+        "ops/runs/PORTAL-corrected-aggregate-cutset/E2-PORTAL-corrected-r300-20261216/RESULT.json"
+      ],
+      "target_task": "PORTAL-corrected-aggregate-cutset"
     }
   ],
-  "updated_at": "2026-12-16T12:14:36.358250Z"
+  "updated_at": "2026-12-16T12:27:22.268100Z"
 }
