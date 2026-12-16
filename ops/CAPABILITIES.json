@@ -4962,5 +4962,66 @@
     "source_commit": "f566d8eb4415aa4fdd3b50b01318b723fc81931f",
     "source_task": "CADENCE-fixed-readout-clock",
     "substrate": "Finite rational linear cell-first update, fixed h readout"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/pilot-small.js",
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/pilot-small-results.json",
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/CHECKPOINT-small.md",
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/pilot-near.js",
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/pilot-near-results.json",
+      "ops/runs/ANCHOR-stationary-retraction/E1-ANCHOR-r372-20261216/REPORT.md"
+    ],
+    "dependencies": [
+      "exact stochastic guard",
+      "finite dimensional input",
+      "exact rational operations"
+    ],
+    "desired_capability": "Construct exact invariant-state-preserving stationary retraction and distinguish stationarity from canonical projection accuracy",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "near-reducible discontinuity",
+      "small residual despite large projection error",
+      "periodic direct iteration",
+      "conservative bit guard"
+    ],
+    "id": "ANCHOR-stationary-retraction",
+    "limitations": "Finite small classical fixtures only; no physical or general quantum claim.",
+    "observation_control": "Full P accessible; fixed-space basis and opposite absorber controls; separate residual and L1 projection distance",
+    "obstacles": [
+      "precision-limited frozen suffix",
+      "independent review",
+      "unisolated amortization"
+    ],
+    "operations": [
+      "Abel coefficient extraction",
+      "rank decomposition",
+      "Markov class decomposition",
+      "trajectory averaging"
+    ],
+    "performance": "b16 unswapped cold A/B/C 1916/254/168 named logical units; T128 Cesaro distance 1.998063, residual 0.000030488. Earlier factored application not universally advantageous.",
+    "precision_resources": "4,312,078 cumulative logical units; conservative preoperation guard hit at b32, max reduced bits 4104",
+    "representations": [
+      "explicit rational stochastic matrix",
+      "kernel/image basis",
+      "closed-class stationary laws and absorption factors",
+      "forward Cesaro mean"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "cde9c72ed99f5687ca5e5e0f2abced13a001f144",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Documentary finite CPTP retraction method, specialized to explicit rational classical column-stochastic matrices; no general quantum implementation.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:ca833546af2907f1346622a8909af767176f75fdf51ab3fbc0a306302fe2a6c4"
+      }
+    ],
+    "retry_conditions": [
+      "Independent reconstruction then authorized precision-safe continuation"
+    ],
+    "review_verdict": null,
+    "source_commit": "f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62",
+    "source_task": "ANCHOR-stationary-retraction",
+    "substrate": "Explicit finite classical column-stochastic matrix, exact rational arithmetic"
   }
 ]
