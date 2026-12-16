@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T04:48:03.922520Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 288
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/57c44b5d1492a86448e989055913e03bbfb6ada2/ops/POOL.json)
+Observed: 2026-12-16T05:09:53.025017Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 289
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a3e2f7589a3e9673608f57668407adb2dc400e2f/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 38h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LINT-congruence-cost-frontier | running / 3h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0: |
+| LINT-congruence-cost-frontier | running / 4h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0: |
 | synthesis:review:PRISM-root-policy-frontier | running / 3h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:FACET-minimal-access-augmentation | ready / 2h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:ANVIL-sparse-path-compiler | ready / 2h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 116, 'complete': 111, 'propose': 15, 'recover': 2, 'checkpoint': 43, 'recover_complete': 1}.
+Accepted command counts: {'claim': 116, 'complete': 111, 'propose': 15, 'recover': 2, 'checkpoint': 44, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 19, 'exploration': 11, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
