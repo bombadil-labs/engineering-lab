@@ -4117,6 +4117,64 @@
       "source_commit": "527546f05665ada767bc9f095c71eab2972dd630",
       "source_task": "synthesis:review:ANVIL-sparse-path-compiler",
       "substrate": "Finite-local Rule 90 quadratic full shift, reviewed radius-16 finite workload"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-all100-aggregate.json",
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls-results.json"
+      ],
+      "dependencies": [
+        "retained exact integer inputs",
+        "output contract",
+        "independent review"
+      ],
+      "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "determinant-only route selection",
+        "scalar cost collapse",
+        "bounded witness constraints",
+        "unmeasured bit complexity"
+      ],
+      "id": "LINT-01-integer-reachability",
+      "limitations": "finite author evidence, not independent or physical benchmark",
+      "observation_control": "matched decision plus verified witness; cold controls distinct from repeated samples; cost vector and separate B audit",
+      "obstacles": [
+        "independent ledger audit",
+        "original census debt",
+        "selector overhead untested"
+      ],
+      "operations": [
+        "membership",
+        "compilation",
+        "construction",
+        "replay",
+        "prospective selection"
+      ],
+      "performance": "49 queries C/D/E 453528/691367/926894 across 100 matrices; m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285",
+      "precision_resources": "3528307 charged units including duplicate controls; 19-bit max new magnitude; no physical measures",
+      "representations": [
+        "retained integer matrix",
+        "tracked triangular integer basis",
+        "Cramer residues",
+        "linear congruences and CRT"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+        }
+      ],
+      "retry_conditions": [
+        "independent review then bounded selector test"
+      ],
+      "review_verdict": null,
+      "source_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+      "source_task": "LINT-congruence-cost-frontier",
+      "substrate": "fixed labelled 2x3 integer matrix and signed unbounded coefficients"
     }
   ],
   "events": [
@@ -7169,6 +7227,16 @@
       "task_id": "PORTAL-corrected-aggregate-cutset",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-16T09:07:50.054293Z",
+      "id": "E1-complete-LINT-crt-r305-20261216",
+      "revision": 306,
+      "source_commit": "ce4ffdffbaf924fef640d60d59dc6fd8bb6b2009",
+      "source_path": "ops/commands/E1-complete-LINT-crt-r305-20261216.json",
+      "task_id": "LINT-congruence-cost-frontier",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -8284,6 +8352,22 @@
       "revision": 123,
       "schema": "engineering-receipt-v1",
       "source_commit": "f439ca91b5feeee1be45f1279d97255d62212550",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-LINT-crt-r305-20261216": {
+      "command_blob": "d357a81d7f78281c02fbcf33d380e178958a23e2",
+      "fingerprint": "6cd9a8b5e9bd8c3e9f96e53db10789cf8917cb592b14231b213750aa6fce00a3",
+      "id": "E1-complete-LINT-crt-r305-20261216",
+      "recorded_at": "2026-12-16T09:07:50.054293Z",
+      "response": {
+        "result_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+        "status": "completed",
+        "task_id": "LINT-congruence-cost-frontier"
+      },
+      "revision": 306,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ce4ffdffbaf924fef640d60d59dc6fd8bb6b2009",
       "status": "accepted",
       "worker": "E1"
     },
@@ -13837,7 +13921,7 @@
       "worker": "V3"
     }
   },
-  "revision": 305,
+  "revision": 306,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -24573,8 +24657,42 @@
     },
     {
       "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-LINT-crt-r285-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-prefix5.md",
+              "commit": "82346a89bc2cb8f754347325e22e619a81baa57b"
+            },
+            {
+              "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample5-29.md",
+              "commit": "b5fd67fa60da6de8e7de27be582092825735cf2c"
+            },
+            {
+              "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample30-49.md",
+              "commit": "362d0171f6686b320fe972ba1d8b2105c0f369f2"
+            },
+            {
+              "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample50-74.md",
+              "commit": "69715e0dd231ebcaf128c62276b4dbdd0eab07ae"
+            },
+            {
+              "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample75-99.md",
+              "commit": "8c66ec62cfd27eb56db13ddbba6114442dea604b"
+            }
+          ],
+          "claimed_at": "2026-12-16T04:07:58.926678Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-16T09:07:50.054293Z",
+          "expires_at": "2026-12-16T09:41:31.079507Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T08:11:31.079507Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-16T09:07:50.054293Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -24588,41 +24706,89 @@
       "generation": 1,
       "id": "LINT-congruence-cost-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-LINT-crt-r285-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-prefix5.md",
-            "commit": "82346a89bc2cb8f754347325e22e619a81baa57b"
-          },
-          {
-            "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample5-29.md",
-            "commit": "b5fd67fa60da6de8e7de27be582092825735cf2c"
-          },
-          {
-            "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample30-49.md",
-            "commit": "362d0171f6686b320fe972ba1d8b2105c0f369f2"
-          },
-          {
-            "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample50-74.md",
-            "commit": "69715e0dd231ebcaf128c62276b4dbdd0eab07ae"
-          },
-          {
-            "checkpoint_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/CHECKPOINT-crt-sample75-99.md",
-            "commit": "8c66ec62cfd27eb56db13ddbba6114442dea604b"
-          }
-        ],
-        "claimed_at": "2026-12-16T04:07:58.926678Z",
-        "expires_at": "2026-12-16T09:41:31.079507Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T08:11:31.079507Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "lint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-16T09:07:50.054293Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-all100-aggregate.json",
+              "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/crt-cold-controls-results.json"
+            ],
+            "dependencies": [
+              "retained exact integer inputs",
+              "output contract",
+              "independent review"
+            ],
+            "desired_capability": "Exact integer reachability and verified constructive witness with conditional realization selection",
+            "failure_modes": [
+              "determinant-only route selection",
+              "scalar cost collapse",
+              "bounded witness constraints",
+              "unmeasured bit complexity"
+            ],
+            "id": "LINT-01-integer-reachability",
+            "limitations": "finite author evidence, not independent or physical benchmark",
+            "observation_control": "matched decision plus verified witness; cold controls distinct from repeated samples; cost vector and separate B audit",
+            "obstacles": [
+              "independent ledger audit",
+              "original census debt",
+              "selector overhead untested"
+            ],
+            "operations": [
+              "membership",
+              "compilation",
+              "construction",
+              "replay",
+              "prospective selection"
+            ],
+            "performance": "49 queries C/D/E 453528/691367/926894 across 100 matrices; m64 cold hard C/D/E 1227/135424/286, easy 1227/128/285",
+            "precision_resources": "3528307 charged units including duplicate controls; 19-bit max new magnitude; no physical measures",
+            "representations": [
+              "retained integer matrix",
+              "tracked triangular integer basis",
+              "Cramer residues",
+              "linear congruences and CRT"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "98988c2cc8114daefe690f61e7797b3b4ed64d63",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Retained exact integer data permits arithmetic certification; matched constructive routes require separate cost vectors. Catalog reread; original definition fetch failed.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0"
+              }
+            ],
+            "retry_conditions": [
+              "independent review then bounded selector test"
+            ],
+            "substrate": "fixed labelled 2x3 integer matrix and signed unbounded coefficients"
+          }
+        ],
+        "category": "continuation",
+        "commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "V1",
+          "V3",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite deterministic sample; original 1431 matrices and 11 box controls remain; abstract ledger requires independent audit; no physical timing/RSS, bit-weighted costs, bounded coefficients, general dimension or optimality claim. Research definition fetch failed; existing exchange pin retained.",
+        "outcome": "frozen-schedule-complete",
+        "report_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/REPORT.md",
+        "result_path": "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/RESULT.json",
+        "retry_condition": "Independent V2 review subject to actual overlap and exact admission; then test a frozen cheap selector against fixed routes and clairvoyant oracle with overhead, preserve census debt.",
+        "summary": "Frozen 100-matrix sample and 15 separate cold controls completed. 4900 sample decisions per method and 15 cold, 3146+11 positives, 9438+33 distinct-schedule certificates replayed, no disagreement. C amortizes over repetitive sample; direct CRT wins cold hard determinant family at m>=8 while enumeration wins easy target on identical matrix.",
+        "worker": "E1"
+      },
       "scope": "Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0:ops/runs/review:LINT-matched-construction/V3-LINT-2b3d9290/{REPORT.md,RESULT.json}, original frozen proposal 08e0b82db6842e8bc9a1acab75ee6edd2cba723b and this synthesis. Preserve prior evidence and reviewer credit. Question: does retained tracked-basis compilation still amortize against a stronger direct constructive algorithm with a symmetric, disjoint abstract cost ledger? Compare C tracked triangular integer basis, D original exact on-demand Cramer residue scan, E direct on-demand linear congruences plus generalized CRT. All three receive the identical original labelled 2x3 A and target, return the same decision plus three signed integer coefficients on positive, replay A*z=b under one common verifier; no requirement of identical witnesses. C compiles once and checks both lattice inclusions; D/E do not retain matrix-specific state between queries. E chooses same lexicographically first independent pair i,j and k, d=det(ai,aj), m=abs(d). Solve det(ak,aj)*t=det(b,aj) mod m and det(ai,ak)*t=det(ai,b) mod m. Each equation a*t=c mod m: g=gcd(a,m); if g does not divide c reject; reduce to modulus m/g and use extended gcd inverse (modulus 1 is unrestricted class). Intersect t=r1 mod m1 and t=r2 mod m2: h=gcd(m1,m2), reject if h does not divide r2-r1; otherwise solve (m1/h)*s=(r2-r1)/h mod (m2/h) and choose t=r1+m1*s normalized modulo lcm(m1,m2). Then Cramer quotients of b-t*ak by signed d yield i,j; k=t. No enumeration of determinant residues in E. Rank 1 use same on-demand primitive-line or row-Bezout oracle as D, rank 0 zero target only. Prove correctness and independently verify every positive witness; use original exact determinantal membership B as a checking oracle, not a constructive cost comparator, and record its separate audit charges. Freeze original width-three construction from matched.js, first 50 indices floor(j*3124/49), then 50 omitted-range indices 1694+floor(j*1430/49), j=0..49 (retain duplicates only as separately labelled workloads; do not add to original census). Every matrix all 49 targets in original order and compare every query prefix 1..49; report per-matrix and aggregate crossover, later reversals, rank/positive fraction and determinant size. Store per-target decision string, per-method exact coefficient vector or null, stage cost vectors and input index. Controls after the two samples: rank-zero A all zero, rank-one A=[(2,0),(4,0),(0,0)], rank-two A=[(2,0),(0,2),(1,1)] with targets (0,1),(1,1), and A=[(m,0),(0,m+1),(1,1)] with m=2,8,32,64 and b=(0,1),(0,0); separate cold one-query controls, not merged with census. In the last family lexicographic pair determinant m(m+1), first nonnegative feasible t=m^2 for b=(0,1); tests avoidable residue search. Explicit symmetric disjoint ledger: exactly one charge for each executed algorithmic integer add/sub/mul/exact div/mod/negation/abs, comparison or Boolean test, indexed array/record read, indexed array/record write, and emitted output scalar; count loop index increment/comparison and actual short-circuit tests, no determinant/gcd/iteration composite charges, no implicit tuple reads/writes or flat basis reads. Exclude scalar local register moves, call/return/branch dispatch, allocation headers, fixture creation and report aggregation uniformly; explain this is an abstract logical model, not full machine instructions. Use wrapped operations or auditable explicit pseudo-instructions, separate setup, inclusion-certificate, query/decision, witness construction, output, witness replay and audit; log complete cost vector per method and prefix, compare equal outputs under all-unit weights and arithmetic-only/read-write-only projections, no claim of model-independent scalar cost. For alternative output contracts report separately or omit. Retain operand bit lengths and logical payload; exact integer safety via BigInt or checked safe integers. Freeze precharge and stop before 10M total charged units (including audit) or 128 MiB logical payload or inability to bound; first unresolved mismatch stops with exact row, otherwise preserve completed prefix and next cursor. No paid compute, no physical latency or RSS inference. Original omitted 1431 matrices and 11 box controls remain explicit separate debt, not retrospectively discharged by new sample; do not spend this checkpoint simply expanding B/C census. V2 sole preliminary standing review candidate, subject to actual overlap and fresh admission; do not recruit or assume coverage. Method pin method:08ebffe7ff5272c770e66573ec79a9c0e5b09d8d12377c6d8bb836eff45465b0 at 98988c2cc8114daefe690f61e7797b3b4ed64d63, definition 476c69529041663d901384ba968f04acf590a9aa.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard precharge 10M charged logical primitives total including audit and 128 MiB logical payload or inability to bound, first unresolved mismatch or frozen schedule completion; no paid compute or physical performance claims.",
       "success": "Exact matched C/D/E constructive decisions and replayed witnesses, independent B decision check, per-target durable rows and disjoint staged cost vectors, per-prefix crossover and counterevidence on frozen samples/controls; precise partial cursor or blocker.",
       "target_commit": "edbd514db43f57fce4067f73a96cc94971bef655",
@@ -25307,7 +25473,39 @@
       "target_paths": [
         "ops/commands/E3-propose-GRAFT-joint-lift-interface-r302-20261216.json"
       ]
+    },
+    {
+      "ambition": "Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "V1",
+        "V3",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-16T09:07:50.054293Z",
+      "generation": 0,
+      "id": "review:LINT-congruence-cost-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "lint",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "bb9015de790f8afc0b2432d8dfea426365ccede2",
+      "target_paths": [
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/REPORT.md",
+        "ops/runs/LINT-congruence-cost-frontier/E1-LINT-crt-r285-20261216/RESULT.json"
+      ],
+      "target_task": "LINT-congruence-cost-frontier"
     }
   ],
-  "updated_at": "2026-12-16T08:27:35.931166Z"
+  "updated_at": "2026-12-16T09:07:50.054293Z"
 }
