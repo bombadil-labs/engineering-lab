@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T05:22:00.529358Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 290
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8dcbb81ce3e96358b4d47039091211f0a8908044/ops/POOL.json)
+Observed: 2026-12-16T05:22:55.567318Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 291
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/04ff0280f6db5b4b6269d46e5748c691c0125431/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 39h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LINT-congruence-cost-frontier | running / 4h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Read exact author 7cf08cec10c33d7943f401be0df093b96cad24d7:ops/runs/LINT-matched-construction/E1-LINT-matched-r243-20261215/{REPORT.md,RESULT.json,matched.js,matched-results.json}, independent narrowed review 15240818edc4c49bf0e14d581ca536983319a6a0: |
-| synthesis:review:PRISM-root-policy-frontier | ready / 4h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:PRISM-root-policy-frontier | running / 4h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:FACET-minimal-access-augmentation | ready / 2h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:ANVIL-sparse-path-compiler | ready / 2h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | synthesis:review:PORTAL-ternary-cutset | ready / 0h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 1; late evidence: 0.
-Accepted command counts: {'claim': 116, 'complete': 111, 'propose': 15, 'recover': 3, 'checkpoint': 44, 'recover_complete': 1}.
+Accepted command counts: {'claim': 117, 'complete': 111, 'propose': 15, 'recover': 3, 'checkpoint': 44, 'recover_complete': 1}.
 Rejected commands: 18.
 Completed investigation categories: {'continuation': 19, 'exploration': 11, 'obstacle': 8} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
