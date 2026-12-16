@@ -1,16 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-16T00:27:00.516507Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 267
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/30257c0d10b790dc3b845cd54f518feeb1d74033/ops/POOL.json)
+Observed: 2026-12-16T00:42:54.836224Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 268
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/da10c511e4cb66366fd80dd0a19516d5f8b4e14e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 34h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LINT-matched-construction | running / 1h | Compile exact integer actuator reachability into a reusable compact query interface that detects the arithmetic obstructions missed by rational reachability, with explicit constructive certificates and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:PRISM-root-policy-frontier | running / 0h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PRISM-root-policy-frontier | running / 1h | Find when a diagnostic instrument can trade an adaptive observation policy for fewer physical tests while remaining exact despite a bounded response fault; price the control and observation resources separately. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANVIL-sparse-path-compiler | ready / 0h | Compile a prescribed local quadratic Groovy discrepancy into an exact implementable Rule 90 observer, or return a verifiable obstruction; distinguish the economics and validity of an all-window compiler from a bounded finite-ring solver. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:FACET-minimal-access-augmentation | ready / 0h | Design an exact low-intervention diagnostic for hidden native algebraic laws sharing a fixed nonunit readout, distinguishing recovery of the law from recovery of its operational properties and pricing access to the native operation. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| PORTAL-ternary-cutset | ready / 0h | Compile sparse degree-three incidence defects into an exact, certificate-producing anchored binary recourse optimizer with an explicit parameterized search cost and measured failure frontier, without assuming general degree-three tractability. — Source-pinned Research Lab ZIGPAR26-A1 proof c5d6e43702ed2116fc2916000f1f1c8e3795de93:lab/factory/work/ZIGPAR26-A1/fe089dac-3836-454d-82f2-e64fe373360e/REPORT.md and independent V2 review 260773ab30e4c0f2d070e4992af187b4e011532b:lab/factory/reviews/Z |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 109, 'complete': 104, 'propose': 14, 'recover': 2, 'checkpoint': 37, 'recover_complete': 1}.
+Accepted command counts: {'claim': 109, 'complete': 104, 'propose': 15, 'recover': 2, 'checkpoint': 37, 'recover_complete': 1}.
 Rejected commands: 16.
 Completed investigation categories: {'continuation': 19, 'exploration': 11, 'obstacle': 7} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
