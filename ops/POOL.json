@@ -6565,6 +6565,16 @@
       "task_id": "PORTAL-ternary-cutset",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-16T01:51:42.592476Z",
+      "id": "V3-ANVIL-1055ee0e-claim",
+      "revision": 278,
+      "source_commit": "5a4af1214b3635e0d4301c6fd2bcd11b0683ab24",
+      "source_path": "ops/commands/V3-ANVIL-1055ee0e-claim.json",
+      "task_id": "review:ANVIL-sparse-path-compiler",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -11866,6 +11876,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V3-ANVIL-1055ee0e-claim": {
+      "command_blob": "92bbe4278e3176651cec13e299d1e016d5e447bc",
+      "fingerprint": "da5bb30837db843fe8f43cd12e35ff73f943162638082bb8091690e8e14c57a0",
+      "id": "V3-ANVIL-1055ee0e-claim",
+      "recorded_at": "2026-12-16T01:51:42.592476Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-ANVIL-1055ee0e",
+          "claimed_at": "2026-12-16T01:51:42.592476Z",
+          "expires_at": "2026-12-16T03:21:42.592476Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T01:51:42.592476Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:ANVIL-sparse-path-compiler"
+      },
+      "revision": 278,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5a4af1214b3635e0d4301c6fd2bcd11b0683ab24",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-HEM-d40f9711-checkpoint": {
       "command_blob": "03e0bcb60e8e20882593cefc42b6805363313b8b",
       "fingerprint": "053227746a0c728a62e3bc93535f91b2a9fd4dc1875df1904f5262ec42cd2b15",
@@ -12528,7 +12561,7 @@
       "worker": "V3"
     }
   },
-  "revision": 277,
+  "revision": 278,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -22864,15 +22897,22 @@
         "W3"
       ],
       "created_at": "2026-12-16T00:11:39.276579Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:ANVIL-sparse-path-compiler",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-ANVIL-1055ee0e",
+        "claimed_at": "2026-12-16T01:51:42.592476Z",
+        "expires_at": "2026-12-16T03:21:42.592476Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T01:51:42.592476Z",
+        "worker": "V3"
+      },
       "program": "anvil",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c0d7e12497e4e84f676c77b1cdc8dd609fc2cb74",
@@ -23161,5 +23201,5 @@
       "target_task": "review:PRISM-root-policy-frontier"
     }
   ],
-  "updated_at": "2026-12-16T01:42:26.483984Z"
+  "updated_at": "2026-12-16T01:51:42.592476Z"
 }
