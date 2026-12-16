@@ -8836,6 +8836,16 @@
       "task_id": "review:CADENCE-fixed-readout-clock",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-16T23:03:53.717663Z",
+      "id": "E1-claim-CADENCE-synthesis-r381-20261216",
+      "revision": 382,
+      "source_commit": "cc141a6cd8adf82f5bb22519918a860f51672a41",
+      "source_path": "ops/commands/E1-claim-CADENCE-synthesis-r381-20261216.json",
+      "task_id": "synthesis:review:CADENCE-fixed-readout-clock",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -9403,6 +9413,29 @@
       "revision": 45,
       "schema": "engineering-receipt-v1",
       "source_commit": "a1dbd388226d33fed1eb5e5c79de6d2d79e3d387",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-CADENCE-synthesis-r381-20261216": {
+      "command_blob": "7808e2c234d2c953e60feada51302fad833b5f12",
+      "fingerprint": "83cf103f0d31cb437d169ad3c2caa225ac92249da3e9f7cff14e79e9c447c37d",
+      "id": "E1-claim-CADENCE-synthesis-r381-20261216",
+      "recorded_at": "2026-12-16T23:03:53.717663Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-CADENCE-synthesis-r381-20261216",
+          "claimed_at": "2026-12-16T23:03:53.717663Z",
+          "expires_at": "2026-12-17T00:33:53.717663Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T23:03:53.717663Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:CADENCE-fixed-readout-clock"
+      },
+      "revision": 382,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "cc141a6cd8adf82f5bb22519918a860f51672a41",
       "status": "accepted",
       "worker": "E1"
     },
@@ -17263,7 +17296,7 @@
       "worker": "V3"
     }
   },
-  "revision": 381,
+  "revision": 382,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31257,15 +31290,22 @@
         "W2"
       ],
       "created_at": "2026-12-16T22:47:33.332805Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:CADENCE-fixed-readout-clock",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-CADENCE-synthesis-r381-20261216",
+        "claimed_at": "2026-12-16T23:03:53.717663Z",
+        "expires_at": "2026-12-17T00:33:53.717663Z",
+        "generation": 1,
+        "progress_at": "2026-12-16T23:03:53.717663Z",
+        "worker": "E1"
+      },
       "program": "cadence",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f2b76fbfd187c08a160f9ef5042bac0c9095f036",
@@ -31276,5 +31316,5 @@
       "target_task": "review:CADENCE-fixed-readout-clock"
     }
   ],
-  "updated_at": "2026-12-16T22:47:33.332805Z"
+  "updated_at": "2026-12-16T23:03:53.717663Z"
 }
