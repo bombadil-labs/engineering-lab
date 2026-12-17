@@ -9713,6 +9713,16 @@
       "task_id": "CADENCE-clock-switching-economics",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T11:14:17.200019Z",
+      "id": "V1-recover-REED-magnitude-r428-bef353e1",
+      "revision": 429,
+      "source_commit": "9863482060e0aaaa0fe30f33b68946d1b363119c",
+      "source_path": "ops/commands/V1-recover-REED-magnitude-r428-bef353e1.json",
+      "task_id": "review:REED-magnitude-width-frontier",
+      "type": "recover",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -17219,6 +17229,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-recover-REED-magnitude-r428-bef353e1": {
+      "command_blob": "839766a2234eeaa2f284ae1fecf14e1c07d2ce26",
+      "fingerprint": "0f0b5d4584db62e4db648fe8d7cc8b4df58ab689c7112832305e523f30f1471b",
+      "id": "V1-recover-REED-magnitude-r428-bef353e1",
+      "recorded_at": "2026-12-17T11:14:17.200019Z",
+      "response": {
+        "saved_paths": 3,
+        "status": "ready",
+        "task_id": "review:REED-magnitude-width-frontier"
+      },
+      "revision": 429,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9863482060e0aaaa0fe30f33b68946d1b363119c",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V2-checkpoint-ANVIL-incidence-r240-20261215": {
       "command_blob": "117ba70445abd07494b08d63fec4c16d79729bde",
       "fingerprint": "6c5c6209e96ee244f2dfeb9cfbf627fdd23f835bdcbed78d103b9319586fc39a",
@@ -19405,7 +19431,7 @@
       "worker": "V3"
     }
   },
-  "revision": 428,
+  "revision": 429,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -34522,12 +34548,31 @@
     },
     {
       "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-REED-magnitude-r418-9eced522",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-magnitude-r418-9eced522/RECONSTRUCTION.md",
+              "commit": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2"
+            }
+          ],
+          "claimed_at": "2026-12-17T07:11:46.501172Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-17T11:14:17.200019Z",
+          "expires_at": "2026-12-17T08:44:29.385738Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T07:14:29.385738Z",
+          "recovered_by": "V1",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E1",
         "E2",
         "E3",
+        "V1",
         "V2",
         "V3",
         "W1",
@@ -34535,28 +34580,36 @@
         "W3"
       ],
       "created_at": "2026-12-17T06:45:59.348109Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:REED-magnitude-width-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-REED-magnitude-r418-9eced522",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-magnitude-r418-9eced522/RECONSTRUCTION.md",
-            "commit": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2"
-          }
-        ],
-        "claimed_at": "2026-12-17T07:11:46.501172Z",
-        "expires_at": "2026-12-17T08:44:29.385738Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T07:14:29.385738Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "reed",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V1-REED-magnitude-r418-9eced522",
+          "final_result": false,
+          "head": "9863482060e0aaaa0fe30f33b68946d1b363119c",
+          "lane": "ops/commands-v1",
+          "paths": [
+            {
+              "path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-magnitude-r418-9eced522/RECONSTRUCTION.md",
+              "sha": "77dce175a9ab6fbd7bb5861a707244a3b0d67bc9"
+            },
+            {
+              "path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-magnitude-r418-9eced522/reconstruct.cjs",
+              "sha": "8166cf5bfd19b3972eaeb8a6428987e438a4620c"
+            },
+            {
+              "path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-magnitude-r418-9eced522/reconstruction.json",
+              "sha": "7a9b32338112b59b22bba1e11f85ed12ab921b46"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
@@ -34616,5 +34669,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T10:28:58.244699Z"
+  "updated_at": "2026-12-17T11:14:17.200019Z"
 }
