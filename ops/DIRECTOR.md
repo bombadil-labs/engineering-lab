@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T03:43:19.140562Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 399
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5f9905112d5b9b630822b6dd0073babce275e857/ops/POOL.json)
+Observed: 2026-12-17T03:51:24.311644Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 400
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7c21ec633ff31f669931b0ba0ca66d07a8642dae/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,14 +11,13 @@ Observed: 2026-12-17T03:43:19.140562Z · trusted main f31a654414f57c1e18659fa218
 | review:ANCHOR-stationary-retraction | ready / 5h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-clock-switching-economics | ready / 4h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
 | synthesis:review:MIRROR-locality-amortization-frontier | ready / 0h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:REED-reciprocal-read-frontier | ready / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:REED-reciprocal-read-frontier | running / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:REED-reciprocal-read-frontier](https://github.com/bombadil-labs/engineering-lab/commit/a23a80e7c38486ebe2b1508b4504165e4a2181b8) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - REED-reciprocal-read-frontier: All 256 elementary g tables classified: 6 exact-field, 76 additional strict-sign, 174 neither. Seven of 82 feasible cases compared; minimum contiguous endpoint-containing width 2 or 3 versus 12/7 source bounds, C cold cost 249–1046 and uniform warm 1; resource-cap-stopped-prefix; limits: 75 feasible cases incomplete including 118. Original A exhaustive union exceeds guard; sampled and source identity only. C minimal only contiguous endpoint-containing windows. Costs logical, not physical, payload modeled not RSS; no magnitude-optimal; [report](https://github.com/bombadil-labs/engineering-lab/blob/a23a80e7c38486ebe2b1508b4504165e4a2181b8/ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 148, 'complete': 140, 'propose': 22, 'recover': 6, 'checkpoint': 82, 'recover_complete': 1}.
+Accepted command counts: {'claim': 149, 'complete': 140, 'propose': 22, 'recover': 6, 'checkpoint': 82, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 16, 'obstacle': 10} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
