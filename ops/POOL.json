@@ -5261,6 +5261,57 @@
       "source_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
       "source_task": "SPAN-quadratic-inverse-encoding",
       "substrate": "Full binary two-sided shift, scalar finite-local zero-preserving observer, no periodic aliasing"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md"
+      ],
+      "dependencies": [
+        "Research signed overlap and difference constraints",
+        "Reviewed seven-case certificates"
+      ],
+      "desired_capability": "Bounded-actuator exact strict-sign reciprocal local CA compilation",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Alternating periodic sign obstruction",
+        "Supplied feasible witness need not minimize magnitude",
+        "Additional next-label read may increase observation cost"
+      ],
+      "id": "REED-magnitude-width-frontier",
+      "limitations": "Analytical lead only for new bound; finite reviewed prior evidence remains scoped.",
+      "observation_control": "Contiguous endpoint-containing windows; analytical B+2m+1 complete read bound",
+      "obstacles": [
+        "Width-magnitude minima not yet tested",
+        "75 original comparisons unfinished"
+      ],
+      "operations": [
+        "Endpoint cancellation",
+        "Boundary-conditioned local construction",
+        "Longest path and antisymmetrization"
+      ],
+      "performance": "Reviewed seven width and crossover rows; new unreviewed B/2 global and H/2 fixed-window magnitude predictions",
+      "precision_resources": "Exact half-integers; no physical actuator or energy measurements",
+      "representations": [
+        "Alternating label runs",
+        "Mirrored signed-variable DAG",
+        "Half-integer local bond table"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Adopted signed overlap and signed-variable difference constraints; V2 one-sided construction credited; magnitude optimization is new unreviewed analytical synthesis.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review of new derivations and bounded next investigation"
+      ],
+      "review_verdict": null,
+      "source_commit": "f54fe684538822cb77f76da1856df090236c4992",
+      "source_task": "synthesis:review:REED-reciprocal-read-frontier",
+      "substrate": "Full binary shift, real symmetric nearest-neighbor bonds, no bias, unit margin"
     }
   ],
   "events": [
@@ -9343,6 +9394,16 @@
       "task_id": "synthesis:review:REED-reciprocal-read-frontier",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T05:10:45.455219Z",
+      "id": "E1-complete-REED-synthesis-r408-20261217",
+      "revision": 409,
+      "source_commit": "eb8d9a352bbc02496833bb72fcd237c6e390199a",
+      "source_path": "ops/commands/E1-complete-REED-synthesis-r408-20261217.json",
+      "task_id": "synthesis:review:REED-reciprocal-read-frontier",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11216,6 +11277,22 @@
       "revision": 362,
       "schema": "engineering-receipt-v1",
       "source_commit": "b6f4b000bd1c885992e7aed2431c2546cb4c5412",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-REED-synthesis-r408-20261217": {
+      "command_blob": "b0df3c2faac8dd1cdf3ac8e8f1990697ae56e8f4",
+      "fingerprint": "325e65558445a973c912de40212b960a029581b875c664fe4a24968327ecbe0b",
+      "id": "E1-complete-REED-synthesis-r408-20261217",
+      "recorded_at": "2026-12-17T05:10:45.455219Z",
+      "response": {
+        "result_commit": "f54fe684538822cb77f76da1856df090236c4992",
+        "status": "completed",
+        "task_id": "synthesis:review:REED-reciprocal-read-frontier"
+      },
+      "revision": 409,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "eb8d9a352bbc02496833bb72fcd237c6e390199a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -18449,7 +18526,7 @@
       "worker": "V3"
     }
   },
-  "revision": 408,
+  "revision": 409,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33134,8 +33211,20 @@
     },
     {
       "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-REED-synthesis-r407-20261217",
+          "claimed_at": "2026-12-17T05:07:08.165809Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T05:10:45.455219Z",
+          "expires_at": "2026-12-17T06:37:08.165809Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:07:08.165809Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T05:10:45.455219Z",
       "contributors": [
         "E2",
         "V2",
@@ -33148,19 +33237,83 @@
       "generation": 1,
       "id": "synthesis:review:REED-reciprocal-read-frontier",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-REED-synthesis-r407-20261217",
-        "claimed_at": "2026-12-17T05:07:08.165809Z",
-        "expires_at": "2026-12-17T06:37:08.165809Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T05:07:08.165809Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "reed",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T05:10:45.455219Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md"
+            ],
+            "dependencies": [
+              "Research signed overlap and difference constraints",
+              "Reviewed seven-case certificates"
+            ],
+            "desired_capability": "Bounded-actuator exact strict-sign reciprocal local CA compilation",
+            "failure_modes": [
+              "Alternating periodic sign obstruction",
+              "Supplied feasible witness need not minimize magnitude",
+              "Additional next-label read may increase observation cost"
+            ],
+            "id": "REED-magnitude-width-frontier",
+            "limitations": "Analytical lead only for new bound; finite reviewed prior evidence remains scoped.",
+            "observation_control": "Contiguous endpoint-containing windows; analytical B+2m+1 complete read bound",
+            "obstacles": [
+              "Width-magnitude minima not yet tested",
+              "75 original comparisons unfinished"
+            ],
+            "operations": [
+              "Endpoint cancellation",
+              "Boundary-conditioned local construction",
+              "Longest path and antisymmetrization"
+            ],
+            "performance": "Reviewed seven width and crossover rows; new unreviewed B/2 global and H/2 fixed-window magnitude predictions",
+            "precision_resources": "Exact half-integers; no physical actuator or energy measurements",
+            "representations": [
+              "Alternating label runs",
+              "Mirrored signed-variable DAG",
+              "Half-integer local bond table"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Adopted signed overlap and signed-variable difference constraints; V2 one-sided construction credited; magnitude optimization is new unreviewed analytical synthesis.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review of new derivations and bounded next investigation"
+            ],
+            "substrate": "Full binary shift, real symmetric nearest-neighbor bonds, no bias, unit margin"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "f54fe684538822cb77f76da1856df090236c4992",
+        "contributors": [
+          "E1",
+          "E2",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Choose a consequential narrower magnitude frontier rather than repeat 75 expensive incomplete cost cases; preserves original debt and tests whether local representation choices change a provably minimal actuator envelope.",
+        "limitations": "New derivations not independently reviewed or executed; no new solver, physical performance, energy, sparse-read or general economic optimality claim. 75 incomplete original cost comparisons including 118; preflight correction is counterfactual, A exhaustive union exceeds guard, original sample counts not independently repeated.",
+        "outcome": "reviewed-narrowed-evidence-focused-magnitude-frontier-continuation",
+        "report_path": "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "Reviewed seven contiguous minima and uniform crossovers retained under V3 narrowed verdict. New analytical margin-one global magnitude optimum B/2 via alternating-segment lower bound and local boundary construction; fixed-window optimum H/2 for longest path H in feasible mirrored constraint DAG. Freeze magnitude/read-width certificate comparison.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "45daf55f407abf9979ad8385828b586eb994356d",
@@ -33169,7 +33322,38 @@
         "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/RESULT.json"
       ],
       "target_task": "review:REED-reciprocal-read-frontier"
+    },
+    {
+      "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T05:10:45.455219Z",
+      "generation": 0,
+      "id": "REED-magnitude-width-frontier",
+      "kind": "investigation",
+      "owner": null,
+      "program": "reed",
+      "recovery": [],
+      "result": null,
+      "scope": "Use this pinned synthesis REPORT.md, original a23a80e7c38486ebe2b1508b4504165e4a2181b8 and V3 review 45daf55f407abf9979ad8385828b586eb994356d. For g=9,54,62,65,108,110,111 plus controls 0,255 and interrupted 118, classify B from pinned prefix. Compare all contiguous endpoint-containing windows widths 2..min(8,B+3), starts 2-w..0, exact signed graph H/2 minimax, lower path/cycle verification, old feasibility baseline at widths <=3, and explicit B/2 boundary constructor. Verify every completed witness over all local union words. Price acquisition, warm exercise, storage, magnitude and full read footprint separately, consistent payload preflight; keep original partial 118 cost separate. No broad new census.",
+      "status": "ready",
+      "stop": "First unexplained mismatch or 10M new named logical units or 128 MiB modeled payload; preserve exact partial ledger. No paid compute or physical claims. If review route unavailable park; do not relabel.",
+      "success": "Reproducible exact width/magnitude Pareto table for completed cases; primal margin and magnitude checks, longest-path lower or cycle certificates, explicit B/2 bound constructor check, common cost ledger and contrary evidence. Distinguish necessary magnitude penalty from nonoptimal witness. Preserve partial and excluded rows.",
+      "target_commit": "f54fe684538822cb77f76da1856df090236c4992",
+      "target_paths": [
+        "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md",
+        "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-17T05:07:08.165809Z"
+  "updated_at": "2026-12-17T05:10:45.455219Z"
 }
