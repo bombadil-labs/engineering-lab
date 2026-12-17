@@ -10420,6 +10420,16 @@
       "task_id": "review:SPAN-structural-preflight",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T21:25:29.551485Z",
+      "id": "E2-claim-SPAN-preflight-synthesis-r463-20261217",
+      "revision": 464,
+      "source_commit": "be29cfb910cfac4be9075135c2e7c344ff7e780d",
+      "source_path": "ops/commands/E2-claim-SPAN-preflight-synthesis-r463-20261217.json",
+      "task_id": "synthesis:review:SPAN-structural-preflight",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -14172,6 +14182,29 @@
       "revision": 177,
       "schema": "engineering-receipt-v1",
       "source_commit": "9268278e7997d7772ff4872221b10cec412f9c48",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-SPAN-preflight-synthesis-r463-20261217": {
+      "command_blob": "ccf4f3118c7a8856e31d34167653f6b6527fffcf",
+      "fingerprint": "274a63fc4d85dbcba16cd54908196aee4d25d0460c37fe27f36c3e8c7119dad0",
+      "id": "E2-claim-SPAN-preflight-synthesis-r463-20261217",
+      "recorded_at": "2026-12-17T21:25:29.551485Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SPAN-preflight-synthesis-r463-20261217",
+          "claimed_at": "2026-12-17T21:25:29.551485Z",
+          "expires_at": "2026-12-17T22:55:29.551485Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T21:25:29.551485Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SPAN-structural-preflight"
+      },
+      "revision": 464,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "be29cfb910cfac4be9075135c2e7c344ff7e780d",
       "status": "accepted",
       "worker": "E2"
     },
@@ -20917,7 +20950,7 @@
       "worker": "V3"
     }
   },
-  "revision": 463,
+  "revision": 464,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37366,15 +37399,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T21:13:40.622513Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SPAN-structural-preflight",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SPAN-preflight-synthesis-r463-20261217",
+        "claimed_at": "2026-12-17T21:25:29.551485Z",
+        "expires_at": "2026-12-17T22:55:29.551485Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T21:25:29.551485Z",
+        "worker": "E2"
+      },
       "program": "span",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "c1fbfc444d590c0a2dd70abf3004a798c117a591",
@@ -37385,5 +37425,5 @@
       "target_task": "review:SPAN-structural-preflight"
     }
   ],
-  "updated_at": "2026-12-17T21:13:40.622513Z"
+  "updated_at": "2026-12-17T21:25:29.551485Z"
 }
