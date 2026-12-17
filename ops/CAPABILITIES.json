@@ -5430,5 +5430,63 @@
     "source_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
     "source_task": "synthesis:review:SPAN-quadratic-inverse-encoding",
     "substrate": "Full two-sided binary shift, Rule 90 quadratic target, signed BigInt indices"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-retry-r431-20261217/REPORT.md",
+      "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-retry-r431-20261217/hybrid-exercise-suffix.cjs",
+      "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-retry-r431-20261217/hybrid-exercise-suffix.json",
+      "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/PRICE-CHECKPOINT.md",
+      "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md"
+    ],
+    "dependencies": [
+      "Maximal pair-span peeling",
+      "Exact signed decimal encoding",
+      "Oracle access overlap"
+    ],
+    "desired_capability": "Price and choose exact quadratic inverse witness representation before materialization; expose exercise and observation costs separately.",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Compact representation mistaken for universally cheaper exercise",
+      "Cache bookkeeping dominates cheap oracle",
+      "Preflight guard mistaken for impossibility"
+    ],
+    "id": "SPAN-payload-aware-hybrid-selector",
+    "limitations": "Author evidence; exact finite population and named operation model only.",
+    "observation_control": "Frozen rows, exact independent-form ANF expansion, three deterministic assignments, four observer arms",
+    "obstacles": [
+      "12 k16 frozen rows deferred; prior materialization debt; pending independent review"
+    ],
+    "operations": [
+      "Combined peeling",
+      "XOR endpoint cancellation",
+      "Signed decimal threshold counting",
+      "Expansion",
+      "Sparse oracle exercise"
+    ],
+    "performance": "702 price comparisons and 72 exercised rows; 48 positive, 576 arm checks; 9 fewer reads with cache and 104886 extra named units across explicit arms",
+    "precision_resources": "2464151/10000000 precharged named units; 12 k16 deferred; exact payload not physical memory",
+    "representations": [
+      "Explicit signed pair array",
+      "Compact center/parity interval endpoints",
+      "Exact serialized byte predictor",
+      "Cached and uncached oracle evaluator"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Supported quadratic peeling method; no cost theorem",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+      }
+    ],
+    "retry_conditions": [
+      "Independent review and separately admitted tighter safe guard or cost-model experiment"
+    ],
+    "review_verdict": null,
+    "source_commit": "c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18",
+    "source_task": "SPAN-payload-aware-hybrid-selector",
+    "substrate": "Full two-sided binary shift, Rule 90, exact GF2 quadratic discrepancy"
   }
 ]
