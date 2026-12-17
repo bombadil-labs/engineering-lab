@@ -10148,6 +10148,16 @@
       "task_id": "synthesis:review:CADENCE-clock-switching-economics",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T18:05:27.567998Z",
+      "id": "E1-claim-SPAN-preflight-r448-20261217",
+      "revision": 449,
+      "source_commit": "8bd24903601cb824750220179f11f74dceddfcde",
+      "source_path": "ops/commands/E1-claim-SPAN-preflight-r448-20261217.json",
+      "task_id": "SPAN-structural-preflight",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11440,6 +11450,29 @@
       "revision": 442,
       "schema": "engineering-receipt-v1",
       "source_commit": "7c501565585f85b8bac081a7ac6abb82281701c3",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SPAN-preflight-r448-20261217": {
+      "command_blob": "f75d05949efaf1525c26a6e7b1f820dfc2aa2654",
+      "fingerprint": "de33602cdcf6ba8be6df43b6ae6857301ff148063b93cf3a14bd30315bfdd557",
+      "id": "E1-claim-SPAN-preflight-r448-20261217",
+      "recorded_at": "2026-12-17T18:05:27.567998Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SPAN-preflight-r448-20261217",
+          "claimed_at": "2026-12-17T18:05:27.567998Z",
+          "expires_at": "2026-12-17T19:35:27.567998Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T18:05:27.567998Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "SPAN-structural-preflight"
+      },
+      "revision": 449,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8bd24903601cb824750220179f11f74dceddfcde",
       "status": "accepted",
       "worker": "E1"
     },
@@ -20247,7 +20280,7 @@
       "worker": "V3"
     }
   },
-  "revision": 448,
+  "revision": 449,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -36171,15 +36204,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T17:09:39.003056Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SPAN-structural-preflight",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SPAN-preflight-r448-20261217",
+        "claimed_at": "2026-12-17T18:05:27.567998Z",
+        "expires_at": "2026-12-17T19:35:27.567998Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T18:05:27.567998Z",
+        "worker": "E1"
+      },
       "program": "span",
       "recovery": [],
       "result": null,
       "scope": "Use frozen synthesis REPORT and exact V3 review 49853bc750892baa1d257382607075f8547fde26, original E3 suffix source ffe15c738e2244d27ac637efce9f43148ff73263, large fixture cb810d1238cbc54fc7eb33c9fb4b6e4e7bd5aeee, prior two exercise ledgers. First validate phase guard on at least 6 k4 controls (r0 all labels) with deterministic charged insertion sorts replacing only charged sorts; preserve same compiler/evaluator and exact DE/ED tests, same three assignments. Compute T and A from input; verify compact intervals/residual in precharged stage, derive M,I,R and U=2M conservative or exact independently justified union without materialization, charge all preflight separately and reuse compact certificate. Compare raw-only guard and new phase-aware bound at equal remaining budget; validate named charge per phase and stop on underestimate or mismatch; retain old memory guard separately. Then k16 rows r0 followed r1 in original order as new 10M budget permits, no bypass or budget reset; no k20+ materialization. Separate symbolic price/eligibility, explicit peel and expansion, four evaluator arms, direct exact ANF and DE/ED controls. For observed positive arms compare cached/uncached cost over extra oracle prices 0,1,100,1000,11654,20000 using exact reads; distinguish accounting from actual runtime. Preserve old 12-row deferral and separate prior debts; new evidence is new admission only. V1 preliminary review route; if actual design overlap blocks independence, park at synthesis.",
-      "status": "ready",
+      "status": "running",
       "stop": "First unexplained discrepancy or phase underestimate, 10M new named units including control/preflight and failed attempts, 128 MiB old modeled payload guard, no paid compute. No physical time/heap or general complexity claims.",
       "success": "Exact matched controls and bounded k16 prefix or precise preflight obstacle; all charged phases bounded, actual vs predicted resource and residual/observer correctness, exact stopped cursor; explicit contrary evidence and price-model crossover.",
       "target_commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
@@ -36319,5 +36359,5 @@
       "target_task": "review:CADENCE-clock-switching-economics"
     }
   ],
-  "updated_at": "2026-12-17T17:46:07.117007Z"
+  "updated_at": "2026-12-17T18:05:27.567998Z"
 }
