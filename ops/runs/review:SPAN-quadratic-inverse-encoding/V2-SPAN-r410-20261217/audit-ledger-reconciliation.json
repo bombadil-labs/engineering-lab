@@ -1,0 +1,21 @@
+{
+  "target": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
+  "small": {
+    "rowSum": 47192,
+    "fixtureCharges": 10,
+    "total": 47202,
+    "expected": 47202,
+    "matched": true
+  },
+  "large": {
+    "rowSum": 871824,
+    "prior": 1403734,
+    "groups": 36,
+    "fixtureCharges": 972,
+    "total": 2276530,
+    "expected": 2276530,
+    "matched": true
+  },
+  "basis": "span-small.js chain() charges once for each of 10 pair-terminal fixtures generated before row timers. span-large.js per k/r group: pos calls 7+7; same-center XOR 4; distinct-center shift 2 + XOR 4; shifted positive 2; shifted negative 1 = 27. All occur before row start; 36 groups = 972. Initial audit mismatches preserved, resolved by source inspection and exact charge count.",
+  "limitations": "Prior stage totals not primitive-level replays; failed overlap charge only reconstructed by author."
+}
