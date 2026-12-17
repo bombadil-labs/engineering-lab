@@ -5846,6 +5846,69 @@
       "source_commit": "e6b1b9d149bfd0d3c59693a4f421b77a1e5b6eb8",
       "source_task": "synthesis:review:SPAN-structural-preflight",
       "substrate": "Rule 90 finite-local quadratic inverse on full two-sided binary shift"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/REPORT.md",
+        "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+        "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/REPORT.md"
+      ],
+      "dependencies": [
+        "fixed cycle space",
+        "historical boundary span",
+        "active face legality",
+        "witness provenance",
+        "operation tariff and output contract"
+      ],
+      "desired_capability": "Certify prefix historical survival of supplied initial label under streaming face edits with priced evidence and tariff-sensitive representation selection",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "active snapshot/rank collisions",
+        "tariff-sensitive ranking",
+        "dual negative-witness replay",
+        "output payload dominance"
+      ],
+      "id": "THREAD-labelled-survival",
+      "limitations": "Synthesis only, independent review checked retained outputs and ledger sums, not primitive replay; repeated outputs counted, at most 27 edges, no c8/c16 or physical costs. One-parameter reweighting holds traces and other prices fixed. No new benchmark, universal cost ranking or full barcode claim; payload model incomplete.",
+      "observation_control": "V3 independent direct-sum enumeration of retained outputs; named-cost reaggregation and one-price sensitivity; Boolean/certificate and dense/sparse/late consumers distinct",
+      "obstacles": [
+        "109 unfinished arms",
+        "multiword untested",
+        "all standing reviewers inherited"
+      ],
+      "operations": [
+        "historical span membership",
+        "edit legality",
+        "dual separation",
+        "primal provenance reconstruction",
+        "certificate verification",
+        "trace reweighting"
+      ],
+      "performance": "c4 dense block: dual Boolean 70,940 vs primal 91,421; +1 per parity call yields dual 92,504. Dual certificate 994,662 vs primal 123,247. No physical cost measured.",
+      "precision_resources": "Exact GF2 within 27 observed edges, original 10M units exhausted; modeled payload only",
+      "representations": [
+        "event log",
+        "shared replay basis",
+        "incremental primal historical span",
+        "dual annihilator",
+        "provenance-retaining hybrid (untested)"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "69165e81ce5973809c2d64c57ebf6ddce6d582e1",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Finite exact summary-collision test; no coverage beyond declared fixtures.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+        }
+      ],
+      "retry_conditions": [
+        "Director-authorized genuinely independent coverage with actual contributor and legacy-alias screening, or exact trusted claim-specific adjudication for the new immutable target. Separately admit a bounded comparison with new resource ceiling; retain the 109 unfinished arms (13 c4 including interrupted, 96 c8/c16), original 10M charges, partial cursor, and no verification credit for unretained outputs. Do not relabel this continuation as exploration to evade review."
+      ],
+      "review_verdict": null,
+      "source_commit": "a3a0bbbe862b2315c169e76a81534f87005c8852",
+      "source_task": "synthesis:review:THREAD-label-survival",
+      "substrate": "Fixed simplicial graph, GF2, single triangle edits"
     }
   ],
   "events": [
@@ -10538,6 +10601,16 @@
       "task_id": "synthesis:review:THREAD-label-survival",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T22:32:56.085325Z",
+      "id": "E2-complete-THREAD-synthesis-r469-20261217",
+      "revision": 470,
+      "source_commit": "8277bc76a22c1f5d1e348f7384da6fe5248eb8f2",
+      "source_path": "ops/commands/E2-complete-THREAD-synthesis-r469-20261217.json",
+      "task_id": "synthesis:review:THREAD-label-survival",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -14997,6 +15070,22 @@
       "revision": 457,
       "schema": "engineering-receipt-v1",
       "source_commit": "5e5c70519cccdbe34d603ecf5cf1b5d384d0ed71",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-THREAD-synthesis-r469-20261217": {
+      "command_blob": "08d05bc73c5415c5aabdbe421bb6a1dbc6f4b517",
+      "fingerprint": "c78a8f276ccd2750e748e7140fcc41227d7801dd4f1838bbaf9d9acbe673ecbe",
+      "id": "E2-complete-THREAD-synthesis-r469-20261217",
+      "recorded_at": "2026-12-17T22:32:56.085325Z",
+      "response": {
+        "result_commit": "a3a0bbbe862b2315c169e76a81534f87005c8852",
+        "status": "completed",
+        "task_id": "synthesis:review:THREAD-label-survival"
+      },
+      "revision": 470,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8277bc76a22c1f5d1e348f7384da6fe5248eb8f2",
       "status": "accepted",
       "worker": "E2"
     },
@@ -21161,7 +21250,7 @@
       "worker": "V3"
     }
   },
-  "revision": 469,
+  "revision": 470,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37785,8 +37874,20 @@
     },
     {
       "ambition": "Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification of that promise.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-THREAD-synthesis-r468-20261217",
+          "claimed_at": "2026-12-17T22:30:10.281801Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T22:32:56.085325Z",
+          "expires_at": "2026-12-18T00:00:10.281801Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T22:30:10.281801Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-17T22:32:56.085325Z",
       "contributors": [
         "E2",
         "E3",
@@ -37801,19 +37902,96 @@
       "generation": 1,
       "id": "synthesis:review:THREAD-label-survival",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-THREAD-synthesis-r468-20261217",
-        "claimed_at": "2026-12-17T22:30:10.281801Z",
-        "expires_at": "2026-12-18T00:00:10.281801Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T22:30:10.281801Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "thread",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T22:32:56.085325Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/REPORT.md",
+              "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+              "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/REPORT.md"
+            ],
+            "dependencies": [
+              "fixed cycle space",
+              "historical boundary span",
+              "active face legality",
+              "witness provenance",
+              "operation tariff and output contract"
+            ],
+            "desired_capability": "Certify prefix historical survival of supplied initial label under streaming face edits with priced evidence and tariff-sensitive representation selection",
+            "failure_modes": [
+              "active snapshot/rank collisions",
+              "tariff-sensitive ranking",
+              "dual negative-witness replay",
+              "output payload dominance"
+            ],
+            "id": "THREAD-labelled-survival",
+            "limitations": "Synthesis only, independent review checked retained outputs and ledger sums, not primitive replay; repeated outputs counted, at most 27 edges, no c8/c16 or physical costs. One-parameter reweighting holds traces and other prices fixed. No new benchmark, universal cost ranking or full barcode claim; payload model incomplete.",
+            "observation_control": "V3 independent direct-sum enumeration of retained outputs; named-cost reaggregation and one-price sensitivity; Boolean/certificate and dense/sparse/late consumers distinct",
+            "obstacles": [
+              "109 unfinished arms",
+              "multiword untested",
+              "all standing reviewers inherited"
+            ],
+            "operations": [
+              "historical span membership",
+              "edit legality",
+              "dual separation",
+              "primal provenance reconstruction",
+              "certificate verification",
+              "trace reweighting"
+            ],
+            "performance": "c4 dense block: dual Boolean 70,940 vs primal 91,421; +1 per parity call yields dual 92,504. Dual certificate 994,662 vs primal 123,247. No physical cost measured.",
+            "precision_resources": "Exact GF2 within 27 observed edges, original 10M units exhausted; modeled payload only",
+            "representations": [
+              "event log",
+              "shared replay basis",
+              "incremental primal historical span",
+              "dual annihilator",
+              "provenance-retaining hybrid (untested)"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "69165e81ce5973809c2d64c57ebf6ddce6d582e1",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Finite exact summary-collision test; no coverage beyond declared fixtures.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+              }
+            ],
+            "retry_conditions": [
+              "Director-authorized genuinely independent coverage with actual contributor and legacy-alias screening, or exact trusted claim-specific adjudication for the new immutable target. Separately admit a bounded comparison with new resource ceiling; retain the 109 unfinished arms (13 c4 including interrupted, 96 c8/c16), original 10M charges, partial cursor, and no verification credit for unretained outputs. Do not relabel this continuation as exploration to evade review."
+            ],
+            "substrate": "Fixed simplicial graph, GF2, single triangle edits"
+          }
+        ],
+        "category": "exploration",
+        "commit": "a3a0bbbe862b2315c169e76a81534f87005c8852",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "park",
+        "decision_changed": "Independent review supports bounded semantic and ledger findings, but exposes a tariff reversal; next hybrid/price sensitivity comparison is worth testing only with genuinely independent review and new resource admission.",
+        "limitations": "Synthesis only, independent review checked retained outputs and ledger sums, not primitive replay; repeated outputs counted, at most 27 edges, no c8/c16 or physical costs. One-parameter reweighting holds traces and other prices fixed. No new benchmark, universal cost ranking or full barcode claim; payload model incomplete.",
+        "outcome": "reviewed-upheld-prefix-tariff-sensitive-parked-independent-coverage",
+        "report_path": "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/RESULT.json",
+        "retry_condition": "Director-authorized genuinely independent coverage with actual contributor and legacy-alias screening, or exact trusted claim-specific adjudication for the new immutable target. Separately admit a bounded comparison with new resource ceiling; retain the 109 unfinished arms (13 c4 including interrupted, 96 c8/c16), original 10M charges, partial cursor, and no verification credit for unretained outputs. Do not relabel this continuation as exploration to evade review.",
+        "summary": "V3 upholds all 26,170 retained Boolean outputs and 10,940 certificates in 227 complete arms. Dense c4 Boolean ranking flips under +1 unit per dual parity call: 92,504 vs primal 91,421. Park continuation for independent coverage.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
@@ -37824,5 +38002,5 @@
       "target_task": "review:THREAD-label-survival"
     }
   ],
-  "updated_at": "2026-12-17T22:30:10.281801Z"
+  "updated_at": "2026-12-17T22:32:56.085325Z"
 }
