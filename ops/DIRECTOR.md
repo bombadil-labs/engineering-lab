@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T02:19:32.880389Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 394
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/48dd6cc3305cb3ac23653c727a3ff4317384b743/ops/POOL.json)
+Observed: 2026-12-17T02:23:44.209468Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 395
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/92bac3ac068e62a03042dc3bf7dea16ca31a3004/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 60h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MIRROR-locality-amortization-frontier | running / 6h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MIRROR-locality-amortization-frontier | running / 7h | Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SPAN-quadratic-inverse-encoding | running / 4h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact defini |
 | review:ANCHOR-stationary-retraction | ready / 4h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | REED-reciprocal-read-frontier | running / 3h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Research catalog bombadil-labs/research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b; exact definition d135903c864659e5b5fdf23fbf5fdeee288cf8ca |
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 148, 'complete': 138, 'propose': 22, 'recover': 6, 'checkpoint': 79, 'recover_complete': 1}.
+Accepted command counts: {'claim': 148, 'complete': 138, 'propose': 22, 'recover': 6, 'checkpoint': 80, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 16, 'obstacle': 9} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
