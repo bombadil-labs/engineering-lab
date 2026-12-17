@@ -9036,6 +9036,16 @@
       "task_id": "REED-reciprocal-read-frontier",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T02:50:49.898929Z",
+      "id": "E3-checkpoint-SPAN-large-r395-20261217",
+      "revision": 396,
+      "source_commit": "f50a170bad96e4b16975b49d3ffceac2b517179d",
+      "source_path": "ops/commands/E3-checkpoint-SPAN-large-r395-20261217.json",
+      "task_id": "SPAN-quadratic-inverse-encoding",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -13213,6 +13223,43 @@
       "revision": 254,
       "schema": "engineering-receipt-v1",
       "source_commit": "6df264ae9ca7dbe4e40f291adcf604b708704edf",
+      "status": "accepted",
+      "worker": "E3"
+    },
+    "E3-checkpoint-SPAN-large-r395-20261217": {
+      "command_blob": "bfaac5e4588786c9fb69d9bb291ca6217a932353",
+      "fingerprint": "085c62f3b543ed60faf5350a6602dc0b2c5210dc5c27f881acf9eb88d298992b",
+      "id": "E3-checkpoint-SPAN-large-r395-20261217",
+      "recorded_at": "2026-12-17T02:50:49.898929Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-SPAN-r388-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/SMALL-CHECKPOINT.md",
+              "commit": "7deb96a7d211216f227b3ba450943256760eca32"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md",
+              "commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/LARGE-CHECKPOINT.md",
+              "commit": "6dc78fec4508856c8de8669aa2f53c756c591cdf"
+            }
+          ],
+          "claimed_at": "2026-12-17T00:46:41.803187Z",
+          "expires_at": "2026-12-17T04:20:49.898929Z",
+          "generation": 3,
+          "progress_at": "2026-12-17T02:50:49.898929Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 396,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f50a170bad96e4b16975b49d3ffceac2b517179d",
       "status": "accepted",
       "worker": "E3"
     },
@@ -17834,7 +17881,7 @@
       "worker": "V3"
     }
   },
-  "revision": 395,
+  "revision": 396,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31804,12 +31851,16 @@
           {
             "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md",
             "commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71"
+          },
+          {
+            "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/LARGE-CHECKPOINT.md",
+            "commit": "6dc78fec4508856c8de8669aa2f53c756c591cdf"
           }
         ],
         "claimed_at": "2026-12-17T00:46:41.803187Z",
-        "expires_at": "2026-12-17T03:11:10.866597Z",
+        "expires_at": "2026-12-17T04:20:49.898929Z",
         "generation": 3,
-        "progress_at": "2026-12-17T01:41:10.866597Z",
+        "progress_at": "2026-12-17T02:50:49.898929Z",
         "worker": "E3"
       },
       "program": "span",
@@ -32078,5 +32129,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T02:23:32.671625Z"
+  "updated_at": "2026-12-17T02:50:49.898929Z"
 }
