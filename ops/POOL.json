@@ -10730,6 +10730,16 @@
       "task_id": "review:WEAVE-parity-exchange",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-17T23:55:28.504330Z",
+      "id": "V3-WEAVE-checkpoint-e8c04e15",
+      "revision": 477,
+      "source_commit": "cdc49ff8c0e4cc28961c3f2d65376d04a82fd39e",
+      "source_path": "ops/commands/V3-WEAVE-checkpoint-e8c04e15.json",
+      "task_id": "review:WEAVE-parity-exchange",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -21371,6 +21381,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-WEAVE-checkpoint-e8c04e15": {
+      "command_blob": "2f9f36542949e916b838a90e18951753c2134c08",
+      "fingerprint": "4044b1d7d717fcfa3096c958ff718d2f5bf2ccbcf4eb3613bb7f88ba8a7687c9",
+      "id": "V3-WEAVE-checkpoint-e8c04e15",
+      "recorded_at": "2026-12-17T23:55:28.504330Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-WEAVE-e8c04e15",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RECONSTRUCTION.md",
+              "commit": "07ca53c9cb179bd7c662c3be96d089978d1d2759"
+            }
+          ],
+          "claimed_at": "2026-12-17T23:54:12.506762Z",
+          "expires_at": "2026-12-18T01:25:28.504330Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T23:55:28.504330Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:WEAVE-parity-exchange"
+      },
+      "revision": 477,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "cdc49ff8c0e4cc28961c3f2d65376d04a82fd39e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-WEAVE-claim-e8c04e15": {
       "command_blob": "4a7cad20e281d32737570196203839185f2fb51d",
       "fingerprint": "fdd7da58e49c11c75610a4b420d2a8bee37dcc46a2a633ee3cff8800ce562278",
@@ -21512,7 +21551,7 @@
       "worker": "V3"
     }
   },
-  "revision": 476,
+  "revision": 477,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38408,10 +38447,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-WEAVE-e8c04e15",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RECONSTRUCTION.md",
+            "commit": "07ca53c9cb179bd7c662c3be96d089978d1d2759"
+          }
+        ],
         "claimed_at": "2026-12-17T23:54:12.506762Z",
-        "expires_at": "2026-12-18T01:24:12.506762Z",
+        "expires_at": "2026-12-18T01:25:28.504330Z",
         "generation": 1,
-        "progress_at": "2026-12-17T23:54:12.506762Z",
+        "progress_at": "2026-12-17T23:55:28.504330Z",
         "worker": "V3"
       },
       "program": "weave",
@@ -38429,5 +38474,5 @@
       "target_task": "WEAVE-parity-exchange"
     }
   ],
-  "updated_at": "2026-12-17T23:54:12.506762Z"
+  "updated_at": "2026-12-17T23:55:28.504330Z"
 }
