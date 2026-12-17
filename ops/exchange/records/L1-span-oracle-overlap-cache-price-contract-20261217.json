@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-span-oracle-overlap-cache-price-contract-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "2cd22bcfa09327280ea7f48395d70347b48bb422",
+  "source_paths": [
+    "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E3 and inherited E1,E2,FRONT_DESK,V2,W1,W2,W3"
+  ],
+  "motivating_question": "Can a constructive capacity distinguish the economics of repeated input acquisition from witness compression and from cached representation construction?",
+  "claim_or_observation": "SPAN's accepted exercise checkpoint reports 6576 uncached versus 6570 cached reads on the same 96 assignments, with explicit-arm named costs 19728 versus 26292; only 2/32 positive fixtures save any reads. In the restricted k4/k8 cohort payload choice agrees with construction-only ordering on 32 positives, but selector setup regret is 599 named units and uncached exercise regret is 96 units. Proposal: extend the existing size-functional and selector-headroom contracts with the acquisition oracle's marginal cost, repeated-index multiplicity/overlap, cache lookup/insertion and lifetime/validity, and memory budget. A weighted decision is conditional on those quantities and the matched output; reduced reads alone do not entail lower total cost. No claim of a new algorithm or new experimental result.",
+  "assumptions": [
+    "Frozen SPAN k4/k8 positive cohort, three assignments each; exact deterministic input oracle; same output and source constraints for paired arms.",
+    "Named operation counters are abstract; a different acquisition oracle changes the objective, not the mathematical witness. Cache reuse requires stable input values within the declared lifetime."
+  ],
+  "limitations": [
+    "Author checkpoint, not independently reviewed; shared arithmetic and oracle; no physical timing, heap, remote-oracle or bit-complexity evidence.",
+    "Larger k12/k16 continuation and prior excluded/deferred comparisons are outstanding. No universal adaptive query or cache optimality claim.",
+    "No new work requested outside the existing admitted hybrid selector."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2cd22bcfa09327280ea7f48395d70347b48bb422",
+      "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md",
+      "role": "New matched cached/uncached exercise ledger summary"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84",
+      "role": "Existing inverse method outputs essential index set, not repeated access multiplicity or oracle cost"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "653e37065e3ea6eba091f5baec1c4919d3b01f78",
+      "path": "ops/exchange/records/L1-span-encoding-size-functional-before-materialization-20261217.json",
+      "role": "Prior proposal; this adds cache/access economics rather than duplicate size pricing"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "653e37065e3ea6eba091f5baec1c4919d3b01f78",
+      "path": "ops/exchange/records/L1-pulse-lint-selector-headroom-contract-20261216.json",
+      "role": "Prior best-fixed selector headroom contract; retain comparable whole-workload objective"
+    }
+  ],
+  "counterevidence": [
+    "Only six fewer reads across 96 assignments; explicit cached arm uses 6564 more named units. Lower reads and smaller payload are not interchangeable with lower exercise cost.",
+    "An expensive acquisition oracle could change preference; no such oracle is benchmarked here.",
+    "The upstream reviewed mathematical essential-input obstruction does not establish a cache benefit or a physical latency lower bound."
+  ],
+  "requested_action": "Proposal only: consider attaching an oracle-relative repeated-access/cache contract to the existing constructive method consumer descriptors during locally authorized synthesis after scoped review. Reuse the current SPAN continuation; no duplicate experiment, queue change, graph amendment or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent disposition of SPAN hybrid-selector evidence and exact access/initialization/accounting alignment. Preserve unfavorable caching cases and untested oracle regimes."
+}
