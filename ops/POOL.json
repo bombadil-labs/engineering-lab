@@ -9323,6 +9323,16 @@
       "task_id": "SPAN-quadratic-inverse-encoding",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T04:53:01.208114Z",
+      "id": "V3-REED-complete-326c3ff8",
+      "revision": 407,
+      "source_commit": "6a4a2be08fee2857a581ebb2e4b07e8305cd467d",
+      "source_path": "ops/commands/V3-REED-complete-326c3ff8.json",
+      "task_id": "review:REED-reciprocal-read-frontier",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -18107,6 +18117,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-REED-complete-326c3ff8": {
+      "command_blob": "ab11dec4f588478453e042a4fb46d271d7b275a3",
+      "fingerprint": "f9db678bbcfa8563177c9e411666f8f141ad8ced5411ae0e297634bddbf161df",
+      "id": "V3-REED-complete-326c3ff8",
+      "recorded_at": "2026-12-17T04:53:01.208114Z",
+      "response": {
+        "result_commit": "45daf55f407abf9979ad8385828b586eb994356d",
+        "status": "completed",
+        "task_id": "review:REED-reciprocal-read-frontier"
+      },
+      "revision": 407,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a4a2be08fee2857a581ebb2e4b07e8305cd467d",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-REED-pair-checkpoint-1a59b118": {
       "command_blob": "f580c1353279898ff4465aafed951a860e59ceaa",
       "fingerprint": "01f18ad2f0d098e7836665d20eeac22d322b07edcd672a2c585c065e42add3b2",
@@ -18390,7 +18416,7 @@
       "worker": "V3"
     }
   },
-  "revision": 406,
+  "revision": 407,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -32974,8 +33000,26 @@
     },
     {
       "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-REED-1a59b118",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/RECONSTRUCTION.md",
+              "commit": "105374004f0c17167d09d4bc5dab9c17bc58af07"
+            }
+          ],
+          "claimed_at": "2026-12-17T03:51:17.435933Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T04:53:01.208114Z",
+          "expires_at": "2026-12-17T05:22:51.384983Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T03:52:51.384983Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T04:53:01.208114Z",
       "contributors": [
         "E2",
         "V2",
@@ -32987,25 +33031,34 @@
       "generation": 1,
       "id": "review:REED-reciprocal-read-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-REED-1a59b118",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/RECONSTRUCTION.md",
-            "commit": "105374004f0c17167d09d4bc5dab9c17bc58af07"
-          }
-        ],
-        "claimed_at": "2026-12-17T03:51:17.435933Z",
-        "expires_at": "2026-12-17T05:22:51.384983Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T03:52:51.384983Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "reed",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T04:53:01.208114Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "45daf55f407abf9979ad8385828b586eb994356d",
+        "contributors": [
+          "E2",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "No independent timing, RSS or magnitude optimization. Ledger sample counts reconciled without independent repetition of every sample. 75 feasible cost comparisons incomplete.",
+        "outcome": "Classification and width certificates supported. Exact acquisition costs qualified by counter version.",
+        "report_path": "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/REPORT.md",
+        "result_path": "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/RESULT.json",
+        "retry_condition": "A fresh authorization and uniform counter definition would be needed to extend the unfinished comparison.",
+        "summary": "All 256 exact-field flags and seven contiguous minimum widths supported. All uniform-input crossover counts survive a common preflight convention.",
+        "verdict": "narrowed",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
@@ -33045,7 +33098,38 @@
         "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/RESULT.json"
       ],
       "target_task": "SPAN-quadratic-inverse-encoding"
+    },
+    {
+      "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T04:53:01.208114Z",
+      "generation": 0,
+      "id": "synthesis:review:REED-reciprocal-read-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "reed",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "45daf55f407abf9979ad8385828b586eb994356d",
+      "target_paths": [
+        "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/REPORT.md",
+        "ops/runs/review:REED-reciprocal-read-frontier/V3-REED-1a59b118/RESULT.json"
+      ],
+      "target_task": "review:REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T04:42:54.720170Z"
+  "updated_at": "2026-12-17T04:53:01.208114Z"
 }
