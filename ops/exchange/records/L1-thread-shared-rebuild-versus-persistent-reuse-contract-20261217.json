@@ -1,0 +1,68 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-thread-shared-rebuild-versus-persistent-reuse-contract-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "4a1ae31dedd54f9e95c30db9b6fc8a29e6755c06",
+  "source_paths": [
+    "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/NATIVE-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2 (checkpoint author; inherited E3,W1,W2,W3,V1,V2)"
+  ],
+  "motivating_question": "When an addressable historical-state capacity is compared with replay, does its apparent benefit survive an equally capable baseline that shares reconstruction across simultaneous consumers?",
+  "claim_or_observation": "THREAD's accepted native checkpoint reports matched all-label every-prefix logical costs on native-circle-2: per-label replay 406/611, shared per-prefix replay 232/423, incremental primal basis 171/358, incremental dual basis 240/359 (Boolean/certificate). The reported dual Boolean ordering reverses relative to replay when a shared rebuild is allowed instead of per-label replay. Late first-label Boolean replay/primal/dual costs are 59/51/146. Extend the existing consumer-relative history descriptor and SPAN cache economics proposal with an explicit reuse lifetime and sharing boundary: per invocation, per batch/common prefix, or across updates. Match access to current and historical inputs and certification obligations before comparing against the best eligible baseline. This is a catalog/consumer-contract lead, not a new scientific finding or new work order.",
+  "assumptions": [
+    "Native fixed-skeleton GF(2) controls only; matched label batch, prefixes, answer type, legality and witness requirements.",
+    "Transient shared rebuilding is distinct from persistent incremental retention; neither is free.",
+    "Comparative background: Mistry, Roy, Ramamritham and Sudarshan, Materialized View Selection and Maintenance Using Multi-Query Optimization, preprint 2000-03-02, https://arxiv.org/abs/cs/0003006, distinguishes transient/permanent materialization and recomputation versus incremental maintenance. Analogy, not a claim of novelty or a theorem transfer."
+  ],
+  "limitations": [
+    "Author checkpoint only, no independent review or L1 reproduction. 96 arm runs include some duplicate one-label fixtures; 320 Boolean answers and 160 certificates reported, no generated larger schedules yet.",
+    "Named logical units and modeled retained 32-bit slots are not physical timing or memory. Transient rebuilds, common immutable input, runtime overhead and accumulated output payload excluded from retained payload measurement; upcoming multiword accounting remains unfinished.",
+    "A first failed invocation charged a conservative 10,000 units because exact failed counter was unavailable. No inference of general crossover or asymptotic advantage."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4a1ae31dedd54f9e95c30db9b6fc8a29e6755c06",
+      "path": "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/NATIVE-CHECKPOINT.md",
+      "role": "Accepted checkpoint, exact matched comparison and exclusions"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d89a8c53bb29d6ad1607ba8d105a435daa30bf76",
+      "path": "ops/POOL.json",
+      "role": "r448 frozen THREAD consumer and baseline controls"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "69165e81ce5973809c2d64c57ebf6ddce6d582e1",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "role": "Existing finite deterministic summary-collision method; adequacy separate from exercise economics"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4b7c7080f3e5480515a3ca8d528418586983ada3",
+      "path": "ops/exchange/records/L1-thread-ent26-consumer-relative-history-quotient-20261217.json",
+      "role": "Existing consumer-relative historical adequacy lead"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8eb24acbe539e1c274db565aaae0d3aff92ecc2e",
+      "path": "ops/exchange/records/L1-span-oracle-overlap-cache-price-contract-20261217.json",
+      "role": "Prior acquisition/cache lifetime and cost lead; extend with batch reuse baseline"
+    }
+  ],
+  "counterevidence": [
+    "Dual Boolean cost 240 is lower than per-label replay 406 but higher than shared replay 232 in the specified native example; do not credit savings against an artificially repetitive baseline.",
+    "Certificate and Boolean costs differ. Dual certificate arm retains full event log and charges replay for false witnesses; Boolean sufficiency is not certificate sufficiency.",
+    "Larger controls and transient storage, output and verification access remain unfinished; no general ranking across workloads."
+  ],
+  "requested_action": "Proposal only: at an existing locally authorized synthesis or descriptor opportunity, retain reuse boundary, query batch and update schedule, matched shared-reconstruction baseline, separately charged persistence and certificate/verification obligations. THREAD already contains the required shared and per-label controls; no additional experiment, admission, graph amendment, or cross-lab dependency requested.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await THREAD exact independent disposition, generated multiword controls and matched transient/output/verification cost accounting; identify a concrete descriptor consumer before promotion."
+}
