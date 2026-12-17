@@ -9026,6 +9026,16 @@
       "task_id": "review:MIRROR-locality-amortization-frontier",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T02:23:32.671625Z",
+      "id": "E2-checkpoint-REED-third-windows-r394-20261217",
+      "revision": 395,
+      "source_commit": "5fb2ff26032a8872f204ee704901baf612c69b44",
+      "source_path": "ops/commands/E2-checkpoint-REED-third-windows-r394-20261217.json",
+      "task_id": "REED-reciprocal-read-frontier",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -11257,6 +11267,47 @@
       "revision": 391,
       "schema": "engineering-receipt-v1",
       "source_commit": "11315a8d003fa0d3be8f7f9525d8fc58fddcbe55",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-REED-third-windows-r394-20261217": {
+      "command_blob": "347f9930a761a7c9bb0697203c5eb0256593d38f",
+      "fingerprint": "b46486f2dc93649450fcdaf93d79cd9fff238ca4415f00eed4ea9d5cdba907d6",
+      "id": "E2-checkpoint-REED-third-windows-r394-20261217",
+      "recorded_at": "2026-12-17T02:23:32.671625Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-REED-r383-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/CLASSIFICATION-CHECKPOINT.md",
+              "commit": "bcd5e289f5f5066558fcf424a9125c30ad598061"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/WINDOW-CHECKPOINT.md",
+              "commit": "d5614d287b14fc3b9e9c35885947d61a7746a28b"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/NEXT-WINDOW-CHECKPOINT.md",
+              "commit": "fa9d1dfe284afffa8283636884cc14b39fe2447b"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/THIRD-WINDOW-CHECKPOINT.md",
+              "commit": "1bca62d25232a44e919a09170d031079a50ce6e7"
+            }
+          ],
+          "claimed_at": "2026-12-16T23:25:21.449495Z",
+          "expires_at": "2026-12-17T03:53:32.671625Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T02:23:32.671625Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "REED-reciprocal-read-frontier"
+      },
+      "revision": 395,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5fb2ff26032a8872f204ee704901baf612c69b44",
       "status": "accepted",
       "worker": "E2"
     },
@@ -17783,7 +17834,7 @@
       "worker": "V3"
     }
   },
-  "revision": 394,
+  "revision": 395,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31841,12 +31892,16 @@
           {
             "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/NEXT-WINDOW-CHECKPOINT.md",
             "commit": "fa9d1dfe284afffa8283636884cc14b39fe2447b"
+          },
+          {
+            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/THIRD-WINDOW-CHECKPOINT.md",
+            "commit": "1bca62d25232a44e919a09170d031079a50ce6e7"
           }
         ],
         "claimed_at": "2026-12-16T23:25:21.449495Z",
-        "expires_at": "2026-12-17T02:53:35.687227Z",
+        "expires_at": "2026-12-17T03:53:32.671625Z",
         "generation": 1,
-        "progress_at": "2026-12-17T01:23:35.687227Z",
+        "progress_at": "2026-12-17T02:23:32.671625Z",
         "worker": "E2"
       },
       "program": "reed",
@@ -32023,5 +32078,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T02:19:25.264268Z"
+  "updated_at": "2026-12-17T02:23:32.671625Z"
 }
