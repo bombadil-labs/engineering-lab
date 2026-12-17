@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T16:41:55.633343Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 440
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5c92e56315f7d5a783e6fe4fa4a20949635c2873/ops/POOL.json)
+Observed: 2026-12-17T16:43:02.668366Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 440
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d6a9a1f41382239279077ecd6ec0d5fdc7924f01/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
