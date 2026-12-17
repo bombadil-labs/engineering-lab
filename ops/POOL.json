@@ -10058,6 +10058,16 @@
       "task_id": "THREAD-label-survival",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T17:39:02.296249Z",
+      "id": "V2-complete-CADENCE-switch-r445-20261217",
+      "revision": 446,
+      "source_commit": "e3e2fe363b8c64c086f9f9c58da2b9b026e88bfe",
+      "source_path": "ops/commands/V2-complete-CADENCE-switch-r445-20261217.json",
+      "task_id": "review:CADENCE-clock-switching-economics",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -18716,6 +18726,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-CADENCE-switch-r445-20261217": {
+      "command_blob": "c2a600d11cf98cef093014c3beb6d1033e603c19",
+      "fingerprint": "928d15be044e243356f8c7ed1d7f904e4bf85b32c89ac0659170cc15faaf36a1",
+      "id": "V2-complete-CADENCE-switch-r445-20261217",
+      "recorded_at": "2026-12-17T17:39:02.296249Z",
+      "response": {
+        "result_commit": "a77aab7d29a3e464acde4618fa5fe6828337b360",
+        "status": "completed",
+        "task_id": "review:CADENCE-clock-switching-economics"
+      },
+      "revision": 446,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e3e2fe363b8c64c086f9f9c58da2b9b026e88bfe",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-FACET-augmentation-r279-20261216": {
       "command_blob": "3cfefc6ac7844fd1888ab8d4f5bcee05ec264ca1",
       "fingerprint": "b22e3814da3cf8666ae220de4caf42a86ae822461567711298a83e68eb59cf00",
@@ -20102,7 +20128,7 @@
       "worker": "V3"
     }
   },
-  "revision": 445,
+  "revision": 446,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35771,8 +35797,26 @@
     },
     {
       "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-CADENCE-switch-r437-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/RECONSTRUCTION.md",
+              "commit": "c8e453248dad204a2464eb052e470ba20e424312"
+            }
+          ],
+          "claimed_at": "2026-12-17T16:35:05.400119Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T17:39:02.296249Z",
+          "expires_at": "2026-12-17T18:08:28.020866Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T16:38:28.020866Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-17T17:39:02.296249Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -35788,25 +35832,38 @@
       "generation": 1,
       "id": "review:CADENCE-clock-switching-economics",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-CADENCE-switch-r437-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/RECONSTRUCTION.md",
-            "commit": "c8e453248dad204a2464eb052e470ba20e424312"
-          }
-        ],
-        "claimed_at": "2026-12-17T16:35:05.400119Z",
-        "expires_at": "2026-12-17T18:08:28.020866Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T16:38:28.020866Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "cadence",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T17:39:02.296249Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "a77aab7d29a3e464acde4618fa5fe6828337b360",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "VISITOR-clocklstm26-20261213-81b463",
+          "W1",
+          "W2"
+        ],
+        "decision_changed": "",
+        "limitations": "Narrowed to frozen completed prefix, exact endpoints, analytic controls and ledger reaggregation. Not independent primitive meter replay or exhaustive per-block observation; prior independent block checks used different B fixture. 667 rows unfinished including partial, 160 duplicates; noncommuting output-step workload and original compiler debt separate. Native diagonal also requires alphabet legality. No physical runtime, RSS, arbitrary singular dynamics, global optimum, or adaptive selector claim.",
+        "outcome": "stopped-prefix exactness and economic reversal supported with explicit scope",
+        "report_path": "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/REPORT.md",
+        "result_path": "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/RESULT.json",
+        "retry_condition": "Only separately authorized new budget and admission may resume incomplete source cursor or test adaptive dispatch; preserve failed and partial charges.",
+        "summary": "Independent integer-matrix endpoint oracle matches all 373 completed rows and 4476 recorded finals; 4476 arm meter sums and 1920 scalar warm model entries reconcile. Source-coupled rank/conjugacy and scalar alias independently verified. Constant warm 18/30 full-direct wins vs powered reverse to 0/23 alternating; all full arms lose to fine/powered in both modes for alternating cohort. Cumulative named operation cap sums to 10M including failed and partial costs.",
+        "verdict": "narrowed",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "937fc49d4a6df1deb8a101a01fe954599bc74af5",
@@ -36011,7 +36068,42 @@
         "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md",
         "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "VISITOR-clocklstm26-20261213-81b463",
+        "W1",
+        "W2"
+      ],
+      "created_at": "2026-12-17T17:39:02.296249Z",
+      "generation": 0,
+      "id": "synthesis:review:CADENCE-clock-switching-economics",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "cadence",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "a77aab7d29a3e464acde4618fa5fe6828337b360",
+      "target_paths": [
+        "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/REPORT.md",
+        "ops/runs/review:CADENCE-clock-switching-economics/V2-CADENCE-switch-r437-20261217/RESULT.json"
+      ],
+      "target_task": "review:CADENCE-clock-switching-economics"
     }
   ],
-  "updated_at": "2026-12-17T17:25:02.791581Z"
+  "updated_at": "2026-12-17T17:39:02.296249Z"
 }
