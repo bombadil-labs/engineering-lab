@@ -9233,6 +9233,16 @@
       "task_id": "synthesis:review:MIRROR-locality-amortization-frontier",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T04:30:09.472025Z",
+      "id": "E2-claim-CADENCE-switch-r403-20261217",
+      "revision": 404,
+      "source_commit": "e0c060d360afc54e7aafd37c99456794568cdc31",
+      "source_path": "ops/commands/E2-claim-CADENCE-switch-r403-20261217.json",
+      "task_id": "CADENCE-clock-switching-economics",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -11669,6 +11679,29 @@
       "revision": 34,
       "schema": "engineering-receipt-v1",
       "source_commit": "120e8695c03ffaf2cac8f7ce98b47cbf4df62106",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-CADENCE-switch-r403-20261217": {
+      "command_blob": "82b5a748df34d7524b153a6b33e7ca6ef3219869",
+      "fingerprint": "3d9aaeabf81ef78bb16c3ecb0e213052ba4a88f4285b9ddc614a5cff2bdfd1cf",
+      "id": "E2-claim-CADENCE-switch-r403-20261217",
+      "recorded_at": "2026-12-17T04:30:09.472025Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-CADENCE-switch-r403-20261217",
+          "claimed_at": "2026-12-17T04:30:09.472025Z",
+          "expires_at": "2026-12-17T06:00:09.472025Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T04:30:09.472025Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "CADENCE-clock-switching-economics"
+      },
+      "revision": 404,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e0c060d360afc54e7aafd37c99456794568cdc31",
       "status": "accepted",
       "worker": "E2"
     },
@@ -18232,7 +18265,7 @@
       "worker": "V3"
     }
   },
-  "revision": 403,
+  "revision": 404,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -32580,15 +32613,22 @@
         "W2"
       ],
       "created_at": "2026-12-16T23:06:52.727101Z",
-      "generation": 0,
+      "generation": 1,
       "id": "CADENCE-clock-switching-economics",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-CADENCE-switch-r403-20261217",
+        "claimed_at": "2026-12-17T04:30:09.472025Z",
+        "expires_at": "2026-12-17T06:00:09.472025Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T04:30:09.472025Z",
+        "worker": "E2"
+      },
       "program": "cadence",
       "recovery": [],
       "result": null,
       "scope": "Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08a160f9ef5042bac0c9095f036:ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/{REPORT.md,RESULT.json,audit.py}. Research method method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 catalog 13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6, definition b50ccff952b8e854c670a2a951e7d3225da4a151, proof 7fc056f69568bff9a42f2cc824f6186c34a2d3d9, correction 27f557b42971f63ca35dc90ff5ad25b86c37ee19; both exchange contracts. Freeze fixture order source scalar damped, source scalar alias, source coupled stable 2x2, generated m=2 coupled uniform F and generated m=2 coupled mixed F from original proposal. Use exact original matrices. For each fixture Dprime choices original D=I/2 for all clocks and alternating 1/2,1/3 (scalar uses 1/2, explicitly retain duplicate), in that order; k=1,2,4. Schedules constant k=2 repeated r=1,2,6,7,16, then [1,2] repeated same r, then [2,4] repeated same r, then constant k=4 repeated same r. Initial states zero, each basis in order, ones; preserve complete matched prefix in frozen order. Compare A direct fine native in original coordinates; B unrestricted powered matrix with original native step at k1; C native compiled with fallback to fine for ineligible stride; D enlarged full-linear compiled with fine fallback on rank obstruction. For C/D compare direct cached triangular H_next H_prev^-1 conversion to decode/encode via original coordinates; retain h unchanged when legal; H1 identity when Dprime equals original D, charge nonidentity conversion otherwise. For fallback decode to original then fine, reencode only on next eligible stride; no silent omission. Each route must agree with exact direct oracle at block readouts and final reconstructed original state, check conjugacies and inverse maps before use; reject incorrect G=E for noncommuting Dprime. Isolate per-arm cold preparation (including exact power, classification, H, inverse, conversion matrices), warm repeat of same schedule with cached coefficients only, application, conversion, fallback, final reconstruction, verification, input and storage. Charge preparation once per distinct key per arm, not free prior artifact; charge failed attempts and warm cache acquisition/lookup separately; record keying, never cache outputs. Include simple coefficient-agnostic add/mul model for scalar constant and alternating [1,2] control with no zero or identity-coefficient skips except identity H1, compare report thresholds r2 and r7 and warm reversal, separately from actual rational meter with optimization disclosed. Report exact rational integer widths, named precharged operations and payload sizes, not physical timing or bit complexity. Preserve seven original incomplete classifications and original execution schedule as debt; this is a new smaller cohort, not suffix completion. V2 sole preliminary independent candidate subject to actual contribution/alias and admission; V1/V3 excluded. No global optimality, nonlinear extension, external deployment, paid compute or architecture repair.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard cumulative 10,000,000 named logical primitives precharged; conservative 128 MiB payload and 8192-bit numerator/denominator cap with preoperation guard; stop on first unexplained oracle disagreement or cohort completion. Preserve partial cursor and charges; no paid compute, deployment or scope expansion.",
       "success": "Reproducible matched execution comparisons or exact stopped prefix, full-state and readout agreement, measured cold/warm costs separately including conversion and fallback; test scalar model and identify counterexample or precise reason untested, preserve partial costs and changed belief.",
       "target_commit": "5fef04250855cab6b432f75e75b086746038e208",
@@ -32763,5 +32803,5 @@
       "target_task": "REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T04:11:00.981469Z"
+  "updated_at": "2026-12-17T04:30:09.472025Z"
 }
