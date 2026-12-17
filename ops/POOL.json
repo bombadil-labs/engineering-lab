@@ -10508,6 +10508,16 @@
       "task_id": "WEAVE-parity-exchange",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T21:48:23.029167Z",
+      "id": "V3-THREAD-complete-4715e7fb",
+      "revision": 467,
+      "source_commit": "9748f8d419f09eabfdc3afb753b638830817c72b",
+      "source_path": "ops/commands/V3-THREAD-complete-4715e7fb.json",
+      "task_id": "review:THREAD-label-survival",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -20873,6 +20883,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-THREAD-complete-4715e7fb": {
+      "command_blob": "e6acbb923fe1c4165e5a11bda168bb6c0b5c4090",
+      "fingerprint": "c396eae271c5d0f4b23649f8dc78874047c6d74527b1264ec4eb83cdd5711b8c",
+      "id": "V3-THREAD-complete-4715e7fb",
+      "recorded_at": "2026-12-17T21:48:23.029167Z",
+      "response": {
+        "result_commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
+        "status": "completed",
+        "task_id": "review:THREAD-label-survival"
+      },
+      "revision": 467,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9748f8d419f09eabfdc3afb753b638830817c72b",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-TRUSS-d8453480-checkpoint": {
       "command_blob": "75fad6ad72ca9252bd83bddc6ef1a0af6deeeb43",
       "fingerprint": "cf4e4f23afafbad93b9d81b39324b0856b6f107b933cdebd86a058177c3d7204",
@@ -21059,7 +21085,7 @@
       "worker": "V3"
     }
   },
-  "revision": 466,
+  "revision": 467,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37407,8 +37433,26 @@
     },
     {
       "ambition": "Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification of that promise.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-THREAD-a630ea02",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RECONSTRUCTION.md",
+              "commit": "c6042c76be245bb05a65a6d38e69390e8f06883d"
+            }
+          ],
+          "claimed_at": "2026-12-17T20:45:37.686906Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T21:48:23.029167Z",
+          "expires_at": "2026-12-17T22:17:27.421756Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T20:47:27.421756Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-17T21:48:23.029167Z",
       "contributors": [
         "E2",
         "E3",
@@ -37422,25 +37466,36 @@
       "generation": 1,
       "id": "review:THREAD-label-survival",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-THREAD-a630ea02",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RECONSTRUCTION.md",
-            "commit": "c6042c76be245bb05a65a6d38e69390e8f06883d"
-          }
-        ],
-        "claimed_at": "2026-12-17T20:45:37.686906Z",
-        "expires_at": "2026-12-17T22:17:27.421756Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T20:47:27.421756Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "thread",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T21:48:23.029167Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Bounded stopped cohort, fixtures through 27 edges. Headline exposed before reconstruction. Counters reconciled, not per-instruction replay; physical costs, c4 incomplete arm and c8/c16 unverified.",
+        "outcome": "scoped-independent-review-complete",
+        "report_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+        "result_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent direct-sum enumeration matched all 26,170 retained Boolean outputs; all 10,940 retained primal/dual certificates verified across 227 completed arm runs. Dense c4 block dual is cheaper for Boolean and dearer for certificates at the frozen tariff.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "adae9219d539808b120986b674675636715d6a73",
@@ -37647,7 +37702,40 @@
       "target_paths": [
         "ops/commands/E3-propose-WEAVE-parity-exchange-r465-20261217.json"
       ]
+    },
+    {
+      "ambition": "Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification of that promise.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T21:48:23.029167Z",
+      "generation": 0,
+      "id": "synthesis:review:THREAD-label-survival",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "thread",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
+      "target_paths": [
+        "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+        "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RESULT.json"
+      ],
+      "target_task": "review:THREAD-label-survival"
     }
   ],
-  "updated_at": "2026-12-17T21:42:28.679265Z"
+  "updated_at": "2026-12-17T21:48:23.029167Z"
 }
