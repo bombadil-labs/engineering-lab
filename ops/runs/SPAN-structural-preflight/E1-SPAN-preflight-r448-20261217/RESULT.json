@@ -1,0 +1,137 @@
+{
+  "task_id": "SPAN-structural-preflight",
+  "attempt_id": "E1-SPAN-preflight-r448-20261217",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "FRONT_DESK",
+    "V2",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "6/6 small controls and 6/6 k16 r0 rows exact; 96 evaluator arms and 24 direct DE/ED assignments; no phase bound underestimate. Five of six large rows newly admitted at equal remaining budget. Stop at first r1 positive: 2097240 remaining-phase guard vs 1018254 left after charged preflight. Cache saves zero reads and adds 393312 named units over all positives.",
+  "limitations": "Frozen 6 k4 and 6 k16 r0 rows only, 6 r1 rows unexecuted including partially preflighted first; old deferrals and other comparison debts retained. Exact named charges under specified convention, not runtime, heap, arbitrary input or bit complexity. Shared author algebra, no independent review; prior prefix output transcribed, suffix machine serialized; underlying Research proofs inherited not reread.",
+  "outcome": "resource-guard-stopped-bounded-comparison",
+  "evidence_class": "Executed exact finite author evidence with phase-wise named accounting",
+  "commands_executed": [
+    "Prior accepted six k4 controls and first four k16 r0 rows preserved.",
+    "Executed inspected modified run once in V8 on exact pinned inputs; frozen suffix and preflight stop; no separate CLI invocation."
+  ],
+  "replay_paths": [
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/CONTROL-CHECKPOINT.md",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-controls.cjs",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-controls.json",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-prefix.cjs",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-prefix.json",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-suffix.cjs",
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-suffix.json"
+  ],
+  "resource_cost": "8981746/10000000 cumulative named units, 2359501 new incl 37 deferred preflight; 1018254 remaining; no paid compute.",
+  "counterevidence": [
+    "Six r1 rows remain unexecuted; first preflight guard blocks, not impossibility evidence.",
+    "Same-center cancellation still leaves overly conservative peeling bound.",
+    "Shifted positive uses 256590 vs 30 bytes but compact exercise adds named interval overhead.",
+    "Cache zero read savings here; earlier wider population had nine saved reads."
+  ],
+  "changed_belief": "Structural cost certificates make previously deferred finite computation admissible including shifted controls, but cumulative budget remains binding and payload price does not determine execution charge.",
+  "next_test": "Independent exact-prefix review (V1 preliminary candidate, verify actual overlap); then separately admitted cancellation-aware peeling cost or observation-overlap price test, not automatic restart.",
+  "source_pins": {
+    "canonical": "48c68e860ac82a582fd30a73e5d9efc5673eafd4",
+    "synthesis": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+    "review": "49853bc750892baa1d257382607075f8547fde26",
+    "large": "cb810d1238cbc54fc7eb33c9fb4b6e4e7bd5aeee",
+    "price_and_late": "c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18",
+    "early": "2cd22bcfa09327280ea7f48395d70347b48bb422",
+    "controls": "088192c8126a7cba7a14c2a6ac71d5242ecd363f",
+    "prefix": "2e7f8c95884a796f5427cf33af9f1771d4d32907",
+    "suffix_source": "59273e0a349bb389d2a35dded6b15fb9d17d579a",
+    "suffix_output": "4981cd8a2163eafa29695f712437b89dc249d525"
+  },
+  "research_method_refs": [
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84",
+      "relationship": "Inherited finite quadratic peeling; no resource bound theorem"
+    }
+  ],
+  "capability_updates": [
+    {
+      "id": "SPAN-structural-preflight",
+      "desired_capability": "Predict bounded named phase cost before explicit witness expansion and safely admit affordable exact computations.",
+      "representations": [
+        "Raw target ANF",
+        "Canonical center/parity endpoint intervals",
+        "Phase cost certificate",
+        "Explicit pair array"
+      ],
+      "operations": [
+        "Charged deterministic sort",
+        "Interval cardinality",
+        "Chain potential guard",
+        "Phase meter",
+        "Oracle exercise"
+      ],
+      "substrate": "Rule 90 finite-local quadratic inverse over full two-sided binary shift",
+      "observation_control": "Six small and six large frozen rows, exact ANF plus four evaluator arms and three deterministic assignments per positive",
+      "performance": "5/6 large new admissions at equal remaining budget; zero phase underestimates; 96 arm comparisons; shifted positive compact 30 vs 256590 bytes; zero cache read savings",
+      "precision_resources": "8981746/10000000 named units incl stopped preflight; old modeled memory guard separate",
+      "dependencies": [
+        "Verified canonical counts",
+        "Deterministic charged sorts",
+        "Exact finite quadratic peeling",
+        "Separate phase meter"
+      ],
+      "demonstrations": [
+        "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/REPORT.md",
+        "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-suffix.cjs",
+        "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/preflight-k16-suffix.json",
+        "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md",
+        "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/CONTROL-CHECKPOINT.md"
+      ],
+      "failure_modes": [
+        "Treating compactness as execution economy",
+        "Overly conservative cancellation bound",
+        "Unverified counts or unmetered preparation",
+        "Confusing budget stop with impossibility"
+      ],
+      "obstacles": [
+        "First r1 remaining guard 2097240 exceeds 1018254 available; review pending"
+      ],
+      "retry_conditions": [
+        "Independent review and separately admitted tighter safe guard or priced observation model; preserve frozen cursor/debt"
+      ],
+      "research_method_refs": [
+        {
+          "repository": "bombadil-labs/research-lab",
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84",
+          "relationship": "Inherited finite quadratic peeling; no resource bound theorem"
+        }
+      ],
+      "limitations": "Frozen 6 k4 and 6 k16 r0 rows only, 6 r1 rows unexecuted including partially preflighted first; old deferrals and other comparison debts retained. Exact named charges under specified convention, not runtime, heap, arbitrary input or bit complexity. Shared author algebra, no independent review; prior prefix output transcribed, suffix machine serialized; underlying Research proofs inherited not reread."
+    }
+  ],
+  "cross_lab_leads": [
+    {
+      "method": {
+        "repository": "bombadil-labs/research-lab",
+        "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84",
+        "relationship": "Inherited finite quadratic peeling; no resource bound theorem"
+      },
+      "claim": "Certified structural counts can enable new finite admission decisions without materializing the witness; cancellation suggests sharper phase-specific price certificates.",
+      "disposition": "Executed author evidence on frozen rows only; lead pending independent review."
+    }
+  ]
+}
