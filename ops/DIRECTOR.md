@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T21:22:15.709237Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 463
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/63624190701ff5c5be7f44c87a127cf20ca714e1/ops/POOL.json)
+Observed: 2026-12-17T21:25:36.307748Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 464
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/53736752968ebe0ca1be57505ca2440355d7b22c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,7 +11,7 @@ Observed: 2026-12-17T21:22:15.709237Z · trusted main f31a654414f57c1e18659fa218
 | review:REED-magnitude-width-frontier | ready / 14h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:THREAD-label-survival | running / 0h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | GLASS-root-free-chart | running / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88c |
-| synthesis:review:SPAN-structural-preflight | ready / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:SPAN-structural-preflight | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -41,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 168, 'complete': 156, 'propose': 24, 'recover': 9, 'checkpoint': 105, 'recover_complete': 1}.
+Accepted command counts: {'claim': 169, 'complete': 156, 'propose': 24, 'recover': 9, 'checkpoint': 105, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 17, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
