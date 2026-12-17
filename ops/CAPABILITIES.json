@@ -5488,5 +5488,70 @@
     "source_commit": "c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18",
     "source_task": "SPAN-payload-aware-hybrid-selector",
     "substrate": "Full two-sided binary shift, Rule 90, exact GF2 quadratic discrepancy"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-retry-r435-20261217/REPORT.md",
+      "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-retry-r435-20261217/coupled-alternating.js",
+      "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-retry-r435-20261217/coupled-alternating.json",
+      "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/COUPLED-PREFIX-CHECKPOINT.md",
+      "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-SUFFIX-CHECKPOINT.md"
+    ],
+    "dependencies": [
+      "invertible Q",
+      "legal diagonal E for native",
+      "corrected G=Dprime^-1 E Dprime",
+      "clock/frame cache key"
+    ],
+    "desired_capability": "Exact fixed-readout coarse-clock execution with priced representation switching",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "rank obstruction",
+      "noncommuting wrong G",
+      "transport cost erases per-step gain",
+      "fallback overhead",
+      "direct cache overhead with identity frame"
+    ],
+    "id": "CADENCE-fixed-readout-clock",
+    "limitations": "373/1040 frozen rows completed, including 160 mathematically identical duplicate controls; 667 unfinished incl partial. Noncommuting Dprime and remaining coupled clocks/fixtures not reached. Original seven compiler rows and all original execution schedules separate debt. Shared arithmetic, no independent review or separate Node CLI. Different scalar/coupled meters, modeled payload not RSS, no physical timing or global optimum.",
+    "observation_control": "full-state reconstruction and exact block readout; original independent compiler review separate",
+    "obstacles": [
+      "667 unfinished frozen rows",
+      "independent review",
+      "original compiler debt"
+    ],
+    "operations": [
+      "exact power",
+      "rank certificate",
+      "conjugacy",
+      "direct cached transition",
+      "decode/encode",
+      "fine fallback"
+    ],
+    "performance": "373 rows; coupled constant warm full-direct beats powered 18/30; alternating loses 23/23 to fine and powered in cold/warm; scalar [2,4] direct warm beats decode 20/20 but powered 0/20",
+    "precision_resources": "10M cumulative logical cap, 197-bit normalized peak; payload proxy; no timing",
+    "representations": [
+      "fine native",
+      "powered matrix",
+      "native diagonal retention",
+      "full linear retention",
+      "fixed-h triangular frame"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Corrected fixed-readout exact cell-first realization; economic comparisons are new author evidence.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969"
+      }
+    ],
+    "retry_conditions": [
+      "Independent scoped review first (V2 preliminary only); fresh authorized bounded budget and admission needed for incomplete row and remaining cohort. Retain partial charges and earlier failures; no automatic rerun."
+    ],
+    "review_verdict": null,
+    "source_commit": "937fc49d4a6df1deb8a101a01fe954599bc74af5",
+    "source_task": "CADENCE-clock-switching-economics",
+    "substrate": "finite rational linear cell-first maps, fixed h, equal dimension"
   }
 ]
