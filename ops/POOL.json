@@ -9414,6 +9414,16 @@
       "task_id": "CADENCE-clock-switching-economics",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T05:33:43.450916Z",
+      "id": "V2-claim-SPAN-r410-20261217",
+      "revision": 411,
+      "source_commit": "d1e24b5a42397b81881414418e97c59d6b885956",
+      "source_path": "ops/commands/V2-claim-SPAN-r410-20261217.json",
+      "task_id": "review:SPAN-quadratic-inverse-encoding",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -17196,6 +17206,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-SPAN-r410-20261217": {
+      "command_blob": "5e59d83dd08f456be7d3edc8ab1027a9064f6d7d",
+      "fingerprint": "67c547c0acd4cfebcdf96943fa5419248a087f3fcf5aacddba0285620bc30d8e",
+      "id": "V2-claim-SPAN-r410-20261217",
+      "recorded_at": "2026-12-17T05:33:43.450916Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-SPAN-r410-20261217",
+          "claimed_at": "2026-12-17T05:33:43.450916Z",
+          "expires_at": "2026-12-17T07:03:43.450916Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:33:43.450916Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 411,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d1e24b5a42397b81881414418e97c59d6b885956",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-SPLICE-reentry-r200-20261215": {
       "command_blob": "00dc8f2979050e4869e53e4a546a5ff2bbdbc472",
       "fingerprint": "0111c06ce288111987082178c6ccacb8e498dad86194c64d4036e40130bbcb6a",
@@ -18569,7 +18602,7 @@
       "worker": "V3"
     }
   },
-  "revision": 410,
+  "revision": 411,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33238,15 +33271,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T04:42:54.720170Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:SPAN-quadratic-inverse-encoding",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-SPAN-r410-20261217",
+        "claimed_at": "2026-12-17T05:33:43.450916Z",
+        "expires_at": "2026-12-17T07:03:43.450916Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T05:33:43.450916Z",
+        "worker": "V2"
+      },
       "program": "span",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
@@ -33402,5 +33442,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T05:30:27.959318Z"
+  "updated_at": "2026-12-17T05:33:43.450916Z"
 }
