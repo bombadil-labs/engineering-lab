@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T03:17:28.014724Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 397
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/607c61fedaabefb40fb63f14d12f771b9b6a0341/ops/POOL.json)
+Observed: 2026-12-17T03:21:05.418172Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 397
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/aecf689517e13f76d065acd56f3f6254e027886b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 60h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 61h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SPAN-quadratic-inverse-encoding | running / 5h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact defini |
 | review:ANCHOR-stationary-retraction | ready / 5h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | REED-reciprocal-read-frontier | running / 4h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Research catalog bombadil-labs/research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b; exact definition d135903c864659e5b5fdf23fbf5fdeee288cf8ca |
