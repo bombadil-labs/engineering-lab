@@ -10038,6 +10038,16 @@
       "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T17:21:32.109904Z",
+      "id": "E2-claim-THREAD-r443-20261217",
+      "revision": 444,
+      "source_commit": "c98de8131f0a6108e9141b475c195cd0a766ed20",
+      "source_path": "ops/commands/E2-claim-THREAD-r443-20261217.json",
+      "task_id": "THREAD-label-survival",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -13573,6 +13583,29 @@
       "revision": 214,
       "schema": "engineering-receipt-v1",
       "source_commit": "e559c1e9e68869e43c503faca421dd0f7504fb3b",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-THREAD-r443-20261217": {
+      "command_blob": "4ab27f82a4aef25cc76e5bcc9126a70f43e36f42",
+      "fingerprint": "bb69e5837dfe00274a5db2be4c547a48ec8827feeeee6a543e125954a1848348",
+      "id": "E2-claim-THREAD-r443-20261217",
+      "recorded_at": "2026-12-17T17:21:32.109904Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-THREAD-survival-r443-20261217",
+          "claimed_at": "2026-12-17T17:21:32.109904Z",
+          "expires_at": "2026-12-17T18:51:32.109904Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T17:21:32.109904Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "THREAD-label-survival"
+      },
+      "revision": 444,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c98de8131f0a6108e9141b475c195cd0a766ed20",
       "status": "accepted",
       "worker": "E2"
     },
@@ -20030,7 +20063,7 @@
       "worker": "V3"
     }
   },
-  "revision": 443,
+  "revision": 444,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35757,16 +35790,23 @@
         "W3"
       ],
       "created_at": "2026-12-17T16:41:47.532824Z",
-      "generation": 0,
+      "generation": 1,
       "id": "THREAD-label-survival",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-THREAD-survival-r443-20261217",
+        "claimed_at": "2026-12-17T17:21:32.109904Z",
+        "expires_at": "2026-12-17T18:51:32.109904Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T17:21:32.109904Z",
+        "worker": "E2"
+      },
       "program": "thread",
       "recovery": [],
       "result": null,
       "scope": "Source transfer: Research ZIGFUT26-A1 9ccda55dae7a283c2a403d7e8992f4d36f630ca3:lab/factory/work/ZIGFUT26-A1/W2-ZIGFUT26-A1-20261216-r2280/REPORT.md; independent review 3cbafe90159e2ed10984791b0c32b24f91117dd3:lab/factory/reviews/ZIGFUT26-A1-R-9ccda55d/V1-ZIGFUT26-A1-087ff896/REPORT.md; terminal synthesis b861ca1ec55efd7fde44971b6b3a0b3b516003d5:lab/factory/decisions/ZIGFUT26-A1-R-9ccda55d-S/W2-ZIGFUT26-A1S-r2287-20261217/REPORT.md. Preserve W1/W3 design, W2 proof, V1 review, V2 comparator conservative credit; V3 preliminary independent candidate, actual context check needed. Research catalog 69165e81ce5973809c2d64c57ebf6ddce6d582e1:lab/factory/knowledge/METHODS.json method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a summary-collision (finite exact target only); engineering exchange/README.md f31a654414f57c1e18659fa218fbfc64c67af429 and Research ops/exchange/README.md 45e1960f2f89bdd48ad5c1b8ac7c2547f067f6f0. Read source and assessment pins before execution. Fixed graph, F2, single triangle toggles, initial faces empty except source K4 controls. Consumer is exact certification of prefix survival of each supplied initial nonzero cycle class, not causal feasibility under future promise nor general barcode. At prefix t answer z not in span of all triangle boundaries ever present through t; invalidation monotone, successful prefix not proof of future. Compare A retain event log and rebuild union elimination for each query batch (also an amortized per-prefix rebuild shared among labels); B maintain incremental GF2 row echelon basis of encountered boundaries and reduce queried label, no need to delete historical rows; C maintain explicit annihilator basis, update by one pivot elimination for each new independent constraint, query by parity dots; compare C incremental per-fixed-label live residual or status cache only as separately charged optional arm. Keep active face state for legality in every arm; repeated additions and deletions not free, no future information. Exact witness: for false label return face combination with XOR=z, for true label return dual edge bitvector L with all encountered boundaries dot L=0 and z dot L=1. Charge witness provenance (including retained face IDs), certificate construction and verification separately; no reliance on unrecorded log in compact arm. For C false witness may use separately maintained primal basis or explicitly charged replay, not omitted; if retained log/basis dominates record. Compare all arms on boolean and certificate consumers separately. Freeze K4 native two futures and disjoint unfilled circle four source labels per future, including initially nonzero unpromised controls. For generated graphs disjoint copies of K4 plus one disjoint unfilled triangle circle, copies c=1,2,4,8,16, edges lexicographic, all four faces each block lexicographic. Initial labels each face cycle in lex order, circle, XOR of circle and each block first face, and XOR first face of every block; duplicates marked. Edit schedule: for each block in order add all four faces then delete all four in same order (incidence<=2), repeat this sweep twice; additionally interleaved schedule add first face in every block then delete each, add second in every block then delete each, then third then fourth similarly; repeat twice. Prefix queries at t=0 and every edit, workload single first label versus all labels, plus late single query at final prefix (charge all acquisition). Separate one-shot certificate requests every prefix vs Boolean-only. For all c=1 source and generated small fixtures independently enumerate spans and all dual functionals where cycle dimension<=8; larger controls independent rebuild with independent row ordering and verify every emitted certificate by original edge incidence. Counterevidence: same current face set at t=0 and after full sweep may disagree on survival; find summary-collision with equal current rank/active faces, distinct history and exact answers. Equal historical rank alone can also fail via distinct first inserted triangle. Quantify cost of retaining exact historical span rather than active snapshot or history size, identify low-query regime where incremental dual tracking loses, and repeated-edit regime where retained span saves storage or work; absence of crossover is valid. Preserve all discrepancies, freeze prefix/order and report partial cursor. Count bit/word visits, XORs, parity, label/output reads, logical setup, edit validation, query, witness reconstruction, storage payload (including certificates, retained IDs and event log), no physical runtime claims. Compare matched consumer and query schedule, no universal optimality, arbitrary edge edits, changing horizon reset, full decomposition or supplied-later lift claim. Literature context Dey-Hou-Morozov DOI 10.1007/s00453-026-01386-4 (Apr 9 2026), full zigzag representatives are a broader consumer; no novelty claim.",
       "selection_reason": "Fresh pinned canonical 67ad987d22758995c318d19e31a3dd987f651721 r439: all 96 E3 command blobs match canonical receipts, no E3 ownership; no ready engineer task; only five review obligations. Babel blocked on provenance, Proteus and Polis completed. 25 continuation/16 exploration/11 obstacle investigations recorded; distinct engineering consumer of reviewed ZIGFUT result, not continuation of parked research or duplicate LOOM/GRAFT. Actual scheduler active and control enabled. No experiment before separate claim.",
-      "status": "ready",
+      "status": "running",
       "stop": "10,000,000 cumulative precharged named logical primitive visits; conservative 128 MiB payload limit; first unexplained discrepancy or frozen schedule end. Record stopped cursor and partial cost; no paid compute or deployment.",
       "success": "Reproducible exact matched Boolean and certificate comparisons across frozen cohort or exact bounded prefix, with independent small-span oracle, verified larger witnesses, exact same-active-state historical obstruction and separately priced acquisition/edit/query/witness/storage. Decide when incremental history representation buys useful capability relative to shared replay, retaining adverse cases and explicit future-promise limitation.",
       "target_commit": "55141fad995970b58cf0179ad337833b00ff7b5c",
@@ -35928,5 +35968,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T17:09:39.003056Z"
+  "updated_at": "2026-12-17T17:21:32.109904Z"
 }
