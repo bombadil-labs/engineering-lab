@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T20:05:29.550334Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 454
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/dc7102f70149f3da18f3a3b2456028a22be76465/ops/POOL.json)
+Observed: 2026-12-17T20:10:42.359466Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 455
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/947eb015f82b0d14897e4500ddb56c2ba57fcb48/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 77h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 21h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 22h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 13h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | THREAD-label-survival | running / 3h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Source transfer: Research ZIGFUT26-A1 9ccda55dae7a283c2a403d7e8992f4d36f630ca3:lab/factory/work/ZIGFUT26-A1/W2-ZIGFUT26-A1-20261216-r2280/REPORT.md; independent review 3cbafe90159e2ed10984791b0c32b24f91117dd3:lab/factory/reviews/ZIGFUT26-A1-R-9ccda55 |
-| review:SPAN-structural-preflight | ready / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPAN-structural-preflight | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -18,7 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:SPAN-structural-preflight](https://github.com/bombadil-labs/engineering-lab/commit/bd9f2445df2af59966eaedbcb02cce02541e3519) — V1
 
 ## Recent evidence, decisions and negative results
 - SPAN-structural-preflight: 6/6 small controls and 6/6 k16 r0 rows exact; 96 evaluator arms and 24 direct DE/ED assignments; no phase bound underestimate. Five of six large rows newly admitted at equal remaining budget. Stop at first r1 positive: 2097240 remaining-phase guard v; resource-guard-stopped-bounded-comparison; limits: Frozen 6 k4 and 6 k16 r0 rows only, 6 r1 rows unexecuted including partially preflighted first; old deferrals and other comparison debts retained. Exact named charges under specified convention, not runtime, heap, arbitrary input or bit complexity. S; [report](https://github.com/bombadil-labs/engineering-lab/blob/bd9f2445df2af59966eaedbcb02cce02541e3519/ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 165, 'complete': 154, 'propose': 23, 'recover': 9, 'checkpoint': 102, 'recover_complete': 1}.
+Accepted command counts: {'claim': 166, 'complete': 154, 'propose': 23, 'recover': 9, 'checkpoint': 102, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 26, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
