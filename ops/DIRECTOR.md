@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T15:44:19.324591Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 433
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3ff036f2868757ac752cd98866ec2ad5b3b07902/ops/POOL.json)
+Observed: 2026-12-17T15:52:29.453660Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 434
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/79ca69da2f43b3417ccc04fb9a87cb463280937a/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,8 +9,8 @@ Observed: 2026-12-17T15:44:19.324591Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 73h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 17h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-clock-switching-economics | ready / 16h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
-| review:REED-magnitude-width-frontier | ready / 8h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:SPAN-payload-aware-hybrid-selector | ready / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:REED-magnitude-width-frontier | ready / 9h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPAN-payload-aware-hybrid-selector | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -18,7 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:SPAN-payload-aware-hybrid-selector](https://github.com/bombadil-labs/engineering-lab/commit/c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - SPAN-payload-aware-hybrid-selector: Prior accepted 702 price comparisons and 2002 signed controls; 72/84 selected exercise rows completed across recovered and current attempt, 48 positives, 576 observer arm checks, 144 direct DE/ED assignment checks. k12 24/24 rows matched; first k16 p; resource-guard-stopped-bounded-comparison; limits: Frozen-order stopped prefix, no k16 exercise in this investigation; 24 prior materialized byte checks and original excluded/deferred arms remain debt. Shared author algebra, no separate CLI invocation or independent review. Logical costs, exact seria; [report](https://github.com/bombadil-labs/engineering-lab/blob/c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18/ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-retry-r431-20261217/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 158, 'complete': 148, 'propose': 22, 'recover': 9, 'checkpoint': 95, 'recover_complete': 1}.
+Accepted command counts: {'claim': 159, 'complete': 148, 'propose': 22, 'recover': 9, 'checkpoint': 95, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 24, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
