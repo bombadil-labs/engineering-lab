@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T21:28:14.744723Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 465
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/236ffc596bdbc951047a74acbe2ad197c38d9bed/ops/POOL.json)
+Observed: 2026-12-17T21:42:36.344419Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 466
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f743f23be54ea4a7f7c573d67a34e86b89a66c50/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,6 +11,7 @@ Observed: 2026-12-17T21:28:14.744723Z · trusted main f31a654414f57c1e18659fa218
 | review:REED-magnitude-width-frontier | ready / 14h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:THREAD-label-survival | running / 1h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | GLASS-root-free-chart | running / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88c |
+| WEAVE-parity-exchange | ready / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Transfer from pinned Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5 weighted-aligned-proposal, assessment:1d09a28fbf1f7 |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 169, 'complete': 157, 'propose': 24, 'recover': 9, 'checkpoint': 105, 'recover_complete': 1}.
+Accepted command counts: {'claim': 169, 'complete': 157, 'propose': 25, 'recover': 9, 'checkpoint': 105, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 17, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
