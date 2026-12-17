@@ -1,0 +1,60 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-reed-span-cost-predictor-sufficiency-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71",
+  "source_paths": [
+    "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "SPAN: E2,FRONT_DESK,W1,W2,W3,E3",
+    "REED: E2,V2,W1,W2,W3"
+  ],
+  "motivating_question": "Which cheap descriptor is sufficient to choose an economical witness encoding or acquisition route, rather than merely describing its support? Refine the preceding observation-support versus witness-encoding lead with direct negative controls on candidate predictors.",
+  "claim_or_observation": "SPAN overlap checkpoint reports 462 cases (231 accepted, 231 rejected) with author agreement among three routes, 114 raw-chain cancellation cases including toggled variants, and only 3 of 231 positive small witnesses with smaller compact ASCII JSON than explicit encoding (228 larger). Prior small prefix had 6/11 positives smaller. Overlap and actual surviving support, not span alone, are relevant candidate predictors. REED next checkpoint reports identical B=5 for tables 62 and 65 but contiguous minimum widths 2 and 3, and cold C/B crossover counts 15 and 63; same minimum width for tables 62 and 54 but cold C costs 295 vs 258. Thus width is not sufficient to predict exact preparation cost on these saved fixtures. Proposed application of summary-collision reasoning to cost descriptor adequacy: compare actual same-key costs/decisions, distinguishing exact-cost collision from decision collision and charging feature acquisition. Do not infer selector regret, distributional generality or a new theorem from these controls.",
+  "assumptions": [
+    "Frozen REED contiguous window/endpoint and strict sign contract, named logical visits and uniform warm model excluding verification.",
+    "SPAN exact small-index full-shift Rule 90 quadratic contract; ASCII JSON witness payload only.",
+    "Costs and selection objectives remain ledger-specific; distinguish constructor preparation from per-use exercise."
+  ],
+  "limitations": [
+    "Author checkpoints only; REED matched four of 82 feasible tables; no arbitrary sparse/adaptive optimum. SPAN larger BigInt and nonexpanding validation pending.",
+    "SPAN first overlap run failed in summary construction and was conservatively charged again; no first-run ledger survived. No independent reconstruction by L1.",
+    "No selector was executed or trained, no new computation and no physical cost claim."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71",
+      "path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fa9d1dfe284afffa8283636884cc14b39fe2447b",
+      "path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/NEXT-WINDOW-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8218adb470335af3ecf9ab264d3ec90eaa916aba",
+      "path": "ops/exchange/records/L1-reed-span-observation-support-versus-witness-encoding-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method": "summary-collision",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a"
+    }
+  ],
+  "counterevidence": [
+    "SPAN compact payload loses on 228/231 accepted overlap controls; the short-gap prefix cannot be generalized to sparse overlapping cases.",
+    "REED same B yields different minimum widths and crossover; same width yields different preparation cost. Exact cost collision is not automatically a different optimal choice at a fixed horizon.",
+    "Feature calculation, especially cancellation-aware support, may itself require substantial work; no benefit presumed."
+  ],
+  "requested_action": "Proposal only: attach these source-pinned negative controls to existing cost/selector descriptors. Distinguish a feature sufficient for predicting the exact cost from one sufficient for choosing the least-cost eligible route at a stated reuse horizon. Retain candidate feature acquisition cost and actual encoded/post-cancellation sparsity separately. Use already frozen remaining REED/SPAN controls and their independent review, not duplicate experiments or admissions. No graph change.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await completed frozen controls and independent reviews; consider a selector only if measurable held-out decision leverage exceeds feature acquisition and dispatch overhead."
+}
