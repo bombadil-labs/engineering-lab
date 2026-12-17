@@ -9434,6 +9434,16 @@
       "task_id": "review:SPAN-quadratic-inverse-encoding",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-17T05:41:16.526213Z",
+      "id": "E3-claim-REED-magnitude-r412-20261217",
+      "revision": 413,
+      "source_commit": "cdff82a5ae799db0d6081104c152719a08b2c6bb",
+      "source_path": "ops/commands/E3-claim-REED-magnitude-r412-20261217.json",
+      "task_id": "REED-magnitude-width-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -14474,6 +14484,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-REED-magnitude-r412-20261217": {
+      "command_blob": "5d3f92922267bc33aead38566c135ae90adcac63",
+      "fingerprint": "69db0cfe08353178908b543cad731ea595ecb66b7c548777325c3168e73bc43a",
+      "id": "E3-claim-REED-magnitude-r412-20261217",
+      "recorded_at": "2026-12-17T05:41:16.526213Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-REED-magnitude-r412-20261217",
+          "claimed_at": "2026-12-17T05:41:16.526213Z",
+          "expires_at": "2026-12-17T07:11:16.526213Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:41:16.526213Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "REED-magnitude-width-frontier"
+      },
+      "revision": 413,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "cdff82a5ae799db0d6081104c152719a08b2c6bb",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-SPAN-r375-20261216": {
       "command_blob": "82a92b7ea34342bc3ec7939fa50660c56a9ad955",
       "fingerprint": "44fdc57fb9e719802f05322016cfa33bbe3d01f7b474c3bc6d0f7f84096574f6",
@@ -18641,7 +18674,7 @@
       "worker": "V3"
     }
   },
-  "revision": 412,
+  "revision": 413,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33469,15 +33502,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T05:10:45.455219Z",
-      "generation": 0,
+      "generation": 1,
       "id": "REED-magnitude-width-frontier",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-REED-magnitude-r412-20261217",
+        "claimed_at": "2026-12-17T05:41:16.526213Z",
+        "expires_at": "2026-12-17T07:11:16.526213Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T05:41:16.526213Z",
+        "worker": "E3"
+      },
       "program": "reed",
       "recovery": [],
       "result": null,
       "scope": "Use this pinned synthesis REPORT.md, original a23a80e7c38486ebe2b1508b4504165e4a2181b8 and V3 review 45daf55f407abf9979ad8385828b586eb994356d. For g=9,54,62,65,108,110,111 plus controls 0,255 and interrupted 118, classify B from pinned prefix. Compare all contiguous endpoint-containing windows widths 2..min(8,B+3), starts 2-w..0, exact signed graph H/2 minimax, lower path/cycle verification, old feasibility baseline at widths <=3, and explicit B/2 boundary constructor. Verify every completed witness over all local union words. Price acquisition, warm exercise, storage, magnitude and full read footprint separately, consistent payload preflight; keep original partial 118 cost separate. No broad new census.",
-      "status": "ready",
+      "status": "running",
       "stop": "First unexplained mismatch or 10M new named logical units or 128 MiB modeled payload; preserve exact partial ledger. No paid compute or physical claims. If review route unavailable park; do not relabel.",
       "success": "Reproducible exact width/magnitude Pareto table for completed cases; primal margin and magnitude checks, longest-path lower or cycle certificates, explicit B/2 bound constructor check, common cost ledger and contrary evidence. Distinguish necessary magnitude penalty from nonoptimal witness. Preserve partial and excluded rows.",
       "target_commit": "f54fe684538822cb77f76da1856df090236c4992",
@@ -33487,5 +33527,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T05:36:41.149416Z"
+  "updated_at": "2026-12-17T05:41:16.526213Z"
 }
