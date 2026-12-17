@@ -9723,6 +9723,16 @@
       "task_id": "review:REED-magnitude-width-frontier",
       "type": "recover",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T15:05:49.263275Z",
+      "id": "E1-recover-SPAN-hybrid-r429-20261217",
+      "revision": 430,
+      "source_commit": "da2911738449994047298bcd012a57aae0590637",
+      "source_path": "ops/commands/E1-recover-SPAN-hybrid-r429-20261217.json",
+      "task_id": "SPAN-payload-aware-hybrid-selector",
+      "type": "recover",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11791,6 +11801,22 @@
       "revision": 38,
       "schema": "engineering-receipt-v1",
       "source_commit": "6ee556e7ada7dfbf3e21fe66aad87e115e0fb7b4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-recover-SPAN-hybrid-r429-20261217": {
+      "command_blob": "a7e8bbf7d45bf892491f3bf5c73a31c19eeb3cbc",
+      "fingerprint": "2e175a7b02abb840bcab280b9292358d32f5f4fdf7b641245e07bda1084c421a",
+      "id": "E1-recover-SPAN-hybrid-r429-20261217",
+      "recorded_at": "2026-12-17T15:05:49.263275Z",
+      "response": {
+        "saved_paths": 6,
+        "status": "ready",
+        "task_id": "SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 430,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "da2911738449994047298bcd012a57aae0590637",
       "status": "accepted",
       "worker": "E1"
     },
@@ -19431,7 +19457,7 @@
       "worker": "V3"
     }
   },
-  "revision": 429,
+  "revision": 430,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -34621,7 +34647,29 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-SPAN-hybrid-r422-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/PRICE-CHECKPOINT.md",
+              "commit": "e2bccb4846cd8707852dd60216cbd4b520ebad75"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md",
+              "commit": "2cd22bcfa09327280ea7f48395d70347b48bb422"
+            }
+          ],
+          "claimed_at": "2026-12-17T07:42:52.830448Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-17T15:05:49.263275Z",
+          "expires_at": "2026-12-17T10:20:51.423075Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T08:50:51.423075Z",
+          "recovered_by": "E1",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E1",
@@ -34634,32 +34682,48 @@
         "W3"
       ],
       "created_at": "2026-12-17T07:13:36.443496Z",
-      "generation": 1,
+      "generation": 2,
       "id": "SPAN-payload-aware-hybrid-selector",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-SPAN-hybrid-r422-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/PRICE-CHECKPOINT.md",
-            "commit": "e2bccb4846cd8707852dd60216cbd4b520ebad75"
-          },
-          {
-            "checkpoint_path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md",
-            "commit": "2cd22bcfa09327280ea7f48395d70347b48bb422"
-          }
-        ],
-        "claimed_at": "2026-12-17T07:42:52.830448Z",
-        "expires_at": "2026-12-17T10:20:51.423075Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T08:50:51.423075Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "span",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E3-SPAN-hybrid-r422-20261217",
+          "final_result": false,
+          "head": "2fa4358ec03371d466bbf80efcff01155936c11e",
+          "lane": "ops/commands-e3",
+          "paths": [
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/EXERCISE-CHECKPOINT.md",
+              "sha": "6db8d91580c5e674cabaa72e12059b8afe975033"
+            },
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/PRICE-CHECKPOINT.md",
+              "sha": "811e1ef101c74093bf37d57510dea779e6c2d7cd"
+            },
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/hybrid-exercise.cjs",
+              "sha": "10b6feaf55cb24d927e4be223f461b091ec1e17b"
+            },
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/hybrid-exercise.json",
+              "sha": "808205f7d6112d8773dbe498468e83ba288d9c61"
+            },
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/hybrid-price.cjs",
+              "sha": "c964eca84a5e76956b4bef6e682a3964a6131c2c"
+            },
+            {
+              "path": "ops/runs/SPAN-payload-aware-hybrid-selector/E3-SPAN-hybrid-r422-20261217/hybrid-price.json",
+              "sha": "6c3ac90393ab8ff3354fd5370dd1ec3df23ef27b"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Use pinned synthesis REPORT, payload-pilot.js/json, E3 original c9b8d5c67aaaa566e1ad488a4496261509c4853e and V2 review 77cff0f00540723c1c7ad0d828e3e5569914edd5. Freeze all 216 existing large rows for symbolic price and 486 small rows for selector controls; execute materialization/exercise only on k4,k8,k12 and selected k16 r=0,1 positive, same-center, distinct-center, shifted-positive plus negative controls as budget permits. Compare direct combined peeling, compact endpoints, compact plus exact signed-decimal payload estimate, explicit expand, and cached vs uncached evaluator. Compare preflight with author suffix conservative bound; retain separate exact payload and modeled memory guards. Include at least three deterministic independent assignments per exercised positive (all-zero, distinct seeded nonuniform, pair-sensitive) and direct DE/ED check. Count actual union reads and cache occupancy; no forced materialization of k20+ or claim of optimal adaptive reads. Explicit selector objective: minimum serialized payload under exact representation eligibility; report setup/exercise cost and regret separately against all completed arms, not a fabricated universal scalar optimum.",
-      "status": "running",
+      "status": "ready",
       "stop": "First unexplained discrepancy or 10M new named logical units or 128 MiB modeled payload; precharge conservative guards, preserve exact stopped prefix and no paid compute/physical claims. If independent review route absent park, do not relabel.",
       "success": "Reproducible exact bytes, classification, chosen representations and matched exercises for admitted arms; record selection overhead, cache cost, reads, acquisition, validation and materialization separately. Signed/zero/decimal transition controls; preserve mismatches, debt and candidate-only negative status.",
       "target_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
@@ -34669,5 +34733,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T11:14:17.200019Z"
+  "updated_at": "2026-12-17T15:05:49.263275Z"
 }
