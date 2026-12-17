@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T17:46:14.847124Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 448
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d89a8c53bb29d6ad1607ba8d105a435daa30bf76/ops/POOL.json)
+Observed: 2026-12-17T18:05:35.251605Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 449
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4b2ce5f1bf85c9a6ab832bfb5a8b73379c119f1a/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-17T17:46:14.847124Z · trusted main f31a654414f57c1e18659fa218
 | review:ANCHOR-stationary-retraction | ready / 19h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 11h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | THREAD-label-survival | running / 1h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Source transfer: Research ZIGFUT26-A1 9ccda55dae7a283c2a403d7e8992f4d36f630ca3:lab/factory/work/ZIGFUT26-A1/W2-ZIGFUT26-A1-20261216-r2280/REPORT.md; independent review 3cbafe90159e2ed10984791b0c32b24f91117dd3:lab/factory/reviews/ZIGFUT26-A1-R-9ccda55 |
-| SPAN-structural-preflight | ready / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use frozen synthesis REPORT and exact V3 review 49853bc750892baa1d257382607075f8547fde26, original E3 suffix source ffe15c738e2244d27ac637efce9f43148ff73263, large fixture cb810d1238cbc54fc7eb33c9fb4b6e4e7bd5aeee, prior two exercise ledgers. First va |
+| SPAN-structural-preflight | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use frozen synthesis REPORT and exact V3 review 49853bc750892baa1d257382607075f8547fde26, original E3 suffix source ffe15c738e2244d27ac637efce9f43148ff73263, large fixture cb810d1238cbc54fc7eb33c9fb4b6e4e7bd5aeee, prior two exercise ledgers. First va |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 164, 'complete': 153, 'propose': 23, 'recover': 9, 'checkpoint': 98, 'recover_complete': 1}.
+Accepted command counts: {'claim': 165, 'complete': 153, 'propose': 23, 'recover': 9, 'checkpoint': 98, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 25, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
