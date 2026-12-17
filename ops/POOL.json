@@ -10528,6 +10528,16 @@
       "task_id": "GLASS-root-free-chart",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T22:30:10.281801Z",
+      "id": "E2-claim-THREAD-synthesis-r468-20261217",
+      "revision": 469,
+      "source_commit": "d93e136e2a7ba4316ef830b5344a63eec45921ef",
+      "source_path": "ops/commands/E2-claim-THREAD-synthesis-r468-20261217.json",
+      "task_id": "synthesis:review:THREAD-label-survival",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -14394,6 +14404,29 @@
       "revision": 444,
       "schema": "engineering-receipt-v1",
       "source_commit": "c98de8131f0a6108e9141b475c195cd0a766ed20",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-THREAD-synthesis-r468-20261217": {
+      "command_blob": "f062c11028250180978f5f8f76c06b9a3ef953d9",
+      "fingerprint": "31e21491006e909166c016bc09753932e4595e3c604da9ef7a61466e89e1104e",
+      "id": "E2-claim-THREAD-synthesis-r468-20261217",
+      "recorded_at": "2026-12-17T22:30:10.281801Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-THREAD-synthesis-r468-20261217",
+          "claimed_at": "2026-12-17T22:30:10.281801Z",
+          "expires_at": "2026-12-18T00:00:10.281801Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T22:30:10.281801Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:THREAD-label-survival"
+      },
+      "revision": 469,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d93e136e2a7ba4316ef830b5344a63eec45921ef",
       "status": "accepted",
       "worker": "E2"
     },
@@ -21128,7 +21161,7 @@
       "worker": "V3"
     }
   },
-  "revision": 468,
+  "revision": 469,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37765,15 +37798,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T21:48:23.029167Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:THREAD-label-survival",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-THREAD-synthesis-r468-20261217",
+        "claimed_at": "2026-12-17T22:30:10.281801Z",
+        "expires_at": "2026-12-18T00:00:10.281801Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T22:30:10.281801Z",
+        "worker": "E2"
+      },
       "program": "thread",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
@@ -37784,5 +37824,5 @@
       "target_task": "review:THREAD-label-survival"
     }
   ],
-  "updated_at": "2026-12-17T22:13:00.413318Z"
+  "updated_at": "2026-12-17T22:30:10.281801Z"
 }
