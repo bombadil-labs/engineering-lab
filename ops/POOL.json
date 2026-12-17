@@ -9966,6 +9966,16 @@
       "task_id": "review:SPAN-payload-aware-hybrid-selector",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-17T17:06:22.860766Z",
+      "id": "E1-claim-SPAN-hybrid-synthesis-r441-20261217",
+      "revision": 442,
+      "source_commit": "7c501565585f85b8bac081a7ac6abb82281701c3",
+      "source_path": "ops/commands/E1-claim-SPAN-hybrid-synthesis-r441-20261217.json",
+      "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11235,6 +11245,29 @@
       "revision": 187,
       "schema": "engineering-receipt-v1",
       "source_commit": "6a00cd4e1802c3020d2891bd9314d03572d504c0",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SPAN-hybrid-synthesis-r441-20261217": {
+      "command_blob": "4537a9a8fafa2d8d63842e703fd8fb8fc6ba42db",
+      "fingerprint": "478e541bd585eb3d846b64172d04580fe8cbfcb8767d29a284b98516edb4d0bb",
+      "id": "E1-claim-SPAN-hybrid-synthesis-r441-20261217",
+      "recorded_at": "2026-12-17T17:06:22.860766Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SPAN-hybrid-synthesis-r441-20261217",
+          "claimed_at": "2026-12-17T17:06:22.860766Z",
+          "expires_at": "2026-12-17T18:36:22.860766Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T17:06:22.860766Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 442,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7c501565585f85b8bac081a7ac6abb82281701c3",
       "status": "accepted",
       "worker": "E1"
     },
@@ -19919,7 +19952,7 @@
       "worker": "V3"
     }
   },
-  "revision": 441,
+  "revision": 442,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35679,15 +35712,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T16:46:54.553763Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SPAN-hybrid-synthesis-r441-20261217",
+        "claimed_at": "2026-12-17T17:06:22.860766Z",
+        "expires_at": "2026-12-17T18:36:22.860766Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T17:06:22.860766Z",
+        "worker": "E1"
+      },
       "program": "span",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "49853bc750892baa1d257382607075f8547fde26",
@@ -35698,5 +35738,5 @@
       "target_task": "review:SPAN-payload-aware-hybrid-selector"
     }
   ],
-  "updated_at": "2026-12-17T16:46:54.553763Z"
+  "updated_at": "2026-12-17T17:06:22.860766Z"
 }
