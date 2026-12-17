@@ -9653,6 +9653,16 @@
       "task_id": "CADENCE-clock-switching-economics",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T07:42:52.830448Z",
+      "id": "E3-claim-SPAN-hybrid-r422-20261217",
+      "revision": 423,
+      "source_commit": "fbb694be0a3cf743a6d12d34b49376ffa9617d80",
+      "source_path": "ops/commands/E3-claim-SPAN-hybrid-r422-20261217.json",
+      "task_id": "SPAN-payload-aware-hybrid-selector",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -14862,6 +14872,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-SPAN-hybrid-r422-20261217": {
+      "command_blob": "dc5391403a9fdffc23cd37f975022c77d97981a1",
+      "fingerprint": "8fbf81af32f3400df7123f778c9c895311ffdaa8aa1ad46d0ddfe5c95501086f",
+      "id": "E3-claim-SPAN-hybrid-r422-20261217",
+      "recorded_at": "2026-12-17T07:42:52.830448Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-SPAN-hybrid-r422-20261217",
+          "claimed_at": "2026-12-17T07:42:52.830448Z",
+          "expires_at": "2026-12-17T09:12:52.830448Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T07:42:52.830448Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 423,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fbb694be0a3cf743a6d12d34b49376ffa9617d80",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-SPAN-r375-20261216": {
       "command_blob": "82a92b7ea34342bc3ec7939fa50660c56a9ad955",
       "fingerprint": "44fdc57fb9e719802f05322016cfa33bbe3d01f7b474c3bc6d0f7f84096574f6",
@@ -19113,7 +19146,7 @@
       "worker": "V3"
     }
   },
-  "revision": 422,
+  "revision": 423,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -34277,15 +34310,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T07:13:36.443496Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SPAN-payload-aware-hybrid-selector",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-SPAN-hybrid-r422-20261217",
+        "claimed_at": "2026-12-17T07:42:52.830448Z",
+        "expires_at": "2026-12-17T09:12:52.830448Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T07:42:52.830448Z",
+        "worker": "E3"
+      },
       "program": "span",
       "recovery": [],
       "result": null,
       "scope": "Use pinned synthesis REPORT, payload-pilot.js/json, E3 original c9b8d5c67aaaa566e1ad488a4496261509c4853e and V2 review 77cff0f00540723c1c7ad0d828e3e5569914edd5. Freeze all 216 existing large rows for symbolic price and 486 small rows for selector controls; execute materialization/exercise only on k4,k8,k12 and selected k16 r=0,1 positive, same-center, distinct-center, shifted-positive plus negative controls as budget permits. Compare direct combined peeling, compact endpoints, compact plus exact signed-decimal payload estimate, explicit expand, and cached vs uncached evaluator. Compare preflight with author suffix conservative bound; retain separate exact payload and modeled memory guards. Include at least three deterministic independent assignments per exercised positive (all-zero, distinct seeded nonuniform, pair-sensitive) and direct DE/ED check. Count actual union reads and cache occupancy; no forced materialization of k20+ or claim of optimal adaptive reads. Explicit selector objective: minimum serialized payload under exact representation eligibility; report setup/exercise cost and regret separately against all completed arms, not a fabricated universal scalar optimum.",
-      "status": "ready",
+      "status": "running",
       "stop": "First unexplained discrepancy or 10M new named logical units or 128 MiB modeled payload; precharge conservative guards, preserve exact stopped prefix and no paid compute/physical claims. If independent review route absent park, do not relabel.",
       "success": "Reproducible exact bytes, classification, chosen representations and matched exercises for admitted arms; record selection overhead, cache cost, reads, acquisition, validation and materialization separately. Signed/zero/decimal transition controls; preserve mismatches, debt and candidate-only negative status.",
       "target_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
@@ -34295,5 +34335,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T07:32:11.912667Z"
+  "updated_at": "2026-12-17T07:42:52.830448Z"
 }
