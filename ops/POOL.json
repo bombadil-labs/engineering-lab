@@ -10178,6 +10178,16 @@
       "task_id": "THREAD-label-survival",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T19:13:51.108378Z",
+      "id": "E1-checkpoint-SPAN-preflight-k16-r451-20261217",
+      "revision": 452,
+      "source_commit": "2e05ebb54a0c24070cd6e4d9a74c11fddc624144",
+      "source_path": "ops/commands/E1-checkpoint-SPAN-preflight-k16-r451-20261217.json",
+      "task_id": "SPAN-structural-preflight",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10653,6 +10663,39 @@
       "revision": 450,
       "schema": "engineering-receipt-v1",
       "source_commit": "0d068118dd45acea66394ae24f9fd16eeb7a3ed2",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-SPAN-preflight-k16-r451-20261217": {
+      "command_blob": "579b3048fac9f7ec627594df35114428b53e4e44",
+      "fingerprint": "1a12f879700166ae1dfdc569e8e2e6e33c4f206ba04db7c5dcf279b97a59af89",
+      "id": "E1-checkpoint-SPAN-preflight-k16-r451-20261217",
+      "recorded_at": "2026-12-17T19:13:51.108378Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SPAN-preflight-r448-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/CONTROL-CHECKPOINT.md",
+              "commit": "088192c8126a7cba7a14c2a6ac71d5242ecd363f"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md",
+              "commit": "2e7f8c95884a796f5427cf33af9f1771d4d32907"
+            }
+          ],
+          "claimed_at": "2026-12-17T18:05:27.567998Z",
+          "expires_at": "2026-12-17T20:43:51.108378Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T19:13:51.108378Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "SPAN-structural-preflight"
+      },
+      "revision": 452,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2e05ebb54a0c24070cd6e4d9a74c11fddc624144",
       "status": "accepted",
       "worker": "E1"
     },
@@ -20362,7 +20405,7 @@
       "worker": "V3"
     }
   },
-  "revision": 451,
+  "revision": 452,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -36299,12 +36342,16 @@
           {
             "checkpoint_path": "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/CONTROL-CHECKPOINT.md",
             "commit": "088192c8126a7cba7a14c2a6ac71d5242ecd363f"
+          },
+          {
+            "checkpoint_path": "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md",
+            "commit": "2e7f8c95884a796f5427cf33af9f1771d4d32907"
           }
         ],
         "claimed_at": "2026-12-17T18:05:27.567998Z",
-        "expires_at": "2026-12-17T19:38:05.605270Z",
+        "expires_at": "2026-12-17T20:43:51.108378Z",
         "generation": 1,
-        "progress_at": "2026-12-17T18:08:05.605270Z",
+        "progress_at": "2026-12-17T19:13:51.108378Z",
         "worker": "E1"
       },
       "program": "span",
@@ -36451,5 +36498,5 @@
       "target_task": "review:CADENCE-clock-switching-economics"
     }
   ],
-  "updated_at": "2026-12-17T18:22:35.443686Z"
+  "updated_at": "2026-12-17T19:13:51.108378Z"
 }
