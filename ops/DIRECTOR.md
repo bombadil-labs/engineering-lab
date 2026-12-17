@@ -1,17 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T23:42:12.655716Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 475
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/01f5458b549571760acf86cd457f20d4e8a4a6ce/ops/POOL.json)
+Observed: 2026-12-17T23:54:19.141704Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 476
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ad231fed81c7e07fb3767329a9854a35199cc26b/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 81h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 25h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:REED-magnitude-width-frontier | ready / 16h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| GLASS-root-free-chart | running / 2h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88c |
+| review:REED-magnitude-width-frontier | ready / 17h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| GLASS-root-free-chart | running / 3h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88c |
 | RAMP-retarded-index | ready / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Transfer Research method operator-change-of-representation, retarded arithmetic observer revision method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d, catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowl |
-| review:WEAVE-parity-exchange | ready / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:WEAVE-parity-exchange | running / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -19,7 +19,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:WEAVE-parity-exchange](https://github.com/bombadil-labs/engineering-lab/commit/9cbda221f9b3f1186dcfcf76f2197d887a229730) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - WEAVE-parity-exchange: 7172 exact row comparisons, 72226 balance checks; 5636 new n6 pairwise rows match, no support gain, 1349 cancellation-gap rows. Cumulative 9769609/10000000 units; stopped before n6 cycle x=24,y=4 at bound 230416 vs 230391 remaining. n4 strict higher-; resource-guard-stopped-bounded-comparison; limits: Author evidence only, 1536 n4 and 5636 n6 prefix rows; 18940 n6 and all n8 unexecuted. No physical runtime/heap/bit-cost, measured RNG, equilibrium mixing or novelty claim. n4 duplicate families retained; n6 guard deliberately loose, not infeasibilit; [report](https://github.com/bombadil-labs/engineering-lab/blob/9cbda221f9b3f1186dcfcf76f2197d887a229730/ops/runs/WEAVE-parity-exchange/E3-WEAVE-r470-20261217/REPORT.md).
@@ -42,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 171, 'complete': 160, 'propose': 26, 'recover': 9, 'checkpoint': 108, 'recover_complete': 1}.
+Accepted command counts: {'claim': 172, 'complete': 160, 'propose': 26, 'recover': 9, 'checkpoint': 108, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 18, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
