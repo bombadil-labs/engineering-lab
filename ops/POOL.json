@@ -8956,6 +8956,16 @@
       "task_id": "REED-reciprocal-read-frontier",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T00:45:58.542257Z",
+      "id": "E3-recover-SPAN-r387-20261217",
+      "revision": 388,
+      "source_commit": "bd19df8a1bedbe77c5b3aecf3b8319c3c78f85b0",
+      "source_path": "ops/commands/E3-recover-SPAN-r387-20261217.json",
+      "task_id": "SPAN-quadratic-inverse-encoding",
+      "type": "recover",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -14277,6 +14287,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-recover-SPAN-r387-20261217": {
+      "command_blob": "d2ff42482b236d5956214a157d6ea59c64a07c42",
+      "fingerprint": "f8a59f07cd5af46a503b60d5700cee7e3c6f3e404c88995a117b1e2f6654b305",
+      "id": "E3-recover-SPAN-r387-20261217",
+      "recorded_at": "2026-12-17T00:45:58.542257Z",
+      "response": {
+        "saved_paths": 0,
+        "status": "ready",
+        "task_id": "SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 388,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bd19df8a1bedbe77c5b3aecf3b8319c3c78f85b0",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-recover-complete-PRISM-r185-20261215": {
       "command_blob": "5f8cbe8076f9e5a5ac2fd2622f83af69e6fb6385",
       "fingerprint": "8617e5194f0779c41038f138002a5e9af92cade59cd6a2dc7f8bb958d288620c",
@@ -17523,7 +17549,7 @@
       "worker": "V3"
     }
   },
-  "revision": 387,
+  "revision": 388,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31444,33 +31470,47 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-SPAN-r375-20261216",
+          "claimed_at": "2026-12-16T21:40:01.705698Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-17T00:45:58.542257Z",
+          "expires_at": "2026-12-16T23:10:01.705698Z",
+          "generation": 1,
+          "progress_at": "2026-12-16T21:40:01.705698Z",
+          "recovered_by": "E3",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
       "contributors": [
         "E2",
+        "E3",
         "FRONT_DESK",
         "W1",
         "W2",
         "W3"
       ],
       "created_at": "2026-12-16T21:30:49.590943Z",
-      "generation": 1,
+      "generation": 2,
       "id": "SPAN-quadratic-inverse-encoding",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-SPAN-r375-20261216",
-        "claimed_at": "2026-12-16T21:40:01.705698Z",
-        "expires_at": "2026-12-16T23:10:01.705698Z",
-        "generation": 1,
-        "progress_at": "2026-12-16T21:40:01.705698Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "span",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E3-SPAN-r375-20261216",
+          "final_result": false,
+          "head": "bd19df8a1bedbe77c5b3aecf3b8319c3c78f85b0",
+          "lane": "ops/commands-e3",
+          "paths": []
+        }
+      ],
       "result": null,
       "scope": "Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact definition 239f3f028719918e3360589bb09ae992de970a06:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/METHODS.json, proof 34631ce4004c59a61822bb4f20dc0f1e4a35dd24:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/PROOF.md, assessment:6303cd053fee86a361073536fe0a7acf330390fb78f8b29d4951f5013149ea0b and review 6cdfc8cfcfd488e32ea52592c6ec7cdd88479271:lab/factory/reviews/INVGR26-A2-R-239f3f02/eeb15797-72dd-4eb2-bb86-19c594041e44/REPORT.md. Full two-sided binary shift, scalar zero-preserving finite-local D, E=S^-1+S, target degree <=2 in sparse canonical ANF, signed binary integer site labels, no periodic aliasing. Exact pair defect G(x_a x_b)=x_(a-1)x_(b+1)+x_(a+1)x_(b-1) with reversal/idempotence. Compare A bounded full GF2 consistency matrix in eroded target interval (small controls), B explicit descending span peeling, C proposed compressed parity-interval compiler: a target pair (u,v) of gap d>=3 forces observer pair (u+1,v-1) and next target (u+2,v-2), reducing gap by four until terminal gap <=2 (sort reversed endpoints, merge equal endpoints to singleton). Encode each chain as a finite step-two progression of left indices with fixed endpoint sum, parity-XOR overlapping progressions by sorted endpoint events grouped by sum and left-index parity; keep terminal pairs/singletons exact including cross-residue cancellation. Verify compressed witness without expanding it: derive outward/inward shifted progression XOR using separate event-sweep implementation or independently canonicalized interval difference and explicit terminal corrections, compare to original sparse ANF; do not merely re-run constructor and call that independent. Compare exact explicit expansions wherever affordable, and exercise returned rules on finite supplied assignments only when requested read set fits. Freeze small target population: zero; singleton x0; pairs (0,d) d=1..12 with and without computed terminal monomial when d>=3; XOR exact images of all single source pairs -3<=a<b<=3; all unordered distinct pairs of those 21 source pairs, XOR their images; same controls with one singleton x0 toggled (deduplicate within each cohort only, retain cohort labels). Small all-assignment direct DE/ED check only when union footprint <=12; otherwise coefficient check. Large sparse controls in order k=4,8,12,16,20,32,64,128,256, d=2^k+r for r=0,1,2,3: target x0*x_d XOR the terminal monomial obtained by reducing d by four with the exact reversed/singleton rule (positive), then remove terminal monomial (negative); XOR two positive controls with the same center and gaps d,d-4 (one source-pair difference) and with distinct centers via translating second by 1. Include shifted negative labels via translating by -d. Use exact BigInt for labels and lengths, charge bit lengths and encoded bytes separately. Analytic hypothesis: sparse target with binary span can force explicit witness of size proportional to span but compact witness of O(1) progression count; exercise on arbitrary inputs may still require every essential site, so no claim of cheap general evaluation. Prove or refute this on exact controls, include counterexample of compressed representation overhead on adjacent short/small dense cases, cancellation across progression endpoints and terminal collisions. Compare decision, certificate construction, validation, serialized storage, explicit materialization and actual exercise separately; A/B may be unavailable by deterministic resource preflight (matrix coefficient slots/explicit chain length), record exact infeasibility relative to cap rather than claim timing win or silently skip. Do not construct huge dense objects merely to exhaust budget. Small matrix includes all exact output rows, including singleton collisions. Charge actual operations (GF2 XOR/visits, event comparisons, arithmetic, materialized monomials/reads), report BigInt bit lengths and actual serialized bytes, not physical speed. No source-degree extension, finite rings, hidden tracks, formal proof/novelty, external deployment or paid compute. Both exchange contracts apply.",
       "selection_reason": "Pinned r374 c6f6366226e9e48c4433763134ee8ece8c838f6f: one investigation running, no ready investigation/synthesis, no E2 owner, 80 lane commands accounted for; latest ANCHOR exact receipt matched. Completed categories 22 continuation/15 exploration/9 obstacle. Choose a representation-encoding obstacle in a distinct reviewed inverse-discrepancy method rather than reopen parked work or review. Source proof identifies FRONT_DESK/W1/W2 and W3 review; preserve all. V1/V2/V3 potential review candidates subject to actual overlap check, not certification. Both exchange contracts read.",
-      "status": "running",
+      "status": "ready",
       "stop": "Hard precharged cumulative cap 10,000,000 logical operations, conservative 128 MiB modeled payload, integer labels <=1024 bits; preflight individual dense/matrix/explicit arms against remaining cap and record skipped arms as unavailable with lower bounds; no claim of completed matched data for excluded arms. Stop at first unexplained discrepancy or frozen population completion or cap; preserve partial cursor and charge. No paid compute or broadening.",
       "success": "Replayable exact three-route comparison for feasible small cases, independently checked compact certificate or precise counterexample, matched positive and negative large sparse controls with explicit cardinality and encoded sizes, guard-based exclusion of infeasible materializations, exercise costs distinguished from decision/construction. Preserve contradictory evidence, exact source/result pins and retry condition; no requirement for positive outcome.",
       "target_commit": "c95ada86f31c7737248715bcc1273dc23c83e0f2",
@@ -31715,5 +31755,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T00:29:03.749723Z"
+  "updated_at": "2026-12-17T00:45:58.542257Z"
 }
