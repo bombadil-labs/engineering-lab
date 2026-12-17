@@ -9733,6 +9733,16 @@
       "task_id": "SPAN-payload-aware-hybrid-selector",
       "type": "recover",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T15:24:48.396943Z",
+      "id": "E2-recover-CADENCE-switch-r430-20261217",
+      "revision": 431,
+      "source_commit": "5f403587bed60ae7658e604d34c066da80ca9e48",
+      "source_path": "ops/commands/E2-recover-CADENCE-switch-r430-20261217.json",
+      "task_id": "CADENCE-clock-switching-economics",
+      "type": "recover",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -13907,6 +13917,22 @@
       "revision": 150,
       "schema": "engineering-receipt-v1",
       "source_commit": "205c5a83f5aab369b6712a59d439384c6ba227ad",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-recover-CADENCE-switch-r430-20261217": {
+      "command_blob": "00276906997618a7f4d4daaa59e4b95dadde5a32",
+      "fingerprint": "77cecb2e0ccc596ff164411264899a1d03b49a99abd368e7c101fa3780acc2ac",
+      "id": "E2-recover-CADENCE-switch-r430-20261217",
+      "recorded_at": "2026-12-17T15:24:48.396943Z",
+      "response": {
+        "saved_paths": 29,
+        "status": "ready",
+        "task_id": "CADENCE-clock-switching-economics"
+      },
+      "revision": 431,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5f403587bed60ae7658e604d34c066da80ca9e48",
       "status": "accepted",
       "worker": "E2"
     },
@@ -19457,7 +19483,7 @@
       "worker": "V3"
     }
   },
-  "revision": 430,
+  "revision": 431,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33873,7 +33899,49 @@
     },
     {
       "ambition": "Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes the cost of changing representation.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-CADENCE-switch-r403-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-CHECKPOINT.md",
+              "commit": "b85ce4f04f740a2915ba2719d46ced943422ef84"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-SUFFIX-CHECKPOINT.md",
+              "commit": "bf4edf2142dec8a3f716be3290ba4fb7622445aa"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/DUPLICATE-D-CHECKPOINT.md",
+              "commit": "e9c69d881f4c651b27b1c2bc35c311bfc78d2f1e"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-PREFIX-CHECKPOINT.md",
+              "commit": "f9a0fb29a3b759633910faace195d17b212dd628"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-SUFFIX-CHECKPOINT.md",
+              "commit": "c72cd3b0b64fa08f630a2be5b887dc1c60fce040"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-DUPLICATE-D-CHECKPOINT.md",
+              "commit": "c39486c4a0703ee225e6412e3abf2325cf08063a"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/COUPLED-PREFIX-CHECKPOINT.md",
+              "commit": "6affc865c544010cb411891aafe549915b832d43"
+            }
+          ],
+          "claimed_at": "2026-12-17T04:30:09.472025Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-17T15:24:48.396943Z",
+          "expires_at": "2026-12-17T11:58:58.244699Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T10:28:58.244699Z",
+          "recovered_by": "E2",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "CURATOR",
@@ -33887,52 +33955,140 @@
         "W2"
       ],
       "created_at": "2026-12-16T23:06:52.727101Z",
-      "generation": 1,
+      "generation": 2,
       "id": "CADENCE-clock-switching-economics",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-CADENCE-switch-r403-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-CHECKPOINT.md",
-            "commit": "b85ce4f04f740a2915ba2719d46ced943422ef84"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-SUFFIX-CHECKPOINT.md",
-            "commit": "bf4edf2142dec8a3f716be3290ba4fb7622445aa"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/DUPLICATE-D-CHECKPOINT.md",
-            "commit": "e9c69d881f4c651b27b1c2bc35c311bfc78d2f1e"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-PREFIX-CHECKPOINT.md",
-            "commit": "f9a0fb29a3b759633910faace195d17b212dd628"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-SUFFIX-CHECKPOINT.md",
-            "commit": "c72cd3b0b64fa08f630a2be5b887dc1c60fce040"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-DUPLICATE-D-CHECKPOINT.md",
-            "commit": "c39486c4a0703ee225e6412e3abf2325cf08063a"
-          },
-          {
-            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/COUPLED-PREFIX-CHECKPOINT.md",
-            "commit": "6affc865c544010cb411891aafe549915b832d43"
-          }
-        ],
-        "claimed_at": "2026-12-17T04:30:09.472025Z",
-        "expires_at": "2026-12-17T11:58:58.244699Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T10:28:58.244699Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "cadence",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E2-CADENCE-switch-r403-20261217",
+          "final_result": false,
+          "head": "5f403587bed60ae7658e604d34c066da80ca9e48",
+          "lane": "ops/commands-e2",
+          "paths": [
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-DUPLICATE-D-CHECKPOINT.md",
+              "sha": "26a347c68424a87c56f4f12be046c5308a7339d2"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-PREFIX-CHECKPOINT.md",
+              "sha": "a5b2c21136eefb0dffd9a099f07f3417edd2dd1d"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-SUFFIX-CHECKPOINT.md",
+              "sha": "d57bfbfa16bcd3776a6e4adb83947f89c8c1fa40"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/COUPLED-PREFIX-CHECKPOINT.md",
+              "sha": "a79a19ee000bb1f8537c417a522009a4c9ebaa47"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/DUPLICATE-D-CHECKPOINT.md",
+              "sha": "35e0d072e3b1a50f1caf5b8a880fc75f94ed7f99"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-CHECKPOINT.md",
+              "sha": "9965a3c1513775166cef4b7bd33be4c336998ebe"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-SUFFIX-CHECKPOINT.md",
+              "sha": "16dcd8281d0775c89fd09ee4c418f5adef96ff33"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/alias-prefix.js",
+              "sha": "750ca7a7bb5637ded0fbc64d357aaa9bba6b522e"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/alias-prefix.json",
+              "sha": "474cdf260f93bc5d200f4d72983b67fcc3274ecd"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/alias-suffix.js",
+              "sha": "64162ff789d9daaff279516a320c0b841f137fb1"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/alias-suffix.json",
+              "sha": "dd049ca077b4facd49489c19b692cd71211fe784"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix-corrected.js",
+              "sha": "0934ba11bfaefb03807c640620b4b742628e1f12"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix-corrected.json",
+              "sha": "94f5ff34d0dfed1ab559c2ff3cb8a313e17dae98"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix-repaired.js",
+              "sha": "61a39a48df10a224756a056df0d3ba70cfe25c50"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix-repaired.json",
+              "sha": "0051807abf2c15a89669fc7219508bef58e98042"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix.js",
+              "sha": "5a42ca47033843a463486c7f02e35bd146d60153"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/coupled-prefix.json",
+              "sha": "b6442f9dee8955a613133730e0d25ab7f5bee8d2"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-alias-prefix.js",
+              "sha": "4bb4f5c2223d726006b36f8faf8b6b7ebe3e510f"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-alias-prefix.json",
+              "sha": "6800126baf144f60fda68b6b31dd440b7a968d66"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-alias-suffix.js",
+              "sha": "488f5fd557c1ffae9ba2d622c042c6f795311dd3"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-alias-suffix.json",
+              "sha": "d52449be34c73ed12fc8985db35b97bcb340be65"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-scalar-prefix.js",
+              "sha": "03e677d5af834518af7c71c32637b0ee3cd225cd"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-scalar-prefix.json",
+              "sha": "5cb7aa53b33452dd760647fee70609b5764420b1"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-scalar-suffix.js",
+              "sha": "318357087400cce7db91614a3df468fd1bb17d3a"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/duplicate-scalar-suffix.json",
+              "sha": "0216ee7545a4cc5d78852ea2411916cbe7059a3b"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/scalar-prefix.js",
+              "sha": "58961cc8f9313624e283e7dbf865938e02b7a6f1"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/scalar-prefix.json",
+              "sha": "736832c8c00477bb4678e798f1f5594a07a805ef"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/scalar-suffix.js",
+              "sha": "50b73be77937d7d10e7823b678799860cf149918"
+            },
+            {
+              "path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/scalar-suffix.json",
+              "sha": "090b53bcab5b33326e2c2e7e9130953ce5746b5f"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08a160f9ef5042bac0c9095f036:ops/runs/review:CADENCE-fixed-readout-clock/V3-CADENCE-d4f73d79/{REPORT.md,RESULT.json,audit.py}. Research method method:1eb34b482eb8df6fa3272513df95531e74ad367ca9dc6b9ae0b9791600d93969 catalog 13c357dfa24d5f39eba4aa1b7c030e7a1b655aa6, definition b50ccff952b8e854c670a2a951e7d3225da4a151, proof 7fc056f69568bff9a42f2cc824f6186c34a2d3d9, correction 27f557b42971f63ca35dc90ff5ad25b86c37ee19; both exchange contracts. Freeze fixture order source scalar damped, source scalar alias, source coupled stable 2x2, generated m=2 coupled uniform F and generated m=2 coupled mixed F from original proposal. Use exact original matrices. For each fixture Dprime choices original D=I/2 for all clocks and alternating 1/2,1/3 (scalar uses 1/2, explicitly retain duplicate), in that order; k=1,2,4. Schedules constant k=2 repeated r=1,2,6,7,16, then [1,2] repeated same r, then [2,4] repeated same r, then constant k=4 repeated same r. Initial states zero, each basis in order, ones; preserve complete matched prefix in frozen order. Compare A direct fine native in original coordinates; B unrestricted powered matrix with original native step at k1; C native compiled with fallback to fine for ineligible stride; D enlarged full-linear compiled with fine fallback on rank obstruction. For C/D compare direct cached triangular H_next H_prev^-1 conversion to decode/encode via original coordinates; retain h unchanged when legal; H1 identity when Dprime equals original D, charge nonidentity conversion otherwise. For fallback decode to original then fine, reencode only on next eligible stride; no silent omission. Each route must agree with exact direct oracle at block readouts and final reconstructed original state, check conjugacies and inverse maps before use; reject incorrect G=E for noncommuting Dprime. Isolate per-arm cold preparation (including exact power, classification, H, inverse, conversion matrices), warm repeat of same schedule with cached coefficients only, application, conversion, fallback, final reconstruction, verification, input and storage. Charge preparation once per distinct key per arm, not free prior artifact; charge failed attempts and warm cache acquisition/lookup separately; record keying, never cache outputs. Include simple coefficient-agnostic add/mul model for scalar constant and alternating [1,2] control with no zero or identity-coefficient skips except identity H1, compare report thresholds r2 and r7 and warm reversal, separately from actual rational meter with optimization disclosed. Report exact rational integer widths, named precharged operations and payload sizes, not physical timing or bit complexity. Preserve seven original incomplete classifications and original execution schedule as debt; this is a new smaller cohort, not suffix completion. V2 sole preliminary independent candidate subject to actual contribution/alias and admission; V1/V3 excluded. No global optimality, nonlinear extension, external deployment, paid compute or architecture repair.",
-      "status": "running",
+      "status": "ready",
       "stop": "Hard cumulative 10,000,000 named logical primitives precharged; conservative 128 MiB payload and 8192-bit numerator/denominator cap with preoperation guard; stop on first unexplained oracle disagreement or cohort completion. Preserve partial cursor and charges; no paid compute, deployment or scope expansion.",
       "success": "Reproducible matched execution comparisons or exact stopped prefix, full-state and readout agreement, measured cold/warm costs separately including conversion and fallback; test scalar model and identify counterexample or precise reason untested, preserve partial costs and changed belief.",
       "target_commit": "5fef04250855cab6b432f75e75b086746038e208",
@@ -34733,5 +34889,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T15:05:49.263275Z"
+  "updated_at": "2026-12-17T15:24:48.396943Z"
 }
