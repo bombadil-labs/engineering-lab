@@ -5554,6 +5554,58 @@
       "source_commit": "937fc49d4a6df1deb8a101a01fe954599bc74af5",
       "source_task": "CADENCE-clock-switching-economics",
       "substrate": "finite rational linear cell-first maps, fixed h, equal dimension"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md"
+      ],
+      "dependencies": [
+        "Verified canonical counts",
+        "deterministic charged sort",
+        "explicit phase meter"
+      ],
+      "desired_capability": "Predict bounded named phase cost before explicit witness expansion",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Unverified counts",
+        "sort comparator cost not bounded by language",
+        "mismatch path or repeated preflight not charged",
+        "counterfactual guard mistaken for execution"
+      ],
+      "id": "SPAN-structural-preflight",
+      "limitations": "Analytical author pilot; no physical resource or generic guarantee",
+      "observation_control": "84 frozen rows, 72 measured totals compared, no k16 execution",
+      "obstacles": [
+        "Independent review and newly admitted execution pending"
+      ],
+      "operations": [
+        "Chain potential bound",
+        "interval cardinality",
+        "phase-wise operation accounting"
+      ],
+      "performance": "First k16 conditional bound 2097268 vs prior 8202000; all 72 prior totals below bound",
+      "precision_resources": "Exact integers for frozen k<=16; named units only; memory separate",
+      "representations": [
+        "Raw target ANF",
+        "canonical endpoint intervals",
+        "phase cost certificate"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Supported finite quadratic peeling; structural resource bound is new engineering synthesis",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+        }
+      ],
+      "retry_conditions": [
+        "Run frozen controls and prefix under new 10M ceiling"
+      ],
+      "review_verdict": null,
+      "source_commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+      "source_task": "synthesis:review:SPAN-payload-aware-hybrid-selector",
+      "substrate": "Rule 90 finite local quadratic inverse on full two-sided binary shift"
     }
   ],
   "events": [
@@ -9976,6 +10028,16 @@
       "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T17:09:39.003056Z",
+      "id": "E1-complete-SPAN-hybrid-synthesis-r442-20261217",
+      "revision": 443,
+      "source_commit": "719f345a28d690e92e5fc07e2bc1ae48d1350870",
+      "source_path": "ops/commands/E1-complete-SPAN-hybrid-synthesis-r442-20261217.json",
+      "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11927,6 +11989,22 @@
       "revision": 188,
       "schema": "engineering-receipt-v1",
       "source_commit": "173a3792002cdea26236e85f7c78646b8e256b21",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SPAN-hybrid-synthesis-r442-20261217": {
+      "command_blob": "3a53f313ff251cdb0051a75adca13baca54a0fa6",
+      "fingerprint": "7ee0caa2efac6c9356b0567981ed05c70a047895cc8b922a481e0e825d34311f",
+      "id": "E1-complete-SPAN-hybrid-synthesis-r442-20261217",
+      "recorded_at": "2026-12-17T17:09:39.003056Z",
+      "response": {
+        "result_commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+        "status": "completed",
+        "task_id": "synthesis:review:SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 443,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "719f345a28d690e92e5fc07e2bc1ae48d1350870",
       "status": "accepted",
       "worker": "E1"
     },
@@ -19952,7 +20030,7 @@
       "worker": "V3"
     }
   },
-  "revision": 442,
+  "revision": 443,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35698,8 +35776,20 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SPAN-hybrid-synthesis-r441-20261217",
+          "claimed_at": "2026-12-17T17:06:22.860766Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T17:09:39.003056Z",
+          "expires_at": "2026-12-17T18:36:22.860766Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T17:06:22.860766Z",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-17T17:09:39.003056Z",
       "contributors": [
         "E1",
         "E2",
@@ -35715,19 +35805,86 @@
       "generation": 1,
       "id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-SPAN-hybrid-synthesis-r441-20261217",
-        "claimed_at": "2026-12-17T17:06:22.860766Z",
-        "expires_at": "2026-12-17T18:36:22.860766Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T17:06:22.860766Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T17:09:39.003056Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md"
+            ],
+            "dependencies": [
+              "Verified canonical counts",
+              "deterministic charged sort",
+              "explicit phase meter"
+            ],
+            "desired_capability": "Predict bounded named phase cost before explicit witness expansion",
+            "failure_modes": [
+              "Unverified counts",
+              "sort comparator cost not bounded by language",
+              "mismatch path or repeated preflight not charged",
+              "counterfactual guard mistaken for execution"
+            ],
+            "id": "SPAN-structural-preflight",
+            "limitations": "Analytical author pilot; no physical resource or generic guarantee",
+            "observation_control": "84 frozen rows, 72 measured totals compared, no k16 execution",
+            "obstacles": [
+              "Independent review and newly admitted execution pending"
+            ],
+            "operations": [
+              "Chain potential bound",
+              "interval cardinality",
+              "phase-wise operation accounting"
+            ],
+            "performance": "First k16 conditional bound 2097268 vs prior 8202000; all 72 prior totals below bound",
+            "precision_resources": "Exact integers for frozen k<=16; named units only; memory separate",
+            "representations": [
+              "Raw target ANF",
+              "canonical endpoint intervals",
+              "phase cost certificate"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Supported finite quadratic peeling; structural resource bound is new engineering synthesis",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+              }
+            ],
+            "retry_conditions": [
+              "Run frozen controls and prefix under new 10M ceiling"
+            ],
+            "substrate": "Rule 90 finite local quadratic inverse on full two-sided binary shift"
+          }
+        ],
+        "category": "continuation",
+        "commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Test a bounded structural preflight against real named-meter execution, not a blanket budget increase; V1 preliminary remaining reviewer, actual overlap check required.",
+        "limitations": "New bound unreviewed; conditional on verified compact counts and deterministic charged insertion sort; original JS sort unspecified, mismatch path and duplicate preflight overhead separately metered. No k16 exercise, physical memory/time, or general complexity theorem. Prior 24 byte, 20 k20, 80 enumerative and 192 dense comparison debts retained. Research definition/proof/assessment pins inherited, not separately reread.",
+        "outcome": "reviewed-upheld-prefix-and-structural-admission-bound-continuation",
+        "report_path": "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "V3 upheld 702 decisions and 144 exercised assignments. New phase-wise named-cost bound dominates all 72 measured row totals; first deferred k16 bound 2097268 vs old 8202000. First four r0 bounds 6816288; all twelve 18351552. Counterfactual preflight only; freeze separately admitted validation.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "49853bc750892baa1d257382607075f8547fde26",
@@ -35736,7 +35893,40 @@
         "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RESULT.json"
       ],
       "target_task": "review:SPAN-payload-aware-hybrid-selector"
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T17:09:39.003056Z",
+      "generation": 0,
+      "id": "SPAN-structural-preflight",
+      "kind": "investigation",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Use frozen synthesis REPORT and exact V3 review 49853bc750892baa1d257382607075f8547fde26, original E3 suffix source ffe15c738e2244d27ac637efce9f43148ff73263, large fixture cb810d1238cbc54fc7eb33c9fb4b6e4e7bd5aeee, prior two exercise ledgers. First validate phase guard on at least 6 k4 controls (r0 all labels) with deterministic charged insertion sorts replacing only charged sorts; preserve same compiler/evaluator and exact DE/ED tests, same three assignments. Compute T and A from input; verify compact intervals/residual in precharged stage, derive M,I,R and U=2M conservative or exact independently justified union without materialization, charge all preflight separately and reuse compact certificate. Compare raw-only guard and new phase-aware bound at equal remaining budget; validate named charge per phase and stop on underestimate or mismatch; retain old memory guard separately. Then k16 rows r0 followed r1 in original order as new 10M budget permits, no bypass or budget reset; no k20+ materialization. Separate symbolic price/eligibility, explicit peel and expansion, four evaluator arms, direct exact ANF and DE/ED controls. For observed positive arms compare cached/uncached cost over extra oracle prices 0,1,100,1000,11654,20000 using exact reads; distinguish accounting from actual runtime. Preserve old 12-row deferral and separate prior debts; new evidence is new admission only. V1 preliminary review route; if actual design overlap blocks independence, park at synthesis.",
+      "status": "ready",
+      "stop": "First unexplained discrepancy or phase underestimate, 10M new named units including control/preflight and failed attempts, 128 MiB old modeled payload guard, no paid compute. No physical time/heap or general complexity claims.",
+      "success": "Exact matched controls and bounded k16 prefix or precise preflight obstacle; all charged phases bounded, actual vs predicted resource and residual/observer correctness, exact stopped cursor; explicit contrary evidence and price-model crossover.",
+      "target_commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+      "target_paths": [
+        "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md",
+        "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-17T17:06:22.860766Z"
+  "updated_at": "2026-12-17T17:09:39.003056Z"
 }
