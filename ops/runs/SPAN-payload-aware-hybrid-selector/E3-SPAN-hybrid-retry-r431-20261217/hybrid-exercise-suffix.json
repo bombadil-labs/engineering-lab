@@ -1,0 +1,2435 @@
+{
+  "schema": "span-hybrid-exercise-checkpoint-v1",
+  "prior": 217243,
+  "cost": 2464151,
+  "increment": 2246908,
+  "cap": 10000000,
+  "summary": {
+    "rows": 24,
+    "positive": 16,
+    "negative": 8,
+    "explicit": 4,
+    "compact": 12,
+    "assignments": 48,
+    "armChecks": 192,
+    "directChecks": 48,
+    "cacheSavingCases": 1,
+    "uncachedReads": 98328,
+    "cachedReads": 98325,
+    "uncachedUnits": 294984,
+    "cachedUnits": 393306,
+    "cacheOccupancyMax": 4097,
+    "peelingUnits": 155702,
+    "compactUnits": 440,
+    "priceUnits": 608,
+    "expandUnits": 49192,
+    "validationUnits": 221430,
+    "payloadSelectorSetupRegret": 484,
+    "compactCheaperSetupCases": 12,
+    "explicitCheaperSetupCases": 4,
+    "selectorExerciseRegret": 48
+  },
+  "failures": [],
+  "deferred": [
+    {
+      "row": "16:0:positive",
+      "guard": "8202000",
+      "mem": "2101504"
+    }
+  ],
+  "rows": [
+    {
+      "row": "12:0:positive",
+      "k": 12,
+      "label": "positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:0:negative",
+      "k": 12,
+      "label": "negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:0:same-center",
+      "k": 12,
+      "label": "same-center",
+      "accepted": true,
+      "choice": "explicit",
+      "count": 1,
+      "explicitBytes": 10,
+      "compactBytes": 18,
+      "peeling": 7,
+      "compactUnits": 19,
+      "priceUnits": 14,
+      "expandUnits": 3,
+      "validation": 16,
+      "guard": "1033500",
+      "oldModeledPayload": "266368",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        }
+      ],
+      "units": 194
+    },
+    {
+      "row": "12:0:distinct-center",
+      "k": 12,
+      "label": "distinct-center",
+      "accepted": true,
+      "choice": "compact",
+      "count": 2047,
+      "explicitBytes": 23461,
+      "compactBytes": 41,
+      "peeling": 16375,
+      "compactUnits": 35,
+      "priceUnits": 46,
+      "expandUnits": 4096,
+      "validation": 18432,
+      "guard": "1033500",
+      "oldModeledPayload": "266624",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        }
+      ],
+      "units": 266249
+    },
+    {
+      "row": "12:0:shifted-positive",
+      "k": 12,
+      "label": "shifted-positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:0:shifted-negative",
+      "k": 12,
+      "label": "shifted-negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:1:positive",
+      "k": 12,
+      "label": "positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:1:negative",
+      "k": 12,
+      "label": "negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:1:same-center",
+      "k": 12,
+      "label": "same-center",
+      "accepted": true,
+      "choice": "explicit",
+      "count": 1,
+      "explicitBytes": 10,
+      "compactBytes": 18,
+      "peeling": 7,
+      "compactUnits": 19,
+      "priceUnits": 14,
+      "expandUnits": 3,
+      "validation": 16,
+      "guard": "1033500",
+      "oldModeledPayload": "266368",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        }
+      ],
+      "units": 194
+    },
+    {
+      "row": "12:1:distinct-center",
+      "k": 12,
+      "label": "distinct-center",
+      "accepted": true,
+      "choice": "compact",
+      "count": 2047,
+      "explicitBytes": 23461,
+      "compactBytes": 41,
+      "peeling": 16375,
+      "compactUnits": 35,
+      "priceUnits": 46,
+      "expandUnits": 4096,
+      "validation": 18432,
+      "guard": "1033500",
+      "oldModeledPayload": "266624",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        }
+      ],
+      "units": 266249
+    },
+    {
+      "row": "12:1:shifted-positive",
+      "k": 12,
+      "label": "shifted-positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:1:shifted-negative",
+      "k": 12,
+      "label": "shifted-negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:2:positive",
+      "k": 12,
+      "label": "positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:2:negative",
+      "k": 12,
+      "label": "negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 11734,
+      "compactBytes": 21,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:2:same-center",
+      "k": 12,
+      "label": "same-center",
+      "accepted": true,
+      "choice": "explicit",
+      "count": 1,
+      "explicitBytes": 10,
+      "compactBytes": 18,
+      "peeling": 7,
+      "compactUnits": 19,
+      "priceUnits": 14,
+      "expandUnits": 3,
+      "validation": 16,
+      "guard": "1033500",
+      "oldModeledPayload": "266368",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        }
+      ],
+      "units": 194
+    },
+    {
+      "row": "12:2:distinct-center",
+      "k": 12,
+      "label": "distinct-center",
+      "accepted": true,
+      "choice": "compact",
+      "count": 2047,
+      "explicitBytes": 23461,
+      "compactBytes": 41,
+      "peeling": 16375,
+      "compactUnits": 35,
+      "priceUnits": 46,
+      "expandUnits": 4096,
+      "validation": 18432,
+      "guard": "1033500",
+      "oldModeledPayload": "266624",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 18435
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12282
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16376
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 0,
+              "units": 12284
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4094,
+              "lookups": 4094,
+              "union": 4094,
+              "occupancy": 4094,
+              "units": 16378
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18435
+        }
+      ],
+      "units": 266249
+    },
+    {
+      "row": "12:2:shifted-positive",
+      "k": 12,
+      "label": "shifted-positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 6145,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9223,
+      "guard": "522000",
+      "oldModeledPayload": "135424",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 9222
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6144
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8192
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 0,
+              "units": 6145
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2048,
+              "lookups": 2048,
+              "union": 2048,
+              "occupancy": 2048,
+              "units": 8193
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9222
+        }
+      ],
+      "units": 131145
+    },
+    {
+      "row": "12:2:shifted-negative",
+      "k": 12,
+      "label": "shifted-negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1024,
+      "explicitBytes": 13782,
+      "compactBytes": 27,
+      "peeling": 5122,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2049,
+      "validation": 9225,
+      "guard": "522000",
+      "oldModeledPayload": "135296",
+      "exercises": [],
+      "units": 16430
+    },
+    {
+      "row": "12:3:positive",
+      "k": 12,
+      "label": "positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1025,
+      "explicitBytes": 11746,
+      "compactBytes": 21,
+      "peeling": 6151,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2051,
+      "validation": 9232,
+      "guard": "522500",
+      "oldModeledPayload": "135552",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        }
+      ],
+      "units": 131273
+    },
+    {
+      "row": "12:3:negative",
+      "k": 12,
+      "label": "negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1025,
+      "explicitBytes": 11746,
+      "compactBytes": 21,
+      "peeling": 5127,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2051,
+      "validation": 9234,
+      "guard": "522500",
+      "oldModeledPayload": "135424",
+      "exercises": [],
+      "units": 16446
+    },
+    {
+      "row": "12:3:same-center",
+      "k": 12,
+      "label": "same-center",
+      "accepted": true,
+      "choice": "explicit",
+      "count": 1,
+      "explicitBytes": 10,
+      "compactBytes": 18,
+      "peeling": 7,
+      "compactUnits": 19,
+      "priceUnits": 14,
+      "expandUnits": 3,
+      "validation": 16,
+      "guard": "1034500",
+      "oldModeledPayload": "266624",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 1,
+          "targetValue": 1,
+          "directCheckUnits": 15
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 6
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 8
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 0,
+              "units": 7
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2,
+              "lookups": 2,
+              "union": 2,
+              "occupancy": 2,
+              "units": 9
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 15
+        }
+      ],
+      "units": 194
+    },
+    {
+      "row": "12:3:distinct-center",
+      "k": 12,
+      "label": "distinct-center",
+      "accepted": true,
+      "choice": "compact",
+      "count": 2049,
+      "explicitBytes": 23485,
+      "compactBytes": 41,
+      "peeling": 16391,
+      "compactUnits": 35,
+      "priceUnits": 46,
+      "expandUnits": 4100,
+      "validation": 18450,
+      "guard": "1034500",
+      "oldModeledPayload": "266880",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12294
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16390
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12296
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16392
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18453
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12294
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16390
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12296
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16392
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18453
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12294
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16390
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 4098,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 0,
+              "units": 12296
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 4097,
+              "lookups": 4098,
+              "union": 4097,
+              "occupancy": 4097,
+              "units": 16392
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 18453
+        }
+      ],
+      "units": 266497
+    },
+    {
+      "row": "12:3:shifted-positive",
+      "k": 12,
+      "label": "shifted-positive",
+      "accepted": true,
+      "choice": "compact",
+      "count": 1025,
+      "explicitBytes": 13796,
+      "compactBytes": 27,
+      "peeling": 6151,
+      "compactUnits": 17,
+      "priceUnits": 23,
+      "expandUnits": 2051,
+      "validation": 9232,
+      "guard": "522500",
+      "oldModeledPayload": "135552",
+      "exercises": [
+        {
+          "assignment": "zero",
+          "arms": {
+            "explicit-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 0,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        },
+        {
+          "assignment": "seeded",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        },
+        {
+          "assignment": "pair-sensitive",
+          "arms": {
+            "explicit-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6150
+            },
+            "explicit-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8200
+            },
+            "compact-uncached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 0,
+              "units": 6151
+            },
+            "compact-cached": {
+              "v": 1,
+              "reads": 2050,
+              "lookups": 2050,
+              "union": 2050,
+              "occupancy": 2050,
+              "units": 8201
+            }
+          },
+          "directDefect": 0,
+          "targetValue": 0,
+          "directCheckUnits": 9231
+        }
+      ],
+      "units": 131273
+    },
+    {
+      "row": "12:3:shifted-negative",
+      "k": 12,
+      "label": "shifted-negative",
+      "accepted": false,
+      "choice": "none",
+      "count": 1025,
+      "explicitBytes": 13796,
+      "compactBytes": 27,
+      "peeling": 5127,
+      "compactUnits": 11,
+      "priceUnits": 23,
+      "expandUnits": 2051,
+      "validation": 9234,
+      "guard": "522500",
+      "oldModeledPayload": "135424",
+      "exercises": [],
+      "units": 16446
+    }
+  ],
+  "convention": "Precharged named units: scan, toggle, interval step, arithmetic group, price threshold, comparison, explicit term iteration, oracle call, cache lookup and insertion; direct check grouped charges. Excludes JS internal serialization/sort except explicit charge, BigInt bit cost, instrumentation sets, wall time and heap. Setup regret includes selector compact+price+expand when selected, compares measured construction-only best; exercise regret compares uncached paths only. Not physical performance."
+}
