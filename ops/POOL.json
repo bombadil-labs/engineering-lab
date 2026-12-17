@@ -9956,6 +9956,16 @@
       "task_id": "THREAD-label-survival",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T16:46:54.553763Z",
+      "id": "V3-SPAN-hybrid-complete-d69227e4",
+      "revision": 441,
+      "source_commit": "517c69124ca2fe65fc31b8ce64619a462b63ed82",
+      "source_path": "ops/commands/V3-SPAN-hybrid-complete-d69227e4.json",
+      "task_id": "review:SPAN-payload-aware-hybrid-selector",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -19707,6 +19717,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SPAN-hybrid-complete-d69227e4": {
+      "command_blob": "44b911d2886e7df5beec4bb14aae030cbd461d6b",
+      "fingerprint": "014bf8d21d4895b4580984d38ab5b1e96976b2043184c4843f84de8a864ae374",
+      "id": "V3-SPAN-hybrid-complete-d69227e4",
+      "recorded_at": "2026-12-17T16:46:54.553763Z",
+      "response": {
+        "result_commit": "49853bc750892baa1d257382607075f8547fde26",
+        "status": "completed",
+        "task_id": "review:SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 441,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "517c69124ca2fe65fc31b8ce64619a462b63ed82",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-TRUSS-d8453480-checkpoint": {
       "command_blob": "75fad6ad72ca9252bd83bddc6ef1a0af6deeeb43",
       "fingerprint": "cf4e4f23afafbad93b9d81b39324b0856b6f107b933cdebd86a058177c3d7204",
@@ -19893,7 +19919,7 @@
       "worker": "V3"
     }
   },
-  "revision": 440,
+  "revision": 441,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35486,8 +35512,26 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-SPAN-hybrid-2b091ef6",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RECONSTRUCTION.md",
+              "commit": "e9338c4692a81ebb6602b74e1a0fffb0f58eba12"
+            }
+          ],
+          "claimed_at": "2026-12-17T15:52:23.227564Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T16:46:54.553763Z",
+          "expires_at": "2026-12-17T17:24:08.465448Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T15:54:08.465448Z",
+          "worker": "V3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-17T16:46:54.553763Z",
       "contributors": [
         "E1",
         "E2",
@@ -35502,25 +35546,37 @@
       "generation": 1,
       "id": "review:SPAN-payload-aware-hybrid-selector",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-SPAN-hybrid-2b091ef6",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RECONSTRUCTION.md",
-            "commit": "e9338c4692a81ebb6602b74e1a0fffb0f58eba12"
-          }
-        ],
-        "claimed_at": "2026-12-17T15:52:23.227564Z",
-        "expires_at": "2026-12-17T17:24:08.465448Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T15:54:08.465448Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T16:46:54.553763Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "49853bc750892baa1d257382607075f8547fde26",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "No physical timing, heap or k16 exercise; regret uses supplied named counters. Shared source algebra and upstream synthesis exposure disclosed.",
+        "outcome": "Upheld for the submitted formats, finite fixtures, logical cost model and executed prefix.",
+        "report_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/REPORT.md",
+        "result_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RESULT.json",
+        "retry_condition": "Separate admission needed for a tighter k16 preflight or different workload/cost assumptions.",
+        "summary": "Reconstructed all 702 eligible-minimum/rejection decisions and all 144 exercised assignments. Literal JSON size verified on 558 explicit pair sets. Frozen k16 preflight stop supported.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c367fe7d04d7c9b13dc5d140f4c3bd8df1c9cc18",
@@ -35606,7 +35662,41 @@
       "target_paths": [
         "ops/commands/E3-propose-THREAD-label-survival-r439-20261217.json"
       ]
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T16:46:54.553763Z",
+      "generation": 0,
+      "id": "synthesis:review:SPAN-payload-aware-hybrid-selector",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "49853bc750892baa1d257382607075f8547fde26",
+      "target_paths": [
+        "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/REPORT.md",
+        "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RESULT.json"
+      ],
+      "target_task": "review:SPAN-payload-aware-hybrid-selector"
     }
   ],
-  "updated_at": "2026-12-17T16:41:47.532824Z"
+  "updated_at": "2026-12-17T16:46:54.553763Z"
 }
