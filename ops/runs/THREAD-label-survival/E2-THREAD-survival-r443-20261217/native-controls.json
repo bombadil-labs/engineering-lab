@@ -1,0 +1,5157 @@
+{
+  "fixtures": [
+    {
+      "id": "native-K4-2",
+      "n": 6,
+      "initial": [
+        0,
+        1
+      ],
+      "edits": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "labels": [
+        38
+      ]
+    },
+    {
+      "id": "native-K4-3",
+      "n": 6,
+      "initial": [
+        0,
+        1
+      ],
+      "edits": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "labels": [
+        38
+      ]
+    },
+    {
+      "id": "native-circle-2",
+      "n": 9,
+      "initial": [
+        0,
+        1
+      ],
+      "edits": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "labels": [
+        38,
+        448,
+        486
+      ]
+    },
+    {
+      "id": "native-circle-3",
+      "n": 9,
+      "initial": [
+        0,
+        1
+      ],
+      "edits": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "labels": [
+        38,
+        448,
+        486
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "native-K4-2",
+      "expected": [
+        {
+          "answers": [
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            0,
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            false
+          ],
+          "seen": [
+            0,
+            1,
+            2
+          ],
+          "active": [
+            1,
+            2
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "native-K4-3",
+      "expected": [
+        {
+          "answers": [
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            0,
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            false
+          ],
+          "seen": [
+            0,
+            1,
+            3
+          ],
+          "active": [
+            1,
+            3
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "native-circle-2",
+      "expected": [
+        {
+          "answers": [
+            true,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            0,
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            true,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            false,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1,
+            2
+          ],
+          "active": [
+            1,
+            2
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "native-circle-3",
+      "expected": [
+        {
+          "answers": [
+            true,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            0,
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            true,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1
+          ],
+          "active": [
+            1
+          ],
+          "rank": 2
+        },
+        {
+          "answers": [
+            false,
+            true,
+            true
+          ],
+          "seen": [
+            0,
+            1,
+            3
+          ],
+          "active": [
+            1,
+            3
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 14,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 26,
+        "edit": 6
+      },
+      "units": 101,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 14,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 26,
+        "edit": 6
+      },
+      "units": 101,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 5,
+        "pivot_visit": 24,
+        "row_read": 10,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 19,
+        "query": 26,
+        "edit": 7
+      },
+      "units": 58,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 23,
+        "and_parity": 46,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 62,
+        "query": 21,
+        "edit": 25
+      },
+      "units": 114,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 26,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 151,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 26,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 151,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 22,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 21,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 8
+      },
+      "units": 104,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 23,
+        "and_parity": 58,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 64,
+        "query": 21,
+        "witness": 34,
+        "verification": 17,
+        "edit": 27
+      },
+      "units": 172,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 14,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 26,
+        "edit": 6
+      },
+      "units": 101,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 14,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 26,
+        "edit": 6
+      },
+      "units": 101,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 5,
+        "pivot_visit": 24,
+        "row_read": 10,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 19,
+        "query": 26,
+        "edit": 7
+      },
+      "units": 58,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 23,
+        "and_parity": 46,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 62,
+        "query": 21,
+        "edit": 25
+      },
+      "units": 114,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 26,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 151,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 26,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 151,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 22,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 21,
+        "query": 27,
+        "witness": 22,
+        "verification": 17,
+        "edit": 8
+      },
+      "units": 104,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 23,
+        "and_parity": 58,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 64,
+        "query": 21,
+        "witness": 34,
+        "verification": 17,
+        "edit": 27
+      },
+      "units": 172,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 3,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 22,
+        "query": 8
+      },
+      "units": 44,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 22,
+        "query": 8
+      },
+      "units": 44,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 5,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 19,
+        "edit": 7,
+        "query": 8
+      },
+      "units": 36,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 19,
+        "and_parity": 38,
+        "dual_shift": 11,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 62,
+        "edit": 25,
+        "query": 9
+      },
+      "units": 98,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 25,
+        "query": 9,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 54,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 25,
+        "query": 9,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 54,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 21,
+        "edit": 8,
+        "query": 9,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 46,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 19,
+        "and_parity": 38,
+        "dual_shift": 11,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 64,
+        "edit": 27,
+        "query": 9,
+        "witness": 34,
+        "verification": 5
+      },
+      "units": 142,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 16,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 30,
+        "edit": 6
+      },
+      "units": 105,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 16,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 30,
+        "edit": 6
+      },
+      "units": 105,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 12,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 19,
+        "query": 30,
+        "edit": 7
+      },
+      "units": 62,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 23,
+        "and_parity": 46,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 62,
+        "query": 21,
+        "edit": 25
+      },
+      "units": 114,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 28,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 159,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 28,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 159,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 13,
+        "pivot_visit": 24,
+        "row_read": 24,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 21,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 8
+      },
+      "units": 112,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 23,
+        "and_parity": 58,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 64,
+        "query": 21,
+        "witness": 40,
+        "verification": 19,
+        "edit": 27
+      },
+      "units": 180,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 16,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 30,
+        "edit": 6
+      },
+      "units": 105,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 16,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 57,
+        "query": 30,
+        "edit": 6
+      },
+      "units": 105,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 12,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 19,
+        "query": 30,
+        "edit": 7
+      },
+      "units": 62,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 23,
+        "and_parity": 46,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 62,
+        "query": 21,
+        "edit": 25
+      },
+      "units": 114,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 28,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 159,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "init_slot": 18,
+        "event_read": 9,
+        "pivot_visit": 34,
+        "row_read": 28,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 64,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 159,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 13,
+        "pivot_visit": 24,
+        "row_read": 24,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 21,
+        "query": 33,
+        "witness": 22,
+        "verification": 19,
+        "edit": 8
+      },
+      "units": 112,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 23,
+        "and_parity": 58,
+        "dual_shift": 11,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 64,
+        "query": 21,
+        "witness": 40,
+        "verification": 19,
+        "edit": 27
+      },
+      "units": 180,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 3,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 22,
+        "query": 12
+      },
+      "units": 48,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 22,
+        "query": 12
+      },
+      "units": 48,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 19,
+        "edit": 7,
+        "query": 12
+      },
+      "units": 40,
+      "peakRetainedPayloadBytes": 40,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 19,
+        "and_parity": 38,
+        "dual_shift": 11,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 62,
+        "edit": 25,
+        "query": 9
+      },
+      "units": 98,
+      "peakRetainedPayloadBytes": 20,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 25,
+        "query": 15,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 62,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 25,
+        "query": 15,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 62,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "init_slot": 6,
+        "active_read": 4,
+        "xor": 13,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 21,
+        "edit": 8,
+        "query": 15,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 54,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-K4-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "dual_write": 13,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 19,
+        "and_parity": 38,
+        "dual_shift": 11,
+        "label_read": 1,
+        "init_slot": 6,
+        "event_read": 4,
+        "pivot_visit": 12,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 64,
+        "edit": 27,
+        "query": 9,
+        "witness": 40,
+        "verification": 7
+      },
+      "units": 150,
+      "peakRetainedPayloadBytes": 48,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 14,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 35,
+        "edit": 6
+      },
+      "units": 140,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 14,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 35,
+        "edit": 6
+      },
+      "units": 140,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 5,
+        "pivot_visit": 42,
+        "row_read": 10,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 28,
+        "query": 35,
+        "edit": 10
+      },
+      "units": 79,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 35,
+        "and_parity": 70,
+        "dual_shift": 20,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 89,
+        "query": 30,
+        "edit": 37
+      },
+      "units": 162,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 32,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 36,
+        "witness": 28,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 196,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 32,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 36,
+        "witness": 28,
+        "verification": 17,
+        "edit": 6
+      },
+      "units": 196,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 42,
+        "row_read": 28,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 30,
+        "query": 36,
+        "witness": 28,
+        "verification": 17,
+        "edit": 11
+      },
+      "units": 131,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 35,
+        "and_parity": 82,
+        "dual_shift": 20,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 91,
+        "query": 30,
+        "witness": 49,
+        "verification": 17,
+        "edit": 39
+      },
+      "units": 235,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 6,
+        "event_write": 4,
+        "label_read": 9,
+        "init_slot": 81,
+        "event_read": 27,
+        "pivot_visit": 192,
+        "row_read": 53,
+        "row_write": 21,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 261,
+        "query": 115,
+        "edit": 6
+      },
+      "units": 406,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 6,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 118,
+        "row_read": 39,
+        "row_write": 7,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 115,
+        "edit": 6
+      },
+      "units": 232,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 6,
+        "pivot_visit": 96,
+        "row_read": 35,
+        "row_write": 3,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 28,
+        "query": 115,
+        "edit": 10
+      },
+      "units": 171,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 57,
+        "and_parity": 114,
+        "dual_shift": 20,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 89,
+        "query": 96,
+        "edit": 37
+      },
+      "units": 240,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 9,
+        "event_write": 4,
+        "label_read": 9,
+        "init_slot": 81,
+        "event_read": 27,
+        "pivot_visit": 192,
+        "row_read": 125,
+        "row_write": 42,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 282,
+        "query": 117,
+        "witness": 116,
+        "verification": 57,
+        "edit": 6
+      },
+      "units": 611,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 9,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 118,
+        "row_read": 111,
+        "row_write": 14,
+        "label_read": 9,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 117,
+        "witness": 116,
+        "verification": 57,
+        "edit": 6
+      },
+      "units": 423,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 9,
+        "pivot_visit": 96,
+        "row_read": 107,
+        "row_write": 6,
+        "label_read": 9,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 30,
+        "query": 117,
+        "witness": 116,
+        "verification": 57,
+        "edit": 11
+      },
+      "units": 358,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 57,
+        "and_parity": 166,
+        "dual_shift": 20,
+        "label_read": 9,
+        "output_write": 18,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 91,
+        "query": 96,
+        "witness": 49,
+        "verification": 57,
+        "edit": 39
+      },
+      "units": 359,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          0,
+          1,
+          true,
+          64
+        ],
+        [
+          0,
+          2,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          1,
+          true,
+          64
+        ],
+        [
+          1,
+          2,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          4
+        ],
+        [
+          2,
+          1,
+          true,
+          64
+        ],
+        [
+          2,
+          2,
+          true,
+          64
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 3,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 34,
+        "query": 11
+      },
+      "units": 59,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 5,
+        "event_write": 4,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 34,
+        "query": 11
+      },
+      "units": 59,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 5,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 28,
+        "edit": 10,
+        "query": 11
+      },
+      "units": 51,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 31,
+        "and_parity": 62,
+        "dual_shift": 20,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 89,
+        "edit": 37,
+        "query": 18
+      },
+      "units": 146,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 37,
+        "query": 12,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 69,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 37,
+        "query": 12,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 69,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "B",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 30,
+        "edit": 11,
+        "query": 12,
+        "witness": 0,
+        "verification": 5
+      },
+      "units": 61,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-2",
+      "arm": "C",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 14,
+        "event_write": 4,
+        "dual_read": 31,
+        "and_parity": 62,
+        "dual_shift": 20,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 4,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 91,
+        "edit": 39,
+        "query": 18,
+        "witness": 49,
+        "verification": 5
+      },
+      "units": 205,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          4
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 16,
+        "row_write": 7,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 39,
+        "edit": 6
+      },
+      "units": 144,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 16,
+        "row_write": 7,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 39,
+        "edit": 6
+      },
+      "units": 144,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 42,
+        "row_read": 12,
+        "row_write": 3,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 28,
+        "query": 39,
+        "edit": 10
+      },
+      "units": 83,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "single",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 35,
+        "and_parity": 70,
+        "dual_shift": 20,
+        "label_read": 3,
+        "output_write": 3
+      },
+      "phase": {
+        "setup": 89,
+        "query": 30,
+        "edit": 37
+      },
+      "units": 162,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "label_read": 3,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 34,
+        "row_write": 14,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 42,
+        "witness": 28,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 204,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 64,
+        "row_read": 34,
+        "row_write": 14,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 42,
+        "witness": 28,
+        "verification": 19,
+        "edit": 6
+      },
+      "units": 204,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 13,
+        "pivot_visit": 42,
+        "row_read": 30,
+        "row_write": 6,
+        "label_read": 3,
+        "pivot_select": 2,
+        "and_parity": 20,
+        "output_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 30,
+        "query": 42,
+        "witness": 28,
+        "verification": 19,
+        "edit": 11
+      },
+      "units": 139,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "single",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 35,
+        "and_parity": 82,
+        "dual_shift": 20,
+        "label_read": 3,
+        "output_write": 6,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 91,
+        "query": 30,
+        "witness": 55,
+        "verification": 19,
+        "edit": 39
+      },
+      "units": 243,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 3,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 10,
+        "event_write": 4,
+        "label_read": 9,
+        "init_slot": 81,
+        "event_read": 27,
+        "pivot_visit": 192,
+        "row_read": 57,
+        "row_write": 21,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 261,
+        "query": 123,
+        "edit": 6
+      },
+      "units": 414,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 10,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 118,
+        "row_read": 43,
+        "row_write": 7,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 87,
+        "query": 123,
+        "edit": 6
+      },
+      "units": 240,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 10,
+        "pivot_visit": 96,
+        "row_read": 39,
+        "row_write": 3,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 28,
+        "query": 123,
+        "edit": 10
+      },
+      "units": 179,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "all",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 57,
+        "and_parity": 114,
+        "dual_shift": 20,
+        "label_read": 9,
+        "output_write": 9
+      },
+      "phase": {
+        "setup": 89,
+        "query": 96,
+        "edit": 37
+      },
+      "units": 240,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          null
+        ],
+        [
+          0,
+          1,
+          true,
+          null
+        ],
+        [
+          0,
+          2,
+          true,
+          null
+        ],
+        [
+          1,
+          0,
+          true,
+          null
+        ],
+        [
+          1,
+          1,
+          true,
+          null
+        ],
+        [
+          1,
+          2,
+          true,
+          null
+        ],
+        [
+          2,
+          0,
+          false,
+          null
+        ],
+        [
+          2,
+          1,
+          true,
+          null
+        ],
+        [
+          2,
+          2,
+          true,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 19,
+        "event_write": 4,
+        "label_read": 9,
+        "init_slot": 81,
+        "event_read": 27,
+        "pivot_visit": 192,
+        "row_read": 129,
+        "row_write": 42,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 282,
+        "query": 129,
+        "witness": 116,
+        "verification": 59,
+        "edit": 6
+      },
+      "units": 625,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "active_read": 4,
+        "xor": 19,
+        "event_write": 4,
+        "init_slot": 27,
+        "event_read": 9,
+        "pivot_visit": 118,
+        "row_read": 115,
+        "row_write": 14,
+        "label_read": 9,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 6,
+        "rebuild": 94,
+        "query": 129,
+        "witness": 116,
+        "verification": 59,
+        "edit": 6
+      },
+      "units": 437,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 19,
+        "pivot_visit": 96,
+        "row_read": 111,
+        "row_write": 6,
+        "label_read": 9,
+        "pivot_select": 8,
+        "and_parity": 88,
+        "output_write": 18,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 30,
+        "query": 129,
+        "witness": 116,
+        "verification": 59,
+        "edit": 11
+      },
+      "units": 372,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          32
+        ],
+        [
+          0,
+          1,
+          true,
+          256
+        ],
+        [
+          0,
+          2,
+          true,
+          256
+        ],
+        [
+          1,
+          0,
+          true,
+          32
+        ],
+        [
+          1,
+          1,
+          true,
+          256
+        ],
+        [
+          1,
+          2,
+          true,
+          256
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ],
+        [
+          2,
+          1,
+          true,
+          256
+        ],
+        [
+          2,
+          2,
+          true,
+          256
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "all",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 57,
+        "and_parity": 166,
+        "dual_shift": 20,
+        "label_read": 9,
+        "output_write": 18,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4
+      },
+      "phase": {
+        "setup": 91,
+        "query": 96,
+        "witness": 55,
+        "verification": 59,
+        "edit": 39
+      },
+      "units": 367,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 9,
+      "outputs": [
+        [
+          0,
+          0,
+          true,
+          10
+        ],
+        [
+          0,
+          1,
+          true,
+          64
+        ],
+        [
+          0,
+          2,
+          true,
+          10
+        ],
+        [
+          1,
+          0,
+          true,
+          10
+        ],
+        [
+          1,
+          1,
+          true,
+          64
+        ],
+        [
+          1,
+          2,
+          true,
+          10
+        ],
+        [
+          2,
+          0,
+          false,
+          11
+        ],
+        [
+          2,
+          1,
+          true,
+          64
+        ],
+        [
+          2,
+          2,
+          true,
+          64
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 3,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 34,
+        "query": 15
+      },
+      "units": 63,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 7,
+        "event_write": 4,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 34,
+        "query": 15
+      },
+      "units": 63,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 7,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 3,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 28,
+        "edit": 10,
+        "query": 15
+      },
+      "units": 55,
+      "peakRetainedPayloadBytes": 52,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": false,
+      "mode": "late",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 11,
+        "dual_read": 31,
+        "and_parity": 62,
+        "dual_shift": 20,
+        "label_read": 1,
+        "output_write": 1
+      },
+      "phase": {
+        "setup": 89,
+        "edit": 37,
+        "query": 18
+      },
+      "units": 146,
+      "peakRetainedPayloadBytes": 32,
+      "checks": 0,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          null
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-per-label",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 37,
+        "query": 18,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 77,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "A-shared",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "active_read": 4,
+        "xor": 13,
+        "event_write": 4,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 6,
+        "edit": 6,
+        "rebuild": 37,
+        "query": 18,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 77,
+      "peakRetainedPayloadBytes": 36,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "B",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "init_slot": 9,
+        "active_read": 4,
+        "xor": 13,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "label_read": 1,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 30,
+        "edit": 11,
+        "query": 18,
+        "witness": 0,
+        "verification": 7
+      },
+      "units": 69,
+      "peakRetainedPayloadBytes": 64,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    },
+    {
+      "fixture": "native-circle-3",
+      "arm": "C",
+      "cert": true,
+      "mode": "late",
+      "counts": {
+        "dual_write": 16,
+        "active_read": 4,
+        "xor": 20,
+        "event_write": 4,
+        "dual_read": 31,
+        "and_parity": 62,
+        "dual_shift": 20,
+        "label_read": 1,
+        "init_slot": 9,
+        "event_read": 4,
+        "pivot_visit": 24,
+        "row_read": 6,
+        "row_write": 6,
+        "face_id_visit": 4,
+        "output_write": 2
+      },
+      "phase": {
+        "setup": 91,
+        "edit": 39,
+        "query": 18,
+        "witness": 55,
+        "verification": 7
+      },
+      "units": 213,
+      "peakRetainedPayloadBytes": 60,
+      "checks": 1,
+      "outputs": [
+        [
+          2,
+          0,
+          false,
+          11
+        ]
+      ]
+    }
+  ],
+  "collisions": [
+    {
+      "summary": "active empty/current rank zero",
+      "histories": [
+        [],
+        [
+          0
+        ]
+      ],
+      "label": 11,
+      "answers": [
+        true,
+        false
+      ]
+    },
+    {
+      "summary": "active empty/historical rank one",
+      "histories": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "label": 11,
+      "answers": [
+        false,
+        true
+      ]
+    }
+  ],
+  "collisionUnits": 2,
+  "oracleCost": 11784,
+  "failedAttemptReserve": 10000,
+  "used": 36520,
+  "limit": 10000000
+}
