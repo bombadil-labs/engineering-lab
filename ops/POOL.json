@@ -10278,6 +10278,16 @@
       "task_id": "review:SPAN-structural-preflight",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T20:12:56.254709Z",
+      "id": "V1-checkpoint-SPAN-preflight-r455-7dd1929f",
+      "revision": 456,
+      "source_commit": "d7ca58192f4f0c91740926fd788603483544f9ee",
+      "source_path": "ops/commands/V1-checkpoint-SPAN-preflight-r455-7dd1929f.json",
+      "task_id": "review:SPAN-structural-preflight",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -17384,6 +17394,35 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-checkpoint-SPAN-preflight-r455-7dd1929f": {
+      "command_blob": "11df84aed90d5d8eaa0a28025cec5cab0fa99902",
+      "fingerprint": "85308007edc5d8193356332a4ce08fb66854af73f6f29ce00200cf1c859dca24",
+      "id": "V1-checkpoint-SPAN-preflight-r455-7dd1929f",
+      "recorded_at": "2026-12-17T20:12:56.254709Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-SPAN-preflight-r454-7dd1929f",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RECONSTRUCTION.md",
+              "commit": "7cff34dca01754709e1df595a6799bb9d10fb07b"
+            }
+          ],
+          "claimed_at": "2026-12-17T20:10:33.411618Z",
+          "expires_at": "2026-12-17T21:42:56.254709Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T20:12:56.254709Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:SPAN-structural-preflight"
+      },
+      "revision": 456,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d7ca58192f4f0c91740926fd788603483544f9ee",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-checkpoint-SPLICE-9b9ddf07": {
       "command_blob": "d3ee1b649ab1fce028601f2df1df282df955e97a",
       "fingerprint": "10fe62cb6722b5847dd359271e67ec58510ef241aa647dac3738f7d94c5ebffc",
@@ -20571,7 +20610,7 @@
       "worker": "V3"
     }
   },
-  "revision": 455,
+  "revision": 456,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -36774,10 +36813,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V1-SPAN-preflight-r454-7dd1929f",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RECONSTRUCTION.md",
+            "commit": "7cff34dca01754709e1df595a6799bb9d10fb07b"
+          }
+        ],
         "claimed_at": "2026-12-17T20:10:33.411618Z",
-        "expires_at": "2026-12-17T21:40:33.411618Z",
+        "expires_at": "2026-12-17T21:42:56.254709Z",
         "generation": 1,
-        "progress_at": "2026-12-17T20:10:33.411618Z",
+        "progress_at": "2026-12-17T20:12:56.254709Z",
         "worker": "V1"
       },
       "program": "span",
@@ -36795,5 +36840,5 @@
       "target_task": "SPAN-structural-preflight"
     }
   ],
-  "updated_at": "2026-12-17T20:10:33.411618Z"
+  "updated_at": "2026-12-17T20:12:56.254709Z"
 }
