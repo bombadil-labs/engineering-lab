@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T05:30:35.979768Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 410
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9bfe071c4a435b02ce21e819813790865530ab99/ops/POOL.json)
+Observed: 2026-12-17T05:33:48.701008Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 411
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7d3192f3c01091bce628c9daef432be62640c47d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-17T05:30:35.979768Z · trusted main f31a654414f57c1e18659fa218
 | review:TRANSFER-BABEL-unknown-gap | ready / 63h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 7h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-clock-switching-economics | running / 6h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
-| review:SPAN-quadratic-inverse-encoding | ready / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SPAN-quadratic-inverse-encoding | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | REED-magnitude-width-frontier | ready / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Use this pinned synthesis REPORT.md, original a23a80e7c38486ebe2b1508b4504165e4a2181b8 and V3 review 45daf55f407abf9979ad8385828b586eb994356d. For g=9,54,62,65,108,110,111 plus controls 0,255 and interrupted 118, classify B from pinned prefix. Compar |
 
 ## Review routing
@@ -17,7 +17,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:SPAN-quadratic-inverse-encoding](https://github.com/bombadil-labs/engineering-lab/commit/c9b8d5c67aaaa566e1ad488a4496261509c4853e) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:REED-reciprocal-read-frontier: Reviewed seven contiguous minima and uniform crossovers retained under V3 narrowed verdict. New analytical margin-one global magnitude optimum B/2 via alternating-segment lower bound and local boundary construction; fixed-window optimum H/2 for longe; reviewed-narrowed-evidence-focused-magnitude-frontier-continuation; limits: New derivations not independently reviewed or executed; no new solver, physical performance, energy, sparse-read or general economic optimality claim. 75 incomplete original cost comparisons including 118; preflight correction is counterfactual, A ex; [report](https://github.com/bombadil-labs/engineering-lab/blob/f54fe684538822cb77f76da1856df090236c4992/ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 152, 'complete': 144, 'propose': 22, 'recover': 6, 'checkpoint': 85, 'recover_complete': 1}.
+Accepted command counts: {'claim': 153, 'complete': 144, 'propose': 22, 'recover': 6, 'checkpoint': 85, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 22, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
