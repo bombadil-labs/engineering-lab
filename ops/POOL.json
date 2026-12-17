@@ -9046,6 +9046,16 @@
       "task_id": "SPAN-quadratic-inverse-encoding",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T03:17:20.491497Z",
+      "id": "V1-complete-MIRROR-locality-r396-20261217",
+      "revision": 397,
+      "source_commit": "39d64ff279c3ba3865c8af3ba2ddd592f222f7c6",
+      "source_path": "ops/commands/V1-complete-MIRROR-locality-r396-20261217.json",
+      "task_id": "review:MIRROR-locality-amortization-frontier",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -15671,6 +15681,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-MIRROR-locality-r396-20261217": {
+      "command_blob": "2abe25cde7a53475fa33c70039bc10406ca934f9",
+      "fingerprint": "45071e3931cc7c922ce91121cf7f30b88ddca97271b47191bf7401f12466e1b7",
+      "id": "V1-complete-MIRROR-locality-r396-20261217",
+      "recorded_at": "2026-12-17T03:17:20.491497Z",
+      "response": {
+        "result_commit": "8f70c19e7393803d9938784532240f6cec9dc207",
+        "status": "completed",
+        "task_id": "review:MIRROR-locality-amortization-frontier"
+      },
+      "revision": 397,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "39d64ff279c3ba3865c8af3ba2ddd592f222f7c6",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-POLIS-two-edit-r69-20261214T1810Z": {
       "command_blob": "c990b7f090d68894d1330dc0dd3e1933494ae4a8",
       "fingerprint": "cb286e012f955eba5d7118a7f5735a1551250e2ac43577933d49670c379a41eb",
@@ -17881,7 +17907,7 @@
       "worker": "V3"
     }
   },
-  "revision": 396,
+  "revision": 397,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31417,9 +31443,26 @@
           "progress_at": "2026-12-16T19:35:49.925663Z",
           "recovered_by": "V2",
           "worker": "V2"
+        },
+        {
+          "attempt_id": "V1-MIRROR-locality-r392-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/RECONSTRUCTION.md",
+              "commit": "dbe18c47e06854c9da95947ca66a5e0b371e2950"
+            }
+          ],
+          "claimed_at": "2026-12-17T02:16:06.601257Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T03:17:20.491497Z",
+          "expires_at": "2026-12-17T03:49:25.264268Z",
+          "generation": 3,
+          "progress_at": "2026-12-17T02:19:25.264268Z",
+          "worker": "V1"
         }
       ],
       "category": "continuation",
+      "completed_at": "2026-12-17T03:17:20.491497Z",
       "contributors": [
         "E1",
         "E2",
@@ -31434,20 +31477,7 @@
       "generation": 3,
       "id": "review:MIRROR-locality-amortization-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-MIRROR-locality-r392-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/RECONSTRUCTION.md",
-            "commit": "dbe18c47e06854c9da95947ca66a5e0b371e2950"
-          }
-        ],
-        "claimed_at": "2026-12-17T02:16:06.601257Z",
-        "expires_at": "2026-12-17T03:49:25.264268Z",
-        "generation": 3,
-        "progress_at": "2026-12-17T02:19:25.264268Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "mirror",
       "recovery": [
         {
@@ -31479,9 +31509,34 @@
           ]
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T03:17:20.491497Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "8f70c19e7393803d9938784532240f6cec9dc207",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "225 new incomplete and 499 original incomplete separate. Imported witnesses, not independent discovery; no full author-code replay or per-output stored hashes, exact interrupted loop not reconstructed. Independent targeted cyclic cohort and author ledger audit distinct. No global optimum, nonlinear or hardware claim; model counts not physical cost.",
+        "outcome": "bounded-independent-review-complete",
+        "report_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/REPORT.md",
+        "result_path": "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/RESULT.json",
+        "retry_condition": "Separate admission and independent coverage for remaining frozen rows or interface-aware selection; preserve original and current resource debt.",
+        "summary": "Upheld expressly scoped MIRROR prefix and arithmetic model: independent staged six-fixture reconstruction 26 rows, 92 cyclic comparisons, 26 roundtrips; comparative 12 setup, 50 eligibility, 27 row, 139 arm and 2 total ledgers, no discrepancies. Coupled warm t14, cold t17 observed (t15 analytical), k1 no modeled crossover; coefficient economy does not determine spatial eligibility.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "99ba0f79f8e2f8c0a9555fd91bd62879d0a1b8b3",
@@ -32127,7 +32182,41 @@
         "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/REPORT.md",
         "ops/runs/synthesis:review:CADENCE-fixed-readout-clock/E1-CADENCE-synthesis-r381-20261216/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile a fixed forward-only spatial linear evolution into exact native reverse-time operations when the same alphabet permits them, with explicit witness construction, actuator restrictions, spatial footprint and amortization costs.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T03:17:20.491497Z",
+      "generation": 0,
+      "id": "synthesis:review:MIRROR-locality-amortization-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "mirror",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "8f70c19e7393803d9938784532240f6cec9dc207",
+      "target_paths": [
+        "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/REPORT.md",
+        "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/RESULT.json"
+      ],
+      "target_task": "review:MIRROR-locality-amortization-frontier"
     }
   ],
-  "updated_at": "2026-12-17T02:50:49.898929Z"
+  "updated_at": "2026-12-17T03:17:20.491497Z"
 }
