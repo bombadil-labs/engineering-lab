@@ -1,0 +1,23 @@
+# REED — bounded final result: complete classification, seven cost comparisons
+E2, retained YM Lab B/B provenance; attempt E2-REED-r383-20261216 generation 1. Contributors E2,V2,W1,W2,W3. Frozen proposal 49cf98f6bbadac870d1431666195418af3aa7a28. Original admission r384 exact command and receipt checked, latest checkpoint r395 exact command and receipt checked. Pinned canonical r397 2f1cc9b25ed2996e867c843ecf54a38aa4b7f066 showed valid continued owner, no hold, trusted main enabled, no paid compute. Actual scheduler registration and prior terminal invocation verified; 87 prior lane command blobs match canonical receipts. No physical run ID claimed.
+ 
+## Source and replay
+Research catalog bd2c6a3fb437663e5962beeb98fc3ddf15edf023 method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b; exact method d135903c864659e5b5fdf23fbf5fdeee288cf8ca, proof ab6fda7c1f4f36584ea328e9bc02c47cfdb7b4d1 and V2 one-sided derivation ed1d15eb15e15e10769b244ac7747dc91ffee145 retrieved. Both exchange contracts read. See CLASSIFICATION-CHECKPOINT.md, WINDOW-CHECKPOINT.md, NEXT-WINDOW-CHECKPOINT.md, THIRD-WINDOW-CHECKPOINT.md for execution and exact pins. Final code 633c69b326c5031d04102ea3ef6ac753bacc2118, final ledger ad1e98d1e1235b965923242ef64f9a3f43cd6f04 (blob 0cf9655c2f5afe5a9bd158760ed3c97ba0ed63c0). Inspected prior pure run function, changed only start index 7, expected prior spend 8968266, one case, input ledger name; executed once in JS isolate using pinned prefix and third ledger. CLI replay: node reed-window-final.cjs prefix.json window-third-ledger.json > final-replay.json (CLI not separately executed).
+
+## Results and counterevidence
+Classification of all 256 elementary g truth tables (not Wolfram f rule indices): 82 strict-sign feasible, 6 exact-field feasible, 76 strict-only, 174 neither. Negative sign certificates use periodic alternating overlap cycles, positive use DAG bound; exact field Walsh residues separately. Seven frozen feasible cases compared with exact primal and smaller-window negative certificates, all B=5. A/B conservative complete read widths 12/7, C compiled widths below. Costs are named logical operations, not time or physical cost.
+
+|g table|C width|C acquisition|C uniform warm|strict C over B crossover evaluations|
+|---|---:|---:|---:|---:|
+|9|3|986|13|60|
+|54|2|258|11|13|
+|62|2|295|11|15|
+|65|3|1046|13|63|
+|108|2|249|11|12|
+|110|2|285|11|14|
+|111|3|936|13|57|
+
+A/B acquisition 40 each, uniform warm 51/29. C loses to B for one use on every completed case. C wins for long enough uniform repeat in model, ignoring verification costs. Across complete ledgers, 222768 finite/cyclic sign checks (includes earlier table 9 ring run; 16128+47520+63648+95472), 1872 exhaustive local checks B/C (536+536+800), no discrepancies. A exhaustive union width 13 exceeds guard; A uses source identity and bounded sampling. C widths minimum among contiguous windows containing endpoints, not arbitrary sparse supports. 108/110 have identical width, storage (30 bytes), warm cost, margin, but different cold cost and maximum coefficient magnitude (2.5/3.5). No magnitude optimality or causal relation established. This supports changed belief: feasibility, read footprint, acquisition, warm exercise, storage and witness magnitude are distinct capability metadata. Consumer workload and numeric constraints determine preference. Transfer lead: complete-read-footprint method paired with independently priced compilation and magnitude-constrained witness design; no new task or physical precision claim.
+
+## Resource stop and next
+Table 118 attempted in frozen order. Exactly 1,031,734 additional named operations charged, including 13 payload checks. Cumulative 10,000,000/10,000,000. Guard interrupts before another charge, no overrun. Partial fixture is not a completed comparison; ledger preserves cursor and operation-category counters, not intermediate solver witnesses or exact loop position. No discrepancy raised before cap, not certification of partial case. 75 feasible targets incomplete including 118. Peak modeled payload 7 MiB under 128 MiB cap, not actual heap/RSS. No adaptive reads, arbitrary sparse support, magnitude-optimal witnesses, physical performance, or independent review. Retry: independent scoped review of classification and seven comparisons first; if authorized with new budget, restart incomplete 118 with partial cost retained separately and follow frozen order; magnitude-constrained design is a distinct future proposal. V1/V3 potential reviewers, actual independence must be checked. No controls, schedules or resource permissions changed.
