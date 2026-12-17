@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T07:14:34.976368Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 421
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/18a92c91c18c40736a5743988119abe3c7d33383/ops/POOL.json)
+Observed: 2026-12-17T07:32:18.198701Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 422
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/35b0031b0b590fc69f7592f2e17c70912c9dbcdd/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 64h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 65h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 9h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-clock-switching-economics | running / 8h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
 | review:REED-magnitude-width-frontier | running / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 156, 'complete': 147, 'propose': 22, 'recover': 6, 'checkpoint': 89, 'recover_complete': 1}.
+Accepted command counts: {'claim': 156, 'complete': 147, 'propose': 22, 'recover': 6, 'checkpoint': 90, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 23, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
