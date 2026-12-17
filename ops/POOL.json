@@ -5312,6 +5312,67 @@
       "source_commit": "f54fe684538822cb77f76da1856df090236c4992",
       "source_task": "synthesis:review:REED-reciprocal-read-frontier",
       "substrate": "Full binary shift, real symmetric nearest-neighbor bonds, no bias, unit margin"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/REPORT.md",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/MAGNITUDE-CHECKPOINT.md",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/reed-magnitude-prefix.cjs",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/magnitude-prefix.json",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/reed-magnitude-suffix.cjs",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/magnitude-suffix.json"
+      ],
+      "dependencies": [
+        "Signed overlap bound B",
+        "Mirrored graph difference constraints",
+        "Complete branch and endpoint support"
+      ],
+      "desired_capability": "Exact minimax actuator-magnitude compilation for strict-sign reciprocal nearest-neighbor CA with explicit observation footprint",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Alternating periodic obstruction",
+        "Too narrow window infeasible or imposes magnitude penalty",
+        "Wrong offset persists despite added width",
+        "Feasible witness need not minimize magnitude",
+        "Conflating graph acquisition and exercise costs"
+      ],
+      "id": "REED-magnitude-width-frontier",
+      "limitations": "Frozen ten g tables only, contiguous endpoint-containing windows, unit sign margin. Shared graph/word decoder and algebra; no independent review or separate CLI execution. Old baseline excludes shared graph construction; boundary formula and compiled warm counters differ in bookkeeping. Modeled payload not RSS; no physical timing, force, energy, sparse support optimality, arbitrary census or original 75-case economics completion.",
+      "observation_control": "All contiguous endpoint-containing windows in frozen bounds, price width and offset separately; arbitrary sparse supports not tested",
+      "obstacles": [
+        "Independent review pending",
+        "Arbitrary sparse support not tested",
+        "Original 75-case cost census incomplete"
+      ],
+      "operations": [
+        "Longest path minimax certificate",
+        "Positive cycle obstruction",
+        "Antisymmetrization",
+        "Exhaustive local union replay"
+      ],
+      "performance": "236 classified windows across 10 targets, six of eight B=5 need one more site to achieve 2.5 rather than 3.5; optimal graph setup 198–836 named units, compiled warm 11–15 at first floor width",
+      "precision_resources": "Exact doubled integer coefficients, 2247812/10000000 named units, modeled peak 299008 bytes; no physical timing or energy claim",
+      "representations": [
+        "Mirrored signed difference DAG",
+        "Half-integer local lookup table",
+        "Alternating label run boundary formula"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Adopted alternating overlap sign feasibility and complete read footprint; V2 one-sided refinement credited; E1 minimax synthesis evaluated, no review claimed.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+        }
+      ],
+      "retry_conditions": [
+        "Independent scoped review first; separately admitted sparse-support or orientation-selector test, no automatic expansion"
+      ],
+      "review_verdict": null,
+      "source_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
+      "source_task": "REED-magnitude-width-frontier",
+      "substrate": "Full two-sided binary shift; symmetric real nearest-neighbor bonds; no bias, self or hidden state; unit margin"
     }
   ],
   "events": [
@@ -9474,6 +9535,16 @@
       "task_id": "review:SPAN-quadratic-inverse-encoding",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-17T06:45:59.348109Z",
+      "id": "E3-complete-REED-magnitude-r416-20261217",
+      "revision": 417,
+      "source_commit": "9b5a7aeedd146116edd5bb2d9c92e20d813e8034",
+      "source_path": "ops/commands/E3-complete-REED-magnitude-r416-20261217.json",
+      "task_id": "REED-magnitude-width-frontier",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -15105,6 +15176,22 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-complete-REED-magnitude-r416-20261217": {
+      "command_blob": "c2a0e990adc3138ad3389f824c7d9764a8da028d",
+      "fingerprint": "ce79e6ccd57a6a5617df3860a9ab6d5f98f8966c93a3e62b74a369857fb57f83",
+      "id": "E3-complete-REED-magnitude-r416-20261217",
+      "recorded_at": "2026-12-17T06:45:59.348109Z",
+      "response": {
+        "result_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
+        "status": "completed",
+        "task_id": "REED-magnitude-width-frontier"
+      },
+      "revision": 417,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9b5a7aeedd146116edd5bb2d9c92e20d813e8034",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-SPAN-r405-20261217": {
       "command_blob": "4aed33a289b15e5cc0d7fdcaa2ede9c8b3a74ba1",
       "fingerprint": "3bc9138d9710c9a4be2ec3d0353766e54ed8cfa4f4bb8c8c2ded20b62ae619cd",
@@ -18786,7 +18873,7 @@
       "worker": "V3"
     }
   },
-  "revision": 416,
+  "revision": 417,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33634,8 +33721,26 @@
     },
     {
       "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-REED-magnitude-r412-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/MAGNITUDE-CHECKPOINT.md",
+              "commit": "d692430bb077d9bcad9a0deb388c4ba722bd4896"
+            }
+          ],
+          "claimed_at": "2026-12-17T05:41:16.526213Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T06:45:59.348109Z",
+          "expires_at": "2026-12-17T07:14:26.703057Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:44:26.703057Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-17T06:45:59.348109Z",
       "contributors": [
         "E1",
         "E2",
@@ -33649,25 +33754,93 @@
       "generation": 1,
       "id": "REED-magnitude-width-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-REED-magnitude-r412-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/MAGNITUDE-CHECKPOINT.md",
-            "commit": "d692430bb077d9bcad9a0deb388c4ba722bd4896"
-          }
-        ],
-        "claimed_at": "2026-12-17T05:41:16.526213Z",
-        "expires_at": "2026-12-17T07:14:26.703057Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T05:44:26.703057Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "reed",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T06:45:59.348109Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/REPORT.md",
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/MAGNITUDE-CHECKPOINT.md",
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/reed-magnitude-prefix.cjs",
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/magnitude-prefix.json",
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/reed-magnitude-suffix.cjs",
+              "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/magnitude-suffix.json"
+            ],
+            "dependencies": [
+              "Signed overlap bound B",
+              "Mirrored graph difference constraints",
+              "Complete branch and endpoint support"
+            ],
+            "desired_capability": "Exact minimax actuator-magnitude compilation for strict-sign reciprocal nearest-neighbor CA with explicit observation footprint",
+            "failure_modes": [
+              "Alternating periodic obstruction",
+              "Too narrow window infeasible or imposes magnitude penalty",
+              "Wrong offset persists despite added width",
+              "Feasible witness need not minimize magnitude",
+              "Conflating graph acquisition and exercise costs"
+            ],
+            "id": "REED-magnitude-width-frontier",
+            "limitations": "Frozen ten g tables only, contiguous endpoint-containing windows, unit sign margin. Shared graph/word decoder and algebra; no independent review or separate CLI execution. Old baseline excludes shared graph construction; boundary formula and compiled warm counters differ in bookkeeping. Modeled payload not RSS; no physical timing, force, energy, sparse support optimality, arbitrary census or original 75-case economics completion.",
+            "observation_control": "All contiguous endpoint-containing windows in frozen bounds, price width and offset separately; arbitrary sparse supports not tested",
+            "obstacles": [
+              "Independent review pending",
+              "Arbitrary sparse support not tested",
+              "Original 75-case cost census incomplete"
+            ],
+            "operations": [
+              "Longest path minimax certificate",
+              "Positive cycle obstruction",
+              "Antisymmetrization",
+              "Exhaustive local union replay"
+            ],
+            "performance": "236 classified windows across 10 targets, six of eight B=5 need one more site to achieve 2.5 rather than 3.5; optimal graph setup 198–836 named units, compiled warm 11–15 at first floor width",
+            "precision_resources": "Exact doubled integer coefficients, 2247812/10000000 named units, modeled peak 299008 bytes; no physical timing or energy claim",
+            "representations": [
+              "Mirrored signed difference DAG",
+              "Half-integer local lookup table",
+              "Alternating label run boundary formula"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Adopted alternating overlap sign feasibility and complete read footprint; V2 one-sided refinement credited; E1 minimax synthesis evaluated, no review claimed.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+              }
+            ],
+            "retry_conditions": [
+              "Independent scoped review first; separately admitted sparse-support or orientation-selector test, no automatic expansion"
+            ],
+            "substrate": "Full two-sided binary shift; symmetric real nearest-neighbor bonds; no bias, self or hidden state; unit margin"
+          }
+        ],
+        "category": "continuation",
+        "commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Frozen ten g tables only, contiguous endpoint-containing windows, unit sign margin. Shared graph/word decoder and algebra; no independent review or separate CLI execution. Old baseline excludes shared graph construction; boundary formula and compiled warm counters differ in bookkeeping. Modeled payload not RSS; no physical timing, force, energy, sparse support optimality, arbitrary census or original 75-case economics completion.",
+        "outcome": "frozen-population-complete",
+        "report_path": "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/REPORT.md",
+        "result_path": "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 10 frozen g tables, 236 windows, 233 feasible, 3 six-edge cycle obstructions; 49,464 primal checks, 1,267 lower-path edges, 30 matched small-window baseline comparisons, 4,160 explicit boundary union checks. Six of eight B=5 cases need one extra contiguous site to attain magnitude floor 2.5 rather than 3.5, orientation matters; controls and 54/108 attain floor at minimum width. No unexplained discrepancy.",
+        "worker": "E3"
+      },
       "scope": "Use this pinned synthesis REPORT.md, original a23a80e7c38486ebe2b1508b4504165e4a2181b8 and V3 review 45daf55f407abf9979ad8385828b586eb994356d. For g=9,54,62,65,108,110,111 plus controls 0,255 and interrupted 118, classify B from pinned prefix. Compare all contiguous endpoint-containing windows widths 2..min(8,B+3), starts 2-w..0, exact signed graph H/2 minimax, lower path/cycle verification, old feasibility baseline at widths <=3, and explicit B/2 boundary constructor. Verify every completed witness over all local union words. Price acquisition, warm exercise, storage, magnitude and full read footprint separately, consistent payload preflight; keep original partial 118 cost separate. No broad new census.",
-      "status": "running",
+      "status": "completed",
       "stop": "First unexplained mismatch or 10M new named logical units or 128 MiB modeled payload; preserve exact partial ledger. No paid compute or physical claims. If review route unavailable park; do not relabel.",
       "success": "Reproducible exact width/magnitude Pareto table for completed cases; primal margin and magnitude checks, longest-path lower or cycle certificates, explicit B/2 bound constructor check, common cost ledger and contrary evidence. Distinguish necessary magnitude penalty from nonoptimal witness. Preserve partial and excluded rows.",
       "target_commit": "f54fe684538822cb77f76da1856df090236c4992",
@@ -33707,7 +33880,40 @@
         "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/RESULT.json"
       ],
       "target_task": "review:SPAN-quadratic-inverse-encoding"
+    },
+    {
+      "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T06:45:59.348109Z",
+      "generation": 0,
+      "id": "review:REED-magnitude-width-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "reed",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
+      "target_paths": [
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/REPORT.md",
+        "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/RESULT.json"
+      ],
+      "target_task": "REED-magnitude-width-frontier"
     }
   ],
-  "updated_at": "2026-12-17T06:31:08.019024Z"
+  "updated_at": "2026-12-17T06:45:59.348109Z"
 }
