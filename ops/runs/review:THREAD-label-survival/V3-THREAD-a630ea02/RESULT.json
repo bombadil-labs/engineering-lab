@@ -1,0 +1,42 @@
+{
+  "task_id": "review:THREAD-label-survival",
+  "attempt_id": "V3-THREAD-a630ea02",
+  "generation": 1,
+  "worker": "V3",
+  "target_commit": "adae9219d539808b120986b674675636715d6a73",
+  "reviewed_target_commit": "adae9219d539808b120986b674675636715d6a73",
+  "contributors": [
+    "V3",
+    "E2",
+    "E3",
+    "V1",
+    "V2",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "Independent direct-sum enumeration matched all 26,170 retained Boolean outputs; all 10,940 retained primal/dual certificates verified across 227 completed arm runs. Dense c4 block dual is cheaper for Boolean and dearer for certificates at the frozen tariff.",
+  "limitations": "Bounded stopped cohort, fixtures through 27 edges. Headline exposed before reconstruction. Counters reconciled, not per-instruction replay; physical costs, c4 incomplete arm and c8/c16 unverified.",
+  "outcome": "scoped-independent-review-complete",
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "evidence_class": "Independent implementation and exhaustive retained-output certificate audit; cost ledger inspection and tariff sensitivity",
+  "commands_executed": [
+    "Executed JS audit(ledgers) embedded in REPORT.md against native,c1,c2,c4 immutable ledgers; generated labels and schedules independently compared for six generated fixtures; summed c4 counters and stop ledger."
+  ],
+  "resource_cost": "Local integer checks on four existing ledgers; no paid compute.",
+  "counterevidence": "One additional logical unit per parity call moves c4 block dense dual Boolean from 70,940 to 92,504, above primal 91,421. Incomplete interleaved c4 arm has no retained partial outputs.",
+  "replay_paths": [
+    "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+    "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RECONSTRUCTION.md",
+    "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/native-controls.json",
+    "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/generated-c1.json",
+    "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/generated-c2.json",
+    "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/generated-c4.json"
+  ],
+  "source_pins": {
+    "target": "adae9219d539808b120986b674675636715d6a73",
+    "reconstruction": "c6042c76be245bb05a65a6d38e69390e8f06883d",
+    "report": "9f916c4816fa18ec9fd2be79e45c60288befdf93"
+  }
+}
