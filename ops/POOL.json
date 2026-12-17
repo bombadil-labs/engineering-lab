@@ -9333,6 +9333,16 @@
       "task_id": "review:REED-reciprocal-read-frontier",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-17T05:07:08.165809Z",
+      "id": "E1-claim-REED-synthesis-r407-20261217",
+      "revision": 408,
+      "source_commit": "8ca04d7d4468ecb1eb544c8fd97c50ddfeff4350",
+      "source_path": "ops/commands/E1-claim-REED-synthesis-r407-20261217.json",
+      "task_id": "synthesis:review:REED-reciprocal-read-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10556,6 +10566,29 @@
       "revision": 361,
       "schema": "engineering-receipt-v1",
       "source_commit": "76be62914dde80f7d61e91c68ecd168fb55323a4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-REED-synthesis-r407-20261217": {
+      "command_blob": "ef2f05963a644927a6182cb14c9fb965240dfd24",
+      "fingerprint": "272aba3ee3ab4948d68e14504b21ea1fdc61ca34a7dbaf738870e4d83af53ac7",
+      "id": "E1-claim-REED-synthesis-r407-20261217",
+      "recorded_at": "2026-12-17T05:07:08.165809Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-REED-synthesis-r407-20261217",
+          "claimed_at": "2026-12-17T05:07:08.165809Z",
+          "expires_at": "2026-12-17T06:37:08.165809Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:07:08.165809Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:REED-reciprocal-read-frontier"
+      },
+      "revision": 408,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8ca04d7d4468ecb1eb544c8fd97c50ddfeff4350",
       "status": "accepted",
       "worker": "E1"
     },
@@ -18416,7 +18449,7 @@
       "worker": "V3"
     }
   },
-  "revision": 407,
+  "revision": 408,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33112,15 +33145,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T04:53:01.208114Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:REED-reciprocal-read-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-REED-synthesis-r407-20261217",
+        "claimed_at": "2026-12-17T05:07:08.165809Z",
+        "expires_at": "2026-12-17T06:37:08.165809Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T05:07:08.165809Z",
+        "worker": "E1"
+      },
       "program": "reed",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "45daf55f407abf9979ad8385828b586eb994356d",
@@ -33131,5 +33171,5 @@
       "target_task": "review:REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T04:53:01.208114Z"
+  "updated_at": "2026-12-17T05:07:08.165809Z"
 }
