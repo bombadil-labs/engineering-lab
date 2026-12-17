@@ -5201,6 +5201,66 @@
       "source_commit": "aba6dc91b609d3f60b042264c04843bda933536e",
       "source_task": "synthesis:review:MIRROR-locality-amortization-frontier",
       "substrate": "Declared radius caps, inverse-capable or distinct/same forward-only actuators"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/REPORT.md",
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/large-prefix.json",
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/adaptive-peel-correction.json",
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/suffix.json"
+      ],
+      "dependencies": [
+        "Supported quadratic peeling identity and additive kernel",
+        "Exact signed BigInt labels",
+        "Preserve singleton and reversed endpoint collisions"
+      ],
+      "desired_capability": "Exact compact constructive inverse and residual certificate for finite-local Rule 90 quadratic discrepancy",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Dropping terminal singleton or adjacent reversal",
+        "Raw independent chain count misread as direct peeling lower bound",
+        "Mandatory compact encoding increases overhead on sparse outputs",
+        "Compact certificate mistaken for cheap arbitrary-input exercise"
+      ],
+      "id": "SPAN-quadratic-inverse-encoding",
+      "limitations": "Author evidence, scope fixed; no hardware measurement or general optimality. Actual read footprint and cancellation are workload-specific.",
+      "observation_control": "Exact GF2 matrix controls, direct coefficient residual, interval membership and deterministic assignment replay",
+      "obstacles": [
+        "20 conservative guard deferred explicit comparisons",
+        "80 excluded candidate enumerations; 192 dense matrix arms excluded",
+        "Independent review pending"
+      ],
+      "operations": [
+        "Descending maximal gap peeling",
+        "XOR interval endpoint cancellation",
+        "Independent interval membership subdivision check",
+        "Explicit materialization",
+        "Sparse observer and DE/ED exercise"
+      ],
+      "performance": "486 small and 216 large classifications; 116 large explicit comparisons; span 2^256 single-chain 168 bytes versus 2^254 pairs; k16 positive 23 versus 223822 candidate bytes, same enumerating reads; direct same-center peeling one iteration",
+      "precision_resources": "9235772/10000000 named visits; max 257-bit magnitude; payload bytes only, not physical time or heap",
+      "representations": [
+        "Sparse squarefree ANF pairs",
+        "Parity progressions grouped by center and parity",
+        "Explicit terminal residual",
+        "Sparse index oracle"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Supported exact maximal pair-span inverse method, not a cost theorem",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+        }
+      ],
+      "retry_conditions": [
+        "Fresh separately authorized budget and independent scoped review; tighter safe guard or separately scoped selector, no automatic expansion"
+      ],
+      "review_verdict": null,
+      "source_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
+      "source_task": "SPAN-quadratic-inverse-encoding",
+      "substrate": "Full binary two-sided shift, scalar finite-local zero-preserving observer, no periodic aliasing"
     }
   ],
   "events": [
@@ -9253,6 +9313,16 @@
       "task_id": "CADENCE-clock-switching-economics",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T04:42:54.720170Z",
+      "id": "E3-complete-SPAN-r405-20261217",
+      "revision": 406,
+      "source_commit": "3d1a76aa118ad5551be50bf8328eab06e7b68b7f",
+      "source_path": "ops/commands/E3-complete-SPAN-r405-20261217.json",
+      "task_id": "SPAN-quadratic-inverse-encoding",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -14723,6 +14793,22 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-complete-SPAN-r405-20261217": {
+      "command_blob": "4aed33a289b15e5cc0d7fdcaa2ede9c8b3a74ba1",
+      "fingerprint": "3bc9138d9710c9a4be2ec3d0353766e54ed8cfa4f4bb8c8c2ded20b62ae619cd",
+      "id": "E3-complete-SPAN-r405-20261217",
+      "recorded_at": "2026-12-17T04:42:54.720170Z",
+      "response": {
+        "result_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
+        "status": "completed",
+        "task_id": "SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 406,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3d1a76aa118ad5551be50bf8328eab06e7b68b7f",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -18304,7 +18390,7 @@
       "worker": "V3"
     }
   },
-  "revision": 405,
+  "revision": 406,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -32278,9 +32364,38 @@
           "progress_at": "2026-12-16T21:40:01.705698Z",
           "recovered_by": "E3",
           "worker": "E3"
+        },
+        {
+          "attempt_id": "E3-SPAN-r388-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/SMALL-CHECKPOINT.md",
+              "commit": "7deb96a7d211216f227b3ba450943256760eca32"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md",
+              "commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/LARGE-CHECKPOINT.md",
+              "commit": "6dc78fec4508856c8de8669aa2f53c756c591cdf"
+            },
+            {
+              "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/ADAPTIVE-CHECKPOINT.md",
+              "commit": "31e5f6270af27e3bece2f9d3acb7b214197caf2a"
+            }
+          ],
+          "claimed_at": "2026-12-17T00:46:41.803187Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T04:42:54.720170Z",
+          "expires_at": "2026-12-17T05:13:11.507917Z",
+          "generation": 3,
+          "progress_at": "2026-12-17T03:43:11.507917Z",
+          "worker": "E3"
         }
       ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T04:42:54.720170Z",
       "contributors": [
         "E2",
         "E3",
@@ -32293,32 +32408,7 @@
       "generation": 3,
       "id": "SPAN-quadratic-inverse-encoding",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-SPAN-r388-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/SMALL-CHECKPOINT.md",
-            "commit": "7deb96a7d211216f227b3ba450943256760eca32"
-          },
-          {
-            "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/OVERLAP-CHECKPOINT.md",
-            "commit": "78e18f1d10a564b8b4abc54a534fb5384ec69b71"
-          },
-          {
-            "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/LARGE-CHECKPOINT.md",
-            "commit": "6dc78fec4508856c8de8669aa2f53c756c591cdf"
-          },
-          {
-            "checkpoint_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/ADAPTIVE-CHECKPOINT.md",
-            "commit": "31e5f6270af27e3bece2f9d3acb7b214197caf2a"
-          }
-        ],
-        "claimed_at": "2026-12-17T00:46:41.803187Z",
-        "expires_at": "2026-12-17T05:13:11.507917Z",
-        "generation": 3,
-        "progress_at": "2026-12-17T03:43:11.507917Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [
         {
@@ -32329,10 +32419,88 @@
           "paths": []
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T04:42:54.720170Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/REPORT.md",
+              "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/large-prefix.json",
+              "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/adaptive-peel-correction.json",
+              "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/suffix.json"
+            ],
+            "dependencies": [
+              "Supported quadratic peeling identity and additive kernel",
+              "Exact signed BigInt labels",
+              "Preserve singleton and reversed endpoint collisions"
+            ],
+            "desired_capability": "Exact compact constructive inverse and residual certificate for finite-local Rule 90 quadratic discrepancy",
+            "failure_modes": [
+              "Dropping terminal singleton or adjacent reversal",
+              "Raw independent chain count misread as direct peeling lower bound",
+              "Mandatory compact encoding increases overhead on sparse outputs",
+              "Compact certificate mistaken for cheap arbitrary-input exercise"
+            ],
+            "id": "SPAN-quadratic-inverse-encoding",
+            "limitations": "Author evidence, scope fixed; no hardware measurement or general optimality. Actual read footprint and cancellation are workload-specific.",
+            "observation_control": "Exact GF2 matrix controls, direct coefficient residual, interval membership and deterministic assignment replay",
+            "obstacles": [
+              "20 conservative guard deferred explicit comparisons",
+              "80 excluded candidate enumerations; 192 dense matrix arms excluded",
+              "Independent review pending"
+            ],
+            "operations": [
+              "Descending maximal gap peeling",
+              "XOR interval endpoint cancellation",
+              "Independent interval membership subdivision check",
+              "Explicit materialization",
+              "Sparse observer and DE/ED exercise"
+            ],
+            "performance": "486 small and 216 large classifications; 116 large explicit comparisons; span 2^256 single-chain 168 bytes versus 2^254 pairs; k16 positive 23 versus 223822 candidate bytes, same enumerating reads; direct same-center peeling one iteration",
+            "precision_resources": "9235772/10000000 named visits; max 257-bit magnitude; payload bytes only, not physical time or heap",
+            "representations": [
+              "Sparse squarefree ANF pairs",
+              "Parity progressions grouped by center and parity",
+              "Explicit terminal residual",
+              "Sparse index oracle"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Supported exact maximal pair-span inverse method, not a cost theorem",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+              }
+            ],
+            "retry_conditions": [
+              "Fresh separately authorized budget and independent scoped review; tighter safe guard or separately scoped selector, no automatic expansion"
+            ],
+            "substrate": "Full binary two-sided shift, scalar finite-local zero-preserving observer, no periodic aliasing"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
+        "contributors": [
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "20 k20 rows deferred by conservative upper guard, 80 explicit enumerative arms excluded by candidate cardinality, 192 dense matrix arms excluded. Negative candidates not realizable witnesses. Synthetic sparse oracle, one assignment per new positive, no physical cost, universal optimality, bit complexity, separate CLI replay or independent review. Shared algebra. Earlier overlap failed summary charge reconstructed; adaptive raw count lower bound corrected. Engineering exchange README not retrieved; Research contract and trusted policy read.",
+        "outcome": "resource-guard-stopped-bounded-comparison",
+        "report_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/REPORT.md",
+        "result_path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "486/486 small three-route matches, 216/216 large certificate checks and corrupted residual rejections; 116 large explicit matches, 80 excluded and 20 deferred. Suffix 20 k16 explicit matches and 12 positive matched exercises. Compact witness storage win without enumerating read reduction; same-center direct combined peeling one iteration, explicit wins. Resource-guard bounded completion.",
+        "worker": "E3"
+      },
       "scope": "Use supported method rule90-quadratic-discrepancy-peeling revision method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84, catalog research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json, exact definition 239f3f028719918e3360589bb09ae992de970a06:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/METHODS.json, proof 34631ce4004c59a61822bb4f20dc0f1e4a35dd24:lab/factory/work/INVGR26-A2/W2-INVGR26-A2-3c0e79ab-437c-42f9-91b2-f051ddc2c210/PROOF.md, assessment:6303cd053fee86a361073536fe0a7acf330390fb78f8b29d4951f5013149ea0b and review 6cdfc8cfcfd488e32ea52592c6ec7cdd88479271:lab/factory/reviews/INVGR26-A2-R-239f3f02/eeb15797-72dd-4eb2-bb86-19c594041e44/REPORT.md. Full two-sided binary shift, scalar zero-preserving finite-local D, E=S^-1+S, target degree <=2 in sparse canonical ANF, signed binary integer site labels, no periodic aliasing. Exact pair defect G(x_a x_b)=x_(a-1)x_(b+1)+x_(a+1)x_(b-1) with reversal/idempotence. Compare A bounded full GF2 consistency matrix in eroded target interval (small controls), B explicit descending span peeling, C proposed compressed parity-interval compiler: a target pair (u,v) of gap d>=3 forces observer pair (u+1,v-1) and next target (u+2,v-2), reducing gap by four until terminal gap <=2 (sort reversed endpoints, merge equal endpoints to singleton). Encode each chain as a finite step-two progression of left indices with fixed endpoint sum, parity-XOR overlapping progressions by sorted endpoint events grouped by sum and left-index parity; keep terminal pairs/singletons exact including cross-residue cancellation. Verify compressed witness without expanding it: derive outward/inward shifted progression XOR using separate event-sweep implementation or independently canonicalized interval difference and explicit terminal corrections, compare to original sparse ANF; do not merely re-run constructor and call that independent. Compare exact explicit expansions wherever affordable, and exercise returned rules on finite supplied assignments only when requested read set fits. Freeze small target population: zero; singleton x0; pairs (0,d) d=1..12 with and without computed terminal monomial when d>=3; XOR exact images of all single source pairs -3<=a<b<=3; all unordered distinct pairs of those 21 source pairs, XOR their images; same controls with one singleton x0 toggled (deduplicate within each cohort only, retain cohort labels). Small all-assignment direct DE/ED check only when union footprint <=12; otherwise coefficient check. Large sparse controls in order k=4,8,12,16,20,32,64,128,256, d=2^k+r for r=0,1,2,3: target x0*x_d XOR the terminal monomial obtained by reducing d by four with the exact reversed/singleton rule (positive), then remove terminal monomial (negative); XOR two positive controls with the same center and gaps d,d-4 (one source-pair difference) and with distinct centers via translating second by 1. Include shifted negative labels via translating by -d. Use exact BigInt for labels and lengths, charge bit lengths and encoded bytes separately. Analytic hypothesis: sparse target with binary span can force explicit witness of size proportional to span but compact witness of O(1) progression count; exercise on arbitrary inputs may still require every essential site, so no claim of cheap general evaluation. Prove or refute this on exact controls, include counterexample of compressed representation overhead on adjacent short/small dense cases, cancellation across progression endpoints and terminal collisions. Compare decision, certificate construction, validation, serialized storage, explicit materialization and actual exercise separately; A/B may be unavailable by deterministic resource preflight (matrix coefficient slots/explicit chain length), record exact infeasibility relative to cap rather than claim timing win or silently skip. Do not construct huge dense objects merely to exhaust budget. Small matrix includes all exact output rows, including singleton collisions. Charge actual operations (GF2 XOR/visits, event comparisons, arithmetic, materialized monomials/reads), report BigInt bit lengths and actual serialized bytes, not physical speed. No source-degree extension, finite rings, hidden tracks, formal proof/novelty, external deployment or paid compute. Both exchange contracts apply.",
       "selection_reason": "Pinned r374 c6f6366226e9e48c4433763134ee8ece8c838f6f: one investigation running, no ready investigation/synthesis, no E2 owner, 80 lane commands accounted for; latest ANCHOR exact receipt matched. Completed categories 22 continuation/15 exploration/9 obstacle. Choose a representation-encoding obstacle in a distinct reviewed inverse-discrepancy method rather than reopen parked work or review. Source proof identifies FRONT_DESK/W1/W2 and W3 review; preserve all. V1/V2/V3 potential review candidates subject to actual overlap check, not certification. Both exchange contracts read.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard precharged cumulative cap 10,000,000 logical operations, conservative 128 MiB modeled payload, integer labels <=1024 bits; preflight individual dense/matrix/explicit arms against remaining cap and record skipped arms as unavailable with lower bounds; no claim of completed matched data for excluded arms. Stop at first unexplained discrepancy or frozen population completion or cap; preserve partial cursor and charge. No paid compute or broadening.",
       "success": "Replayable exact three-route comparison for feasible small cases, independently checked compact certificate or precise counterexample, matched positive and negative large sparse controls with explicit cardinality and encoded sizes, guard-based exclusion of infeasible materializations, exercise costs distinguished from decision/construction. Preserve contradictory evidence, exact source/result pins and retry condition; no requirement for positive outcome.",
       "target_commit": "c95ada86f31c7737248715bcc1273dc23c83e0f2",
@@ -32846,7 +33014,38 @@
         "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/RESULT.json"
       ],
       "target_task": "REED-reciprocal-read-frontier"
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T04:42:54.720170Z",
+      "generation": 0,
+      "id": "review:SPAN-quadratic-inverse-encoding",
+      "kind": "review",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
+      "target_paths": [
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/REPORT.md",
+        "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/RESULT.json"
+      ],
+      "target_task": "SPAN-quadratic-inverse-encoding"
     }
   ],
-  "updated_at": "2026-12-17T04:33:16.397436Z"
+  "updated_at": "2026-12-17T04:42:54.720170Z"
 }
