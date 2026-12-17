@@ -10498,6 +10498,16 @@
       "task_id": "synthesis:review:SPAN-structural-preflight",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T21:42:28.679265Z",
+      "id": "E3-propose-WEAVE-parity-exchange-r465-20261217",
+      "revision": 466,
+      "source_commit": "8bc6926f42f3ab17764c3b900f5382ed26485342",
+      "source_path": "ops/commands/E3-propose-WEAVE-parity-exchange-r465-20261217.json",
+      "task_id": "WEAVE-parity-exchange",
+      "type": "propose",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -17232,6 +17242,21 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-propose-WEAVE-parity-exchange-r465-20261217": {
+      "command_blob": "3391b711336056dc7b19d06f547257c3927a8cfc",
+      "fingerprint": "c377802abc2b3e9e7b1295ebac6420ff5ef8b6014100821f63679a1642e1d918",
+      "id": "E3-propose-WEAVE-parity-exchange-r465-20261217",
+      "recorded_at": "2026-12-17T21:42:28.679265Z",
+      "response": {
+        "status": "ready",
+        "task_id": "WEAVE-parity-exchange"
+      },
+      "revision": 466,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8bc6926f42f3ab17764c3b900f5382ed26485342",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-recover-SPAN-r387-20261217": {
       "command_blob": "d2ff42482b236d5956214a157d6ea59c64a07c42",
       "fingerprint": "f8a59f07cd5af46a503b60d5700cee7e3c6f3e404c88995a117b1e2f6654b305",
@@ -21034,7 +21059,7 @@
       "worker": "V3"
     }
   },
-  "revision": 465,
+  "revision": 466,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37593,7 +37618,36 @@
         "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RESULT.json"
       ],
       "target_task": "review:SPAN-structural-preflight"
+    },
+    {
+      "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T21:42:28.679265Z",
+      "generation": 0,
+      "id": "WEAVE-parity-exchange",
+      "kind": "investigation",
+      "owner": null,
+      "program": "weave",
+      "recovery": [],
+      "result": null,
+      "scope": "Transfer from pinned Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5 weighted-aligned-proposal, assessment:1d09a28fbf1f7bfa74aca44797a1a5a64c3b6c9399c6db4fdb6df1e7975b5c8f; seed c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1:lab/factory/knowledge/methods/seeds/20261125.json; W3 source ac06ff8ba06d75344dc288dc4aae7d6b65374ac6:lab/factory/work/F001-U3/W3-20261115T054715231Z-o8y4fncmois5-u3/REPORT.md and W1 review 224a29aec95afe0780afd7f462787b0193d5301c:lab/factory/reviews/F001-U3-R-ac06ff8b/W1-v4-U3R-20261115T1807Z-r21/REVIEW.md. Transfer the distinction between exact balance and nonvacuous proposal quality, not the SU(2) claim. Exchange contracts engineering main f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md and research main 389a8020c6e98e1218356e1593333ddfc1a12631:ops/exchange/README.md. Prior art Houdayer cluster updates and their percolation/global-swap limitations https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2024.1448175/full and https://doi.org/10.1103/PhysRevLett.115.077201; 2026 entropic-reservoir extension https://doi.org/10.1088/1742-5468/aeafeb; no novelty claim or claim of competitive mixing. For equal-temperature binary replicas x,y and each nonzero integer weighted monomial edge e, D={i:x_i!=y_i}, swap mask M subset D. Hypothesis: termwise pair sum preservation iff |M intersect e| even for every edge with |D intersect e| even (odd D overlap already cancels); candidate compiler row masks e intersect D for even parity only, kernel over GF(2). D and matrix invariant under swaps, so selecting mask from a D-only symmetric distribution yields reversible pair kernel at any common positive temperature; prove and validate this restricted statement, never claim all total-energy-preserving masks are termwise. Compare A exhaustive subset oracle checking each term pair sum, plus separate total-energy-only oracle and cancellation-gap counts; B connected components of hypergraph induced on D with all nonempty edge intersections linked (safe but potentially overrestrictive); C parity kernel basis and uniform random-bit coefficients, with deterministic enumeration for small controls; compare A/B/C reachable distinct unordered replica pairs (quotient out global swap), kernel rank, acceptance, nontrivial moves that swap a designated disagreement site while preserving a distinct disagreement site, distance distribution, and construction/observation/repeated-draw costs. Pairwise graph case should reproduce overlap components for even intersections; for higher-order one 4-edge with all four disagreeing gives even masks including proper pairs while connected closure gives only empty/full. Include odd intersections, singleton fields, empty D, whole D, full-rank quotient, redundant rows, dense parity constraints and coefficient cancellation. Freeze fixtures: n=4,6,8 in order; for each n use path edges {i,i+1}, cycle edges, single 4-edge {0,1,2,3} plus isolated vertices, consecutive cyclic triples, consecutive cyclic quadruples, and mixed union of path/singletons at even sites/cyclic triples/quadruples, unique sorted edges; weights alternate +1,-1 by lexicographic edge order; for n=4,6 exhaust x,y lexicographically until resource stop; for n=8 use first 64 (x,D) pairs from fixed 32-bit LCG seed 20261217 multiplier 1664525 increment 1013904223 (low n bits of successive outputs, deduplicate and record repeats); add all-D and singleton-D controls with x=0 before sampled rows. Enumerate all masks for each completed row, exact integer term sums. For n=4 additionally verify detailed balance as exact equal transition weights times integer unnormalized target weight 2^(Emax-Epair) with sign-consistent energy, include a local single-spin Metropolis arm or separately prove why exchange-only chain is reducible; do not infer equilibrium speed from proposal reach. Report oracle mismatches, no-op/full swaps, parity vs connected cost, total-only masks missed due cancellation, construction amortization over 1,8,64 draws, support storage and serialized basis. Count bit/row visits, XORs, edge incidences, full oracle evaluation, component and elimination build, mask generation and application and exact checks separately, conservative preflight; no claim of hardware speed. No generic physical or ergodicity claim.",
+      "selection_reason": "Pinned canonical 44c09b483024cc259edeec0454c6335f11d9477b r465; E1 owns GLASS, E3 has no existing ownership, no ready engineer work, one free investigation slot. Latest GLASS proposal receipt matched exact command blob e8abdb01e1b97cb5d42e5602ed1cdd5721b7192a and lane 1590e77f63f3760c9211c62da4154b029b04c5f1. Actual scheduler registration verified by alternate list inspection, trusted main enabled. 26 continuation/17 exploration/11 obstacle completed as of r465. Distinct finite hypergraph exchange capability, not relabeling any parked line. Preserve source contributors including method extraction and independent assessment; no standing V material contribution identified, actual context screen required. No execution before separate accepted claim.",
+      "status": "ready",
+      "stop": "10,000,000 cumulative precharged named primitive operations, conservative 128 MiB serialized payload, stop on first unexplained discrepancy or frozen population end; record first unexecuted phase and expenditure. No paid compute, external deployment, field-theory extrapolation or review.",
+      "success": "Exact matched oracle and kernel mask sets on completed frozen rows, verified termwise identity and state-invariant reverse proposal, explicit counterexamples where connectivity or total-only energy differs from kernel, nontrivial target-versus-protected exchange and amortized price measured under declared meter. Negative/equal-cost results or precise first obstruction accepted. Deliver runnable local code, frozen fixtures, named-cost ledger, all discrepancies and unexecuted suffix; no novelty or physical mixing claim.",
+      "target_commit": "8bc6926f42f3ab17764c3b900f5382ed26485342",
+      "target_paths": [
+        "ops/commands/E3-propose-WEAVE-parity-exchange-r465-20261217.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-17T21:28:06.172283Z"
+  "updated_at": "2026-12-17T21:42:28.679265Z"
 }
