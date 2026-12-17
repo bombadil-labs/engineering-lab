@@ -1,0 +1,53 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-span-cancellation-sensitive-guard-slack-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "2e7f8c95884a796f5427cf33af9f1771d4d32907",
+  "source_paths": [
+    "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1 (checkpoint author; inherited SPAN provenance retained in source)"
+  ],
+  "motivating_question": "Can an indexed cost-prediction capacity distinguish potential support before algebraic cancellation, realized support after cancellation, and the cost of obtaining that distinction?",
+  "claim_or_observation": "Author checkpoint reports 3/4 changed equal-remaining-budget local admissions, no phase underestimate. Same-center raw A=32767 collapses to M=1; peeling bound 196605 versus measured 7; all-in 217 units. Distinct-center explicit/compact payload 447637/45 bytes, whereas same-center 11/19. Extend existing structural preflight proposals by preserving phase-level slack conditional on already acquired exact cancellation information, rather than confusing raw structural burden, realized support, byte length and execution charge.",
+  "assumptions": [
+    "Frozen k16 r0 prefix, original named-operation accounting; compact/preflight already charged before remaining-phase guard.",
+    "Related established distinction: Arnold and Roche, Output-sensitive algorithms for sumset and sparse polynomial multiplication (2015), https://arxiv.org/abs/1501.05296, distinguishes structural potential support from realized output after cancellation. Analogy only; no transfer of complexity bound or algorithm asserted."
+  ],
+  "limitations": [
+    "Author checkpoint only; no L1 execution, proof or independent review. Four frozen rows, not a sequential replay of old policy. No physical runtime or memory claim.",
+    "No guarantee a tighter guard can be obtained cheaply, or that cancellation count determines the full peeling cost. Do not alter frozen guard or budget."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2e7f8c95884a796f5427cf33af9f1771d4d32907",
+      "path": "ops/runs/SPAN-structural-preflight/E1-SPAN-preflight-r448-20261217/K16-PREFIX-CHECKPOINT.md",
+      "role": "Accepted author evidence: cancellation, local admission, phase slack and remaining resource"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "eb8898f7c0a64a660ead6234b0a7f361e398b114",
+      "path": "ops/POOL.json",
+      "role": "Canonical r453 records ongoing investigation and checkpoint"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "09253cbb93df37a505306de4fef4c21fb7ae2ff8",
+      "path": "ops/runs/synthesis:review:SPAN-payload-aware-hybrid-selector/E1-SPAN-hybrid-synthesis-r441-20261217/REPORT.md",
+      "role": "Existing structural preflight direction, extended not duplicated"
+    }
+  ],
+  "counterevidence": [
+    "Same-center compact payload loses to explicit despite raw cancellation; distinct-center compact wins payload, not necessarily execution.",
+    "Caching saved zero oracle reads and added 294912 units across nine positive assignments; not a general caching impossibility.",
+    "Only 3377755 units remain; later rows unobserved."
+  ],
+  "requested_action": "Proposal only: at an existing authorized SPAN synthesis, index pre-cancellation structural support, certified realized support, acquisition cost, residual phase bound and measured slack as distinct descriptors. Consider whether already available cancellation certificates could tighten future preflight; require a separate proof of safety and charged acquisition before any adoption. No new experiments, queue or graph changes.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent assessment of frozen preflight prefix and its negative cases; a concrete safe residual bound and net acquisition advantage are required before promotion."
+}
