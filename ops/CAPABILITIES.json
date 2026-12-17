@@ -5372,5 +5372,63 @@
     "source_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
     "source_task": "REED-magnitude-width-frontier",
     "substrate": "Full two-sided binary shift; symmetric real nearest-neighbor bonds; no bias, self or hidden state; unit margin"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.js",
+      "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.json",
+      "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md"
+    ],
+    "dependencies": [
+      "Canonical unique interval certificates",
+      "Exact ASCII JSON strings of decimal pairs",
+      "Reviewed quadratic inverse"
+    ],
+    "desired_capability": "Price and select exact local quadratic inverse representation before materializing",
+    "evidence_status": "review-linked",
+    "failure_modes": [
+      "Noncanonical interval overlaps invalidate pair count",
+      "Exact payload mistaken for heap bound",
+      "Compact encoding not necessarily cheaper",
+      "Essential support mistaken for general adaptive lower bound"
+    ],
+    "id": "SPAN-payload-aware-hybrid-selector",
+    "limitations": "Exact format-specific payload estimator, not generalized time or memory cost.",
+    "observation_control": "Signed step-two controls, existing explicit ledger comparisons, future direct DE/ED checks",
+    "obstacles": [
+      "Unreviewed new estimator",
+      "Unmeasured selection and cached exercise overhead",
+      "Original excluded/deferred arms"
+    ],
+    "operations": [
+      "Band intersection cardinality",
+      "Exact payload prediction",
+      "Cancellation-aware selection",
+      "Cached exercise"
+    ],
+    "performance": "216 symbolic rows, 2201 controls, 92 prior matches; 36 explicit/108 compact positive choices, no ties; no physical cost",
+    "precision_resources": "Pilot <10^100 decimal magnitudes, exact BigInt, no large enumeration; bit complexity excluded",
+    "representations": [
+      "Canonical center/parity intervals",
+      "Sparse ANF pair JSON",
+      "Signed decimal bands",
+      "Sparse oracle with optional read cache"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Supported maximal pair-span inverse; new payload estimator is separate engineering synthesis",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+      }
+    ],
+    "retry_conditions": [
+      "Separately admitted bounded hybrid selector and independent reviewer"
+    ],
+    "review_verdict": null,
+    "source_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+    "source_task": "synthesis:review:SPAN-quadratic-inverse-encoding",
+    "substrate": "Full two-sided binary shift, Rule 90 quadratic target, signed BigInt indices"
   }
 ]
