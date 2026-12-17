@@ -5083,5 +5083,68 @@
     "source_commit": "5fef04250855cab6b432f75e75b086746038e208",
     "source_task": "synthesis:review:CADENCE-fixed-readout-clock",
     "substrate": "Finite rational linear cell-first maps, fixed h readout, equal state dimension"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/prefix.json",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-ledger.json",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-next-ledger.json",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-third-ledger.json",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-final-ledger.json",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-prefix.cjs",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window.cjs",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-next.cjs",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-third.cjs",
+      "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-final.cjs"
+    ],
+    "dependencies": [
+      "Reviewed reciprocal sign feasibility theorem",
+      "Complete read footprint method"
+    ],
+    "desired_capability": "Compile exact strict-sign reciprocal nearest-neighbor CA with priced observation footprint",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Alternating periodic g precludes all-radius sign feasibility",
+      "Exact-field feasibility stricter than sign",
+      "Shorter read width does not imply cheaper cold use",
+      "Equal width and storage do not determine acquisition or magnitude"
+    ],
+    "id": "REED-reciprocal-read-frontier",
+    "limitations": "75 feasible cases incomplete including 118. Original A exhaustive union exceeds guard; sampled and source identity only. C minimal only contiguous endpoint-containing windows. Costs logical, not physical, payload modeled not RSS; no magnitude-optimal witness, adaptive or sparse reads, independent review, or population-wide economics.",
+    "observation_control": "Complete branch and endpoint support, contiguous width minimum certificates, finite supplied and cyclic tests separate",
+    "obstacles": [
+      "75 feasible targets incomplete",
+      "Independent review",
+      "Magnitude-constrained and sparse-read alternatives not tested"
+    ],
+    "operations": [
+      "Cycle obstruction",
+      "Longest path bound",
+      "Signed difference constraints",
+      "Primal/dual certificate replay"
+    ],
+    "performance": "Seven B=5 cases widths A/B/C 12/7/2–3; uniform warm 51/29/11–13; C cold 249–1046; C-over-B crossover 12–63",
+    "precision_resources": "Exact integer doubled coefficients, common unit margin, 10M cap; modeled peak 7 MiB; witness magnitudes not optimized",
+    "representations": [
+      "Signed overlap DAG",
+      "Two-sided and one-sided alternating-run formulas",
+      "Exact half-integer parity-doubled lookup table"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Alternating-overlap reciprocal sign theorem and complete-read-footprint reference; V2 one-sided construction attributed",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+      }
+    ],
+    "retry_conditions": [
+      "Independent scoped review first; new authorized budget/admission required to restart 118 (retain partial charge) and remaining frozen cases. Separate proposal for magnitude-constrained comparison."
+    ],
+    "review_verdict": null,
+    "source_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
+    "source_task": "REED-reciprocal-read-frontier",
+    "substrate": "Full binary shift, symmetric nearest-neighbor zero-bias real bonds, finite-local translation equivariance"
   }
 ]
