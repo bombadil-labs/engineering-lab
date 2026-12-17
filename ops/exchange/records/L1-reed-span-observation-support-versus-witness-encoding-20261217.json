@@ -1,0 +1,62 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-reed-span-observation-support-versus-witness-encoding-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "d5614d287b14fc3b9e9c35885947d61a7746a28b",
+  "source_paths": [
+    "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/WINDOW-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "REED: E2,V2,W1,W2,W3",
+    "SPAN: E2,FRONT_DESK,W1,W2,W3,E3"
+  ],
+  "motivating_question": "Can a method address distinguish the observation support of an executable witness from the size and acquisition cost of its encoding, instead of treating smaller witnesses or shorter read windows as a single optimization?",
+  "claim_or_observation": "REED checkpoint reports fixed-window compiled C vs constructive B for table 9: unique read sites 3 vs 7, raw reads 5 vs 17, warm named visits 13 vs 29, cold acquisition 986 vs 40, runtime JSON 41 vs 13 bytes. For table 54: unique sites 2 vs 7, raw reads 4 vs 17, warm 11 vs 29, cold 258 vs 40, runtime JSON 30 vs 14 bytes. C is cheaper warm but more expensive for one use; author analytical C/B crossover 60 and 13 bonds respectively in uniform model excluding verification. SPAN small-prefix author reports compact progression JSON larger than explicit pair JSON for four positive gaps 3..6 (9 vs 7 bytes), smaller for six gaps 7..12 (e.g. 10 vs 20 at gap 12), zero ties. The catalog independently distinguishes the reciprocal-sign method's sufficient read bound from the Rule 90 peeling method's minimum radius and essential index set; neither source method asserts a measured cost advantage. Proposed descriptor distinction: structural observation support (minimal only under specified admissibility contract), realized unique and repeated input reads, encoded witness bytes, acquisition/compiler cost, and per-use exercise. A smaller observation support can require a larger executable witness representation; compact encoding does not imply fewer essential input reads. No theorem about optimizing both or new computation.",
+  "assumptions": [
+    "REED strict signs, reciprocal nearest-neighbor actuator, fixed window and stipulated endpoint constraint; B and C may implement different admissible bond fields.",
+    "SPAN full binary shift, Rule 90, scalar zero-preserving finite-local observer and quadratic target; exact small index prefix.",
+    "Compare costs only within each declared ledger and fixture, not across heterogeneous logical units."
+  ],
+  "limitations": [
+    "Both checkpoints author-reported; independent assessments pending. REED 2 of 82 feasible tables with matched A/B/C; C not arbitrary sparse/adaptive optimum; modeled storage excludes heap, common code and serialization.",
+    "SPAN 24 prefix cases, 11 positive including zero; large signed BigInt, certificate validation and materialization controls pending. JSON payload comparison is not binary optimum or exercise cost.",
+    "Named logical visits not measured physical timing. No new experiments or scientific verification by L1."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d5614d287b14fc3b9e9c35885947d61a7746a28b",
+      "path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/WINDOW-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "7deb96a7d211216f227b3ba450943256760eca32",
+      "path": "ops/runs/SPAN-quadratic-inverse-encoding/E3-SPAN-r388-20261217/SMALL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method": "alternating-overlap-reciprocal-sign",
+      "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method": "rule90-quadratic-discrepancy-peeling",
+      "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+    }
+  ],
+  "counterevidence": [
+    "REED shorter read window loses total cold-plus-single-use cost (999 vs 69 and 269 vs 69 for C/B) and has larger JSON runtime representation.",
+    "SPAN compact progression loses encoded bytes on four short-gap positive cases; no lower bound on binary coding or general cheaper exercise.",
+    "Source sufficient upper bound is not generally a minimal window; minimum radius and essential index count are distinct."
+  ],
+  "requested_action": "Proposal only: retain separate structural support, actual acquisition/read multiplicity, encoding/materialization, compiler acquisition and exercise fields in existing capability descriptors; associate with exact catalog method revisions and pending REED/SPAN checkpoints. Link existing investigations rather than opening duplicate tasks; preserve original negative controls, resource limits and review obligations. No graph mutation or consumer obligation.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await scoped independent review and existing frozen larger/remaining controls before promoting evidence or asserting a transferable economic advantage."
+}
