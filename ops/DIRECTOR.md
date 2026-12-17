@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T07:09:58.731007Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 418
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/338e04c8930f51aff62c9af19f105c2a64db91f2/ops/POOL.json)
+Observed: 2026-12-17T07:11:53.526717Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 419
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/79154258e0432f0bfe99d09b313f27b0d9949e1e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,14 +10,13 @@ Observed: 2026-12-17T07:09:58.731007Z · trusted main f31a654414f57c1e18659fa218
 | review:ANCHOR-stationary-retraction | ready / 9h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | CADENCE-clock-switching-economics | running / 8h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
 | synthesis:review:SPAN-quadratic-inverse-encoding | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:REED-magnitude-width-frontier | ready / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:REED-magnitude-width-frontier | running / 0h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — V1
 
 ## Recent evidence, decisions and negative results
 - REED-magnitude-width-frontier: All 10 frozen g tables, 236 windows, 233 feasible, 3 six-edge cycle obstructions; 49,464 primal checks, 1,267 lower-path edges, 30 matched small-window baseline comparisons, 4,160 explicit boundary union checks. Six of eight B=5 cases need one extra ; frozen-population-complete; limits: Frozen ten g tables only, contiguous endpoint-containing windows, unit sign margin. Shared graph/word decoder and algebra; no independent review or separate CLI execution. Old baseline excludes shared graph construction; boundary formula and compiled; [report](https://github.com/bombadil-labs/engineering-lab/blob/eeb174507a261104e89c8aa1b77a4ea3800382ea/ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 155, 'complete': 146, 'propose': 22, 'recover': 6, 'checkpoint': 88, 'recover_complete': 1}.
+Accepted command counts: {'claim': 156, 'complete': 146, 'propose': 22, 'recover': 6, 'checkpoint': 88, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 23, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
