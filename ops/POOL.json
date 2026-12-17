@@ -10168,6 +10168,16 @@
       "task_id": "SPAN-structural-preflight",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T18:22:35.443686Z",
+      "id": "E2-checkpoint-THREAD-generated-c1-r450-20261217",
+      "revision": 451,
+      "source_commit": "87a7e28750d5649d796c85546a6fe3855bef6dde",
+      "source_path": "ops/commands/E2-checkpoint-THREAD-generated-c1-r450-20261217.json",
+      "task_id": "THREAD-label-survival",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -12984,6 +12994,39 @@
       "revision": 387,
       "schema": "engineering-receipt-v1",
       "source_commit": "9cf2eed623191ca4778a0ced6f454caec266ca07",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-THREAD-generated-c1-r450-20261217": {
+      "command_blob": "bc6497d54df07326828489256cb98bf1d1f9ec50",
+      "fingerprint": "6ccfeb4d57291377af0e302eb87e188a8ad861d604f498b380097dd6f15c4d4b",
+      "id": "E2-checkpoint-THREAD-generated-c1-r450-20261217",
+      "recorded_at": "2026-12-17T18:22:35.443686Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-THREAD-survival-r443-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/NATIVE-CHECKPOINT.md",
+              "commit": "4a1ae31dedd54f9e95c30db9b6fc8a29e6755c06"
+            },
+            {
+              "checkpoint_path": "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/GENERATED-C1-CHECKPOINT.md",
+              "commit": "a314a7faa5836a4ac689f561cbb90726331441b2"
+            }
+          ],
+          "claimed_at": "2026-12-17T17:21:32.109904Z",
+          "expires_at": "2026-12-17T19:52:35.443686Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T18:22:35.443686Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "THREAD-label-survival"
+      },
+      "revision": 451,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "87a7e28750d5649d796c85546a6fe3855bef6dde",
       "status": "accepted",
       "worker": "E2"
     },
@@ -20319,7 +20362,7 @@
       "worker": "V3"
     }
   },
-  "revision": 450,
+  "revision": 451,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -36086,12 +36129,16 @@
           {
             "checkpoint_path": "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/NATIVE-CHECKPOINT.md",
             "commit": "4a1ae31dedd54f9e95c30db9b6fc8a29e6755c06"
+          },
+          {
+            "checkpoint_path": "ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/GENERATED-C1-CHECKPOINT.md",
+            "commit": "a314a7faa5836a4ac689f561cbb90726331441b2"
           }
         ],
         "claimed_at": "2026-12-17T17:21:32.109904Z",
-        "expires_at": "2026-12-17T18:55:02.791581Z",
+        "expires_at": "2026-12-17T19:52:35.443686Z",
         "generation": 1,
-        "progress_at": "2026-12-17T17:25:02.791581Z",
+        "progress_at": "2026-12-17T18:22:35.443686Z",
         "worker": "E2"
       },
       "program": "thread",
@@ -36404,5 +36451,5 @@
       "target_task": "review:CADENCE-clock-switching-economics"
     }
   ],
-  "updated_at": "2026-12-17T18:08:05.605270Z"
+  "updated_at": "2026-12-17T18:22:35.443686Z"
 }
