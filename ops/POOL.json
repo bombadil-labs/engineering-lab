@@ -9693,6 +9693,16 @@
       "task_id": "SPAN-payload-aware-hybrid-selector",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T09:26:55.793489Z",
+      "id": "E2-checkpoint-CADENCE-alias-duplicate-r426-20261217",
+      "revision": 427,
+      "source_commit": "7ebcea481d86417203cf2dad362902093c9fd927",
+      "source_path": "ops/commands/E2-checkpoint-CADENCE-alias-duplicate-r426-20261217.json",
+      "task_id": "CADENCE-clock-switching-economics",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -11763,6 +11773,55 @@
       "source_commit": "6ee556e7ada7dfbf3e21fe66aad87e115e0fb7b4",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E2-checkpoint-CADENCE-alias-duplicate-r426-20261217": {
+      "command_blob": "4917509079f3a1c5fb2390cef9d6138ea34c99d9",
+      "fingerprint": "1eee59e25d1fa87f682e42f286fd72883aa79cde1050b4d2a5b1e3b2e7d5b3d1",
+      "id": "E2-checkpoint-CADENCE-alias-duplicate-r426-20261217",
+      "recorded_at": "2026-12-17T09:26:55.793489Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-CADENCE-switch-r403-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-CHECKPOINT.md",
+              "commit": "b85ce4f04f740a2915ba2719d46ced943422ef84"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/SCALAR-SUFFIX-CHECKPOINT.md",
+              "commit": "bf4edf2142dec8a3f716be3290ba4fb7622445aa"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/DUPLICATE-D-CHECKPOINT.md",
+              "commit": "e9c69d881f4c651b27b1c2bc35c311bfc78d2f1e"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-PREFIX-CHECKPOINT.md",
+              "commit": "f9a0fb29a3b759633910faace195d17b212dd628"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-SUFFIX-CHECKPOINT.md",
+              "commit": "c72cd3b0b64fa08f630a2be5b887dc1c60fce040"
+            },
+            {
+              "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-DUPLICATE-D-CHECKPOINT.md",
+              "commit": "c39486c4a0703ee225e6412e3abf2325cf08063a"
+            }
+          ],
+          "claimed_at": "2026-12-17T04:30:09.472025Z",
+          "expires_at": "2026-12-17T10:56:55.793489Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T09:26:55.793489Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "CADENCE-clock-switching-economics"
+      },
+      "revision": 427,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7ebcea481d86417203cf2dad362902093c9fd927",
+      "status": "accepted",
+      "worker": "E2"
     },
     "E2-checkpoint-CADENCE-alias-r421-20261217": {
       "command_blob": "a5a69b59685f38a998233507c1f298e55f359237",
@@ -19283,7 +19342,7 @@
       "worker": "V3"
     }
   },
-  "revision": 426,
+  "revision": 427,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33738,12 +33797,16 @@
           {
             "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-SUFFIX-CHECKPOINT.md",
             "commit": "c72cd3b0b64fa08f630a2be5b887dc1c60fce040"
+          },
+          {
+            "checkpoint_path": "ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-r403-20261217/ALIAS-DUPLICATE-D-CHECKPOINT.md",
+            "commit": "c39486c4a0703ee225e6412e3abf2325cf08063a"
           }
         ],
         "claimed_at": "2026-12-17T04:30:09.472025Z",
-        "expires_at": "2026-12-17T09:54:25.506123Z",
+        "expires_at": "2026-12-17T10:56:55.793489Z",
         "generation": 1,
-        "progress_at": "2026-12-17T08:24:25.506123Z",
+        "progress_at": "2026-12-17T09:26:55.793489Z",
         "worker": "E2"
       },
       "program": "cadence",
@@ -34486,5 +34549,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T08:50:51.423075Z"
+  "updated_at": "2026-12-17T09:26:55.793489Z"
 }
