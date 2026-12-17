@@ -10410,6 +10410,16 @@
       "task_id": "GLASS-root-free-chart",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-17T21:13:40.622513Z",
+      "id": "V1-complete-SPAN-preflight-r462-5f17e870",
+      "revision": 463,
+      "source_commit": "47e393ea3362980719665984bd6fc4e931150c6c",
+      "source_path": "ops/commands/V1-complete-SPAN-preflight-r462-5f17e870.json",
+      "task_id": "review:SPAN-structural-preflight",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -18409,6 +18419,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-SPAN-preflight-r462-5f17e870": {
+      "command_blob": "a79ee934d354f7d8175abf3295f21a0595186c7e",
+      "fingerprint": "59a8ca34d801f8cf76bd969270d70de885b412d923db88211b6aa49b8f655b8f",
+      "id": "V1-complete-SPAN-preflight-r462-5f17e870",
+      "recorded_at": "2026-12-17T21:13:40.622513Z",
+      "response": {
+        "result_commit": "c1fbfc444d590c0a2dd70abf3004a798c117a591",
+        "status": "completed",
+        "task_id": "review:SPAN-structural-preflight"
+      },
+      "revision": 463,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "47e393ea3362980719665984bd6fc4e931150c6c",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-SPLICE-44c8dd09": {
       "command_blob": "d6e373fc0172e2632bdc9b015f8fa94dbd72ede3",
       "fingerprint": "af82577532d5977f5ef75aa4d4744cfb6dd5e6f0e8b1ce329ad7619f0b993ca7",
@@ -20891,7 +20917,7 @@
       "worker": "V3"
     }
   },
-  "revision": 462,
+  "revision": 463,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37161,8 +37187,26 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-SPAN-preflight-r454-7dd1929f",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RECONSTRUCTION.md",
+              "commit": "7cff34dca01754709e1df595a6799bb9d10fb07b"
+            }
+          ],
+          "claimed_at": "2026-12-17T20:10:33.411618Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T21:13:40.622513Z",
+          "expires_at": "2026-12-17T21:42:56.254709Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T20:12:56.254709Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-17T21:13:40.622513Z",
       "contributors": [
         "E1",
         "E2",
@@ -37178,25 +37222,38 @@
       "generation": 1,
       "id": "review:SPAN-structural-preflight",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-SPAN-preflight-r454-7dd1929f",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RECONSTRUCTION.md",
-            "commit": "7cff34dca01754709e1df595a6799bb9d10fb07b"
-          }
-        ],
-        "claimed_at": "2026-12-17T20:10:33.411618Z",
-        "expires_at": "2026-12-17T21:42:56.254709Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T20:12:56.254709Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T21:13:40.622513Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "c1fbfc444d590c0a2dd70abf3004a798c117a591",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Not blind derivation; parent guard hypotheses exposed, frozen target read only after accepted reconstruction. Prefix author ledger transcribed, independently checked. No arbitrary coordinate, runtime, heap, bit-cost or generic cap-preflight guarantee; price 53I only under coordinate bound. Six r1 rows unexecuted; inherited debts retained. Physical invocation identity unavailable.",
+        "outcome": "scoped-independent-confirmation",
+        "report_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/REPORT.md",
+        "result_path": "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld exact 12-row frozen named-cost prefix: independent algebra, payload, 96 evaluator arms, 24 direct checks, all phase counts and stopped cursor match. Five of six k16 rows newly admit at matched remaining budget. Cache saves zero reads and adds 393312 named units.",
+        "verdict": "upheld",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "bd9f2445df2af59966eaedbcb02cce02541e3519",
@@ -37291,7 +37348,42 @@
       "target_paths": [
         "ops/commands/E3-propose-GLASS-root-free-chart-r458-20261217.json"
       ]
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T21:13:40.622513Z",
+      "generation": 0,
+      "id": "synthesis:review:SPAN-structural-preflight",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "c1fbfc444d590c0a2dd70abf3004a798c117a591",
+      "target_paths": [
+        "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/REPORT.md",
+        "ops/runs/review:SPAN-structural-preflight/V1-SPAN-preflight-r454-7dd1929f/RESULT.json"
+      ],
+      "target_task": "review:SPAN-structural-preflight"
     }
   ],
-  "updated_at": "2026-12-17T21:11:14.349015Z"
+  "updated_at": "2026-12-17T21:13:40.622513Z"
 }
