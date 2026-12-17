@@ -5373,6 +5373,64 @@
       "source_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
       "source_task": "REED-magnitude-width-frontier",
       "substrate": "Full two-sided binary shift; symmetric real nearest-neighbor bonds; no bias, self or hidden state; unit margin"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.js",
+        "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.json",
+        "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md"
+      ],
+      "dependencies": [
+        "Canonical unique interval certificates",
+        "Exact ASCII JSON strings of decimal pairs",
+        "Reviewed quadratic inverse"
+      ],
+      "desired_capability": "Price and select exact local quadratic inverse representation before materializing",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Noncanonical interval overlaps invalidate pair count",
+        "Exact payload mistaken for heap bound",
+        "Compact encoding not necessarily cheaper",
+        "Essential support mistaken for general adaptive lower bound"
+      ],
+      "id": "SPAN-payload-aware-hybrid-selector",
+      "limitations": "Exact format-specific payload estimator, not generalized time or memory cost.",
+      "observation_control": "Signed step-two controls, existing explicit ledger comparisons, future direct DE/ED checks",
+      "obstacles": [
+        "Unreviewed new estimator",
+        "Unmeasured selection and cached exercise overhead",
+        "Original excluded/deferred arms"
+      ],
+      "operations": [
+        "Band intersection cardinality",
+        "Exact payload prediction",
+        "Cancellation-aware selection",
+        "Cached exercise"
+      ],
+      "performance": "216 symbolic rows, 2201 controls, 92 prior matches; 36 explicit/108 compact positive choices, no ties; no physical cost",
+      "precision_resources": "Pilot <10^100 decimal magnitudes, exact BigInt, no large enumeration; bit complexity excluded",
+      "representations": [
+        "Canonical center/parity intervals",
+        "Sparse ANF pair JSON",
+        "Signed decimal bands",
+        "Sparse oracle with optional read cache"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Supported maximal pair-span inverse; new payload estimator is separate engineering synthesis",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+        }
+      ],
+      "retry_conditions": [
+        "Separately admitted bounded hybrid selector and independent reviewer"
+      ],
+      "review_verdict": null,
+      "source_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+      "source_task": "synthesis:review:SPAN-quadratic-inverse-encoding",
+      "substrate": "Full two-sided binary shift, Rule 90 quadratic target, signed BigInt indices"
     }
   ],
   "events": [
@@ -9565,6 +9623,16 @@
       "task_id": "review:REED-magnitude-width-frontier",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T07:13:36.443496Z",
+      "id": "E1-complete-SPAN-synthesis-r419-20261217",
+      "revision": 420,
+      "source_commit": "43e4d64a67a9eef69924fd58e7d70363d8d876ad",
+      "source_path": "ops/commands/E1-complete-SPAN-synthesis-r419-20261217.json",
+      "task_id": "synthesis:review:SPAN-quadratic-inverse-encoding",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -11493,6 +11561,22 @@
       "revision": 188,
       "schema": "engineering-receipt-v1",
       "source_commit": "173a3792002cdea26236e85f7c78646b8e256b21",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SPAN-synthesis-r419-20261217": {
+      "command_blob": "c7b91d3d60ca8ba530df17136ee5d6b331a33d88",
+      "fingerprint": "4ce871b478811bf5ae3326fbb26c00a09215e3930029b1256c841cfe3d7cb3ca",
+      "id": "E1-complete-SPAN-synthesis-r419-20261217",
+      "recorded_at": "2026-12-17T07:13:36.443496Z",
+      "response": {
+        "result_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+        "status": "completed",
+        "task_id": "synthesis:review:SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 420,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "43e4d64a67a9eef69924fd58e7d70363d8d876ad",
       "status": "accepted",
       "worker": "E1"
     },
@@ -18939,7 +19023,7 @@
       "worker": "V3"
     }
   },
-  "revision": 419,
+  "revision": 420,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33917,8 +34001,20 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SPAN-synthesis-r417-20261217",
+          "claimed_at": "2026-12-17T07:09:51.631442Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T07:13:36.443496Z",
+          "expires_at": "2026-12-17T08:39:51.631442Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T07:09:51.631442Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T07:13:36.443496Z",
       "contributors": [
         "E2",
         "E3",
@@ -33932,19 +34028,91 @@
       "generation": 1,
       "id": "synthesis:review:SPAN-quadratic-inverse-encoding",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-SPAN-synthesis-r417-20261217",
-        "claimed_at": "2026-12-17T07:09:51.631442Z",
-        "expires_at": "2026-12-17T08:39:51.631442Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T07:09:51.631442Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T07:13:36.443496Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.js",
+              "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.json",
+              "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md"
+            ],
+            "dependencies": [
+              "Canonical unique interval certificates",
+              "Exact ASCII JSON strings of decimal pairs",
+              "Reviewed quadratic inverse"
+            ],
+            "desired_capability": "Price and select exact local quadratic inverse representation before materializing",
+            "failure_modes": [
+              "Noncanonical interval overlaps invalidate pair count",
+              "Exact payload mistaken for heap bound",
+              "Compact encoding not necessarily cheaper",
+              "Essential support mistaken for general adaptive lower bound"
+            ],
+            "id": "SPAN-payload-aware-hybrid-selector",
+            "limitations": "Exact format-specific payload estimator, not generalized time or memory cost.",
+            "observation_control": "Signed step-two controls, existing explicit ledger comparisons, future direct DE/ED checks",
+            "obstacles": [
+              "Unreviewed new estimator",
+              "Unmeasured selection and cached exercise overhead",
+              "Original excluded/deferred arms"
+            ],
+            "operations": [
+              "Band intersection cardinality",
+              "Exact payload prediction",
+              "Cancellation-aware selection",
+              "Cached exercise"
+            ],
+            "performance": "216 symbolic rows, 2201 controls, 92 prior matches; 36 explicit/108 compact positive choices, no ties; no physical cost",
+            "precision_resources": "Pilot <10^100 decimal magnitudes, exact BigInt, no large enumeration; bit complexity excluded",
+            "representations": [
+              "Canonical center/parity intervals",
+              "Sparse ANF pair JSON",
+              "Signed decimal bands",
+              "Sparse oracle with optional read cache"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Supported maximal pair-span inverse; new payload estimator is separate engineering synthesis",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84"
+              }
+            ],
+            "retry_conditions": [
+              "Separately admitted bounded hybrid selector and independent reviewer"
+            ],
+            "substrate": "Full two-sided binary shift, Rule 90 quadratic target, signed BigInt indices"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Narrow to representation selection and validated preflight rather than indiscriminate completion of costly excluded rows; exact size computation is new leverage and has two preliminary independent reviewers.",
+        "limitations": "New payload pilot not independently reviewed; shared inherited interval certificates, 24 other same-center explicit ledgers not reread, no new solver, physical timing, heap, arbitrary encoding or universal query complexity claim. 20 k20 guard deferrals, 80 candidate enumerations and 192 dense matrix exclusions remain untested. No primitive pilot metering.",
+        "outcome": "reviewed-bounded-evidence-and-payload-pilot-focused-continuation",
+        "report_path": "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "V2 upholds bounded SPAN certificate and exercise separation. New exact decimal payload formula prices explicit JSON from compact intervals without expansion: 2201 signed progression controls, 216 symbolic rows, 92 prior byte comparisons match; 36 of 144 positive rows prefer explicit, 108 compact. Freeze hybrid selector continuation.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "77cff0f00540723c1c7ad0d828e3e5569914edd5",
@@ -33993,7 +34161,39 @@
         "ops/runs/REED-magnitude-width-frontier/E3-REED-magnitude-r412-20261217/RESULT.json"
       ],
       "target_task": "REED-magnitude-width-frontier"
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T07:13:36.443496Z",
+      "generation": 0,
+      "id": "SPAN-payload-aware-hybrid-selector",
+      "kind": "investigation",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Use pinned synthesis REPORT, payload-pilot.js/json, E3 original c9b8d5c67aaaa566e1ad488a4496261509c4853e and V2 review 77cff0f00540723c1c7ad0d828e3e5569914edd5. Freeze all 216 existing large rows for symbolic price and 486 small rows for selector controls; execute materialization/exercise only on k4,k8,k12 and selected k16 r=0,1 positive, same-center, distinct-center, shifted-positive plus negative controls as budget permits. Compare direct combined peeling, compact endpoints, compact plus exact signed-decimal payload estimate, explicit expand, and cached vs uncached evaluator. Compare preflight with author suffix conservative bound; retain separate exact payload and modeled memory guards. Include at least three deterministic independent assignments per exercised positive (all-zero, distinct seeded nonuniform, pair-sensitive) and direct DE/ED check. Count actual union reads and cache occupancy; no forced materialization of k20+ or claim of optimal adaptive reads. Explicit selector objective: minimum serialized payload under exact representation eligibility; report setup/exercise cost and regret separately against all completed arms, not a fabricated universal scalar optimum.",
+      "status": "ready",
+      "stop": "First unexplained discrepancy or 10M new named logical units or 128 MiB modeled payload; precharge conservative guards, preserve exact stopped prefix and no paid compute/physical claims. If independent review route absent park, do not relabel.",
+      "success": "Reproducible exact bytes, classification, chosen representations and matched exercises for admitted arms; record selection overhead, cache cost, reads, acquisition, validation and materialization separately. Signed/zero/decimal transition controls; preserve mismatches, debt and candidate-only negative status.",
+      "target_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+      "target_paths": [
+        "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md",
+        "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-17T07:11:46.501172Z"
+  "updated_at": "2026-12-17T07:13:36.443496Z"
 }
