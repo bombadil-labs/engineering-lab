@@ -1,0 +1,593 @@
+{
+  "schema": "WEAVE-n6-suffix-v1",
+  "n": 6,
+  "rows": 5636,
+  "priorSpent": 1147616,
+  "suffixSpent": 8621993,
+  "spent": 9769609,
+  "cap": 10000000,
+  "remaining": 230391,
+  "next": {
+    "kind": "cycle",
+    "x": 24,
+    "y": 4,
+    "phase": "row preflight",
+    "bound": 230416,
+    "remaining": 230391
+  },
+  "discrepancy": null,
+  "cost": {
+    "common/row_preflight": 5636,
+    "common/xor": 5636,
+    "common/edge_incidence": 118880,
+    "common/term_arithmetic": 59440,
+    "A/sum": 368192,
+    "A/candidate_visit": 360704,
+    "A/and": 360704,
+    "A/xor": 128376,
+    "A/edge_incidence": 1353888,
+    "A/term_arithmetic": 676944,
+    "A/term_compare": 338472,
+    "A/energy_compare": 64188,
+    "B_build/bit_visit": 33816,
+    "B_build/and": 102868,
+    "C_build/and": 61257,
+    "C_build/bit_visit": 201378,
+    "B_enum/coefficient_word": 20086,
+    "C_enum/coefficient_word": 20086,
+    "compare/length_compare": 11272,
+    "compare/mask_compare": 127768,
+    "A_stats/bit_visit": 192216,
+    "A_stats/mask_compare": 40172,
+    "B_stats/bit_visit": 192216,
+    "B_stats/mask_compare": 40172,
+    "C_stats/bit_visit": 192216,
+    "C_stats/mask_compare": 40172,
+    "B_storage/serialized_ascii_byte": 29638,
+    "C_storage/serialized_ascii_byte": 29638,
+    "A_verify/sum": 134940,
+    "A_verify/xor": 100430,
+    "A_verify/state_compare": 60258,
+    "A_verify/edge_incidence": 420880,
+    "A_verify/term_arithmetic": 210440,
+    "A_verify/weight_shift": 20086,
+    "A_verify/balance_cross_product": 40172,
+    "A_verify/weight_compare": 20086,
+    "B_verify/sum": 134940,
+    "B_verify/xor": 100430,
+    "B_verify/state_compare": 60258,
+    "B_verify/edge_incidence": 420880,
+    "B_verify/term_arithmetic": 210440,
+    "B_verify/weight_shift": 20086,
+    "B_verify/balance_cross_product": 40172,
+    "B_verify/weight_compare": 20086,
+    "C_verify/sum": 134940,
+    "C_verify/xor": 100430,
+    "C_verify/state_compare": 60258,
+    "C_verify/edge_incidence": 420880,
+    "C_verify/term_arithmetic": 210440,
+    "C_verify/weight_shift": 20086,
+    "C_verify/balance_cross_product": 40172,
+    "C_verify/weight_compare": 20086,
+    "B_build/group_visit": 73148,
+    "B_build/or": 29696,
+    "B_enum/coefficient_bit": 39786,
+    "B_enum/xor": 19893,
+    "C_enum/coefficient_bit": 39786,
+    "C_enum/xor": 19893,
+    "B_storage/bit_visit": 57018,
+    "C_storage/bit_visit": 57018,
+    "C_build/row_visit": 38942,
+    "C_build/row_swap": 7405,
+    "C_build/pivot_compare": 29568,
+    "C_build/or": 7405,
+    "C_build/xor": 4528
+  },
+  "families": [
+    {
+      "kind": "path",
+      "edges": [
+        {
+          "sites": [
+            0,
+            1
+          ],
+          "mask": 48,
+          "w": 1
+        },
+        {
+          "sites": [
+            1,
+            2
+          ],
+          "mask": 24,
+          "w": -1
+        },
+        {
+          "sites": [
+            2,
+            3
+          ],
+          "mask": 12,
+          "w": 1
+        },
+        {
+          "sites": [
+            3,
+            4
+          ],
+          "mask": 6,
+          "w": -1
+        },
+        {
+          "sites": [
+            4,
+            5
+          ],
+          "mask": 3,
+          "w": 1
+        }
+      ],
+      "rows": 4096,
+      "termMasks": 15296,
+      "totalMasks": 20560,
+      "geomMasks": 15296,
+      "kernelMasks": 15296,
+      "extraTotalRows": 924,
+      "extraKernelRows": 0,
+      "geomStrictRows": 0,
+      "targetBetterRows": 0,
+      "rankHistogram": [
+        1344,
+        1280,
+        832,
+        448,
+        128,
+        64,
+        0
+      ],
+      "rowConstraintHistogram": {
+        "0": 1344,
+        "1": 1280,
+        "2": 832,
+        "3": 448,
+        "4": 128,
+        "5": 64
+      },
+      "distanceA": [
+        4096,
+        4096,
+        3392,
+        2176,
+        1088,
+        384,
+        64
+      ],
+      "distanceB": [
+        4096,
+        4096,
+        3392,
+        2176,
+        1088,
+        384,
+        64
+      ],
+      "distanceC": [
+        4096,
+        4096,
+        3392,
+        2176,
+        1088,
+        384,
+        64
+      ],
+      "nontrivialA": 7168,
+      "nontrivialB": 7168,
+      "nontrivialC": 7168,
+      "unorderedA": 7680,
+      "unorderedB": 7680,
+      "unorderedC": 7680,
+      "targetA": 2048,
+      "targetB": 2048,
+      "targetC": 2048,
+      "B_supportBits": 12288,
+      "C_supportBits": 12288,
+      "B_serializedBasisBytes": 22080,
+      "C_serializedBasisBytes": 22080,
+      "B_drawMeanTwice": 46080,
+      "C_drawMeanTwice": 46080,
+      "balanceA": 15296,
+      "balanceB": 15296,
+      "balanceC": 15296,
+      "preflightMax": 199696,
+      "actualMax": 3555,
+      "cost": {
+        "common/row_preflight": 4096,
+        "common/xor": 4096,
+        "common/edge_incidence": 81920,
+        "common/term_arithmetic": 40960,
+        "A/sum": 253760,
+        "A/candidate_visit": 262144,
+        "A/and": 262144,
+        "A/xor": 93312,
+        "A/edge_incidence": 933120,
+        "A/term_arithmetic": 466560,
+        "A/term_compare": 233280,
+        "A/energy_compare": 46656,
+        "B_build/bit_visit": 24576,
+        "B_build/and": 71680,
+        "C_build/and": 42496,
+        "C_build/bit_visit": 141312,
+        "B_enum/coefficient_word": 15296,
+        "C_enum/coefficient_word": 15296,
+        "compare/length_compare": 8192,
+        "compare/mask_compare": 100544,
+        "A_stats/bit_visit": 145280,
+        "A_stats/mask_compare": 30592,
+        "B_stats/bit_visit": 145280,
+        "B_stats/mask_compare": 30592,
+        "C_stats/bit_visit": 145280,
+        "C_stats/mask_compare": 30592,
+        "B_storage/serialized_ascii_byte": 22080,
+        "C_storage/serialized_ascii_byte": 22080,
+        "A_verify/sum": 96960,
+        "A_verify/xor": 76480,
+        "A_verify/state_compare": 45888,
+        "A_verify/edge_incidence": 305920,
+        "A_verify/term_arithmetic": 152960,
+        "A_verify/weight_shift": 15296,
+        "A_verify/balance_cross_product": 30592,
+        "A_verify/weight_compare": 15296,
+        "B_verify/sum": 96960,
+        "B_verify/xor": 76480,
+        "B_verify/state_compare": 45888,
+        "B_verify/edge_incidence": 305920,
+        "B_verify/term_arithmetic": 152960,
+        "B_verify/weight_shift": 15296,
+        "B_verify/balance_cross_product": 30592,
+        "B_verify/weight_compare": 15296,
+        "C_verify/sum": 96960,
+        "C_verify/xor": 76480,
+        "C_verify/state_compare": 45888,
+        "C_verify/edge_incidence": 305920,
+        "C_verify/term_arithmetic": 152960,
+        "C_verify/weight_shift": 15296,
+        "C_verify/balance_cross_product": 30592,
+        "C_verify/weight_compare": 15296,
+        "B_build/group_visit": 51200,
+        "B_build/or": 20480,
+        "B_enum/coefficient_bit": 31360,
+        "B_enum/xor": 15680,
+        "C_enum/coefficient_bit": 31360,
+        "C_enum/xor": 15680,
+        "B_storage/bit_visit": 43008,
+        "C_storage/bit_visit": 43008,
+        "C_build/row_visit": 27136,
+        "C_build/row_swap": 5120,
+        "C_build/pivot_compare": 20480,
+        "C_build/or": 5120,
+        "C_build/xor": 3136
+      },
+      "amortized": [
+        {
+          "draws": 1,
+          "B_total": 190976,
+          "C_total": 267840
+        },
+        {
+          "draws": 8,
+          "B_total": 352256,
+          "C_total": 429120
+        },
+        {
+          "draws": 64,
+          "B_total": 1642496,
+          "C_total": 1719360
+        }
+      ]
+    },
+    {
+      "kind": "cycle",
+      "edges": [
+        {
+          "sites": [
+            0,
+            1
+          ],
+          "mask": 48,
+          "w": 1
+        },
+        {
+          "sites": [
+            0,
+            5
+          ],
+          "mask": 33,
+          "w": -1
+        },
+        {
+          "sites": [
+            1,
+            2
+          ],
+          "mask": 24,
+          "w": 1
+        },
+        {
+          "sites": [
+            2,
+            3
+          ],
+          "mask": 12,
+          "w": -1
+        },
+        {
+          "sites": [
+            3,
+            4
+          ],
+          "mask": 6,
+          "w": 1
+        },
+        {
+          "sites": [
+            4,
+            5
+          ],
+          "mask": 3,
+          "w": -1
+        }
+      ],
+      "rows": 1540,
+      "termMasks": 4790,
+      "totalMasks": 7330,
+      "geomMasks": 4790,
+      "kernelMasks": 4790,
+      "extraTotalRows": 425,
+      "extraKernelRows": 0,
+      "geomStrictRows": 0,
+      "targetBetterRows": 0,
+      "rankHistogram": [
+        432,
+        435,
+        361,
+        144,
+        144,
+        24,
+        0
+      ],
+      "rowConstraintHistogram": {
+        "0": 432,
+        "1": 435,
+        "2": 361,
+        "3": 144,
+        "4": 144,
+        "6": 24
+      },
+      "distanceA": [
+        1540,
+        1154,
+        941,
+        626,
+        361,
+        144,
+        24
+      ],
+      "distanceB": [
+        1540,
+        1154,
+        941,
+        626,
+        361,
+        144,
+        24
+      ],
+      "distanceC": [
+        1540,
+        1154,
+        941,
+        626,
+        361,
+        144,
+        24
+      ],
+      "nontrivialA": 1734,
+      "nontrivialB": 1734,
+      "nontrivialC": 1734,
+      "unorderedA": 2407,
+      "unorderedB": 2407,
+      "unorderedC": 2407,
+      "targetA": 576,
+      "targetB": 576,
+      "targetC": 576,
+      "B_supportBits": 4620,
+      "C_supportBits": 4620,
+      "B_serializedBasisBytes": 7558,
+      "C_serializedBasisBytes": 7558,
+      "B_drawMeanTwice": 16245,
+      "C_drawMeanTwice": 16245,
+      "balanceA": 4790,
+      "balanceB": 4790,
+      "balanceC": 4790,
+      "preflightMax": 230416,
+      "actualMax": 4138,
+      "cost": {
+        "common/row_preflight": 1540,
+        "common/xor": 1540,
+        "common/edge_incidence": 36960,
+        "common/term_arithmetic": 18480,
+        "A/sum": 114432,
+        "A/candidate_visit": 98560,
+        "A/and": 98560,
+        "A/xor": 35064,
+        "A/edge_incidence": 420768,
+        "A/term_arithmetic": 210384,
+        "A/term_compare": 105192,
+        "A/energy_compare": 17532,
+        "B_build/bit_visit": 9240,
+        "B_build/and": 31188,
+        "C_build/and": 18761,
+        "C_build/bit_visit": 60066,
+        "B_enum/coefficient_word": 4790,
+        "C_enum/coefficient_word": 4790,
+        "compare/length_compare": 3080,
+        "compare/mask_compare": 27224,
+        "A_stats/bit_visit": 46936,
+        "A_stats/mask_compare": 9580,
+        "B_stats/bit_visit": 46936,
+        "B_stats/mask_compare": 9580,
+        "C_stats/bit_visit": 46936,
+        "C_stats/mask_compare": 9580,
+        "B_storage/serialized_ascii_byte": 7558,
+        "C_storage/serialized_ascii_byte": 7558,
+        "A_verify/sum": 37980,
+        "A_verify/xor": 23950,
+        "A_verify/state_compare": 14370,
+        "A_verify/edge_incidence": 114960,
+        "A_verify/term_arithmetic": 57480,
+        "A_verify/weight_shift": 4790,
+        "A_verify/balance_cross_product": 9580,
+        "A_verify/weight_compare": 4790,
+        "B_verify/sum": 37980,
+        "B_verify/xor": 23950,
+        "B_verify/state_compare": 14370,
+        "B_verify/edge_incidence": 114960,
+        "B_verify/term_arithmetic": 57480,
+        "B_verify/weight_shift": 4790,
+        "B_verify/balance_cross_product": 9580,
+        "B_verify/weight_compare": 4790,
+        "C_verify/sum": 37980,
+        "C_verify/xor": 23950,
+        "C_verify/state_compare": 14370,
+        "C_verify/edge_incidence": 114960,
+        "C_verify/term_arithmetic": 57480,
+        "C_verify/weight_shift": 4790,
+        "C_verify/balance_cross_product": 9580,
+        "C_verify/weight_compare": 4790,
+        "B_build/group_visit": 21948,
+        "B_build/or": 9216,
+        "B_enum/coefficient_bit": 8426,
+        "B_enum/xor": 4213,
+        "C_enum/coefficient_bit": 8426,
+        "C_enum/xor": 4213,
+        "B_storage/bit_visit": 14010,
+        "C_storage/bit_visit": 14010,
+        "C_build/row_visit": 11806,
+        "C_build/row_swap": 2285,
+        "C_build/pivot_compare": 9088,
+        "C_build/or": 2285,
+        "C_build/xor": 1392
+      },
+      "amortized": [
+        {
+          "draws": 1,
+          "B_total": 79714.5,
+          "C_total": 113805.5
+        },
+        {
+          "draws": 8,
+          "B_total": 136572,
+          "C_total": 170663
+        },
+        {
+          "draws": 64,
+          "B_total": 591432,
+          "C_total": 625523
+        }
+      ]
+    }
+  ],
+  "first": {
+    "cancellation": {
+      "kind": "path",
+      "x": 0,
+      "y": 7,
+      "D": 7,
+      "edges": [
+        {
+          "sites": [
+            0,
+            1
+          ],
+          "mask": 48,
+          "w": 1
+        },
+        {
+          "sites": [
+            1,
+            2
+          ],
+          "mask": 24,
+          "w": -1
+        },
+        {
+          "sites": [
+            2,
+            3
+          ],
+          "mask": 12,
+          "w": 1
+        },
+        {
+          "sites": [
+            3,
+            4
+          ],
+          "mask": 6,
+          "w": -1
+        },
+        {
+          "sites": [
+            4,
+            5
+          ],
+          "mask": 3,
+          "w": 1
+        }
+      ],
+      "term": [
+        0,
+        7
+      ],
+      "total": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "geometry": [
+        0,
+        7
+      ],
+      "kernel": [
+        0,
+        7
+      ],
+      "geometryBasis": [
+        7
+      ],
+      "kernelBasis": [
+        7
+      ],
+      "targetB": 0,
+      "targetC": 0,
+      "base": [
+        2,
+        -2,
+        0,
+        -2,
+        2
+      ]
+    }
+  },
+  "conventions": {
+    "bits": "site 0 most significant; ascending integer x,y gives lexicographic binary vectors",
+    "energy": "H=sum w times product of spins; integer weights alternate by sorted edge list",
+    "geometry": "union of all disagreement edge intersections",
+    "meter": "precharged named bit/row/candidate/group/pivot/term visits, bitwise ops, arithmetic/comparisons, coefficient words and bits, serialized ASCII bytes, balance products; excludes JS control, sorting, aggregation and fixture generation; not physical cost; row bound deliberately loose for n6, with N*N support-comparison allowance; suffix meter only, prior expenditure retained",
+    "draw": "analytical expectation under uniform independent bits; one word, k bit visits, k/2 XORs and two application XORs; no RNG or physical timing measured; storage/validation not included in amortized table",
+    "target": "first disagreement site swapped while second preserved; no eligible target if fewer than two",
+    "balance": "exact integer weights 2^(2m-Epair); common D yields same basis and denominator, verify every returned mask reverses and has equal cross-product",
+    "limitations": "n6 frozen prefix only; n8 unexecuted; no equilibrium mixing; exact exchange-only chain reducible because D invariant; no single-spin arm; no primitive validation by independent reviewer"
+  }
+}
