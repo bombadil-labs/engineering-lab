@@ -10720,6 +10720,16 @@
       "task_id": "WEAVE-parity-exchange",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T23:54:12.506762Z",
+      "id": "V3-WEAVE-claim-e8c04e15",
+      "revision": 476,
+      "source_commit": "caffe92658249b3cd816bed25f3264a2eb5feec5",
+      "source_path": "ops/commands/V3-WEAVE-claim-e8c04e15.json",
+      "task_id": "review:WEAVE-parity-exchange",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -21361,6 +21371,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-WEAVE-claim-e8c04e15": {
+      "command_blob": "4a7cad20e281d32737570196203839185f2fb51d",
+      "fingerprint": "fdd7da58e49c11c75610a4b420d2a8bee37dcc46a2a633ee3cff8800ce562278",
+      "id": "V3-WEAVE-claim-e8c04e15",
+      "recorded_at": "2026-12-17T23:54:12.506762Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-WEAVE-e8c04e15",
+          "claimed_at": "2026-12-17T23:54:12.506762Z",
+          "expires_at": "2026-12-18T01:24:12.506762Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T23:54:12.506762Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:WEAVE-parity-exchange"
+      },
+      "revision": 476,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "caffe92658249b3cd816bed25f3264a2eb5feec5",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -21479,7 +21512,7 @@
       "worker": "V3"
     }
   },
-  "revision": 475,
+  "revision": 476,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38370,15 +38403,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T23:42:05.047742Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:WEAVE-parity-exchange",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-WEAVE-e8c04e15",
+        "claimed_at": "2026-12-17T23:54:12.506762Z",
+        "expires_at": "2026-12-18T01:24:12.506762Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T23:54:12.506762Z",
+        "worker": "V3"
+      },
       "program": "weave",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9cbda221f9b3f1186dcfcf76f2197d887a229730",
@@ -38389,5 +38429,5 @@
       "target_task": "WEAVE-parity-exchange"
     }
   ],
-  "updated_at": "2026-12-17T23:42:05.047742Z"
+  "updated_at": "2026-12-17T23:54:12.506762Z"
 }
