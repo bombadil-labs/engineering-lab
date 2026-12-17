@@ -5084,6 +5084,69 @@
       "source_commit": "5fef04250855cab6b432f75e75b086746038e208",
       "source_task": "synthesis:review:CADENCE-fixed-readout-clock",
       "substrate": "Finite rational linear cell-first maps, fixed h readout, equal state dimension"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/prefix.json",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-ledger.json",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-next-ledger.json",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-third-ledger.json",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-final-ledger.json",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-prefix.cjs",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window.cjs",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-next.cjs",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-third.cjs",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-final.cjs"
+      ],
+      "dependencies": [
+        "Reviewed reciprocal sign feasibility theorem",
+        "Complete read footprint method"
+      ],
+      "desired_capability": "Compile exact strict-sign reciprocal nearest-neighbor CA with priced observation footprint",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Alternating periodic g precludes all-radius sign feasibility",
+        "Exact-field feasibility stricter than sign",
+        "Shorter read width does not imply cheaper cold use",
+        "Equal width and storage do not determine acquisition or magnitude"
+      ],
+      "id": "REED-reciprocal-read-frontier",
+      "limitations": "75 feasible cases incomplete including 118. Original A exhaustive union exceeds guard; sampled and source identity only. C minimal only contiguous endpoint-containing windows. Costs logical, not physical, payload modeled not RSS; no magnitude-optimal witness, adaptive or sparse reads, independent review, or population-wide economics.",
+      "observation_control": "Complete branch and endpoint support, contiguous width minimum certificates, finite supplied and cyclic tests separate",
+      "obstacles": [
+        "75 feasible targets incomplete",
+        "Independent review",
+        "Magnitude-constrained and sparse-read alternatives not tested"
+      ],
+      "operations": [
+        "Cycle obstruction",
+        "Longest path bound",
+        "Signed difference constraints",
+        "Primal/dual certificate replay"
+      ],
+      "performance": "Seven B=5 cases widths A/B/C 12/7/2–3; uniform warm 51/29/11–13; C cold 249–1046; C-over-B crossover 12–63",
+      "precision_resources": "Exact integer doubled coefficients, common unit margin, 10M cap; modeled peak 7 MiB; witness magnitudes not optimized",
+      "representations": [
+        "Signed overlap DAG",
+        "Two-sided and one-sided alternating-run formulas",
+        "Exact half-integer parity-doubled lookup table"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Alternating-overlap reciprocal sign theorem and complete-read-footprint reference; V2 one-sided construction attributed",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+        }
+      ],
+      "retry_conditions": [
+        "Independent scoped review first; new authorized budget/admission required to restart 118 (retain partial charge) and remaining frozen cases. Separate proposal for magnitude-constrained comparison."
+      ],
+      "review_verdict": null,
+      "source_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
+      "source_task": "REED-reciprocal-read-frontier",
+      "substrate": "Full binary shift, symmetric nearest-neighbor zero-bias real bonds, finite-local translation equivariance"
     }
   ],
   "events": [
@@ -9056,6 +9119,16 @@
       "task_id": "review:MIRROR-locality-amortization-frontier",
       "type": "complete",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-17T03:29:43.631083Z",
+      "id": "E2-complete-REED-r397-20261217",
+      "revision": 398,
+      "source_commit": "fcc489fa7c5cfefb940c23d90ab8d215585289b7",
+      "source_path": "ops/commands/E2-complete-REED-r397-20261217.json",
+      "task_id": "REED-reciprocal-read-frontier",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -12528,6 +12601,22 @@
       "revision": 64,
       "schema": "engineering-receipt-v1",
       "source_commit": "054c01324c019f93d83662cd5c9b20e01af5263c",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-REED-r397-20261217": {
+      "command_blob": "5b3a70c1d82a6aad9ff5355eb43154bed33d34be",
+      "fingerprint": "e51621be7f71117f635ceba0cda92e267979cb90d2074d8a06a67e6dc6f45def",
+      "id": "E2-complete-REED-r397-20261217",
+      "recorded_at": "2026-12-17T03:29:43.631083Z",
+      "response": {
+        "result_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
+        "status": "completed",
+        "task_id": "REED-reciprocal-read-frontier"
+      },
+      "revision": 398,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fcc489fa7c5cfefb940c23d90ab8d215585289b7",
       "status": "accepted",
       "worker": "E2"
     },
@@ -17907,7 +17996,7 @@
       "worker": "V3"
     }
   },
-  "revision": 397,
+  "revision": 398,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -31971,8 +32060,38 @@
     },
     {
       "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-REED-r383-20261216",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/CLASSIFICATION-CHECKPOINT.md",
+              "commit": "bcd5e289f5f5066558fcf424a9125c30ad598061"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/WINDOW-CHECKPOINT.md",
+              "commit": "d5614d287b14fc3b9e9c35885947d61a7746a28b"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/NEXT-WINDOW-CHECKPOINT.md",
+              "commit": "fa9d1dfe284afffa8283636884cc14b39fe2447b"
+            },
+            {
+              "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/THIRD-WINDOW-CHECKPOINT.md",
+              "commit": "1bca62d25232a44e919a09170d031079a50ce6e7"
+            }
+          ],
+          "claimed_at": "2026-12-16T23:25:21.449495Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T03:29:43.631083Z",
+          "expires_at": "2026-12-17T03:53:32.671625Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T02:23:32.671625Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T03:29:43.631083Z",
       "contributors": [
         "E2",
         "V2",
@@ -31984,38 +32103,93 @@
       "generation": 1,
       "id": "REED-reciprocal-read-frontier",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-REED-r383-20261216",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/CLASSIFICATION-CHECKPOINT.md",
-            "commit": "bcd5e289f5f5066558fcf424a9125c30ad598061"
-          },
-          {
-            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/WINDOW-CHECKPOINT.md",
-            "commit": "d5614d287b14fc3b9e9c35885947d61a7746a28b"
-          },
-          {
-            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/NEXT-WINDOW-CHECKPOINT.md",
-            "commit": "fa9d1dfe284afffa8283636884cc14b39fe2447b"
-          },
-          {
-            "checkpoint_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/THIRD-WINDOW-CHECKPOINT.md",
-            "commit": "1bca62d25232a44e919a09170d031079a50ce6e7"
-          }
-        ],
-        "claimed_at": "2026-12-16T23:25:21.449495Z",
-        "expires_at": "2026-12-17T03:53:32.671625Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T02:23:32.671625Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "reed",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T03:29:43.631083Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/prefix.json",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-ledger.json",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-next-ledger.json",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-third-ledger.json",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/window-final-ledger.json",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-prefix.cjs",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window.cjs",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-next.cjs",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-third.cjs",
+              "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/reed-window-final.cjs"
+            ],
+            "dependencies": [
+              "Reviewed reciprocal sign feasibility theorem",
+              "Complete read footprint method"
+            ],
+            "desired_capability": "Compile exact strict-sign reciprocal nearest-neighbor CA with priced observation footprint",
+            "failure_modes": [
+              "Alternating periodic g precludes all-radius sign feasibility",
+              "Exact-field feasibility stricter than sign",
+              "Shorter read width does not imply cheaper cold use",
+              "Equal width and storage do not determine acquisition or magnitude"
+            ],
+            "id": "REED-reciprocal-read-frontier",
+            "limitations": "75 feasible cases incomplete including 118. Original A exhaustive union exceeds guard; sampled and source identity only. C minimal only contiguous endpoint-containing windows. Costs logical, not physical, payload modeled not RSS; no magnitude-optimal witness, adaptive or sparse reads, independent review, or population-wide economics.",
+            "observation_control": "Complete branch and endpoint support, contiguous width minimum certificates, finite supplied and cyclic tests separate",
+            "obstacles": [
+              "75 feasible targets incomplete",
+              "Independent review",
+              "Magnitude-constrained and sparse-read alternatives not tested"
+            ],
+            "operations": [
+              "Cycle obstruction",
+              "Longest path bound",
+              "Signed difference constraints",
+              "Primal/dual certificate replay"
+            ],
+            "performance": "Seven B=5 cases widths A/B/C 12/7/2–3; uniform warm 51/29/11–13; C cold 249–1046; C-over-B crossover 12–63",
+            "precision_resources": "Exact integer doubled coefficients, common unit margin, 10M cap; modeled peak 7 MiB; witness magnitudes not optimized",
+            "representations": [
+              "Signed overlap DAG",
+              "Two-sided and one-sided alternating-run formulas",
+              "Exact half-integer parity-doubled lookup table"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Alternating-overlap reciprocal sign theorem and complete-read-footprint reference; V2 one-sided construction attributed",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b"
+              }
+            ],
+            "retry_conditions": [
+              "Independent scoped review first; new authorized budget/admission required to restart 118 (retain partial charge) and remaining frozen cases. Separate proposal for magnitude-constrained comparison."
+            ],
+            "substrate": "Full binary shift, symmetric nearest-neighbor zero-bias real bonds, finite-local translation equivariance"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
+        "contributors": [
+          "E2",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "75 feasible cases incomplete including 118. Original A exhaustive union exceeds guard; sampled and source identity only. C minimal only contiguous endpoint-containing windows. Costs logical, not physical, payload modeled not RSS; no magnitude-optimal witness, adaptive or sparse reads, independent review, or population-wide economics.",
+        "outcome": "resource-cap-stopped-prefix",
+        "report_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/REPORT.md",
+        "result_path": "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/RESULT.json",
+        "retry_condition": "Independent scoped review first; new authorized budget/admission required to restart 118 (retain partial charge) and remaining frozen cases. Separate proposal for magnitude-constrained comparison.",
+        "summary": "All 256 elementary g tables classified: 6 exact-field, 76 additional strict-sign, 174 neither. Seven of 82 feasible cases compared; minimum contiguous endpoint-containing width 2 or 3 versus 12/7 source bounds, C cold cost 249–1046 and uniform warm 11–13 vs B 40/29, strict crossover 12–63. 222768 finite/cyclic and 1872 exhaustive local checks, zero discrepancies in completed cases. Table 118 interrupted at exact resource cap.",
+        "worker": "E2"
+      },
       "scope": "Research catalog bombadil-labs/research-lab@bd2c6a3fb437663e5962beeb98fc3ddf15edf023:lab/factory/knowledge/METHODS.json method:415338c28c744e680be887a3dc6c5f3a0a7b4dc0e3b7bdefe4e78d472b7adf4b; exact definition d135903c864659e5b5fdf23fbf5fdeee288cf8ca:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/METHODS.json; proof ab6fda7c1f4f36584ea328e9bc02c47cfdb7b4d1:lab/factory/work/RECIPCA26-A1/W1-RECIPCA26-A1-20261214T1559Z/PROOF.md; independent review ed1d15eb15e15e10769b244ac7747dc91ffee145:lab/factory/reviews/RECIPCA26-A1-R-d135903c/V2-RECIPCA26-A1-review-r2105-20261214/REPORT.md, assessment:5c5cdf7ebb8e9976ab6db28b5870b221f100ffb42c9845db87c04d006d2e2a7b. Read exact source and review before execution; one-sided formula from V2 is material attribution. Full two-sided binary spin shift; g_i=s_i f_i target sign ±1, radius m=1, x_i=J_i s_i s_(i+1), strict constraint g_i(x_(i-1)+x_i)>=1 after scaling, reciprocal nearest-neighbor real bonds, no bias/self/phase/hidden state. Freeze truth tables g numbered 0..255 with lexicographic spin words (-1 before +1), bit 1 means +1. First classify all via signed overlap graph cycle witness or DAG maximum alternating length B, verify graph negative certificate by periodic word and signs; optionally exact-field Walsh residual as separate classification and retain any strict/exact separation, not a claim based on finite rings. Then for all sign-feasible tables sorted by descending B then ascending table index, compare A source two-sided run formula scaled to unit margin (2x numerator), B reviewed one-sided run formula x_i=g_i L_i, C bounded minimal contiguous read-window table compilation. For C enumerate width w=2..min(8,B+2), all integer intervals [a,a+w-1] containing offsets 0,1 in increasing a; actual J endpoint support included. Each variable X_word represents x on that window; enumerate every assignment on the union of g support [-1,1] and adjacent x windows [a-1,a+w-1], one strict row per assignment. Use signed doubled-variable graph difference constraints for g(X_left+X_right)>=1; verify positive cycle dual with actual row coefficients summing to zero and positive RHS, or primal exact half-integer antisymmetrized potential with all rows independently replayed; record first feasible width and every smaller tested negative with certs, not global minimum of arbitrary noncontiguous reads. If cap or width guard intervenes report only verified lower and upper bounds. A/B read bounds include all branch predicates and endpoints; normalize to common margin, verify all local union assignments if footprint <=12, otherwise use independently derived run identities plus bounded sampled exercise, label these distinctly. Compare per-bond execution on fixed full-shift finite supplied windows and cyclic words length 64,256,1024 generated via xorshift32 seed 0x52454544 and uniform/equal-spin controls, with modular reads only as implementation tests (not global proof); independently compare final sign fields not bond equality, since witnesses differ. Separate graph build, table acquisition, bit/lookup costs, unique raw sites read, raw reads with repeats, table bytes, working storage, margins, magnitude, cold construction and warm repeated exercise; optionally rolling cached run lengths only as separate batch execution arm if core comparisons complete, not a hidden state in the local actuator. Include counterexample to assumption that shorter contiguous width implies fewer total costs or that one-sided bound is minimum, or explicitly report absence on completed prefix. TRUSS snapshot arbitrary field and SPAN inverse encoding are distinct. Preserve deterministic order, exact source/result pins and both exchange contracts; no broad rule census beyond fixed elementary inputs, physical claims, restricted subshift extension or optimality over arbitrary supports.",
       "selection_reason": "Pinned revision 379 at 27c791e8a234b17be4d0c9c0beb59a01b1ba0759: E3 owns SPAN, one investigation slot available, no ready investigation or synthesis, no E2 owner, 81 E2 receipts accounted for and latest exact command blob verified. Completed categories 22 continuation/16 exploration/9 obstacle. Choose the read-footprint versus storage obstruction raised explicitly by the RECIPCA26 independent review, not another fixed-ring calibration or TRUSS's distinct snapshot fault-repair consumer. Preserve W1/W2/W3 and V2 provenance; V1/V3 potential independent candidates subject to actual overlap/availability. Both exchange contracts retrieved. No imported code.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard precharged cumulative 10,000,000 logical operations, 128 MiB modeled payload, width<=8 for C, union<=12 for exhaustive replay, integer numerators<=1024 bits. Preflight each arm, count all visits/relaxations/validation and interrupted work; stop at first unexplained discrepancy, resource cap, or frozen population completion. Preserve incomplete cursor and distinction between untested and infeasible. No paid compute, deployment or scope expansion.",
       "success": "Replayable exact classification, at least one matched nontrivial sign-feasible case comparing A/B/C (or exact obstruction to such case); validated primal/dual certificate and explicit complete read footprints, separately priced construction, storage and warm exercise; exact counterevidence or precise limit/next test. No required positive result.",
       "target_commit": "49cf98f6bbadac870d1431666195418af3aa7a28",
@@ -32216,7 +32390,37 @@
         "ops/runs/review:MIRROR-locality-amortization-frontier/V1-MIRROR-locality-r392-20261217/RESULT.json"
       ],
       "target_task": "review:MIRROR-locality-amortization-frontier"
+    },
+    {
+      "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T03:29:43.631083Z",
+      "generation": 0,
+      "id": "review:REED-reciprocal-read-frontier",
+      "kind": "review",
+      "owner": null,
+      "program": "reed",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
+      "target_paths": [
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/REPORT.md",
+        "ops/runs/REED-reciprocal-read-frontier/E2-REED-r383-20261216/RESULT.json"
+      ],
+      "target_task": "REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T03:17:20.491497Z"
+  "updated_at": "2026-12-17T03:29:43.631083Z"
 }
