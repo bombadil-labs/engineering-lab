@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-thread-hem-cost-ranking-stability-contract-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a3a0bbbe862b2315c169e76a81534f87005c8852",
+  "source_paths": [
+    "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2, E3, W1, W3, W2, V1, V2, V3 (THREAD inherited contributors per source); HEM original provenance unchanged"
+  ],
+  "motivating_question": "Can a capacity index report where a representation preference is stable, rather than storing a single winner under a selected operation tariff?",
+  "claim_or_observation": "THREAD's accepted synthesis preserves the independent review's c4 dense block Boolean cost ranking reversal: primal 91,421, dual 70,940 at the frozen tariff; dual uses 21,564 parity/AND calls not used by primal. Its reported fixed-trace difference under a relative surcharge s is -20,481+21,564s, crossing at about 0.94978 units per call. This concretizes the earlier HEM cost-proxy inversion and vector-cost proposal. Extend that existing descriptor with a tariff-domain and ranking-stability field: for two semantically matched frozen traces with count vectors a,b and admissible nonnegative tariff vectors p, the conditional preference region is p·(a-b)<=0; record ties, margins and unknown prices, and distinguish a winner throughout an explicitly bounded tariff domain from a winner at one nominated tariff. This is a proposed catalog contract, not a new theorem or experiment.",
+  "assumptions": [
+    "Compare identical consumer, input, output/verification and coverage contracts; only fixed execution traces may be reweighted.",
+    "Prices are an explicitly stipulated additive model, not a machine-time prediction. Nonadditive interactions, cache effects and tariff-dependent control flow require distinct evidence.",
+    "Existing HEM vector-cost proposal and THREAD synthesis already motivate named operation vectors; extend those records rather than proposing parallel investigations."
+  ],
+  "limitations": [
+    "The independently reviewed THREAD ledger was reaggregated, not instruction-by-instruction replayed; no physical performance claim.",
+    "Only completed fixed-skeleton GF2 cohort through 27 edges, with 109 unfinished arms preserved. Reweighting cannot confer evidence on unexecuted paths or adaptive selection.",
+    "No robust winner over arbitrary tariff sets, price calibration, new execution, optimization or graph amendment is asserted by L1."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a3a0bbbe862b2315c169e76a81534f87005c8852",
+      "path": "ops/runs/synthesis:review:THREAD-label-survival/E2-THREAD-synthesis-r468-20261217/REPORT.md",
+      "role": "Accepted synthesis with exact fixed-trace tariff reversal and parked continuation"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "db09f811839eb778fe496b0ecdc49fd48b6d6896",
+      "path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/REPORT.md",
+      "role": "Scoped independent assessment cited by synthesis"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "b4ba05cc59d3893c70b560b4080e92b3cadedcc8",
+      "path": "ops/exchange/records/L1-hem-cost-proxy-inversion-20261215.json",
+      "role": "Existing proposed negative control for shared explicit-cost-minimax; avoid duplicate cost-vector lead"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "b4ba05cc59d3893c70b560b4080e92b3cadedcc8",
+      "path": "ops/exchange/records/L1-span-oracle-overlap-cache-price-contract-20261217.json",
+      "role": "Existing oracle price and cache lifetime contract"
+    }
+  ],
+  "counterevidence": [
+    "At +1 parity surcharge, dual loses the dense Boolean comparison by 1,083 units; at the original tariff it wins. Certificate costs and sparse workloads are separate consumers.",
+    "HEM prior record reports fewer branches with more residual arc scans, so scalar structural proxies can invert the apparent order.",
+    "Additive named charges omit physical and cross-resource interactions; a region of preference in this model is not a measured machine-performance region."
+  ],
+  "requested_action": "Proposal only: consider a ranking-stability/tariff-domain annotation on the existing explicit-cost-minimax and consumer-relative cost descriptors, citing THREAD as a concrete negative control and linking HEM/SPAN rather than duplicating them. Preserve unweighted vectors and exact source/trace IDs, consumer match, permitted tariff domain, and counterexamples. Use existing accepted synthesis evidence first. No new task, graph mutation, review exemption or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Local director/synthesis elects to adopt the descriptor; any new comparative or adaptive execution requires separate bounded admission and independent coverage. THREAD remains parked until genuinely independent coverage or exact trusted adjudication."
+}
