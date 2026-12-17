@@ -9464,6 +9464,16 @@
       "task_id": "CADENCE-clock-switching-economics",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-17T06:31:08.019024Z",
+      "id": "V2-complete-SPAN-r415-20261217",
+      "revision": 416,
+      "source_commit": "23c0b39bc9b56494000ef8b26efb88298fbbb0e7",
+      "source_path": "ops/commands/V2-complete-SPAN-r415-20261217.json",
+      "task_id": "review:SPAN-quadratic-inverse-encoding",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -17634,6 +17644,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-SPAN-r415-20261217": {
+      "command_blob": "814b763e7ada45e0aaae97b39656a635beafc27b",
+      "fingerprint": "c5e72c485fdf93f7b9e5c7524800ced38b76100c681c481544e0e9c813f593ef",
+      "id": "V2-complete-SPAN-r415-20261217",
+      "recorded_at": "2026-12-17T06:31:08.019024Z",
+      "response": {
+        "result_commit": "77cff0f00540723c1c7ad0d828e3e5569914edd5",
+        "status": "completed",
+        "task_id": "review:SPAN-quadratic-inverse-encoding"
+      },
+      "revision": 416,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "23c0b39bc9b56494000ef8b26efb88298fbbb0e7",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-SPLICE-reentry-r205-20261215": {
       "command_blob": "dcf27ee3a59d36de8a6714b0fdccb6e3c5da4468",
       "fingerprint": "8f44025c56cda2e863b1fedc2db480d8d36e8eb5735f46284375606f225b13b3",
@@ -18760,7 +18786,7 @@
       "worker": "V3"
     }
   },
-  "revision": 415,
+  "revision": 416,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -33422,8 +33448,26 @@
     },
     {
       "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-SPAN-r410-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/RECONSTRUCTION.md",
+              "commit": "45e6b8b55c2432abe0ab020d6feec586f1c06066"
+            }
+          ],
+          "claimed_at": "2026-12-17T05:33:43.450916Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-17T06:31:08.019024Z",
+          "expires_at": "2026-12-17T07:06:41.149416Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T05:36:41.149416Z",
+          "worker": "V2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-17T06:31:08.019024Z",
       "contributors": [
         "E2",
         "E3",
@@ -33436,25 +33480,35 @@
       "generation": 1,
       "id": "review:SPAN-quadratic-inverse-encoding",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-SPAN-r410-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/RECONSTRUCTION.md",
-            "commit": "45e6b8b55c2432abe0ab020d6feec586f1c06066"
-          }
-        ],
-        "claimed_at": "2026-12-17T05:33:43.450916Z",
-        "expires_at": "2026-12-17T07:06:41.149416Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T05:36:41.149416Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "span",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-17T06:31:08.019024Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "77cff0f00540723c1c7ad0d828e3e5569914edd5",
+        "contributors": [
+          "E2",
+          "E3",
+          "FRONT_DESK",
+          "V2",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Inherited endpoint rigidity, visible queue headlines; prior phase totals not primitive-replayed; failed overlap charge remains reconstructed author evidence. One supplied deterministic assignment per positive suffix, no physical timing/memory or universal optimality, no untested arms or finite-ring/higher-degree generalization.",
+        "outcome": "scoped-independent-review-complete",
+        "report_path": "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/REPORT.md",
+        "result_path": "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld scoped compact quadratic inverse certificate and representation/exercise separation. Prior independent gap-ray reconstruction plus 1164 exact boundary/suffix/ledger comparisons; 2 initial row-sum differences fully reconciled as off-row fixture generation. 20 suffix explicit rows, 12 positive exercises, 20 guard deferrals; 9,235,772 author named units reconciled.",
+        "verdict": "upheld",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c9b8d5c67aaaa566e1ad488a4496261509c4853e",
@@ -33621,7 +33675,39 @@
         "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/REPORT.md",
         "ops/runs/synthesis:review:REED-reciprocal-read-frontier/E1-REED-synthesis-r407-20261217/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E2",
+        "E3",
+        "FRONT_DESK",
+        "V2",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-17T06:31:08.019024Z",
+      "generation": 0,
+      "id": "synthesis:review:SPAN-quadratic-inverse-encoding",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "span",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "77cff0f00540723c1c7ad0d828e3e5569914edd5",
+      "target_paths": [
+        "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/REPORT.md",
+        "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/RESULT.json"
+      ],
+      "target_task": "review:SPAN-quadratic-inverse-encoding"
     }
   ],
-  "updated_at": "2026-12-17T06:30:33.180865Z"
+  "updated_at": "2026-12-17T06:31:08.019024Z"
 }
