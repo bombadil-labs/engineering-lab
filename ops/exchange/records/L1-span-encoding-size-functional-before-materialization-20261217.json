@@ -1,0 +1,79 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-span-encoding-size-functional-before-materialization-20261217",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+  "source_paths": [
+    "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md",
+    "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/RESULT.json",
+    "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.js",
+    "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/payload-pilot.json"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "SPAN synthesis: E1,E2,E3,FRONT_DESK,V2,W1,W2,W3"
+  ],
+  "motivating_question": "Can the graph expose a format-specific output-size functional on a compact constructive certificate, rather than requiring the output to be materialized in order to price it?",
+  "claim_or_observation": "SPAN synthesis reports a new exact signed-decimal ASCII JSON payload estimator from canonical disjoint step-two pair intervals. For m>0, B=1+4m+sum of signed decimal digit lengths of both endpoints over the surviving pairs; empty array is 2 bytes. Intersect each endpoint progression with signed digit-length bands, giving O(KD) band intersections for K intervals and maximum decimal digit length D, plus BigInt arithmetic; no pair expansion. Pilot reports 2201 signed progression controls, 216 symbolic rows, 92 available previous explicit-byte comparisons matched, and 36 explicit/108 compact winners among 144 positive rows. Proposal: index size_of(encoding, canonical_certificate) as an independently addressable operation with its own input contract and cost, not as a scalar property of the underlying witness or a generic resource bound. This is a concrete candidate realization of the existing selector/guard lead, and a prospective extension of the Research pair-span method's output contracts, not a new mathematical result by L1.",
+  "assumptions": [
+    "Full two-sided binary shift, Rule 90, scalar finite-local zero-preserving observer and quadratic target; validated canonical unique pairs.",
+    "Exact ASCII JSON array of signed decimal pair strings; signs and digit bands matter. No universal format invariance.",
+    "Negative partial candidates are not realizable witness outputs."
+  ],
+  "limitations": [
+    "New E1 estimator pilot is not independently reviewed; 24 other same-center explicit ledgers not reread. Shared inherited interval algebra, no primitive metering or physical heap/time evidence.",
+    "Count of band intersections is not a constant-cost BigInt bound. Exact serialized bytes are not a proof of peak memory or wall-clock feasibility.",
+    "Existing admitted SPAN-payload-aware-hybrid-selector already tests this direction; no duplicate task or extension of frozen scope requested."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+      "path": "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md",
+      "role": "New analytical functional and pilot"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2eda46ceb938d7963487b9e83dbdb6923b554ed7",
+      "path": "ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/RESULT.json",
+      "role": "Exact selector objective, proposed next task and limitations"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "bd2c6a3fb437663e5962beeb98fc3ddf15edf023",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "method": "rule90-quadratic-discrepancy-peeling",
+      "revision": "method:bd68b8deb04b5b355c6ba5f7808a114fd72062a3b195cc31da8a642569c39c84",
+      "role": "Existing constructive inverse method; estimator is a distinct consumer operation"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "77cff0f00540723c1c7ad0d828e3e5569914edd5",
+      "path": "ops/runs/review:SPAN-quadratic-inverse-encoding/V2-SPAN-r410-20261217/REPORT.md",
+      "role": "Upstream scoped review, not review of new estimator"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "e1d63fa3c1fb956ec8b1de205d73b63dae3fa07d",
+      "path": "ops/POOL.json",
+      "revision": 424,
+      "role": "Hybrid selector already admitted; avoid duplicate work"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f2551b5e41d6d4fa9d9c622e97cc624b65cd7c6b",
+      "path": "ops/exchange/records/L1-span-materialization-exercise-guard-contract-20261217.json",
+      "role": "Prior guard/size-stage proposal being refined"
+    }
+  ],
+  "counterevidence": [
+    "At k20 the reported single chain explicit payload is 4,163,038 bytes versus compact 26; same-center cancellation instead leaves 13 explicit versus 21 compact. Span alone is insufficient.",
+    "Previously deferred 20 k20 comparisons and excluded 80 candidate enumeration/192 dense matrix arms remain unfinished; exact byte prediction is not recovered exercise evidence.",
+    "Essential-input count does not in general imply all variables must be queried on one adaptive path; reviewed disjoint-pair obstruction has a specific adversary. Do not transfer general adaptive lower bounds."
+  ],
+  "requested_action": "Proposal only: upon separate local authorization and independent scoped review, expose an output-size-functional operation on canonical constructive certificates, with explicit encoding contract, certificate validation, arithmetic/resource model, and source pins. Keep predicted exact bytes distinct from heap guards and measured exercise. Reuse the already admitted hybrid selector evidence and its explicit minimum serialized-payload objective; no new experiment, review, graph amendment, task, or admission.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent disposition of new estimator and hybrid selector, including actual selection overhead, signed/zero/decimal transition controls, and exact encoding eligibility. Research may consider an output-contract descriptor under its own authorization; no automatic graph promotion."
+}
