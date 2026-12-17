@@ -9159,6 +9159,16 @@
       "task_id": "review:REED-reciprocal-read-frontier",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-17T04:08:27.187307Z",
+      "id": "E1-claim-MIRROR-locality-synthesis-r401-20261217",
+      "revision": 402,
+      "source_commit": "59cf5bf6a761f366f691567a3e3f4eec5535f1c4",
+      "source_path": "ops/commands/E1-claim-MIRROR-locality-synthesis-r401-20261217.json",
+      "task_id": "synthesis:review:MIRROR-locality-amortization-frontier",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10083,6 +10093,29 @@
       "revision": 83,
       "schema": "engineering-receipt-v1",
       "source_commit": "4b46842f993f7973d0c1e912d0bbda47800084e3",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-MIRROR-locality-synthesis-r401-20261217": {
+      "command_blob": "84eb8c7a3493d0eb9b38f17e2f73e3aad874801e",
+      "fingerprint": "ae3f56770db087ec907615ea39cfa1ddc1f7f5ce43b0512e2b6567354cf5950e",
+      "id": "E1-claim-MIRROR-locality-synthesis-r401-20261217",
+      "recorded_at": "2026-12-17T04:08:27.187307Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-MIRROR-locality-synthesis-r401-20261217",
+          "claimed_at": "2026-12-17T04:08:27.187307Z",
+          "expires_at": "2026-12-17T05:38:27.187307Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T04:08:27.187307Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:MIRROR-locality-amortization-frontier"
+      },
+      "revision": 402,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "59cf5bf6a761f366f691567a3e3f4eec5535f1c4",
       "status": "accepted",
       "worker": "E1"
     },
@@ -18119,7 +18152,7 @@
       "worker": "V3"
     }
   },
-  "revision": 401,
+  "revision": 402,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -32500,15 +32533,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T03:17:20.491497Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:MIRROR-locality-amortization-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-MIRROR-locality-synthesis-r401-20261217",
+        "claimed_at": "2026-12-17T04:08:27.187307Z",
+        "expires_at": "2026-12-17T05:38:27.187307Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T04:08:27.187307Z",
+        "worker": "E1"
+      },
       "program": "mirror",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "8f70c19e7393803d9938784532240f6cec9dc207",
@@ -32562,5 +32602,5 @@
       "target_task": "REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T03:52:51.384983Z"
+  "updated_at": "2026-12-17T04:08:27.187307Z"
 }
