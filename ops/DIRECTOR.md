@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T16:33:11.663197Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 437
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e53f28ce00ca3205187946e7de7014feea4c4fcb/ops/POOL.json)
+Observed: 2026-12-17T16:35:13.269837Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 438
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/53aa60d2b5123e6e87c95b392ff9c1cc5755efff/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-17T16:33:11.663197Z · trusted main f31a654414f57c1e18659fa218
 | review:ANCHOR-stationary-retraction | ready / 18h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 9h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPAN-payload-aware-hybrid-selector | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:CADENCE-clock-switching-economics | ready / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:CADENCE-clock-switching-economics | running / 0h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -18,7 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:CADENCE-clock-switching-economics](https://github.com/bombadil-labs/engineering-lab/commit/937fc49d4a6df1deb8a101a01fe954599bc74af5) — V2
 
 ## Recent evidence, decisions and negative results
 - CADENCE-clock-switching-economics: 373 matched rows (213 distinct,160 duplicate), 4476 cold/warm executions, 45744 coordinate readout checks, zero unexplained discrepancies. Final coupled alternating [1,2] 23 matched rows: full compiled loses to fine and powered in all cold/warm compa; resource-cap-stopped-bounded-comparison; limits: 373/1040 frozen rows completed, including 160 mathematically identical duplicate controls; 667 unfinished incl partial. Noncommuting Dprime and remaining coupled clocks/fixtures not reached. Original seven compiler rows and all original execution sch; [report](https://github.com/bombadil-labs/engineering-lab/blob/937fc49d4a6df1deb8a101a01fe954599bc74af5/ops/runs/CADENCE-clock-switching-economics/E2-CADENCE-switch-retry-r435-20261217/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 160, 'complete': 149, 'propose': 22, 'recover': 9, 'checkpoint': 96, 'recover_complete': 1}.
+Accepted command counts: {'claim': 161, 'complete': 149, 'propose': 22, 'recover': 9, 'checkpoint': 96, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 25, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
