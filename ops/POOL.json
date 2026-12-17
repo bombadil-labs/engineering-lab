@@ -9831,6 +9831,16 @@
       "task_id": "review:SPAN-payload-aware-hybrid-selector",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-17T15:54:08.465448Z",
+      "id": "V3-SPAN-hybrid-2b091ef6-size-checkpoint",
+      "revision": 435,
+      "source_commit": "4fa1642032db58a2daaa3520f8e89e38cfd991ca",
+      "source_path": "ops/commands/V3-SPAN-hybrid-2b091ef6-size-checkpoint.json",
+      "task_id": "review:SPAN-payload-aware-hybrid-selector",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -19447,6 +19457,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SPAN-hybrid-2b091ef6-size-checkpoint": {
+      "command_blob": "2de69b2a23508f022db13304fb13799aad1a69b2",
+      "fingerprint": "48a85167a4cff8f4d3cfb7caf1b35d1b305828cd587290832afe145d9ce506d9",
+      "id": "V3-SPAN-hybrid-2b091ef6-size-checkpoint",
+      "recorded_at": "2026-12-17T15:54:08.465448Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-SPAN-hybrid-2b091ef6",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RECONSTRUCTION.md",
+              "commit": "e9338c4692a81ebb6602b74e1a0fffb0f58eba12"
+            }
+          ],
+          "claimed_at": "2026-12-17T15:52:23.227564Z",
+          "expires_at": "2026-12-17T17:24:08.465448Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T15:54:08.465448Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:SPAN-payload-aware-hybrid-selector"
+      },
+      "revision": 435,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4fa1642032db58a2daaa3520f8e89e38cfd991ca",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-TRUSS-d8453480-checkpoint": {
       "command_blob": "75fad6ad72ca9252bd83bddc6ef1a0af6deeeb43",
       "fingerprint": "cf4e4f23afafbad93b9d81b39324b0856b6f107b933cdebd86a058177c3d7204",
@@ -19633,7 +19672,7 @@
       "worker": "V3"
     }
   },
-  "revision": 434,
+  "revision": 435,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -35147,10 +35186,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-SPAN-hybrid-2b091ef6",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:SPAN-payload-aware-hybrid-selector/V3-SPAN-hybrid-2b091ef6/RECONSTRUCTION.md",
+            "commit": "e9338c4692a81ebb6602b74e1a0fffb0f58eba12"
+          }
+        ],
         "claimed_at": "2026-12-17T15:52:23.227564Z",
-        "expires_at": "2026-12-17T17:22:23.227564Z",
+        "expires_at": "2026-12-17T17:24:08.465448Z",
         "generation": 1,
-        "progress_at": "2026-12-17T15:52:23.227564Z",
+        "progress_at": "2026-12-17T15:54:08.465448Z",
         "worker": "V3"
       },
       "program": "span",
@@ -35168,5 +35213,5 @@
       "target_task": "SPAN-payload-aware-hybrid-selector"
     }
   ],
-  "updated_at": "2026-12-17T15:52:23.227564Z"
+  "updated_at": "2026-12-17T15:54:08.465448Z"
 }
