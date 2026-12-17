@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T21:13:47.632876Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 463
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/83e8eefb0dafda456ebae6cbd097334386197ca0/ops/POOL.json)
+Observed: 2026-12-17T21:22:15.709237Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 463
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/63624190701ff5c5be7f44c87a127cf20ca714e1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 78h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 79h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 23h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 14h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:THREAD-label-survival | running / 0h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
