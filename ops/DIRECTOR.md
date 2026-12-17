@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T20:27:25.363376Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 457
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/53eea02be23dd52b995397365146f21192e99b14/ops/POOL.json)
+Observed: 2026-12-17T20:45:42.231393Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 458
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fe8aca92d1c2124b41f43f85a1468835c1530e8c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-17T20:27:25.363376Z · trusted main f31a654414f57c1e18659fa218
 | review:ANCHOR-stationary-retraction | ready / 22h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 13h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SPAN-structural-preflight | running / 0h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:THREAD-label-survival | ready / 0h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:THREAD-label-survival | running / 0h | Maintain exact labelled full-window topological survival certificates under streaming face edits, pricing reusable historical state against replay and per-label observation, without conflating a promised persistent representative with certification o — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -18,7 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:THREAD-label-survival](https://github.com/bombadil-labs/engineering-lab/commit/adae9219d539808b120986b674675636715d6a73) — V3
 
 ## Recent evidence, decisions and negative results
 - THREAD-label-survival: 227 complete arm runs across native, c1, c2 and c4 prefix; 26,170 Boolean output comparisons, 10,940 certificates per cumulative ledgers; no discrepancies in completed runs. c4 block dense Boolean dual 70,940 vs primal 91,421; certificate dual 994,66; resource-cap-stopped-bounded-comparison; limits: Bounded stopped prefix: 13 c4 arms including interrupted and 96 c8/c16 arms unfinished; partial outputs not individually retained, no credit. No multiword cohort, arbitrary edge edits, full barcode, supplied-later lift, physical timing or universal o; [report](https://github.com/bombadil-labs/engineering-lab/blob/adae9219d539808b120986b674675636715d6a73/ops/runs/THREAD-label-survival/E2-THREAD-survival-r443-20261217/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 166, 'complete': 155, 'propose': 23, 'recover': 9, 'checkpoint': 103, 'recover_complete': 1}.
+Accepted command counts: {'claim': 167, 'complete': 155, 'propose': 23, 'recover': 9, 'checkpoint': 103, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 26, 'exploration': 17, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
