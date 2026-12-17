@@ -9139,6 +9139,16 @@
       "task_id": "SPAN-quadratic-inverse-encoding",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T03:51:17.435933Z",
+      "id": "V3-REED-claim-1a59b118",
+      "revision": 400,
+      "source_commit": "6a253f8bd6c0a6a253e04739b50a73f4efe4ce9d",
+      "source_path": "ops/commands/V3-REED-claim-1a59b118.json",
+      "task_id": "review:REED-reciprocal-read-frontier",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -17793,6 +17803,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-REED-claim-1a59b118": {
+      "command_blob": "3bf89b5df582e2d2bf28902da6dc2f3eb44c92e5",
+      "fingerprint": "15b5e6ccc31d0982e449f5c1a0807389863c8172a3b49176016410648d23eab0",
+      "id": "V3-REED-claim-1a59b118",
+      "recorded_at": "2026-12-17T03:51:17.435933Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-REED-1a59b118",
+          "claimed_at": "2026-12-17T03:51:17.435933Z",
+          "expires_at": "2026-12-17T05:21:17.435933Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T03:51:17.435933Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:REED-reciprocal-read-frontier"
+      },
+      "revision": 400,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a253f8bd6c0a6a253e04739b50a73f4efe4ce9d",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SEAM-a079016d-checkpoint": {
       "command_blob": "269d257b6f1730014a20d4c46237e9f1eae53b72",
       "fingerprint": "9404da0a6ac3b59b87a73e1673dec485e82fa9fd92ffa26115b250d1a2e221b7",
@@ -18047,7 +18080,7 @@
       "worker": "V3"
     }
   },
-  "revision": 399,
+  "revision": 400,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -32458,15 +32491,22 @@
         "W3"
       ],
       "created_at": "2026-12-17T03:29:43.631083Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:REED-reciprocal-read-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-REED-1a59b118",
+        "claimed_at": "2026-12-17T03:51:17.435933Z",
+        "expires_at": "2026-12-17T05:21:17.435933Z",
+        "generation": 1,
+        "progress_at": "2026-12-17T03:51:17.435933Z",
+        "worker": "V3"
+      },
       "program": "reed",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a23a80e7c38486ebe2b1508b4504165e4a2181b8",
@@ -32477,5 +32517,5 @@
       "target_task": "REED-reciprocal-read-frontier"
     }
   ],
-  "updated_at": "2026-12-17T03:43:11.507917Z"
+  "updated_at": "2026-12-17T03:51:17.435933Z"
 }
