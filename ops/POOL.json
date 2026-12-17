@@ -10380,6 +10380,16 @@
       "task_id": "GLASS-root-free-chart",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T20:47:27.421756Z",
+      "id": "V3-THREAD-checkpoint-r459-a630ea02",
+      "revision": 460,
+      "source_commit": "e007e8453003007094f330838bf7c6723a211563",
+      "source_path": "ops/commands/V3-THREAD-checkpoint-r459-a630ea02.json",
+      "task_id": "review:THREAD-label-survival",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -20571,6 +20581,35 @@
       "status": "rejected",
       "worker": "V3"
     },
+    "V3-THREAD-checkpoint-r459-a630ea02": {
+      "command_blob": "b86465635d21c05eba007797762898f4f3410954",
+      "fingerprint": "4a05b641cbfb41ac73d32ea62d63f06d8b938d89f622ad007267ea66ef697f85",
+      "id": "V3-THREAD-checkpoint-r459-a630ea02",
+      "recorded_at": "2026-12-17T20:47:27.421756Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-THREAD-a630ea02",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RECONSTRUCTION.md",
+              "commit": "c6042c76be245bb05a65a6d38e69390e8f06883d"
+            }
+          ],
+          "claimed_at": "2026-12-17T20:45:37.686906Z",
+          "expires_at": "2026-12-17T22:17:27.421756Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T20:47:27.421756Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:THREAD-label-survival"
+      },
+      "revision": 460,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e007e8453003007094f330838bf7c6723a211563",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-THREAD-claim-a630ea02": {
       "command_blob": "d12af664bed23756e7aa368521c271eb0d7fb346",
       "fingerprint": "9e7e28c70e119fd46d731987b19b0b173facd776ec8792e22aafa17fec64a5e0",
@@ -20780,7 +20819,7 @@
       "worker": "V3"
     }
   },
-  "revision": 459,
+  "revision": 460,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37114,10 +37153,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-THREAD-a630ea02",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:THREAD-label-survival/V3-THREAD-a630ea02/RECONSTRUCTION.md",
+            "commit": "c6042c76be245bb05a65a6d38e69390e8f06883d"
+          }
+        ],
         "claimed_at": "2026-12-17T20:45:37.686906Z",
-        "expires_at": "2026-12-17T22:15:37.686906Z",
+        "expires_at": "2026-12-17T22:17:27.421756Z",
         "generation": 1,
-        "progress_at": "2026-12-17T20:45:37.686906Z",
+        "progress_at": "2026-12-17T20:47:27.421756Z",
         "worker": "V3"
       },
       "program": "thread",
@@ -37163,5 +37208,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T20:46:46.398620Z"
+  "updated_at": "2026-12-17T20:47:27.421756Z"
 }
