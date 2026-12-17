@@ -10631,6 +10631,16 @@
       "task_id": "WEAVE-parity-exchange",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-17T23:13:06.127246Z",
+      "id": "E1-checkpoint-GLASS-decode-first-r472-20261217",
+      "revision": 473,
+      "source_commit": "db823fcbad65bf7f687b1a3e78b7ab93d36fb94d",
+      "source_path": "ops/commands/E1-checkpoint-GLASS-decode-first-r472-20261217.json",
+      "task_id": "GLASS-root-free-chart",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10735,6 +10745,43 @@
       "revision": 468,
       "schema": "engineering-receipt-v1",
       "source_commit": "177ad50e8158c43919f4ef86392f0a01f46947e8",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-GLASS-decode-first-r472-20261217": {
+      "command_blob": "184eacd33e4a0314f798b89ea69e3e03fe37bf34",
+      "fingerprint": "57ad4b1117c11f5ecf8768583074acd3205150907e0ff2789eb173c07fb04d50",
+      "id": "E1-checkpoint-GLASS-decode-first-r472-20261217",
+      "recorded_at": "2026-12-17T23:13:06.127246Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-GLASS-r460-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/FORWARD-PREFIX-CHECKPOINT.md",
+              "commit": "c0294b31874fe336f4e326a9c983539f8bc8320a"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX-CHECKPOINT.md",
+              "commit": "91038b7692f79192e9ffb363872324f78dbeaedb"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-CHECKPOINT.md",
+              "commit": "bcafb4c49a242446c5e4391c9d9af49da9620ac2"
+            }
+          ],
+          "claimed_at": "2026-12-17T21:08:10.596862Z",
+          "expires_at": "2026-12-18T00:43:06.127246Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T23:13:06.127246Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "GLASS-root-free-chart"
+      },
+      "revision": 473,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "db823fcbad65bf7f687b1a3e78b7ab93d36fb94d",
       "status": "accepted",
       "worker": "E1"
     },
@@ -21322,7 +21369,7 @@
       "worker": "V3"
     }
   },
-  "revision": 472,
+  "revision": 473,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -37766,12 +37813,16 @@
           {
             "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX-CHECKPOINT.md",
             "commit": "91038b7692f79192e9ffb363872324f78dbeaedb"
+          },
+          {
+            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-CHECKPOINT.md",
+            "commit": "bcafb4c49a242446c5e4391c9d9af49da9620ac2"
           }
         ],
         "claimed_at": "2026-12-17T21:08:10.596862Z",
-        "expires_at": "2026-12-17T23:43:00.413318Z",
+        "expires_at": "2026-12-18T00:43:06.127246Z",
         "generation": 1,
-        "progress_at": "2026-12-17T22:13:00.413318Z",
+        "progress_at": "2026-12-17T23:13:06.127246Z",
         "worker": "E1"
       },
       "program": "glass",
@@ -38087,5 +38138,5 @@
       "target_task": "review:THREAD-label-survival"
     }
   ],
-  "updated_at": "2026-12-17T22:45:01.400623Z"
+  "updated_at": "2026-12-17T23:13:06.127246Z"
 }
