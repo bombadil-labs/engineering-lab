@@ -1,0 +1,886 @@
+{
+  "schema": "span-small-prefix-v1",
+  "cursor": "after zero/singleton and pair gaps 1..12 with terminal controls; before source pair cohort",
+  "resource": {
+    "cost": 47202,
+    "cap": 10000000,
+    "convention": "one charge per named scan, toggle, event comparison, vector pivot visit, GF2 vector XOR, matrix coefficient slot, or direct read/evaluation visit; BigInt internal word costs excluded"
+  },
+  "rows": [
+    {
+      "id": "zero",
+      "target": [],
+      "accepted": true,
+      "explicit": [],
+      "residual": [],
+      "intervals": [],
+      "matrix": {
+        "columns": 0,
+        "rows": 0
+      },
+      "bytes": {
+        "explicit": 2,
+        "compact": 2
+      },
+      "cost": {
+        "matrix": 0,
+        "explicit": 0,
+        "compact": 0,
+        "validation": 0,
+        "exercise": 0
+      },
+      "exercise": {
+        "sites": 0,
+        "assignments": 1
+      }
+    },
+    {
+      "id": "singleton",
+      "target": [
+        "0,0"
+      ],
+      "accepted": false,
+      "explicit": [],
+      "residual": [
+        "0,0"
+      ],
+      "intervals": [],
+      "matrix": {
+        "columns": 0,
+        "rows": 1
+      },
+      "bytes": {
+        "explicit": 2,
+        "compact": 2
+      },
+      "cost": {
+        "matrix": 3,
+        "explicit": 1,
+        "compact": 2,
+        "validation": 2,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-1",
+      "target": [
+        "0,1"
+      ],
+      "accepted": false,
+      "explicit": [],
+      "residual": [
+        "0,1"
+      ],
+      "intervals": [],
+      "matrix": {
+        "columns": 0,
+        "rows": 1
+      },
+      "bytes": {
+        "explicit": 2,
+        "compact": 2
+      },
+      "cost": {
+        "matrix": 3,
+        "explicit": 1,
+        "compact": 2,
+        "validation": 6,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-2",
+      "target": [
+        "0,2"
+      ],
+      "accepted": false,
+      "explicit": [],
+      "residual": [
+        "0,2"
+      ],
+      "intervals": [],
+      "matrix": {
+        "columns": 0,
+        "rows": 1
+      },
+      "bytes": {
+        "explicit": 2,
+        "compact": 2
+      },
+      "cost": {
+        "matrix": 3,
+        "explicit": 1,
+        "compact": 2,
+        "validation": 6,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-3",
+      "target": [
+        "0,3"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,2"
+      ],
+      "residual": [
+        "1,2"
+      ],
+      "intervals": [
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 1,
+        "rows": 2
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 10,
+        "explicit": 5,
+        "compact": 7,
+        "validation": 15,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-3",
+      "target": [
+        "0,3",
+        "1,2"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,2"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 1,
+        "rows": 2
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 14,
+        "explicit": 5,
+        "compact": 9,
+        "validation": 18,
+        "exercise": 240
+      },
+      "exercise": {
+        "sites": 4,
+        "assignments": 16
+      }
+    },
+    {
+      "id": "pair-4",
+      "target": [
+        "0,4"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,3"
+      ],
+      "residual": [
+        "2,2"
+      ],
+      "intervals": [
+        [
+          4,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 3,
+        "rows": 6
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 38,
+        "explicit": 5,
+        "compact": 7,
+        "validation": 11,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-4",
+      "target": [
+        "0,4",
+        "2,2"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,3"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          4,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 3,
+        "rows": 6
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 44,
+        "explicit": 5,
+        "compact": 9,
+        "validation": 14,
+        "exercise": 120
+      },
+      "exercise": {
+        "sites": 3,
+        "assignments": 8
+      }
+    },
+    {
+      "id": "pair-5",
+      "target": [
+        "0,5"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,4"
+      ],
+      "residual": [
+        "2,3"
+      ],
+      "intervals": [
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 6,
+        "rows": 11
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 106,
+        "explicit": 5,
+        "compact": 7,
+        "validation": 15,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-5",
+      "target": [
+        "0,5",
+        "2,3"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,4"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 6,
+        "rows": 11
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 115,
+        "explicit": 5,
+        "compact": 9,
+        "validation": 18,
+        "exercise": 240
+      },
+      "exercise": {
+        "sites": 4,
+        "assignments": 16
+      }
+    },
+    {
+      "id": "pair-6",
+      "target": [
+        "0,6"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,5"
+      ],
+      "residual": [
+        "2,4"
+      ],
+      "intervals": [
+        [
+          6,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 10,
+        "rows": 18
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 246,
+        "explicit": 5,
+        "compact": 7,
+        "validation": 15,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-6",
+      "target": [
+        "0,6",
+        "2,4"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,5"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          6,
+          1,
+          3
+        ]
+      ],
+      "matrix": {
+        "columns": 10,
+        "rows": 18
+      },
+      "bytes": {
+        "explicit": 7,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 259,
+        "explicit": 5,
+        "compact": 9,
+        "validation": 18,
+        "exercise": 240
+      },
+      "exercise": {
+        "sites": 4,
+        "assignments": 16
+      }
+    },
+    {
+      "id": "pair-7",
+      "target": [
+        "0,7"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,6",
+        "3,4"
+      ],
+      "residual": [
+        "3,4"
+      ],
+      "intervals": [
+        [
+          7,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 15,
+        "rows": 26
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 490,
+        "explicit": 9,
+        "compact": 7,
+        "validation": 20,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-7",
+      "target": [
+        "0,7",
+        "3,4"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,6",
+        "3,4"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          7,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 15,
+        "rows": 26
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 511,
+        "explicit": 10,
+        "compact": 9,
+        "validation": 26,
+        "exercise": 1536
+      },
+      "exercise": {
+        "sites": 6,
+        "assignments": 64
+      }
+    },
+    {
+      "id": "pair-8",
+      "target": [
+        "0,8"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,7",
+        "3,5"
+      ],
+      "residual": [
+        "4,4"
+      ],
+      "intervals": [
+        [
+          8,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 21,
+        "rows": 35
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 874,
+        "explicit": 9,
+        "compact": 7,
+        "validation": 16,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-8",
+      "target": [
+        "0,8",
+        "4,4"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,7",
+        "3,5"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          8,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 21,
+        "rows": 35
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 901,
+        "explicit": 10,
+        "compact": 9,
+        "validation": 22,
+        "exercise": 768
+      },
+      "exercise": {
+        "sites": 5,
+        "assignments": 32
+      }
+    },
+    {
+      "id": "pair-9",
+      "target": [
+        "0,9"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,8",
+        "3,6"
+      ],
+      "residual": [
+        "4,5"
+      ],
+      "intervals": [
+        [
+          9,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 28,
+        "rows": 45
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 1446,
+        "explicit": 9,
+        "compact": 7,
+        "validation": 17,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-9",
+      "target": [
+        "0,9",
+        "4,5"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,8",
+        "3,6"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          9,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 28,
+        "rows": 45
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 9
+      },
+      "cost": {
+        "matrix": 1480,
+        "explicit": 10,
+        "compact": 9,
+        "validation": 23,
+        "exercise": 1536
+      },
+      "exercise": {
+        "sites": 6,
+        "assignments": 64
+      }
+    },
+    {
+      "id": "pair-10",
+      "target": [
+        "0,10"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,9",
+        "3,7"
+      ],
+      "residual": [
+        "4,6"
+      ],
+      "intervals": [
+        [
+          10,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 36,
+        "rows": 56
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 2254,
+        "explicit": 9,
+        "compact": 7,
+        "validation": 17,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-10",
+      "target": [
+        "0,10",
+        "4,6"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,9",
+        "3,7"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          10,
+          1,
+          5
+        ]
+      ],
+      "matrix": {
+        "columns": 36,
+        "rows": 56
+      },
+      "bytes": {
+        "explicit": 13,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 2296,
+        "explicit": 10,
+        "compact": 9,
+        "validation": 23,
+        "exercise": 1536
+      },
+      "exercise": {
+        "sites": 6,
+        "assignments": 64
+      }
+    },
+    {
+      "id": "pair-11",
+      "target": [
+        "0,11"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,10",
+        "3,8",
+        "5,6"
+      ],
+      "residual": [
+        "5,6"
+      ],
+      "intervals": [
+        [
+          11,
+          1,
+          7
+        ]
+      ],
+      "matrix": {
+        "columns": 45,
+        "rows": 68
+      },
+      "bytes": {
+        "explicit": 20,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 3358,
+        "explicit": 13,
+        "compact": 7,
+        "validation": 22,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-11",
+      "target": [
+        "0,11",
+        "5,6"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,10",
+        "3,8",
+        "5,6"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          11,
+          1,
+          7
+        ]
+      ],
+      "matrix": {
+        "columns": 45,
+        "rows": 68
+      },
+      "bytes": {
+        "explicit": 20,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 3412,
+        "explicit": 15,
+        "compact": 9,
+        "validation": 31,
+        "exercise": 8448
+      },
+      "exercise": {
+        "sites": 8,
+        "assignments": 256
+      }
+    },
+    {
+      "id": "pair-12",
+      "target": [
+        "0,12"
+      ],
+      "accepted": false,
+      "explicit": [
+        "1,11",
+        "3,9",
+        "5,7"
+      ],
+      "residual": [
+        "6,6"
+      ],
+      "intervals": [
+        [
+          12,
+          1,
+          7
+        ]
+      ],
+      "matrix": {
+        "columns": 55,
+        "rows": 81
+      },
+      "bytes": {
+        "explicit": 20,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 4818,
+        "explicit": 13,
+        "compact": 7,
+        "validation": 18,
+        "exercise": 0
+      },
+      "exercise": null
+    },
+    {
+      "id": "pair-terminal-12",
+      "target": [
+        "0,12",
+        "6,6"
+      ],
+      "accepted": true,
+      "explicit": [
+        "1,11",
+        "3,9",
+        "5,7"
+      ],
+      "residual": [],
+      "intervals": [
+        [
+          12,
+          1,
+          7
+        ]
+      ],
+      "matrix": {
+        "columns": 55,
+        "rows": 81
+      },
+      "bytes": {
+        "explicit": 20,
+        "compact": 10
+      },
+      "cost": {
+        "matrix": 4882,
+        "explicit": 15,
+        "compact": 9,
+        "validation": 27,
+        "exercise": 4224
+      },
+      "exercise": {
+        "sites": 7,
+        "assignments": 128
+      }
+    }
+  ],
+  "summary": {
+    "cases": 24,
+    "positive": 11,
+    "negative": 13,
+    "assignments": 665,
+    "compactLarger": 4,
+    "compactSmaller": 6
+  }
+}
