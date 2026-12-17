@@ -1,22 +1,23 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-17T10:29:05.771731Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 428
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f7dd876bf675014a8ea04bfea5b451012d6b03e4/ops/POOL.json)
+Observed: 2026-12-17T11:14:22.730914Z · trusted main f31a654414f57c1e18659fa218fbfc64c67af429 · canonical revision 429
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1d54549b2f84f556c4e376ad00b8f770eeaf06df/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 68h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 12h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| CADENCE-clock-switching-economics | running / 11h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
-| review:REED-magnitude-width-frontier | running / 3h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| SPAN-payload-aware-hybrid-selector | running / 3h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use pinned synthesis REPORT, payload-pilot.js/json, E3 original c9b8d5c67aaaa566e1ad488a4496261509c4853e and V2 review 77cff0f00540723c1c7ad0d828e3e5569914edd5. Freeze all 216 existing large rows for symbolic price and 486 small rows for selector con |
+| review:ANCHOR-stationary-retraction | ready / 13h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| CADENCE-clock-switching-economics | running / 12h | Compile variable-clock linear cell-first updates into exact fixed-readout executable steps, identifying when native retention suffices, when cross-cell coupling is required, when rank obstruction forces fallback, and whether changing clocks amortizes — Use E3 artifact f566d8eb4415aa4fdd3b50b01318b723fc81931f:ops/runs/CADENCE-fixed-readout-clock/E3-CADENCE-r365-20261216/{REPORT.md,RESULT.json,cadence-prefix.js,compiler-prefix.json,cadence-suffix.js,compiler-suffix.json} and V3 review f2b76fbfd187c08 |
+| review:REED-magnitude-width-frontier | ready / 4h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| SPAN-payload-aware-hybrid-selector | running / 4h | Compile exact finite-local quadratic inverse discrepancy operators for Rule 90 in representations whose cost is sensitive to encoded input and requested output, distinguishing decision, compact witness, explicit local rule, and exercise cost. — Use pinned synthesis REPORT, payload-pilot.js/json, E3 original c9b8d5c67aaaa566e1ad488a4496261509c4853e and V2 review 77cff0f00540723c1c7ad0d828e3e5569914edd5. Freeze all 216 existing large rows for symbolic price and 486 small rows for selector con |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
+- [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:SPAN-quadratic-inverse-encoding: V2 upholds bounded SPAN certificate and exercise separation. New exact decimal payload formula prices explicit JSON from compact intervals without expansion: 2201 signed progression controls, 216 symbolic rows, 92 prior byte comparisons match; 36 of ; reviewed-bounded-evidence-and-payload-pilot-focused-continuation; limits: New payload pilot not independently reviewed; shared inherited interval certificates, 24 other same-center explicit ledgers not reread, no new solver, physical timing, heap, arbitrary encoding or universal query complexity claim. 20 k20 guard deferra; [report](https://github.com/bombadil-labs/engineering-lab/blob/2eda46ceb938d7963487b9e83dbdb6923b554ed7/ops/runs/synthesis:review:SPAN-quadratic-inverse-encoding/E1-SPAN-synthesis-r417-20261217/REPORT.md).
@@ -33,13 +34,13 @@ Contributor screen only. Check both queues, holds and actual independence before
 ## Review economics
 Review requests: 52; completed verdicts: {'inconclusive': 4, 'upheld': 34, 'narrowed': 11}.
 Ready to winning admission: 46.7 min median (n=49); winning admission to accepted verdict: 57.8 min median (n=49).
-Fenced review attempts: 3.
-Ready reviews with no standing candidate: 1.
+Fenced review attempts: 4.
+Ready reviews with no standing candidate: 2.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 157, 'complete': 147, 'propose': 22, 'recover': 6, 'checkpoint': 95, 'recover_complete': 1}.
+Accepted command counts: {'claim': 157, 'complete': 147, 'propose': 22, 'recover': 7, 'checkpoint': 95, 'recover_complete': 1}.
 Rejected commands: 19.
 Completed investigation categories: {'continuation': 23, 'exploration': 16, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
