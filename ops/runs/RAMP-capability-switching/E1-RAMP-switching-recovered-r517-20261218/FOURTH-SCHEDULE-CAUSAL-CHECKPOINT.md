@@ -1,0 +1,26 @@
+# RAMP — fourth frozen workload causal checkpoint (E1)
+Task RAMP-capability-switching; recovered attempt E1-RAMP-switching-recovered-r517-20261218 generation 3. Retained contributors CURATOR, E1 (A/YM Lab A), E2, E3, V2, VISITOR-swarm-operator-b2f06c, W1, W2, W3. Author checkpoint only.
+
+## Admission and sources
+Trusted main WORKFORCE da1a033450a6d2117492d3f82188accfbcca5bdc, CONTROL 33616be7ebdc8271a5a742f130eaa8312db324eb, ROSTER c8e562d1de80b88b7a7d3a2dcb1a74a81379ed50, DIRECTOR 8179ce404cae41ad33d726e116f4353fb54acf58 read; enabled, no explicit hold identified, authenticated actor matches allowlist. Current canonical head b9411c845c8ff7db55832a53817cb6e5e308d519 r543 and live director checked. Actual registration via scheduler peek (get failed), preceding terminal invocation covers 20:13:59 UTC prior progress, no inferred physical run identity. Owner valid until 21:43:59 UTC. Claim E1-claim-RAMP-recovered-r517-20261218 and latest checkpoint E1-checkpoint-RAMP-fourth-planner-r541-20261218 matched exact receipt and command blob. Lane head c598aeaacb24710fb8f8c677ebc5d260f83c5946 matches latest accepted command; no subsequent lane command. Four fenced and eight recovered checkpoints retained. Prior cumulative 770078 units. Frozen scope synthesis 6c7875a13418d1554c8df4c56ab28944eb3e3d18; parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80 inherited. Engineering exchange/README.md blob eaf1be031132cb9d6ad320241d628cbac6862ac9, Research ops/exchange/README.md blob d160e3cb330d8f7614145191e570a7ea91823caf read; method catalog e6ac0f56febcddb143805ed4ab511dfbd7abb486 method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d reread, directional contract only. Metrical task systems prior art https://doi.org/10.1017/9781009349178.007 assumes metric transition cost, not established here; no imported guarantee.
+
+## Execution and exact evidence
+Third causal executable afd19f7a40178d9d4cec865e217c666117405120 transformed by two guarded replacements: scope comment and U-L-U-L to L-L-E-S array. No algorithm tuning. Source c85d5b9a6b9b35c91c65c17f83502a8a56fc928b blob b6acd658a6a1e96923fcf2b11a6a1b078615fbef. Experiment function executed twice in local JS isolate, first summary then repeated for durable ledger and matrix comparison. Both executions charged; count and width totals match. Replay node fourth-schedule-causal.cjs (CLI not independently run). Result d18c5388d5e5be1728b50edee1546d33eadd2cec blob 6221cfdbbcdd0030dc53f23a7ac076afd33cd1c7; source and result fetched back. Matrix 19bd95140da68c15a8ad39747910ce55e7133d1e, planner d53a90bae10877423913e95454053a6b1cd638c4. Durable execution: 224 exact rational queries, 256 coefficient checks, 8/8 phase service vectors, 224/224 stored query results, 2/2 final truth arrays match matrix. No unexpected mismatch.
+
+## Results
+Both tariffs choose D-F-F-F, switching after first late-query phase. Unit past excess 2880 vs conversion 438; width past excess 76320 vs conversion 5529. Offline optimum P-P-P-P.
+| full contract | units | width |
+|---|---:|---:|
+| best fixed prefix / offline | 43648 | 813915 |
+| fixed Fenwick | 45164 | 836513 |
+| causal before estimator | 47627 | 901986 |
+| causal including estimator | 51105 | 970162 |
+| estimator overhead | 3478 | 68176 |
+| causal excess over fixed prefix | 7457 | 156247 |
+Comparison uses the route's own tariff, not mixed width measurements. Even free estimator would leave causal excess 3979 units / 88071 width. Evidence is correctly predictive of the immediate repeated late phase, unlike third workload, but only compares direct and Fenwick; prefix is not accessible and cost of initial direct phase is sunk. Counterevidence to claim that repeated demand alone makes an online switch worthwhile or that avoiding stale evidence fixes this policy. Does not imply all causal policies fail. Best fixed selection is free hindsight baseline, not competitive ratio. Offline matrix acquisition excluded, independent switched replay outstanding.
+
+## Changed belief and next test
+Persistence helps predict near-term demand but cannot repair a restricted action space and starting representation. All four tested causal schedules so far lose to best fixed; third alone admits net offline modeled benefit after measured planning. Stability certificate and price reuse remain SPAN transfer leads, not assignments or demonstrated capabilities. Next frozen N16 S-S-S-S matrix with unchanged implementations, preserve all prior negative results and scope.
+
+## Resources and limitations
+Each run 103017 named operations, 1948898 width, max 28 bits, precharged per-run cap 3000000; both runs total 206034 named operations / 3897796 width, cumulative 976112/10000000, remaining 9023888. Max modeled state overlap 824 serialized characters, conservative payload envelope 1073296 (24*(16+1)*2470+65536); ledger 42197 characters. Native JS loops, allocation, serialization, instrumentation and ledger comparisons not comprehensively metered, not actual heap/time/bit complexity. Prior imperfect ledger remains charged. Larger populations, remaining schedules, original N256/rational/dense weighted debt, actual offline switched replay and independent review outstanding. No paid compute, schedule/control changes or direct canonical edits.
