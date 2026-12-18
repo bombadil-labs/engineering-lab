@@ -25,6 +25,30 @@ HAS_SCIPY = importlib.util.find_spec("scipy") is not None
 class RingEnvStdlibTests(unittest.TestCase):
     """Pure-stdlib checks for 12-ring folds, Bayes ceilings, and split invariants."""
 
+    def test_copy_control_and_blocked_targets(self):
+        for fold in ("fold_0_6", "fold_midpoint", "fold_3_9"):
+            ds = ring_env.build_folded_history_dataset(fold)
+            for seed in range(10, 15):
+                for split in (ring_env.make_combination_split, ring_env.make_blocked_split):
+                    tr, te = split(ds, seed=seed)
+                    self.assertEqual((len(tr), len(te)), (36, 12))
+                    self.assertEqual(len({t.src_idx for t in tr}), 24)
+                    edges = {(t.src_idx, t.action): t.dst_idx for t in tr}
+                    for t in te:
+                        guess = ring_env.copy_successor(edges, t.src_idx, t.action)
+                        if split == ring_env.make_blocked_split:
+                            self.assertNotIn(t.dst_idx, edges.values())
+                            self.assertEqual(ring_env.inverse_successor(
+                                edges, ds.contexts, t.src_idx, t.action), t.dst_idx)
+                            self.assertIsNone(guess)
+                        else:
+                            self.assertEqual(guess, t.dst_idx)
+
+    def test_copy_abstains_on_conflict_or_missing_evidence(self):
+        edges = {(0, -1): 7, (1, -1): 7, (2, -1): 7, (1, 1): 3, (2, 1): 4}
+        self.assertIsNone(ring_env.copy_successor(edges, 0, 1))
+        self.assertIsNone(ring_env.copy_successor(edges, 9, 1))
+
     def test_exact_bayes_ceilings_show_prior_action_is_required(self):
         c_06 = ring_env.compute_alias_bayes_ceilings("fold_0_6")
         self.assertEqual((c_06["memoryless_obs"]["obs_correct"], c_06["memoryless_obs"]["obs_total"]), (28, 48))
@@ -230,7 +254,7 @@ class SyntheticOfflineBenchmarkTests(unittest.TestCase):
         res = bm.run_benchmark(mock_bundle, split_seeds=(10, 11), steps=10)
         report = bm.format_report(res)
         self.assertIn("Oscillator Prediction Prototype", report)
-        self.assertEqual(res["inductive_insertion"]["anchor_drift_max_abs"], 0.0)
+        self.assertEqual(res["frozen_insertion"]["anchor_drift_max_abs"], 0.0)
 
 
 @unittest.skipUnless(

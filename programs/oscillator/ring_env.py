@@ -365,3 +365,40 @@ def make_physical_edge_split(
     assert_no_edge_leakage(train, test)
     assert_no_unseen_categories(dataset, train, test)
     return train, test
+
+
+def copy_successor(edges: Dict[Tuple[int, int], int], src: int, action: int) -> int | None:
+    """Copy a unanimous donor's answer using only observed transition IDs."""
+    other = edges.get((src, -action))
+    if other is None:
+        return None
+    votes = {dst for (i, a), dst in edges.items()
+             if i != src and a == action and edges.get((i, -action)) == other}
+    return next(iter(votes)) if len(votes) == 1 else None
+
+
+def make_blocked_split(dataset: RingContextDataset, seed: int):
+    """Hide both histories for one direction of each of six disjoint ring edges."""
+    rng = random.Random(seed)
+    offset = rng.randrange(2)
+    directions = [-1, 1] * 3
+    rng.shuffle(directions)
+    hidden = {((2 * i + offset + int(a == -1)) % RING_SIZE, a)
+              for i, a in enumerate(directions)}
+    train, test = [], []
+    for t in dataset.transitions:
+        (test if (t.src_state, t.action) in hidden else train).append(t)
+    assert_no_edge_leakage(train, test)
+    return tuple(train), tuple(test)
+
+
+def inverse_successor(edges: Dict[Tuple[int, int], int], contexts: Sequence[Tuple[int, ...]],
+                      src: int, action: int) -> int | None:
+    """Assume opposite moves cancel. Find the unique tagged context that returns here."""
+    other = edges.get((src, -action))
+    if other is None:
+        return None
+    candidates = {i for (i, a), dst in edges.items()
+                  if a == -action and contexts[i][1] == action
+                  and edges.get((dst, -action)) == other}
+    return next(iter(candidates)) if len(candidates) == 1 else None

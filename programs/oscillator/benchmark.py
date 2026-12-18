@@ -44,6 +44,9 @@ from programs.oscillator.ring_env import (
     compute_alias_bayes_ceilings,
     fold_0_6,
     fold_3_9,
+    copy_successor,
+    inverse_successor,
+    make_blocked_split,
     make_combination_split,
     make_full_state_split,
     make_physical_edge_split,
@@ -493,6 +496,27 @@ def run_benchmark(
     ds_fold = build_folded_history_dataset("fold_0_6")
     splits = [make_combination_split(ds_fold, seed=sd, structured=False) for sd in split_seeds]
 
+    controls = []
+    for idx, seed in enumerate(split_seeds):
+        for name, (tr, te) in (("combination", splits[idx]),
+                               ("blocked", make_blocked_split(ds_fold, seed))):
+            edges = {(t.src_idx, t.action): t.dst_idx for t in tr}
+            guesses = [copy_successor(edges, t.src_idx, t.action) for t in te]
+            row = dict(split=name, seed=seed, total=len(te),
+                       inverse_exact=sum(inverse_successor(edges, ds_fold.contexts, t.src_idx, t.action)
+                                         == t.dst_idx for t in te),
+                       answered=sum(g is not None for g in guesses),
+                       exact=sum(g == t.dst_idx for g, t in zip(guesses, te)))
+            if name == "blocked":
+                K = build_train_coupling(ds_fold.n_contexts, tr, cosucc_weight=6.0)
+                osc, _ = solve_lohe(K, dim=6, p=0.5, steps=steps, seed=42 + idx,
+                                    tol=tol, center_K=True)
+                spec = spectral_embedding(K, 6, center_K=True, weighted=True)
+                for method, Z in (("osc", osc), ("spec", spec)):
+                    row[method] = evaluate_representation(
+                        Z, ds_fold, tr, te, ridge=ridge)["test_nn_state_acc"]
+            controls.append(row)
+
     primary_by_dim: Dict[str, Any] = {}
     for dim in (6, 8):
         per_model: Dict[str, List[Dict[str, float]]] = {
@@ -624,7 +648,7 @@ def run_benchmark(
         "leaked_all_edges_K": _mean_metrics(leak_osc_leaked),
     }
 
-    # 4. Inductive frozen-bath online insertion check (4 held-out query contexts, 20 anchor contexts)
+    # 4. frozen-bath online insertion check (4 query contexts, 20 anchor contexts)
     tr0, te0 = splits[0]
     K_tr0 = build_train_coupling(ds_fold.n_contexts, tr0, cosucc_weight=6.0)
     held_src_by_state = {t.src_state: t.src_idx for t in te0}
@@ -641,23 +665,23 @@ def run_benchmark(
     anchor_drift = float(np.max(np.abs(bath_anc.Z_anchors - Z_anc_before)))
     inter_query_drift = float(np.max(np.abs(Z_q_batch - Z_q_single)))
 
-    Z_inductive = np.zeros((ds_fold.n_contexts, 6), dtype=np.float64)
-    Z_inductive[anchor_idxs] = Z_anc
-    Z_inductive[query_idxs] = Z_q_batch
+    Z_inserted = np.zeros((ds_fold.n_contexts, 6), dtype=np.float64)
+    Z_inserted[anchor_idxs] = Z_anc
+    Z_inserted[query_idxs] = Z_q_batch
     q_sib_coss = []
     for qi in query_idxs:
         sib = next(i for i in anchor_idxs if ds_fold.ctx_true_state[i] == ds_fold.ctx_true_state[qi])
-        q_sib_coss.append(float(np.dot(Z_inductive[qi], Z_inductive[sib])))
+        q_sib_coss.append(float(np.dot(Z_inserted[qi], Z_inserted[sib])))
     te_queries_only = [t for t in te0 if t.src_idx in query_idxs]
-    inductive_eval = evaluate_representation(Z_inductive, ds_fold, tr0, te_queries_only, ridge=ridge)
-    inductive_insertion = {
+    insertion_eval = evaluate_representation(Z_inserted, ds_fold, tr0, te_queries_only, ridge=ridge)
+    frozen_insertion = {
         "n_anchors": len(anchor_idxs),
         "n_queries": len(query_idxs),
         "anchor_drift_max_abs": anchor_drift,
         "inter_query_drift_max_abs": inter_query_drift,
         "query_to_sibling_cos_mean": float(np.mean(q_sib_coss)),
         "query_to_sibling_cos_min": float(np.min(q_sib_coss)),
-        "held_out_query_edges_eval": inductive_eval,
+        "held_out_query_edges_eval": insertion_eval,
         "monotone_legal": bool(bath_anc.monotone_legal),
     }
 
@@ -726,12 +750,13 @@ def run_benchmark(
         },
         "bayes_ceilings": bayes_ceilings,
         "full_state_control": full_control,
+        "copy_controls": controls,
         "primary_folded_ring": primary_by_dim,
         "midpoint_fold_check": midpoint_check,
         "dim_sweep": dim_sweep,
         "cosucc_ablation": cosucc_ablation,
         "leakage_control": leakage_control,
-        "inductive_insertion": inductive_insertion,
+        "frozen_insertion": frozen_insertion,
         "two_observer_geometry": two_observer,
     }
 
@@ -830,8 +855,15 @@ def format_report(res: Dict[str, Any]) -> str:
         f"(cos {lc['clean_train_only_K']['test_latent_cos']:.3f} -> {lc['leaked_all_edges_K']['test_latent_cos']:.3f})"
     )
 
-    lines.append("\n[4] Inductive Frozen-Bath Online Insertion (20 anchors + 4 held-out query contexts, D=6)")
-    ind = res["inductive_insertion"]
+    lines.append("\nCopy control (exact context), blocked D=6 NN scores (state)")
+    for row in res["copy_controls"]:
+        line = "{split} seed={seed} exact={exact}/{total} answered={answered} inverse_exact={inverse_exact}".format(**row)
+        if row["split"] == "blocked":
+            line += " osc={osc:.3f} spec={spec:.3f}".format(**row)
+        lines.append(line)
+
+    lines.append("\n[4] Frozen-Bath Online Insertion (20 anchors + 4 query contexts, D=6)")
+    ind = res["frozen_insertion"]
     ev = ind["held_out_query_edges_eval"]
     lines.append(
         f"  anchor_drift={ind['anchor_drift_max_abs']:.1e} | inter_query_drift={ind['inter_query_drift_max_abs']:.1e} | "
