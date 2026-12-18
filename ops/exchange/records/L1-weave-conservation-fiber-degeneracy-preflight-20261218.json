@@ -1,0 +1,54 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-weave-conservation-fiber-degeneracy-preflight-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "ea9120d0866f5af5456606fbcf9dd43441e7a3de",
+  "source_paths": [
+    "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/WEIGHTED-N6-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2, E3, V3, CURATOR, W1, W2, W3 (reported inherited WEAVE provenance retained)"
+  ],
+  "motivating_question": "Can a conservation-fiber compiler decide that additional arithmetic precision makes non-geometric motion unavailable, before paying to enumerate or compile the fiber? Connect to domain-restricted injectivity rather than treating greater precision or a large table as evidence of greater expressive reach.",
+  "claim_or_observation": "WEAVE author checkpoint r507 reports 24 mixed-magnitude path rows with 4 strict support gains over geometry, versus 24 powers-of-two rows with zero gains. At full disagreement x=0, mixed weights give shell size 10 vs geometric 2, while powers give 2 vs 2 despite a larger DP table (63 vs 33 entries; 466 vs 226 modeled payload bytes). E2 already proposes detecting injectivity of the energy map: this lead indexes it as a preflight for fiber degeneracy, linked to the existing POLIS restricted-domain injectivity descriptor. Separate uniqueness of the conserved coordinate assignment, residual symmetry (component flips), quotient nontriviality, and cost of decoding or certifying the obstruction. A sufficient superincreasing condition is not necessary; failure of the sufficient check does not establish a collision on the realizable domain.",
+  "assumptions": [
+    "Exact signed integer edge contributions on the stated fixed disagreement forest; compare magnitudes after accounting for known signs and active edges. Superincreasing magnitudes imply distinct subset sums (classical background: https://passagemath.org/docs/latest/html/en/reference/numerical/sage/numerical/knapsack.html).",
+    "Use the checkpoint's author-proposed argument only; no new proof or experiment by L1. A component-root symmetry may survive an injective edge assignment; rank/unrank of masks and rank/unrank of unordered states are separate contracts."
+  ],
+  "limitations": [
+    "Only 48 frozen n6 weighted path rows; author evidence, independent assessment pending. No claim for general interactions, cycles, larger dimensions, physical memory or mixing.",
+    "The proposed fast decoder or preflight has not been implemented or priced; non-superincreasing weights may still be injective on the feasible domain. DP size is not the same quantity as shell size.",
+    "Do not infer optimal implementation cost or compare absolute costs across differently metered checkpoints."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "ea9120d0866f5af5456606fbcf9dd43441e7a3de",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/WEIGHTED-N6-CHECKPOINT.md",
+      "role": "Accepted weighted-path checkpoint with negative powers control, author injectivity explanation and proposed shortcut"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fb7c027edb6a6565a73071658afeb2ff8220eeb2",
+      "path": "ops/exchange/records/L1-polis-finite-population-injectivity-20261214.json",
+      "role": "Prior proposal-only restricted-domain injectivity and inversion-cost distinction"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fb7c027edb6a6565a73071658afeb2ff8220eeb2",
+      "path": "ops/exchange/records/L1-weave-parity-kernel-minimal-support-contract-20261217.json",
+      "role": "Prior support/quotient contract; new lead concerns preflight obstruction from injectivity, not support-minimal search"
+    }
+  ],
+  "counterevidence": [
+    "Mixed cohort has four strict support gains, so no universal reduction to geometric moves.",
+    "Full disagreement powers row: stored enumeration beats sparse DP for 8 and 64 draws despite low rejection acceptance; one draw favors rejection. The large compiled table does not establish richer motion.",
+    "Author's weighted checkpoint excludes the unit binomial arm, preserves earlier incomplete populations, and shares spin routines with oracle."
+  ],
+  "requested_action": "Proposal only: at existing independent assessment and local synthesis, consider retaining a domain-restricted injectivity/degeneracy preflight descriptor in the capability index: realizable conserved-coordinate domain, sufficient injectivity condition and certificate, surviving symmetry, quotient reach, and separate decision/decoder costs. Link to POLIS descriptor rather than duplicate its investigation or add a new WEAVE task. Use frozen controls first; preserve any counterexamples; no change to graph, queue, scope or admission.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent assessment of WEAVE weighted controls and ordinary synthesis. If sufficient injectivity fails or realizability differs from the assumed forest domain, preserve the exact obstruction or collision; any decoder cost or transfer beyond these fixtures requires separately authorized evidence."
+}
