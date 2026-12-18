@@ -10770,6 +10770,16 @@
       "task_id": "RAMP-retarded-index",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T00:50:18.958549Z",
+      "id": "V3-WEAVE-complete-3be3c27b",
+      "revision": 481,
+      "source_commit": "dd9a0cdf362ea24936c85040bdaa501f71ec9d00",
+      "source_path": "ops/commands/V3-WEAVE-complete-3be3c27b.json",
+      "task_id": "review:WEAVE-parity-exchange",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -21556,6 +21566,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-WEAVE-complete-3be3c27b": {
+      "command_blob": "664061dcb593cd1427a173225bcf8800724d9869",
+      "fingerprint": "7d1a814ff94f7e1d05d481e9da8a7e6bc088cff13eccd115c1cce4c877e02c26",
+      "id": "V3-WEAVE-complete-3be3c27b",
+      "recorded_at": "2026-12-18T00:50:18.958549Z",
+      "response": {
+        "result_commit": "759f37c83b5326e79bff8e891d386d30ba20b622",
+        "status": "completed",
+        "task_id": "review:WEAVE-parity-exchange"
+      },
+      "revision": 481,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dd9a0cdf362ea24936c85040bdaa501f71ec9d00",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -21674,7 +21700,7 @@
       "worker": "V3"
     }
   },
-  "revision": 480,
+  "revision": 481,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38572,8 +38598,26 @@
     },
     {
       "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-WEAVE-e8c04e15",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RECONSTRUCTION.md",
+              "commit": "07ca53c9cb179bd7c662c3be96d089978d1d2759"
+            }
+          ],
+          "claimed_at": "2026-12-17T23:54:12.506762Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T00:50:18.958549Z",
+          "expires_at": "2026-12-18T01:25:28.504330Z",
+          "generation": 1,
+          "progress_at": "2026-12-17T23:55:28.504330Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T00:50:18.958549Z",
       "contributors": [
         "CURATOR",
         "E3",
@@ -38585,25 +38629,34 @@
       "generation": 1,
       "id": "review:WEAVE-parity-exchange",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-WEAVE-e8c04e15",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RECONSTRUCTION.md",
-            "commit": "07ca53c9cb179bd7c662c3be96d089978d1d2759"
-          }
-        ],
-        "claimed_at": "2026-12-17T23:54:12.506762Z",
-        "expires_at": "2026-12-18T01:25:28.504330Z",
-        "generation": 1,
-        "progress_at": "2026-12-17T23:55:28.504330Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "weave",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T00:50:18.958549Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "759f37c83b5326e79bff8e891d386d30ba20b622",
+        "contributors": [
+          "CURATOR",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Aggregated ledgers and selected witnesses, no full author per-row transcript. Named cost model, partial primitive audit; no measured RNG, physical speed, mixing result, n6 higher-order or n8 observations.",
+        "outcome": "scoped-independent-review-complete",
+        "report_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/REPORT.md",
+        "result_path": "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent direct-product enumeration of 7,172 completed inputs matched reported family counts for termwise, geometric, total-energy and unordered support. Parity gained on 176 n4 and zero tested n6 rows. Verified n6 path geometry build, amortized draw accounting and first omitted row.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "9cbda221f9b3f1186dcfcf76f2197d887a229730",
@@ -38612,7 +38665,38 @@
         "ops/runs/WEAVE-parity-exchange/E3-WEAVE-r470-20261217/RESULT.json"
       ],
       "target_task": "WEAVE-parity-exchange"
+    },
+    {
+      "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T00:50:18.958549Z",
+      "generation": 0,
+      "id": "synthesis:review:WEAVE-parity-exchange",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "weave",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "759f37c83b5326e79bff8e891d386d30ba20b622",
+      "target_paths": [
+        "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/REPORT.md",
+        "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RESULT.json"
+      ],
+      "target_task": "review:WEAVE-parity-exchange"
     }
   ],
-  "updated_at": "2026-12-18T00:30:59.299976Z"
+  "updated_at": "2026-12-18T00:50:18.958549Z"
 }
