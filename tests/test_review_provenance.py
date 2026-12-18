@@ -68,3 +68,33 @@ class ExactClaimProvenance(unittest.TestCase):
   final,_=apply(out,c,'V1',self.c,T,facts('V1',artifact=a))
   self.assertEqual(final['tasks'][0]['result']['review_adjudication']['id'],self.record['id'])
   self.assertEqual(final['tasks'][0]['contributors'],self.record['historical_contributors'])
+
+ def test_one_review_only_resumption(self):
+  self.tid='review:REED-magnitude-width-frontier'
+  r=self.record=self.c['claim_provenance']['records'][self.tid]
+  proof=r['review_only']
+  p=packet(self.tid,'review',r['historical_contributors'])
+  p.update(target_commit=r['target_commit'],target_task=r['target_task'])
+  self.s=bootstrap([p,packet(r['target_task'])],SHA,T,[])
+  t,source=self.s['tasks']
+  t.update(attempts=[deepcopy(proof['attempt'])],recovery=[deepcopy(proof['inventory'])],generation=1)
+  source.update(status='completed',result={'commit':r['target_commit'],'worker':'E3',
+    'contributors':[w for w in r['historical_contributors'] if w!='V1']})
+  self.assertEqual(self.candidates(),['V1'])
+  after,receipt=apply(self.s,self.claim('V1'),'V1',self.c,T,facts('V1'))
+  self.assertEqual(receipt['status'],'accepted')
+  self.assertEqual(after['tasks'][0]['owner']['generation'],2)
+  self.assertEqual(after['tasks'][0]['attempts'],t['attempts'])
+  with self.assertRaises(Rejected):
+   apply(self.s,self.claim('V1',no_material_contribution=False),'V1',self.c,T,facts('V1'))
+  for change in ('late','contribution','checkpoint','inventory','retry','result','pin'):
+   s=deepcopy(self.s)
+   task,src=s['tasks']
+   if change=='late':s['late_results'].append({'task_id':self.tid})
+   if change=='contribution':src['result']['contributors'].append('V1')
+   if change=='checkpoint':task['attempts'][0]['checkpoints']=[]
+   if change=='inventory':task['recovery'][0]['paths']=[]
+   if change=='retry':task['attempts'].append({})
+   if change=='result':task['recovery'][0]['final_result']=True
+   if change=='pin':task['target_commit']='f'*40
+   self.assertEqual(self.candidates(s),[],change)

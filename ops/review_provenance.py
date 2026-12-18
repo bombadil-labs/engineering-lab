@@ -42,7 +42,27 @@ def record_for(state, task, policy):
     sources = [t for t in state.get('tasks', []) if t.get('id') == task.get('target_task')]
     if len(sources) != 1 or (sources[0].get('result') or {}).get('commit') != r['target_commit']:
         return None
-    if sorted((sources[0].get('result') or {}).get('contributors', [])) != sorted(history):
+    source = sources[0].get('result') or {}
+    expected = history
+    if 'review_only' in r:
+        proof = r['review_only']
+        if not isinstance(proof, dict):
+            return None
+        actor = proof.get('worker')
+        attempt, inventory = proof.get('attempt'), proof.get('inventory')
+        if not isinstance(attempt, dict) or not isinstance(inventory, dict):
+            return None
+        if (actor not in history or source.get('worker') == actor
+                or sources[0].get('status') != 'completed'
+                or task.get('attempts') != [attempt] or task.get('recovery') != [inventory]
+                or attempt.get('worker') != actor or attempt.get('disposition') != 'fenced'
+                or not attempt.get('checkpoints') or not inventory.get('paths')
+                or inventory.get('attempt_id') != attempt.get('attempt_id')
+                or inventory.get('final_result') is not False
+                or any(e.get('task_id') == task['id'] for e in state.get('late_results', []))):
+            return None
+        expected = [w for w in history if w != actor]
+    if sorted(source.get('contributors', [])) != sorted(expected):
         return None
     return r
 
@@ -60,6 +80,13 @@ def cleared_record(state, task, policy, worker, registry):
         return None
     for identity in conflicts:
         entry = by_actor[identity]
+        if 'review_only' in r:
+            if (identity != worker or worker != r['review_only']['worker']
+                    or entry.get('relationship') != 'fenced-comparison'
+                    or entry.get('disposition') != 'eligible-for-scoped-review'
+                    or identities.intersection(src['result']['contributors'])):
+                return None
+            continue
         if (entry.get('relationship') not in NONMATERIAL
                 or entry.get('disposition') != 'eligible-for-scoped-review'):
             return None
