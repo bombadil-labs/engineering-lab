@@ -11450,6 +11450,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T13:08:12.259598Z",
+      "id": "E1-checkpoint-RAMP-second-matrix-r518-20261218",
+      "revision": 519,
+      "source_commit": "aab530477b23359f6a2d5182f1298152ee8f7285",
+      "source_path": "ops/commands/E1-checkpoint-RAMP-second-matrix-r518-20261218.json",
+      "task_id": "RAMP-capability-switching",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -12380,6 +12390,35 @@
       "revision": 508,
       "schema": "engineering-receipt-v1",
       "source_commit": "4f636cf72a1f32d1e7b6f78f5afac0aaacb90249",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-RAMP-second-matrix-r518-20261218": {
+      "command_blob": "e66a77108f936de88cd34b5f33b63907a84ceaba",
+      "fingerprint": "16207839225d980508e6e876fcf091aeaa95eafa5ee9cd737ad599b3bad8153a",
+      "id": "E1-checkpoint-RAMP-second-matrix-r518-20261218",
+      "recorded_at": "2026-12-18T13:08:12.259598Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-RAMP-switching-recovered-r517-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/SECOND-SCHEDULE-MATRIX-CHECKPOINT.md",
+              "commit": "1c8949089e50bf1bb49dba6802285fcce0c1f1e1"
+            }
+          ],
+          "claimed_at": "2026-12-18T13:05:48.976194Z",
+          "expires_at": "2026-12-18T14:38:12.259598Z",
+          "generation": 3,
+          "progress_at": "2026-12-18T13:08:12.259598Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "RAMP-capability-switching"
+      },
+      "revision": 519,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "aab530477b23359f6a2d5182f1298152ee8f7285",
       "status": "accepted",
       "worker": "E1"
     },
@@ -23539,7 +23578,7 @@
       "worker": "V3"
     }
   },
-  "revision": 518,
+  "revision": 519,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -41211,10 +41250,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E1-RAMP-switching-recovered-r517-20261218",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/SECOND-SCHEDULE-MATRIX-CHECKPOINT.md",
+            "commit": "1c8949089e50bf1bb49dba6802285fcce0c1f1e1"
+          }
+        ],
         "claimed_at": "2026-12-18T13:05:48.976194Z",
-        "expires_at": "2026-12-18T14:35:48.976194Z",
+        "expires_at": "2026-12-18T14:38:12.259598Z",
         "generation": 3,
-        "progress_at": "2026-12-18T13:05:48.976194Z",
+        "progress_at": "2026-12-18T13:08:12.259598Z",
         "worker": "E1"
       },
       "program": "ramp",
@@ -41438,5 +41483,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T13:05:48.976194Z"
+  "updated_at": "2026-12-18T13:08:12.259598Z"
 }
