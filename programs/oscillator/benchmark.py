@@ -16,6 +16,9 @@ import json
 import math
 from pathlib import Path
 import platform
+import random
+import importlib.metadata
+import importlib.util
 import sys
 import time
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
@@ -331,6 +334,9 @@ def evaluate_representation(
     metrics["cf_both_state_acc"] = cf_both_st / float(len(held_sources))
 
     # 2-step open-loop latent rollout intervention across all contexts and action pairs
+    seen = {(t.src_idx, t.action) for t in train_transitions}
+    next_id = {(t.src_idx, t.action): t.dst_idx for t in dataset.transitions}
+    held_correct = held_total = 0
     r2_obs = r2_st = r2_total = 0
     rev_coss: List[float] = []
     state_to_obs = {t.src_state: t.src_obs for t in dataset.transitions}
@@ -345,9 +351,14 @@ def evaluate_representation(
                 r2_obs += int(p_obs2 == state_to_obs[true_s2])
                 r2_st += int(p_st2 == true_s2)
                 r2_total += 1
+                if (src_idx, a1) not in seen or (next_id[src_idx, a1], a2) not in seen:
+                    held_total += 1
+                    held_correct += int(p_st2 == true_s2)
                 if a1 + a2 == 0:
                     z2n = z2 / max(float(np.linalg.norm(z2)), 1e-12)
                     rev_coss.append(float(np.dot(z2n, Zn[src_idx])))
+    if held_total:
+        metrics["rollout2_with_heldout_state_acc"] = held_correct / held_total
     metrics["rollout2_obs_acc"] = r2_obs / float(r2_total)
     metrics["rollout2_state_acc"] = r2_st / float(r2_total)
     metrics["reversibility_cos"] = float(np.mean(rev_coss))
@@ -420,6 +431,33 @@ def _mean_metrics(rows: Sequence[Dict[str, float]]) -> Dict[str, float]:
         vals = [r[k] for r in rows if not math.isnan(r[k])]
         out[k] = float(np.mean(vals)) if vals else float("nan")
     return out
+
+
+def insertion_blocks(n, train, queries):
+    """Build the anchor graph first. Each incoming query sees only its anchor links."""
+    anchors = [i for i in range(n) if i not in queries]
+    fixed = [t for t in train if t.src_idx in anchors and t.dst_idx in anchors]
+    aa = build_train_coupling(n, fixed)[np.ix_(anchors, anchors)]
+    rows = []
+    for q in queries:
+        incident = [t for t in train if (t.src_idx == q and t.dst_idx in anchors)
+                    or (t.dst_idx == q and t.src_idx in anchors)]
+        # No other query is present. Only anchor destinations can be shared by
+        # q and an anchor because q has no self-loop in this graph.
+        rows.append(build_train_coupling(n, fixed + incident)[q, anchors])
+    return anchors, fixed, aa, np.array(rows)
+
+
+def quotient_graph(n, train):
+    """Merge sources sharing any action-matched successor and drop multiplicity."""
+    adjacency = build_train_coupling(n, train, cosucc_weight=0)
+    shared = build_train_coupling(n, train, cosucc_weight=1) - adjacency
+    labels = np.arange(n)
+    for i, j in zip(*np.nonzero(shared)):
+        labels[labels == labels[j]] = labels[i]
+    classes, ids = np.unique(labels, return_inverse=True)
+    code = np.eye(len(classes))[ids]
+    return code, (code.T @ adjacency @ code > 0).astype(float)
 
 
 def run_benchmark(
@@ -515,6 +553,13 @@ def run_benchmark(
                 for method, Z in (("osc", osc), ("spec", spec)):
                     row[method] = evaluate_representation(
                         Z, ds_fold, tr, te, ridge=ridge)["test_nn_state_acc"]
+            code, graph = quotient_graph(ds_fold.n_contexts, tr)
+            qosc, _ = solve_lohe(graph, dim=6, p=0.5, steps=steps, seed=42 + idx,
+                                 tol=tol, center_K=True)
+            qspec = spectral_embedding(graph, 6, center_K=True, weighted=True)
+            for method, Z in (("onehot", code), ("osc", code @ qosc), ("spec", code @ qspec)):
+                row["quotient_" + method] = evaluate_representation(
+                    Z, ds_fold, tr, te, ridge=ridge)["test_nn_state_acc"]
             controls.append(row)
 
     primary_by_dim: Dict[str, Any] = {}
@@ -579,6 +624,8 @@ def run_benchmark(
             )
         primary_by_dim[str(dim)] = {
             "models": {k: _mean_metrics(v) for k, v in per_model.items()},
+            "state_acc_sd": {k: float(np.std([r["test_nn_state_acc"] for r in v]))
+                             for k, v in per_model.items()},
             "all_monotone_legal": all(c["monotone_legal"] for c in osc_certs),
             "osc_certs": osc_certs,
         }
@@ -648,42 +695,34 @@ def run_benchmark(
         "leaked_all_edges_K": _mean_metrics(leak_osc_leaked),
     }
 
-    # 4. frozen-bath online insertion check (4 query contexts, 20 anchor contexts)
-    tr0, te0 = splits[0]
-    K_tr0 = build_train_coupling(ds_fold.n_contexts, tr0, cosucc_weight=6.0)
-    held_src_by_state = {t.src_state: t.src_idx for t in te0}
-    query_idxs = [held_src_by_state[s] for s in (0, 3, 6, 9)]
-    anchor_idxs = [i for i in range(ds_fold.n_contexts) if i not in query_idxs]
-    K_aa = K_tr0[np.ix_(anchor_idxs, anchor_idxs)]
-    K_qa = K_tr0[np.ix_(query_idxs, anchor_idxs)]
-    Z_anc, bath_anc = solve_lohe(K_aa, dim=6, p=0.5, steps=steps, seed=42, tol=tol, center_K=True)
-    Z_anc_before = bath_anc.Z_anchors.copy()
-    Z_q_batch = insert_online(K_qa, bath_anc, query_steps=40, tol=tol)
-    Z_q_single = np.vstack([
-        insert_online(K_qa[r], bath_anc, query_steps=40, tol=tol) for r in range(len(query_idxs))
-    ])
-    anchor_drift = float(np.max(np.abs(bath_anc.Z_anchors - Z_anc_before)))
-    inter_query_drift = float(np.max(np.abs(Z_q_batch - Z_q_single)))
-
-    Z_inserted = np.zeros((ds_fold.n_contexts, 6), dtype=np.float64)
-    Z_inserted[anchor_idxs] = Z_anc
-    Z_inserted[query_idxs] = Z_q_batch
-    q_sib_coss = []
-    for qi in query_idxs:
-        sib = next(i for i in anchor_idxs if ds_fold.ctx_true_state[i] == ds_fold.ctx_true_state[qi])
-        q_sib_coss.append(float(np.dot(Z_inserted[qi], Z_inserted[sib])))
-    te_queries_only = [t for t in te0 if t.src_idx in query_idxs]
-    insertion_eval = evaluate_representation(Z_inserted, ds_fold, tr0, te_queries_only, ridge=ridge)
-    frozen_insertion = {
-        "n_anchors": len(anchor_idxs),
-        "n_queries": len(query_idxs),
-        "anchor_drift_max_abs": anchor_drift,
-        "inter_query_drift_max_abs": inter_query_drift,
-        "query_to_sibling_cos_mean": float(np.mean(q_sib_coss)),
-        "query_to_sibling_cos_min": float(np.min(q_sib_coss)),
-        "held_out_query_edges_eval": insertion_eval,
-        "monotone_legal": bool(bath_anc.monotone_legal),
-    }
+    # 4. Each trial freezes the anchor fit before inserting four queries.
+    insertion_trials = []
+    for seed, (tr, te) in zip(split_seeds, splits):
+        sources = {t.src_state: t.src_idx for t in te}
+        for layout, states in (("spaced", (0, 3, 6, 9)), ("adjacent", (0, 1, 2, 3))):
+            queries = [sources[state] for state in states]
+            anchors, fixed, aa, qa = insertion_blocks(ds_fold.n_contexts, tr, queries)
+            Z, bath = solve_lohe(aa, dim=6, p=0.5, steps=steps, seed=42, tol=tol, center_K=True)
+            before = bath.Z_anchors.copy()
+            dictionary = row_l2_normalize(Z)
+            indexed = np.full((ds_fold.n_contexts, 6), np.nan)
+            indexed[anchors] = Z
+            predictors = fit_action_linear_predictors(indexed, fixed, ridge)
+            batch = insert_online(qa, bath, query_steps=40, tol=tol)
+            single = np.vstack([insert_online(row, bath, query_steps=40, tol=tol) for row in qa])
+            correct = 0
+            for t in te:
+                if t.src_idx in queries:
+                    W, b = predictors[t.action]
+                    pred = W @ single[queries.index(t.src_idx)] + b
+                    nearest = anchors[int(np.argmax(dictionary @ pred))]
+                    correct += int(ds_fold.ctx_true_state[nearest] == t.dst_state)
+            insertion_trials.append(dict(seed=seed, layout=layout, correct=correct,
+                anchor_edges=len(fixed), unsupported=int(np.sum(~qa.any(axis=1))),
+                drift=float(np.max(np.abs(bath.Z_anchors - before))),
+                batch_delta=float(np.max(np.abs(batch - single)))))
+    frozen_insertion = {"trials": insertion_trials,
+                        "anchor_drift_max_abs": max(t["drift"] for t in insertion_trials)}
 
     # 5. Two observers on common starts: fold_0_6 vs orthogonal fold_3_9
     ds_obs_a = build_folded_history_dataset("fold_0_6")
@@ -734,11 +773,36 @@ def run_benchmark(
         ),
     }
 
+    # Keep the rotation control above and sample independent disjoint masks below.
+    random_pairs = {"oscillator": [], "spectral": []}
+    for seed, (train_a, test_a) in zip(split_seeds, splits):
+        rng = random.Random(seed + 1000)
+        held_b = set()
+        for t in test_a:
+            choices = [(prev, act) for prev in ACTIONS for act in ACTIONS
+                       if (prev, act) != (t.prev_action, t.action)]
+            held_b.add((t.src_state, *rng.choice(choices)))
+        train_b, _ = make_physical_edge_split(ds_obs_b, held_b)
+        reps = []
+        for ds, tr, solver_seed in ((ds_obs_a, train_a, 101 + seed),
+                                    (ds_obs_b, train_b, 303 + seed)):
+            K = build_train_coupling(ds.n_contexts, tr)
+            osc, _ = solve_lohe(K, dim=6, p=0.5, steps=steps, seed=solver_seed,
+                                tol=tol, center_K=True)
+            spec = spectral_embedding(K, 6, center_K=True, weighted=True)
+            reps.append({"oscillator": aggregate_common_state_geometry(osc, ds),
+                         "spectral": aggregate_common_state_geometry(spec, ds)})
+        for method in random_pairs:
+            random_pairs[method].append(compare_geometries(reps[0][method], reps[1][method]))
+    for method, trials in random_pairs.items():
+        two_observer[method + "_random_disjoint"] = _mean_metrics(trials)
+
     elapsed = time.perf_counter() - t0
     return {
         "meta": {
             "python": platform.python_version(),
             "numpy": np.__version__,
+            "scipy": importlib.metadata.version("scipy") if importlib.util.find_spec("scipy") else None,
             "upstream_repo": UPSTREAM_REPO,
             "upstream_commit": UPSTREAM_COMMIT,
             "verified_hashes": bundle.verified_hashes,
@@ -811,8 +875,8 @@ def format_report(res: Dict[str, Any]) -> str:
         block = res["primary_folded_ring"][dim_key]
         lines.append(f"  -- Latent dim D={dim_key} (all_monotone_legal={block['all_monotone_legal']}) --")
         lines.append(
-            f"  {'Model':21s} | {'trNN':>5s} {'teNNy':>5s} {'teNNs':>5s} {'teLPy':>5s} {'teLPs':>5s} | "
-            f"{'teMSE':>6s} {'teCos':>5s} | {'PRu':>4s} {'PRc':>4s} {'sib':>5s} {'ali':>5s} | {'cfSep':>5s} {'cfOk':>5s} {'r2s':>5s} {'rev':>5s}"
+            f"  {'Model':21s} | {'trNNy':>5s} {'teNNy':>5s} {'teNNs':>5s} {'teLPy':>5s} {'teLPs':>5s} | "
+            f"{'teMSE':>6s} {'teCos':>5s} | {'PRu':>4s} {'PRc':>4s} {'sib':>5s} {'ali':>5s} | {'cfSep':>5s} {'cfOk':>5s} {'r2s':>5s} {'rev':>5s} r2held stSD"
         )
         for name, m in block["models"].items():
             lines.append(
@@ -821,6 +885,7 @@ def format_report(res: Dict[str, Any]) -> str:
                 f"{m['test_latent_mse']:6.4f} {m['test_latent_cos']:5.3f} | "
                 f"{m['pr_uncentered']:4.2f} {m['pr_centered']:4.2f} {m['sibling_cos']:5.2f} {m['alias_pair_cos']:5.2f} | "
                 f"{m['cf_sep_l2']:5.2f} {m['cf_both_state_acc']:5.3f} {m['rollout2_state_acc']:5.3f} {m['reversibility_cos']:5.3f}"
+                f" {m['rollout2_with_heldout_state_acc']:6.3f} {block['state_acc_sd'][name]:5.3f}"
             )
 
     lines.append("\n[2b] Zero-Fixed-Point Check: fold_midpoint (6 obs symbols, 50% memoryless ceiling, D=6)")
@@ -860,16 +925,12 @@ def format_report(res: Dict[str, Any]) -> str:
         line = "{split} seed={seed} exact={exact}/{total} answered={answered} inverse_exact={inverse_exact}".format(**row)
         if row["split"] == "blocked":
             line += " osc={osc:.3f} spec={spec:.3f}".format(**row)
-        lines.append(line)
+        lines.append(line + " quotient onehot={quotient_onehot:.3f} osc={quotient_osc:.3f} spec={quotient_spec:.3f}".format(**row))
 
     lines.append("\n[4] Frozen-Bath Online Insertion (20 anchors + 4 query contexts, D=6)")
-    ind = res["frozen_insertion"]
-    ev = ind["held_out_query_edges_eval"]
-    lines.append(
-        f"  anchor_drift={ind['anchor_drift_max_abs']:.1e} | inter_query_drift={ind['inter_query_drift_max_abs']:.1e} | "
-        f"query_sib_cos={ind['query_to_sibling_cos_mean']:.3f} (min={ind['query_to_sibling_cos_min']:.3f}) | "
-        f"held_out_query_edge_acc={ev['test_nn_state_acc']:.3f} (cos={ev['test_latent_cos']:.3f})"
-    )
+    for trial in res["frozen_insertion"]["trials"]:
+        lines.append("  {layout} seed={seed} correct={correct}/4 unsupported={unsupported} "
+                     "anchor_drift={drift:.1e} batch_delta={batch_delta:.1e}".format(**trial))
 
     lines.append("\n[5] Two-Observer Common-Start Geometry (fold_0_6 vs orthogonal fold_3_9, 12 common starts)")
     to = res["two_observer_geometry"]
@@ -879,6 +940,8 @@ def format_report(res: Dict[str, Any]) -> str:
         "oscillator_matched_split_diff_seeds",
         "oscillator_disjoint_splits_diff_seeds",
         "spectral_disjoint_splits",
+        "oscillator_random_disjoint",
+        "spectral_random_disjoint",
     ):
         g = to[key]
         lines.append(

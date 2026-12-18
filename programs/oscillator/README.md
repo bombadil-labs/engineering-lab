@@ -6,7 +6,7 @@
 
 Imagine walking around a ring using a sensor that gives the same reading on the left and right. Remembering your last reading still leaves the reflection ambiguous. Remembering which way you moved resolves it here. The history supplied to the graph already contains enough information to identify the position.
 
-The first split hides one move from one of two histories at each position. A table can **copy** the missing move from another history that reaches the same context under the opposite move. On this ring each move is invertible, so a shared successor under the same move identifies a common position. The table uses only training triples of context ID, action and successor ID. It recovers **60/60 exact target contexts** across seeds 10–14. The graph's co-successor term puts weight on this same relation.
+The first split holds out zero physical moves. It hides one move from one of two histories at each position. A table can **copy** the missing move from another history that reaches the same context under the opposite move. On this ring each move is invertible, so a shared successor under the same move identifies a common position. The table uses only training triples of context ID, action and successor ID. It recovers **60/60 exact target contexts** across seeds 10–14. The graph's co-successor term puts weight on this same relation.
 
 For a harder control, pair adjacent positions and hide one direction per pair for **both** histories, balanced across directions. This keeps 36 training and 12 test transitions per split. All contexts remain training sources, but six target IDs no longer occur as destinations. Copy abstains on all 60 queries. At D=6 and w=6, nearest-prototype state decoding gets **22/60** for the oscillator and **0/60** for weighted spectral. This also changes target coverage, so the drop cannot be attributed to copy removal alone.
 
@@ -63,7 +63,7 @@ Measured replay environment: Python 3.10.12, NumPy 2.2.6, SciPy 1.15.3 (CPU), wa
 
 - **Bounded transductive context set (primary benchmark)**: Because the primary test holds out `(context, action)` *combinations* (12 of 48 edges) rather than unseen categories, all 24 discrete history context IDs appear in the training transition set. Context IDs are ordered purely by lexicographic observation tuple `(y_prev, a_prev, y_cur)` — physical ring positions are never given to any encoder or predictor.
 - **Direct edge exclusion**: `build_train_coupling`, `fit_action_linear_predictors`, and `fit_linear_readouts` consume strictly `train_transitions`. `assert_no_edge_leakage` enforces disjointness, and an explicit negative control at `w = 1.0, D = 6` confirms that deliberately leaking held-out edges into `K` inflates held-out state accuracy from `0.433` (`cos = 0.773`) to `1.000` (`cos = 0.972`).
-- **Insertion diagnostic** — Four queries are excluded from the anchor solve. The coupling is built before slicing, so shared destinations can include query IDs. The prediction fit also uses query training edges. Zero measured anchor drift and agreement between batch and single insertion within floating-point precision test frozen insertion only.
+- **Frozen insertion** — In each split, choose one query history at each of four positions. Only edges between the 20 remaining anchors enter the graph solve and predictor fit. Each incoming query gets its own incident training edges to and from anchors. It is decoded against the frozen anchor dictionary. There is no fitted label probe in this test. With positions (0,3,6,9), state hits were 4,4,4,4,3 out of four per split. For (0,1,2,3) they were 0,4,1,3,2. Anchor drift was zero. Predictions use individual insertions. Batch embeddings differed by up to 2.7e-8. This test needs observed links for each new query.
 - **Scoring** — Nearest-prototype state scores use a labeled dictionary of all contexts. State probes use training target labels. The action flip includes the observed action alongside the withheld one. Two-step rollouts cover all contexts and action pairs, including training moves. The exact ceilings below assume uniform full trajectories and need not hold on a test subset.
 
 
@@ -99,7 +99,7 @@ Notice two diagnostic findings already visible in the control: (1) `collapsed_co
 
 At $D = 6$ (all 5 oscillator runs `monotone_legal = True`):
 
-| Model | trNN | teNNy | teNNs | teLPy | teLPs | teMSE | teCos | PR_u | PR_c | sibCos | aliCos | cfSep | cfOk | r2s | revCos |
+| Model | trNNy | teNNy | teNNs | teLPy | teLPs | teMSE | teCos | PR_u | PR_c | sibCos | aliCos | cfSep | cfOk | r2s | revCos |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `oscillator_p0.5` | 1.000 | 1.000 | 1.000 | 0.783 | 1.000 | 0.0167 | 0.948 | 5.91 | 5.91 | 0.99 | -0.20 | 1.47 | 1.000 | 1.000 | 0.996 |
 | `spectral_nys` | 1.000 | 0.967 | 0.967 | 0.767 | 1.000 | 0.0234 | 0.927 | 5.86 | 5.86 | 0.99 | -0.20 | 1.43 | 0.967 | 0.996 | 0.993 |
@@ -109,6 +109,22 @@ At $D = 6$ (all 5 oscillator runs `monotone_legal = True`):
 | `direct_additive_hist` | 0.872 | 0.250 | 0.250 | 0.233 | 0.167 | 0.0398 | 0.693 | 7.04 | 7.70 | 0.39 | 0.67 | 0.91 | 0.200 | 0.442 | 0.636 |
 | `direct_onehot_hist` | 1.000 | 0.067 | 0.000 | 0.033 | 0.000 | 0.0408 | 0.186 | 24.00 | 23.00 | 0.00 | 0.00 | 1.04 | 0.000 | 0.567 | 0.354 |
 | `collapsed_const` | 0.167 | 0.167 | 0.050 | 0.167 | 0.117 | 0.0000 | 1.000 | 1.00 | 0.00 | 1.00 | 1.00 | 0.00 | 0.000 | 0.083 | 1.000 |
+
+The five-split population SD for held-out state accuracy was 0.000 for the oscillator and 0.041 for weighted spectral at D=6. These are descriptive statistics on the same ring. The memoryless training majority can favor the branch opposite to the withheld example, so 0.350 is also attainable by empirical lookup. Restricting two-step rollouts to paths crossing a withheld edge gives state accuracy 1.000 for the oscillator, 0.990 for weighted spectral and 0.000 for direct one-hot history. The table's r2s includes all paths.
+
+### Does grouping histories first help?
+
+Merge sources connected by shared same-action successors from training. The resulting 12 classes coincide with the physical positions. Use either their one-hot codes or the binary undirected graph of transitions between classes. Lift each class vector back to its member histories and fit the same predictors. These are nearest-prototype state hits across the same five splits.
+
+| Representation | Original | Blocked |
+| --- | ---: | ---: |
+| Class one-hot (12D) | 60/60 | 0/60 |
+| Class graph oscillator (6D) | 60/60 | 60/60 |
+| Class graph weighted spectral (6D) | 60/60 | 60/60 |
+
+Every undirected edge survives via the opposite move. Grouping restores the ring before either solver starts. The blocked result therefore depends on the reversibility available to both methods.
+
+### Additional dimensions and folds
 
 At $D = 8$: `oscillator_p0.5` reaches `1.000` on `teNNy`, `teNNs`, `teLPy`, `teLPs`, `cfOk`, and `r2s` (`teMSE = 0.0053`, `teCos = 0.979`, `PR_c = 7.71`); `spectral_nys` and `spectral_unw` tie at `1.000` on `teNNy`, `teNNs`, `teLPs`, `cfOk`, `r2s` (`teLPy = 0.983`, `teMSE = 0.0079 / 0.0084`). Notice that at $D = 6$, linear observation readout `teLPy` (`0.783`) lags state readout `teLPs` (`1.000`) because the folded observation $y = \min(s, 12 - s)$ slices the ring into interior stripes requiring higher harmonics for linear separability, whereas nearest-prototype retrieval (`teNNy = 1.000`) decodes cleanly.
 
@@ -137,6 +153,10 @@ On `fold_midpoint` (zero fixed points, $D = 6$): `oscillator_p0.5` still scores 
 | Oscillator, matched split, distinct obs-sorted IDs & seeds | +1.0000 | 1.0000 | 0.0000 | (+0.582, +0.582) |
 | Oscillator, **disjoint** held-out splits & distinct seeds | +0.9087 | 0.9577 | 0.2034 | (+0.582, +0.582) |
 | Plain spectral, **disjoint** held-out splits | +0.9035 | 0.9553 | 0.2094 | (+0.582, +0.582) |
+| Oscillator, five random disjoint pairs | +0.9427 | 0.9734 | 0.1612 | (+0.571, +0.582) |
+| Weighted spectral, five random disjoint pairs | +0.9109 | 0.9584 | 0.2043 | (+0.565, +0.578) |
+
+The first disjoint pair is a rotation control. For the random pairs, each position in observer B holds out one of the three moves/history combinations left by observer A. Both observers still share the physical process and evaluation alignment.
 
 (Note: multi-harmonic 6D embeddings combine 1st, 2nd, and 3rd Fourier modes on the ring, which explains why geodesic distance correlation is `~0.58` rather than `~0.98` for a pure 2D circle.)
 
@@ -145,5 +165,5 @@ On `fold_midpoint` (zero fixed points, $D = 6$): `oscillator_p0.5` still scores 
 1. **Finite, deterministic, discrete-context setting**: The 12-ring has 24 unambiguous 1-step action-tagged histories. No claim is made about continuous observations, stochastic dynamics, partial observability needing unbounded memory, or large-scale JEPA tasks.
 2. **Coupling-matrix engineering matters**: Pure 1-step transition adjacency (`w = 0`) fails (`0.133`–`0.167`) under irregular continuation-edge holdout. Success relies on the train-only action-matched co-successor term (`w = 6.0`, a 1-step deterministic bisimulation proxy) and binary undirected adjacency (raw edge counts induce dimerization).
 3. **Oscillator vs plain spectral is close, not a clean sweep**: Both optimize closely related objectives (unit-sphere $C_{1/2}$ vs its spectrahedron eigendecomposition). Spectral beats oscillator at $D = 2$ (`0.750` vs `0.633`), oscillator edges spectral at $D = 4, 6$ (`0.900` vs `0.783`, `1.000` vs `0.967`), and both tie at $D = 8$ (`1.000`). The distinctive engineering properties of Green Loom here are eigendecomposition-free certified monotone ascent (`monotone_legal`) and zero-anchor-drift frozen-bath online insertion, not universal accuracy dominance over `eigh` at $N = 24$.
-4. **Two observers** — Both histories identify the underlying positions. Matched graphs differ only by relabeling. Even the disjoint masks exchange under a one-position rotation, so the graphs remain isomorphic. The comparison aligns by known physical states. It cannot show general convergence across observers.
-5. **Review boundary** — These measurements remain separate from scheduled worker admissions. Independent review of the initial prototype does not cover the director controls.
+4. **Two observers** — Both histories identify the underlying positions. Matched graphs differ only by relabeling. The original disjoint masks exchange under a one-position rotation, so the graphs remain isomorphic. The comparison aligns by known physical states. It cannot show general convergence across observers.
+5. **Review boundary** — A separate Neon 4 technical reviewer reproduced [the initial implementation](https://github.com/bombadil-labs/engineering-lab/commit/a5ae0437ca6e677724bf51a384f99edea59d984e) and requested revisions. Query edges affected both the anchor fit and predictor, the primary split admitted a lookup shortcut, and the original observer masks were rotations. The director replaced the insertion experiment, added counterexamples, quotient baselines and random masks, and separated rollout scores. The original insertion numbers are withdrawn. These revisions have local tests and no independent verdict. No scheduled worker admission is implied.

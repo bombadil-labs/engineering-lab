@@ -157,6 +157,33 @@ class SyntheticOfflineBenchmarkTests(unittest.TestCase):
         self.np = np
         self.bm = benchmark
 
+    def test_anchor_graph_and_individual_rows_ignore_other_queries(self):
+        ds = ring_env.build_folded_history_dataset()
+        tr, te = ring_env.make_combination_split(ds, seed=10)
+        queries = [t.src_idx for t in te if t.src_state in (0, 3, 6, 9)]
+        blocks = self.bm.insertion_blocks
+        anchors, fixed, aa, qa = blocks(24, tr, queries)
+        self.assertEqual(len(fixed), 27)
+        self.np.testing.assert_array_equal(aa, blocks(24, fixed, queries)[2])
+        sliced = self.bm.build_train_coupling(24, tr)[self.np.ix_(anchors, anchors)]
+        self.assertFalse(self.np.array_equal(aa, sliced))
+        for index, q in enumerate(queries):
+            allowed = set(anchors) | {q}
+            isolated = [t for t in tr if t.src_idx in allowed and t.dst_idx in allowed]
+            self.np.testing.assert_array_equal(qa[index], blocks(24, isolated, queries)[3][index])
+
+    def test_quotient_partition_and_held_rollouts(self):
+        ds = ring_env.build_folded_history_dataset()
+        for split in (ring_env.make_combination_split, ring_env.make_blocked_split):
+            tr, te = split(ds, seed=10)
+            code, graph = self.bm.quotient_graph(24, tr)
+            self.assertEqual(graph.shape, (12, 12))
+            self.np.testing.assert_array_equal(code @ code.T,
+                self.np.equal.outer(ds.ctx_true_state, ds.ctx_true_state))
+            self.np.testing.assert_array_equal(graph.sum(axis=1), self.np.full(12, 2))
+            scores = self.bm.evaluate_representation(self.np.eye(24), ds, tr, te)
+            self.assertEqual(scores["rollout2_with_heldout_state_acc"], 0)
+
     def test_collapsed_baseline_separates_latent_loss_from_decoding(self):
         ds = ring_env.build_folded_history_dataset("fold_0_6")
         tr, te = ring_env.make_combination_split(ds, seed=10)
