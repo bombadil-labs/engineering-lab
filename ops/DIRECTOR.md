@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T04:32:37.050358Z · trusted main 66848203805a12fbbcc29f348bc3f4bef4a9d4b2 · canonical revision 489
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/39a3d9c4b0543670e8d174ee0582bb0e90c461e2/ops/POOL.json)
+Observed: 2026-12-18T04:37:39.597748Z · trusted main 66848203805a12fbbcc29f348bc3f4bef4a9d4b2 · canonical revision 490
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0ffc949027f0da264e2c22f6102875f6dd33fde4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,7 +11,7 @@ Observed: 2026-12-18T04:32:37.050358Z · trusted main 66848203805a12fbbcc29f348b
 | review:REED-magnitude-width-frontier | ready / 21h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | GLASS-root-free-chart | running / 7h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88c |
 | synthesis:review:WEAVE-parity-exchange | ready / 3h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:RAMP-retarded-index | ready / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:RAMP-retarded-index | running / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -19,7 +19,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:RAMP-retarded-index](https://github.com/bombadil-labs/engineering-lab/commit/7a922d1da033c9d1d6e1675ecd6a6fc48118b332) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - RAMP-retarded-index: Exact finite author-run comparison at N16 and N64; final N64 point-edit checkpoint 5 full arms, 1280 observation comparisons, 330 knot, 320 inverse and 320 slope checks, no completed-arm discrepancy. Scaled Fenwick 53270 vs prefix 199099 vs direct 22; resource-cap-stopped-bounded-comparison; limits: Resource stopped: incomplete rational prefix at edit 53, rational direct and weighted not attempted, N256 wholly unattempted; N16 weighted-term dense not retrospectively run. Modeled magnitude payload, no physical timing or allocator overhead; meter ; [report](https://github.com/bombadil-labs/engineering-lab/blob/7a922d1da033c9d1d6e1675ecd6a6fc48118b332/ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md).
@@ -42,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 173, 'complete': 162, 'propose': 26, 'recover': 9, 'checkpoint': 118, 'recover_complete': 1}.
+Accepted command counts: {'claim': 174, 'complete': 162, 'propose': 26, 'recover': 9, 'checkpoint': 118, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 19, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
