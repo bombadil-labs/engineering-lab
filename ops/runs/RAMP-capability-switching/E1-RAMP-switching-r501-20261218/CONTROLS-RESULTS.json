@@ -1,0 +1,440 @@
+{
+  "N": 16,
+  "scale": "720720",
+  "cap": 1000000,
+  "envelope": 1073296,
+  "counts": {
+    "preflight": 1,
+    "branch": 757,
+    "gcd": 427,
+    "compare": 3535,
+    "mod": 1858,
+    "div": 1364,
+    "mul": 2824,
+    "index-add": 2402,
+    "allocation": 41,
+    "index-write": 1554,
+    "add": 1307,
+    "sub": 818,
+    "construction": 11,
+    "index-read": 2284,
+    "index-lowbit": 267,
+    "dispatch": 252,
+    "index-sub": 213,
+    "field-read": 15,
+    "field-write": 2
+  },
+  "widths": {
+    "preflight": 54,
+    "branch": 0,
+    "gcd": 9371,
+    "compare": 33665,
+    "mod": 50194,
+    "div": 38036,
+    "mul": 53515,
+    "index-add": 18998,
+    "allocation": 205,
+    "index-write": 11856,
+    "add": 37692,
+    "sub": 19312,
+    "construction": 55,
+    "index-read": 22146,
+    "index-lowbit": 1603,
+    "dispatch": 0,
+    "index-sub": 1809,
+    "field-read": 106,
+    "field-write": 42
+  },
+  "phases": {
+    "preflight": {
+      "units": 275,
+      "width": 2836
+    },
+    "cold-build": {
+      "units": 752,
+      "width": 10349
+    },
+    "conversion-verification": {
+      "units": 2796,
+      "width": 35475
+    },
+    "conversion": {
+      "units": 2858,
+      "width": 42062
+    },
+    "service-control": {
+      "units": 1903,
+      "width": 46483
+    },
+    "oracle-verification": {
+      "units": 8792,
+      "width": 138254
+    },
+    "negative-controls": {
+      "units": 606,
+      "width": 4071
+    },
+    "lost-capability": {
+      "units": 1950,
+      "width": 19129
+    }
+  },
+  "total": 19932,
+  "totalWidth": 298659,
+  "maxBits": 28,
+  "cold": [
+    {
+      "kind": "direct",
+      "units": 86,
+      "width": 517,
+      "bytes": 118
+    },
+    {
+      "kind": "prefix",
+      "units": 313,
+      "width": 4815,
+      "bytes": 282
+    },
+    {
+      "kind": "fenwick",
+      "units": 353,
+      "width": 5017,
+      "bytes": 277
+    }
+  ],
+  "edges": [
+    {
+      "from": "direct",
+      "to": "direct",
+      "service": {
+        "units": 0,
+        "width": 0
+      },
+      "verify": {
+        "units": 170,
+        "width": 893
+      },
+      "peakModeledBytes": 118,
+      "targetBytes": 118,
+      "stay": true
+    },
+    {
+      "from": "direct",
+      "to": "prefix",
+      "service": {
+        "units": 398,
+        "width": 5327
+      },
+      "verify": {
+        "units": 298,
+        "width": 4101
+      },
+      "peakModeledBytes": 476,
+      "targetBytes": 282,
+      "stay": false
+    },
+    {
+      "from": "direct",
+      "to": "fenwick",
+      "service": {
+        "units": 438,
+        "width": 5529
+      },
+      "verify": {
+        "units": 464,
+        "width": 6831
+      },
+      "peakModeledBytes": 471,
+      "targetBytes": 277,
+      "stay": false
+    },
+    {
+      "from": "prefix",
+      "to": "direct",
+      "service": {
+        "units": 299,
+        "width": 4237
+      },
+      "verify": {
+        "units": 170,
+        "width": 893
+      },
+      "peakModeledBytes": 476,
+      "targetBytes": 118,
+      "stay": false
+    },
+    {
+      "from": "prefix",
+      "to": "prefix",
+      "service": {
+        "units": 0,
+        "width": 0
+      },
+      "verify": {
+        "units": 298,
+        "width": 4101
+      },
+      "peakModeledBytes": 282,
+      "targetBytes": 282,
+      "stay": true
+    },
+    {
+      "from": "prefix",
+      "to": "fenwick",
+      "service": {
+        "units": 566,
+        "width": 8737
+      },
+      "verify": {
+        "units": 464,
+        "width": 6831
+      },
+      "peakModeledBytes": 635,
+      "targetBytes": 277,
+      "stay": false
+    },
+    {
+      "from": "fenwick",
+      "to": "direct",
+      "service": {
+        "units": 465,
+        "width": 6967
+      },
+      "verify": {
+        "units": 170,
+        "width": 893
+      },
+      "peakModeledBytes": 471,
+      "targetBytes": 118,
+      "stay": false
+    },
+    {
+      "from": "fenwick",
+      "to": "prefix",
+      "service": {
+        "units": 692,
+        "width": 11265
+      },
+      "verify": {
+        "units": 298,
+        "width": 4101
+      },
+      "peakModeledBytes": 635,
+      "targetBytes": 282,
+      "stay": false
+    },
+    {
+      "from": "fenwick",
+      "to": "fenwick",
+      "service": {
+        "units": 0,
+        "width": 0
+      },
+      "verify": {
+        "units": 464,
+        "width": 6831
+      },
+      "peakModeledBytes": 277,
+      "targetBytes": 277,
+      "stay": true
+    }
+  ],
+  "services": [
+    {
+      "kind": "direct",
+      "queryChecks": 12,
+      "edits": 2,
+      "serviceUnits": 936,
+      "oracleAndVerificationUnits": 2790,
+      "units": 3726,
+      "width": 66933
+    },
+    {
+      "kind": "prefix",
+      "queryChecks": 12,
+      "edits": 2,
+      "serviceUnits": 489,
+      "oracleAndVerificationUnits": 2918,
+      "units": 3407,
+      "width": 57805
+    },
+    {
+      "kind": "fenwick",
+      "queryChecks": 12,
+      "edits": 2,
+      "serviceUnits": 478,
+      "oracleAndVerificationUnits": 3084,
+      "units": 3562,
+      "width": 59999
+    }
+  ],
+  "queryChecks": 41,
+  "coeffChecks": 192,
+  "rejections": [
+    {
+      "label": "direct: N+1",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "direct: zero index",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "direct: fractional delta",
+      "error": "increment",
+      "unchanged": true
+    },
+    {
+      "label": "direct: negative X",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "direct: denominator 3",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "direct: wrong scale",
+      "error": "state header/scale",
+      "unchanged": true
+    },
+    {
+      "label": "direct: malformed storage",
+      "error": "state shape",
+      "unchanged": true
+    },
+    {
+      "label": "direct: unsupported target",
+      "error": "unsupported conversion",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: N+1",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: zero index",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: fractional delta",
+      "error": "increment",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: negative X",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: denominator 3",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: wrong scale",
+      "error": "state header/scale",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: malformed storage",
+      "error": "state shape",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: unsupported target",
+      "error": "unsupported conversion",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: N+1",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: zero index",
+      "error": "index",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: fractional delta",
+      "error": "increment",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: negative X",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: denominator 3",
+      "error": "query",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: wrong scale",
+      "error": "state header/scale",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: malformed storage",
+      "error": "state shape",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: unsupported target",
+      "error": "unsupported conversion",
+      "unchanged": true
+    },
+    {
+      "label": "prefix: inconsistent pair",
+      "error": "inconsistent pair",
+      "unchanged": true
+    },
+    {
+      "label": "fenwick: inconsistent pair",
+      "error": "inconsistent pair",
+      "unchanged": true
+    },
+    {
+      "label": "moments: historical query",
+      "error": "historical query",
+      "unchanged": true
+    },
+    {
+      "label": "moments: reconstruct",
+      "error": "inverse unavailable",
+      "unchanged": true
+    },
+    {
+      "label": "moments: upgrade to direct",
+      "error": "unsupported conversion",
+      "unchanged": true
+    },
+    {
+      "label": "moments: invalid index",
+      "error": "index",
+      "unchanged": true
+    }
+  ],
+  "lateCollision": {
+    "R2": [
+      "1",
+      "1"
+    ],
+    "originalMoments": [
+      "0",
+      "0"
+    ],
+    "afterSameKnownIndexIncrement": [
+      "480480",
+      "2"
+    ]
+  },
+  "next": "N16 frozen S-E-S-E phase service and transition matrices, then DP/exhaustive and causal policies; no workloads executed here."
+}
