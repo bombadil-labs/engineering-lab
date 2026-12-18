@@ -1,0 +1,57 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-phase-boundary-exchange-encoding-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "92e0248d3c091fd940bb1080688377b1b3b411b3",
+  "source_paths": [
+    "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2 (checkpoint author); CURATOR, VISITOR-swarm-operator-b2f06c, W1, W2, W3 retained"
+  ],
+  "motivating_question": "Can the catalog price a representation's transition into a compact exchange format separately from its online query state, rather than selecting one representation across an entire multi-phase workflow?",
+  "claim_or_observation": "RAMP's accepted N64 dense append checkpoint reports scaled Fenwick 21956 versus prefix 94198 named units for cold build and dense exercise; subsequent snapshot construction reverses the ordering (Fenwick 8984 versus prefix 7564). Rational mode also reverses (90805 vs 505156; snapshot 34285 vs 14204). All full-domain arms emit the same 710 modeled magnitude-byte knot table and 128-byte slope-jump sequence on an implicit grid. Deriving jumps costs 16107 named operations and inversion 15747, separately from verification. The author explicitly suggests the finite-grid slope-jump conversion as an exchange format. Proposal: extend previous phase/cost descriptors with typed online-to-export transition, grid and boundary metadata, construction, inverse and check costs, and payload lifetime. This is a catalog lead, not an assertion that switching internal state is cheap or that compression of arbitrary signals is achieved.",
+  "assumptions": [
+    "Frozen N64 dense append trace, exact arithmetic, full integer knot table 0..65, implicit grid and original retarded-observer boundary convention.",
+    "Classical truncated power spline basis supplies relevant context: SAS/STAT documentation, https://support.sas.com/documentation/cdl/en/statug/65328/HTML/default/statug_introcom_sect022.htm ; not novelty evidence.",
+    "Compare phase-specific cost vectors before considering any switching costs; do not mix incompatible consumer contracts."
+  ],
+  "limitations": [
+    "Author checkpoint only; no L1 experiments or independent scientific assessment.",
+    "Modeled magnitude bytes omit grid metadata, JS/object and serialization overhead; 81.97% reduction is only the reported payload convention.",
+    "Some fixture and expected lookup reads enter meter; shared arithmetic helpers limit oracle independence. N64 point edits and N256 remain outstanding."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "92e0248d3c091fd940bb1080688377b1b3b411b3",
+      "path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f7df1c92d2854bc6657916e1e06f0c4fd821bd88",
+      "path": "ops/exchange/records/L1-ramp-capability-restriction-cost-nonmonotonicity-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "210f726c63f7714100b9bd2541a8ad1253febaae",
+      "path": "ops/exchange/records/L1-ramp-green-tail-mode-frontier-contract-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "16ea2f4cb2d78dc8e1d8ff9d3c2336ae99591ef3",
+      "path": "lab/factory/reviews/RH26-C1-R-be086608/W2-RH26-C1R-20261124T1425Z-v1/REPORT.md"
+    }
+  ],
+  "counterevidence": [
+    "Cheapest dense arm is not cheapest snapshot arm; switching is not measured and could erase the difference.",
+    "Restricted scalar cannot produce retrospective knot table; late-tail collision remains binding.",
+    "Compact output incurs transformation and checking cost; no physical compression or optimality claim."
+  ],
+  "requested_action": "Proposal only: at existing authorized RAMP synthesis or catalog opportunity, index representation conversions as directed phase-specific edges with explicit input/output domain, grid and boundary metadata, generation/inverse/check costs, and measured or unknown switching cost. Retain author lead and prior history-domain proposals, no additional investigation, graph change or queue dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await accepted RAMP result and independent disposition; only revisit for a concrete exchange consumer, with omitted metadata and switching cost explicit."
+}
