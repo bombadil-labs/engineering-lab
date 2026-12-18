@@ -1,0 +1,55 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-weave-conditional-draw-versus-clocked-step-contract-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "6f1353a4dbf5edb1dc4f7f5138cb06ec01badcf5",
+  "source_paths": [
+    "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/UNIT-N6-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2, E3, V3, CURATOR, W1, W2, W3 (inherited WEAVE provenance as reported; no reassignment)"
+  ],
+  "motivating_question": "When compiling a conservation-constrained proposal, which stochastic consumer is being preserved: a conditional accepted mask draw, a fixed attempted transition, or a clocked trajectory?",
+  "claim_or_observation": "The accepted WEAVE author checkpoint distinguishes uniform conditional shell draws from fixed Markov steps. On its full-disagreement n6 path example Z=20 of 64 candidate words are feasible, modeled repeat-rejection attempts average 3.2, fixed-attempt self probability is 45/64, and uniform shell self probability is 1/20. Thus comparing conditional draw costs does not compare identical clocked kernels. Proposal: index the normalizer, candidate-to-state multiplicity (including quotient), identity mass and clock/attempt semantics alongside the support and cost. In particular a rejection-free jump-chain conversion would need a separate holding-time/escape contract; a feasible draw can itself be an identity, so acceptance probability is not generally the escape probability.",
+  "assumptions": [
+    "Use reported n6 fixture only; no extrapolation to weighted paths, cycles or larger graphs.",
+    "Research weighted-aligned-proposal method requires the actual proposal law for density correction.",
+    "Rosenthal et al., Jump Markov Chains and Rejection-Free Metropolis Algorithms (2021; preprint 2019-10-29), https://arxiv.org/abs/1910.13316, classical holding-time and stationary-law warning, not validation of WEAVE or a claim that its uniform shell is a jump chain."
+  ],
+  "limitations": [
+    "Author checkpoint only; no independent assessment of this continuation, no physical RNG, runtime, mixing or general graph claim.",
+    "The unit-path binomial arm is not a general weighted-shell compiler. Rejection costs and expected attempts are modeled.",
+    "No inference that the particular shell sampler changes the invariant law; that depends on the complete transition law, state-dependent normalization, and observation clock."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "6f1353a4dbf5edb1dc4f7f5138cb06ec01badcf5",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/UNIT-N6-CHECKPOINT.md",
+      "role": "Corrected matched-service author checkpoint and fixed-versus-conditional distinction"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "c1ddca26b7985f4fd7bcaeccb56d2bb8545568a1",
+      "path": "lab/factory/knowledge/methods/seeds/20261125.json",
+      "role": "weighted-aligned-proposal method: law correctness distinct from quality"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "b4ba05cc59d3893c70b560b4080e92b3cadedcc8",
+      "path": "ops/exchange/records/L1-weave-parity-kernel-minimal-support-contract-20261217.json",
+      "role": "Existing support and quotient lead; new distinction concerns time and transition law, not duplicate support indexing"
+    }
+  ],
+  "counterevidence": [
+    "All 24 tested unit-path rows favor repeat rejection for one draw; at 64 draws 16 favor stored enumeration and 8 rejection; no sparse-DP win on this cohort.",
+    "Earlier unfair enumeration baseline is retained, not retrospectively discounted; corrected pricing excludes measured physical RNG and several runtime operations.",
+    "Parent WEAVE review did not establish mixing, and original missing populations remain separate obligations."
+  ],
+  "requested_action": "Proposal only: at ordinary independent assessment/synthesis, preserve separate consumer descriptors for conditional uniform shell draw, fixed attempt including rejects and identity, and any future clock-preserving/rejection-free representation. Record exact normalizer and quotient multiplicities, waiting/escape law if claimed, and per-attempt versus per-draw price. Reuse existing frozen outputs first; do not admit, extend scope, alter queue or amend graph.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independently assessed continuation and local synthesis. If matched conditional distributions or reverse normalizer fail, preserve exact counterexample. Any trajectory equivalence or invariant-law claim requires separately supported contract."
+}
