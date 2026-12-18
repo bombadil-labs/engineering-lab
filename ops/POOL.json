@@ -11111,6 +11111,16 @@
       "task_id": "WEAVE-energy-shell-rank",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T05:39:18.390608Z",
+      "id": "V2-complete-RAMP-r496-20261218",
+      "revision": 497,
+      "source_commit": "95687a7e8ed8a86bfb427a9388fea541f656387e",
+      "source_path": "ops/commands/V2-complete-RAMP-r496-20261218.json",
+      "task_id": "review:RAMP-retarded-index",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -21163,6 +21173,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-RAMP-r496-20261218": {
+      "command_blob": "99bd5227cedc1dc41239323812f3e012fc465222",
+      "fingerprint": "3938b1a0d94a9b13e4ef85f3612dfe7d53c34eb222af7e8dbf2c6b0b86bbf753",
+      "id": "V2-complete-RAMP-r496-20261218",
+      "recorded_at": "2026-12-18T05:39:18.390608Z",
+      "response": {
+        "result_commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
+        "status": "completed",
+        "task_id": "review:RAMP-retarded-index"
+      },
+      "revision": 497,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "95687a7e8ed8a86bfb427a9388fea541f656387e",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-SPAN-r415-20261217": {
       "command_blob": "814b763e7ada45e0aaae97b39656a635beafc27b",
       "fingerprint": "c5e72c485fdf93f7b9e5c7524800ced38b76100c681c481544e0e9c813f593ef",
@@ -22521,7 +22547,7 @@
       "worker": "V3"
     }
   },
-  "revision": 496,
+  "revision": 497,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -39805,8 +39831,26 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-RAMP-r489-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/RECONSTRUCTION.md",
+              "commit": "11a3ca8812b885c2823ca7b57aa34ba7d1e08f47"
+            }
+          ],
+          "claimed_at": "2026-12-18T04:37:32.166380Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T05:39:18.390608Z",
+          "expires_at": "2026-12-18T06:09:52.821565Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T04:39:52.821565Z",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T05:39:18.390608Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -39819,25 +39863,35 @@
       "generation": 1,
       "id": "review:RAMP-retarded-index",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-RAMP-r489-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/RECONSTRUCTION.md",
-            "commit": "11a3ca8812b885c2823ca7b57aa34ba7d1e08f47"
-          }
-        ],
-        "claimed_at": "2026-12-18T04:37:32.166380Z",
-        "expires_at": "2026-12-18T06:09:52.821565Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T04:39:52.821565Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "ramp",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T05:39:18.390608Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "V2",
+          "VISITOR-swarm-operator-b2f06c",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "N256 and incomplete rational arms unattempted; dense-N16 query outputs not saved, author code not re-executed, no independent full re-metering or physical storage/latency. Some pair accesses and instrumentation unpriced, expected-value reads mixed with consumer cost. Full inverse rejection only declarative; upper-N append guard absent on inspected scalar source. No universal cost, arbitrary-signal inverse, RH or algorithm novelty claim.",
+        "outcome": "scoped-independent-review-complete",
+        "report_path": "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md",
+        "result_path": "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/RESULT.json",
+        "retry_condition": "Separate admitted continuation for explicit input guards and stay-vs-convert workload comparison with common fully specified cost vectors, preserving unexecuted target debt.",
+        "summary": "Independent finite reconstruction followed by exact comparison of 4420 stored query outputs, 1056 recovered coefficients and 960 slope jumps; no discrepancy. All five count vectors and final partial ledger reconcile to declared 10M cap. Scope narrowed to completed N16/N64 inputs, stated meter and known finite grid; scalar contract and validation limits explicit.",
+        "verdict": "narrowed",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "7a922d1da033c9d1d6e1675ecd6a6fc48118b332",
@@ -39919,7 +39973,39 @@
         "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/RESULT.json"
       ],
       "target_task": "GLASS-root-free-chart"
+    },
+    {
+      "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "V2",
+        "VISITOR-swarm-operator-b2f06c",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T05:39:18.390608Z",
+      "generation": 0,
+      "id": "synthesis:review:RAMP-retarded-index",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "ramp",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
+      "target_paths": [
+        "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md",
+        "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/RESULT.json"
+      ],
+      "target_task": "review:RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T05:33:06.705003Z"
+  "updated_at": "2026-12-18T05:39:18.390608Z"
 }
