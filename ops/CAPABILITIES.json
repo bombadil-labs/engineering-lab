@@ -6267,5 +6267,69 @@
     "source_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
     "source_task": "synthesis:review:GLASS-root-free-chart",
     "substrate": "Exact finite fields F11, proposed simulation"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md",
+      "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12.json",
+      "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/cycle-n8.json",
+      "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12-powers-second.json"
+    ],
+    "dependencies": [
+      "Fixed D/K",
+      "Cycle product consistency",
+      "Integer weights",
+      "Explicit uniform rank bit rejection"
+    ],
+    "desired_capability": "Compile exact reversible aggregate-energy shell count/rank and select economical representation",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Sparse energy-key explosion",
+      "Parity omission",
+      "Global relabel mistaken for useful motion",
+      "Reversibility confused with mixing",
+      "Verification resource cost"
+    ],
+    "id": "WEAVE-energy-shell-rank",
+    "limitations": "Finite author comparison only; sampled rank coverage explicitly limited; modeled costs, not physical runtime or mixing.",
+    "observation_control": "Full energy enumeration and exhaustive ranks through N8; N12 partial sampled ranks and separate vertex count; unsupported graphs rejected",
+    "obstacles": [
+      "182 frozen population rows unexecuted",
+      "Independent review outstanding",
+      "Direct decoder unmeasured"
+    ],
+    "operations": [
+      "Exact count",
+      "Rank/unrank",
+      "Root lift",
+      "Cycle closure",
+      "Reverse proposal check",
+      "Price construction/exercise separately"
+    ],
+    "performance": "N12 unit path Z=924 vs 2; h64 B5503.19 vs A104583.19; N8 cycles no compiler wins; powers shell Z2 DP4095 entries",
+    "precision_resources": "Exact integer counts; named operation and ASCII payload models; 9,258,999/10M units",
+    "representations": [
+      "Explicit disagreement assignments",
+      "Sparse suffix energy/product DP",
+      "Equal-magnitude binomial rank compiler",
+      "Uniform candidate rejection",
+      "Geometric components; proposed unmeasured structural decoder"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Separate reversible proposal correctness from quality; finite pairwise consumer only.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5"
+      }
+    ],
+    "retry_conditions": [
+      "Independent scoped review, then separate admission for targeted decoder vs matched arms and diverse energy targets; no automatic continuation"
+    ],
+    "review_verdict": null,
+    "source_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+    "source_task": "WEAVE-energy-shell-rank",
+    "substrate": "Finite binary equal-temperature pair replicas, weighted induced paths/isolates or single simple cycle"
   }
 ]
