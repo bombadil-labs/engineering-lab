@@ -32,7 +32,7 @@ Require it to name the governing rule too and the ceiling drops to eight.
 | Program | Desired capability | First milestone |
 | --- | --- | --- |
 | [Babel](programs/babel/README.md) | Communicate across unfamiliar dynamics | Working finite decoder, awaiting independent review |
-| [Oscillator](programs/oscillator/README.md) | Predict through a lossy sensor | CPU prototype with two shortcut controls |
+| [Oscillator](programs/oscillator/README.md) | Predict through a lossy sensor | [Irreversible moves and observer certificates](programs/oscillator/ERASERS.md) |
 | [Proteus](programs/proteus/README.md) | Compile an operation into a physical process | Proposed oscillator simulation |
 | [Polis](programs/polis/README.md) | Keep a shared portfolio legitimate as preferences change | Proposed coalition checker |
 

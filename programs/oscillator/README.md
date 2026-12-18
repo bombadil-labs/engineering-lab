@@ -1,5 +1,7 @@
 # Oscillator · Non-neural JEPA-inspired latent prediction on a folded 12-ring
 
+See the [irreversible eraser follow-up](ERASERS.md) and [what pooled geometry loses](SENSORS.md).
+
 **Engineering Lab special order.** Neon 4 implemented the prototype. The director added the copy and inverse controls. This exploratory CPU simulation has no independent lab verdict. It tests a graph embedding followed by fitted action predictors on one small ring. It does not establish a solution to JEPA.
 
 ## What does a perfect prediction tell us?
