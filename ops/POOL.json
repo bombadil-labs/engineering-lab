@@ -6210,6 +6210,64 @@
       "source_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
       "source_task": "synthesis:review:RAMP-retarded-index",
       "substrate": "Exact rational pairs or common-denominator BigInt; known finite integer grid"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md",
+        "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/audit.cjs"
+      ],
+      "dependencies": [
+        "Separable reconstructed f",
+        "Shifted resultant nonzero for unique inverse",
+        "Identified compatible orientation algebra",
+        "Base descent and full recomputation"
+      ],
+      "desired_capability": "Root-free, witness-free guarded chart inverse and image validation with structured coefficient realization",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "9 singular but orientation-separated rows and 3 orientation collapses despite nonzero discriminant; singular source guard does not prove absence of another inverse.",
+        "6/16 original positives used original d or g rather than the whole witness-free interface; arbitrary candidate image not established.",
+        "332/432 split matrix entries change when bounded-representative reduction before differentiation is omitted."
+      ],
+      "id": "GLASS-structured-inverse-lead",
+      "limitations": "Synthesis, not new implementation or independent review. No new experiment executed. Prior 28/30 frozen F11 inputs; omitted characteristic-five, repeated-root and arbitrary-image controls, identity/storage and orientation acquisition remain. Original operation costs recorded and summed by V3, not independently metered, heterogeneous end-to-end validation. Structured inverse is an untested proposed derivation; no novelty, physical cost or general chart claim. V1/V2 eligibility preliminary, actual personal provenance required.",
+      "observation_control": "Same six candidate chart coordinates, same validation contract; genuine and mutated tuples",
+      "obstacles": [
+        "Structured recurrence not executed",
+        "Arbitrary-image validator not established",
+        "No matched dense/structured cost yet"
+      ],
+      "operations": [
+        "Extended Euclidean inversion",
+        "Companion recurrence",
+        "Exact residual",
+        "Chart-only image validation"
+      ],
+      "performance": "Prior reviewed finite prefix: 16/28 full rank, 9 singular separated, 3 collapsed; structured inverse cost unmeasured",
+      "precision_resources": "Prior named cost totals and preflight obstacle retained; separate bounded meter proposed",
+      "representations": [
+        "Dense Sylvester linear map",
+        "Companion quotient module",
+        "Degree-six shifted polynomial inverse",
+        "Identified orientation cover"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Inherited independently assessed spectral guard and root-free chart; proposed structured inverse specialization, not yet executed or reviewed.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+        }
+      ],
+      "retry_conditions": [
+        "Separate accepted investigation with frozen fixtures and matched service",
+        "Independent scoped review"
+      ],
+      "review_verdict": null,
+      "source_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
+      "source_task": "synthesis:review:GLASS-root-free-chart",
+      "substrate": "Exact finite fields F11, proposed simulation"
     }
   ],
   "events": [
@@ -11371,6 +11429,16 @@
       "source_path": "ops/commands/E3-claim-GLASS-synthesis-r515-20261218.json",
       "task_id": "synthesis:review:GLASS-root-free-chart",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-18T12:51:10.034960Z",
+      "id": "E3-complete-GLASS-synthesis-r516-20261218",
+      "revision": 517,
+      "source_commit": "888e6a41d4f1616bc6362cebe7a0a999d27f745d",
+      "source_path": "ops/commands/E3-complete-GLASS-synthesis-r516-20261218.json",
+      "task_id": "synthesis:review:GLASS-root-free-chart",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -18812,6 +18880,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-GLASS-synthesis-r516-20261218": {
+      "command_blob": "6ad17a26e0bb496dce033913c7a0244deb709948",
+      "fingerprint": "cefee877b1e72c9f9a10127997b30f17dea18ca97e4988f91083dd49411df423",
+      "id": "E3-complete-GLASS-synthesis-r516-20261218",
+      "recorded_at": "2026-12-18T12:51:10.034960Z",
+      "response": {
+        "result_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
+        "status": "completed",
+        "task_id": "synthesis:review:GLASS-root-free-chart"
+      },
+      "revision": 517,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "888e6a41d4f1616bc6362cebe7a0a999d27f745d",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-GRAFT-progressive-r357-20261216": {
       "command_blob": "0fcfac6c69181102532815e4def39264cb219a0c",
       "fingerprint": "55fae552a322e60a8aacb33fea30c0faee2dedffab1c07e9075184edb53e4eb2",
@@ -23422,7 +23506,7 @@
       "worker": "V3"
     }
   },
-  "revision": 516,
+  "revision": 517,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -41165,8 +41249,20 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-GLASS-synthesis-r515-20261218",
+          "claimed_at": "2026-12-18T12:47:25.868015Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T12:51:10.034960Z",
+          "expires_at": "2026-12-18T14:17:25.868015Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T12:47:25.868015Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T12:51:10.034960Z",
       "contributors": [
         "E1",
         "E3",
@@ -41179,19 +41275,89 @@
       "generation": 1,
       "id": "synthesis:review:GLASS-root-free-chart",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-GLASS-synthesis-r515-20261218",
-        "claimed_at": "2026-12-18T12:47:25.868015Z",
-        "expires_at": "2026-12-18T14:17:25.868015Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T12:47:25.868015Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T12:51:10.034960Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md",
+              "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/audit.cjs"
+            ],
+            "dependencies": [
+              "Separable reconstructed f",
+              "Shifted resultant nonzero for unique inverse",
+              "Identified compatible orientation algebra",
+              "Base descent and full recomputation"
+            ],
+            "desired_capability": "Root-free, witness-free guarded chart inverse and image validation with structured coefficient realization",
+            "failure_modes": [
+              "9 singular but orientation-separated rows and 3 orientation collapses despite nonzero discriminant; singular source guard does not prove absence of another inverse.",
+              "6/16 original positives used original d or g rather than the whole witness-free interface; arbitrary candidate image not established.",
+              "332/432 split matrix entries change when bounded-representative reduction before differentiation is omitted."
+            ],
+            "id": "GLASS-structured-inverse-lead",
+            "limitations": "Synthesis, not new implementation or independent review. No new experiment executed. Prior 28/30 frozen F11 inputs; omitted characteristic-five, repeated-root and arbitrary-image controls, identity/storage and orientation acquisition remain. Original operation costs recorded and summed by V3, not independently metered, heterogeneous end-to-end validation. Structured inverse is an untested proposed derivation; no novelty, physical cost or general chart claim. V1/V2 eligibility preliminary, actual personal provenance required.",
+            "observation_control": "Same six candidate chart coordinates, same validation contract; genuine and mutated tuples",
+            "obstacles": [
+              "Structured recurrence not executed",
+              "Arbitrary-image validator not established",
+              "No matched dense/structured cost yet"
+            ],
+            "operations": [
+              "Extended Euclidean inversion",
+              "Companion recurrence",
+              "Exact residual",
+              "Chart-only image validation"
+            ],
+            "performance": "Prior reviewed finite prefix: 16/28 full rank, 9 singular separated, 3 collapsed; structured inverse cost unmeasured",
+            "precision_resources": "Prior named cost totals and preflight obstacle retained; separate bounded meter proposed",
+            "representations": [
+              "Dense Sylvester linear map",
+              "Companion quotient module",
+              "Degree-six shifted polynomial inverse",
+              "Identified orientation cover"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Inherited independently assessed spectral guard and root-free chart; proposed structured inverse specialization, not yet executed or reviewed.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+              }
+            ],
+            "retry_conditions": [
+              "Separate accepted investigation with frozen fixtures and matched service",
+              "Independent scoped review"
+            ],
+            "substrate": "Exact finite fields F11, proposed simulation"
+          }
+        ],
+        "category": "exploration",
+        "commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
+        "contributors": [
+          "E1",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Prior reviewed coefficient-forward improvement survives, but common inverse/validation attenuate it; prioritize structural inverse plus image certification rather than another forward sweep. Preserve scope and all debts.",
+        "limitations": "Synthesis, not new implementation or independent review. No new experiment executed. Prior 28/30 frozen F11 inputs; omitted characteristic-five, repeated-root and arbitrary-image controls, identity/storage and orientation acquisition remain. Original operation costs recorded and summed by V3, not independently metered, heterogeneous end-to-end validation. Structured inverse is an untested proposed derivation; no novelty, physical cost or general chart claim. V1/V2 eligibility preliminary, actual personal provenance required.",
+        "outcome": "reviewed-prefix-synthesized-new-bounded-inverse",
+        "report_path": "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/RESULT.json",
+        "retry_condition": "",
+        "summary": "Reviewed finite-prefix GLASS evidence separates discriminant compatibility, orientation distinction, unique source Sylvester solve and actual image membership. Sixteen full-rank inverse checks, nine separated singular cases, three separable orientation collapses; only ten original end-to-end chart-only/witness-free rows. Next bounded experiment replaces a 36-dimensional dense inverse with a degree-six modular recurrence while enforcing identical full image validation.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf",
@@ -41200,7 +41366,37 @@
         "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/RESULT.json"
       ],
       "target_task": "review:GLASS-root-free-chart"
+    },
+    {
+      "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T12:51:10.034960Z",
+      "generation": 0,
+      "id": "GLASS-structured-image-inverse",
+      "kind": "investigation",
+      "owner": null,
+      "program": "glass",
+      "recovery": [],
+      "result": null,
+      "scope": "Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse and arbitrary-image validation instead of another tensor-forward sweep. Input is the six chart coordinates (c2,c3,b0,b1,b2,p) in identified compatible base or quadratic algebra, base field F11. Reconstruct c1=p^2+p-4c2-16c3; demand base descent, monic even g=z^6+c1*z^4+c2*z^2+c3, exact type/field/cover checks. No g, f, d, roots or hidden source witnesses passed into decoder. T=mult z in A=Fp[z]/g, U=T-I, e=1, phi(z^j)=b_(j/2) for j even, zero otherwise. Compare dense 36x36 Sylvester linear solve (reference), against recurrence B(z^j)=U^j*v+h_j, h_0=0, h_(j+1)=U*h_j+e*phi_j for j=0..5. For g=sum_{j=0}^6 g_j z^j, g_6=1, constraint sum g_j B(z^j)=0 implies g(U)*v=-sum g_j h_j. In the quotient g(U)=multiplication by g(z-1), so if gcd(g(z),g(z-1))=1 find v via polynomial extended Euclid and modular multiply, then assemble B columns. This is a proposed algebraic derivation; verify signs, recurrence, full linear residual on every admitted solution, rank/gcd agreement and B equality. On guard failure refuse unique-source-chart service in both arms; report exact rank via dense oracle when affordable, no universal no-inverse claim. Compute f via characteristic polynomial of B, check monic separability, forward recomputation of all chart coordinates using coefficient-native parent formula with reduction before differentiation, verify Pfaffian and compatible identified orientation algebra and d=Pf(Q)/(1+2p), d²=disc(f), branch equation and full input equality. Never assume squarefree, orientation separation or arbitrary chart validity. Compatible orientation is an explicitly typed base/degree-two etale object; malformed/missing identification, non-base symmetric coordinates and zero denominators must be rejected without coercion. For nonsplit candidates check reconstructed discriminant/cover compatibility by explicit identified algebra isomorphism or reject with exact contract; no supplied d or hidden f in decoder. A/B share forward validation, tariff, input; record optional guard-only C (gcd refusal, no decode) and direct coefficient+orientation storage as distinct services, not equal-input winners. Frozen population: use exact 28 immutable parent ledger rows in reviewer-listed order (FORWARD-PREFIX, CHART-PREFIX, DECODE-FIRST-PREFIX, SPLIT-SUFFIX-RESULTS, MIXED-PREFIX-RESULTS, MIXED-MIDDLE-RESULTS, MIXED-SUFFIX-RESULTS, NONSPLIT-PREFIX-RESULTS, NONSPLIT-FOURTH-RESULTS; reconcile overlapping partial phases by original family/row index and check exact input correspondence). Start first genuine full-rank split, mixed, and triple rows (both orientation signs), first separated singular split and collapsed mixed and triple rows, then remaining original 28 distinct rows in frozen family/index order as budget permits. Compare original f,d only in external oracle after decode; never pass them to arms. For first successful split and first successful nonsplit row generate one-at-a-time +1 mod 11 mutations of c2,c3,b0,b1,b2,p, recompute c1 from candidate p and c2,c3, no original g or d; include missing orientation algebra, malformed/non-base symmetric coordinate, p=-1/2 collapse, and wrong cover identification controls. Mutants that truly decode and forward-roundtrip are valid different images; do not demand rejection of every changed input. Use the reviewed mixed row 8 and triple rows 2,3 as hard negative orientation controls, preserve nine separated singular cases. Predeclare implementation and named operation counts per phase (gcd/inverse internals, coefficient shifts/reductions, all matrix visits, residual checks, characteristic polynomial, reconstruction and validation, input/cover handling; integer/field payload and peak simultaneous representations); conservative per-phase preflight derived from bounded loops and degree/field size, charge failed arms and all validation, no silent relaxation; no runtime or complete bit-cost claim. Independently validate dense reference on exact residual and external genuine row oracle. Distinguish unique linear solution from image membership. Stop at first unexplained mismatch, preserve exact row/branch/cursor, all parent omitted triple 5/6, characteristic-five, repeated-root, acquisition and storage debts remain separate; no factor/root oracle, char2, atlas, expanded field or paid compute. V1/V2 preliminary review candidates, V3 excluded as inherited material review contribution; actual overlap/aliases and exact adjudication screening required.",
+      "status": "ready",
+      "stop": "10,000,000 new precharged named logical operations, including failed arms, preflight, guard, oracle and validation; conservative 128 MiB serialized payload guard; stop on first unexplained discrepancy or unsafe next phase. No paid compute, new fields, relaxed old cap or physical timing claim.",
+      "success": "Exact agreement of dense and structured inverse on admitted positive rows (including chart-only input, both signs and external f,d oracle), matching guard refusals and explicit arbitrary-image roundtrip or rejection reasons. Compare named costs and payload for equal validation service; preserve first mismatch, unsupported contracts and stopped cursor. No general novelty or field-wide claim.",
+      "target_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
+      "target_paths": [
+        "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md",
+        "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-18T12:47:25.868015Z"
+  "updated_at": "2026-12-18T12:51:10.034960Z"
 }
