@@ -1,6 +1,6 @@
 # How large a group of outputs must an observer compare?
 
-**Director working result, pending independent review.** This note concerns exact verification cost from anonymous counts. It does not give a sensor routing plan.
+**Director working result.** This note concerns exact verification cost from anonymous counts. It does not give a sensor routing plan.
 
 An output is a tuple of sensor readings. The known tuples are distinct. We want to verify a proposed permutation of the outputs with noiseless probes, each comparing a single sensor at one input to the proposal. Assume all probes pass. Cost is the minimum number needed to rule out every other permutation. The input to the cost estimator is the number F(S) of sensors on which **all** outputs in S agree, for every nonempty subset S up to a given size. No sensor identity or other statistics are supplied.
 
@@ -34,7 +34,7 @@ In the odd system every output has a singleton class by selecting just its index
 
 In the even system every class has at least two outputs. Any certifying plan needs a first forced input, so at least one input requires two checks. At most one can be unchecked. Thus the cost is at least 4k.
 
-Two checks suffice to start. In one copy, intersect the classes for two selected pairs sharing only the first index. Now any pair class touching a removed point can force its remaining point with one check. Pair classes connect all points within each copy because all two-element subsets occur. They also connect copies via the two bit flips. Follow a spanning tree from the first point, omitting the last check. The cost is exactly 4k.
+Two checks suffice to start. In one copy, intersect the classes for two selected pairs sharing only the first index. Now any pair class touching a removed point can force its remaining point with one check. Pair classes connect all points within each copy because all two-element subsets occur. They also connect copies via the two bit flips. Root a spanning tree at the first point. Visit parents before children, using the edge to each parent to force its child. Omit the final check because only one destination remains. The cost is exactly 4k.
 
 For any r in the stated range, set k to the proposed threshold. The construction obeys the bound since 2^(k−3) ≤ r. The indistinguishable counts through k−1 therefore establish necessity.
 
@@ -50,3 +50,7 @@ For up to twelve outputs, `cost_from_counts` in [sensors.py](sensors.py) impleme
 python3 -m programs.oscillator.parity
 python3 -m unittest discover -s tests -p test_erasers.py
 ```
+
+## Review scope
+
+A separate Neon 4 agent examined the upper bound, elimination argument and matching lower bound at [9968db7](https://github.com/bombadil-labs/engineering-lab/commit/9968db7716ffbc10b9fba67a9eef5c7b7ab1b666) and found the proof valid under the stated assumptions. The director clarified class multiplicities and tree traversal afterward. This was a proof check only. It did not audit the software, establish novelty or confer formal lab admission.
