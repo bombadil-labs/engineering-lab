@@ -11131,6 +11131,16 @@
       "task_id": "review:GLASS-root-free-chart",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-18T05:48:21.960291Z",
+      "id": "E3-claim-RAMP-synthesis-r498-20261218",
+      "revision": 499,
+      "source_commit": "317267c3bb3938d2f28616eb25571340172113e0",
+      "source_path": "ops/commands/E3-claim-RAMP-synthesis-r498-20261218.json",
+      "task_id": "synthesis:review:RAMP-retarded-index",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -17634,6 +17644,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-RAMP-synthesis-r498-20261218": {
+      "command_blob": "b970a290187428a892256b6391e56faf63af78fc",
+      "fingerprint": "0f63b8389f6143c3ff0bb5c3dac4f449c788653277e9a0670e4f791fa8069f00",
+      "id": "E3-claim-RAMP-synthesis-r498-20261218",
+      "recorded_at": "2026-12-18T05:48:21.960291Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-RAMP-synthesis-r498-20261218",
+          "claimed_at": "2026-12-18T05:48:21.960291Z",
+          "expires_at": "2026-12-18T07:18:21.960291Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T05:48:21.960291Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:RAMP-retarded-index"
+      },
+      "revision": 499,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "317267c3bb3938d2f28616eb25571340172113e0",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-REED-magnitude-r412-20261217": {
       "command_blob": "5d3f92922267bc33aead38566c135ae90adcac63",
       "fingerprint": "69db0cfe08353178908b543cad731ea595ecb66b7c548777325c3168e73bc43a",
@@ -22580,7 +22613,7 @@
       "worker": "V3"
     }
   },
-  "revision": 498,
+  "revision": 499,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40028,15 +40061,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T05:39:18.390608Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:RAMP-retarded-index",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-RAMP-synthesis-r498-20261218",
+        "claimed_at": "2026-12-18T05:48:21.960291Z",
+        "expires_at": "2026-12-18T07:18:21.960291Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T05:48:21.960291Z",
+        "worker": "E3"
+      },
       "program": "ramp",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
@@ -40047,5 +40087,5 @@
       "target_task": "review:RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T05:47:42.115587Z"
+  "updated_at": "2026-12-18T05:48:21.960291Z"
 }
