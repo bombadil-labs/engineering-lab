@@ -11222,6 +11222,16 @@
       "task_id": "synthesis:review:RAMP-retarded-index",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-18T06:06:11.867777Z",
+      "id": "E1-claim-RAMP-switching-r501-20261218",
+      "revision": 502,
+      "source_commit": "ee2d06ab94fbe702aae98ae7c8d39e2b4e152c1f",
+      "source_path": "ops/commands/E1-claim-RAMP-switching-r501-20261218.json",
+      "task_id": "RAMP-capability-switching",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -12874,6 +12884,29 @@
       "revision": 361,
       "schema": "engineering-receipt-v1",
       "source_commit": "76be62914dde80f7d61e91c68ecd168fb55323a4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-RAMP-switching-r501-20261218": {
+      "command_blob": "27678d8f40b8dd6f673ecc9fb6d13fdb6f875c1f",
+      "fingerprint": "14934f9051d5255a3640ab3bcfee0755afffd2535771e20fdc3377dafab52314",
+      "id": "E1-claim-RAMP-switching-r501-20261218",
+      "recorded_at": "2026-12-18T06:06:11.867777Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-RAMP-switching-r501-20261218",
+          "claimed_at": "2026-12-18T06:06:11.867777Z",
+          "expires_at": "2026-12-18T07:36:11.867777Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T06:06:11.867777Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "RAMP-capability-switching"
+      },
+      "revision": 502,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ee2d06ab94fbe702aae98ae7c8d39e2b4e152c1f",
       "status": "accepted",
       "worker": "E1"
     },
@@ -22739,7 +22772,7 @@
       "worker": "V3"
     }
   },
-  "revision": 501,
+  "revision": 502,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40320,15 +40353,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T05:51:06.323395Z",
-      "generation": 0,
+      "generation": 1,
       "id": "RAMP-capability-switching",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-RAMP-switching-r501-20261218",
+        "claimed_at": "2026-12-18T06:06:11.867777Z",
+        "expires_at": "2026-12-18T07:36:11.867777Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T06:06:11.867777Z",
+        "worker": "E1"
+      },
       "program": "ramp",
       "recovery": [],
       "result": null,
       "scope": "Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers on 1..N, X nonnegative rational. For k=min(N,floor(X)), use R=X*sum_{n<=k} f(n)/n-sum_{n<=k} f(n). Full-service states: coefficient array/direct, paired prefix arrays, paired Fenwick arrays, no unpriced persistent coefficient sidecar. Use scaled D=lcm(1..N), BigInt, queries at integer or half-integer; all conversion edges recover f from source alone (prefix first differences; Fenwick inverse or differences of prefix reads), rebuild target, verify decoded full coefficient equality against separate oracle, charge acquisition, temporary source+target overlap and validation. Compare direct-to-prefix/Fenwick, prefix-to-Fenwick and reverse, self/stay zero transition. Explicit reject malformed indices (including N+1), noninteger increments, invalid X or denominator, wrong scale, malformed state and unsupported conversions without mutation. Separately implement two-moment state for X>=N with known-index point increment (f delta, not assignment without old value); reject historical query and reconstruct() via actual public API, no hidden coefficients; verify delta1-4delta2+3delta3 vs zero, same late moments but R(2)=1. This side control is not eligible in full-history optimization.\nFreeze N=16,64 in order, then N=128 only if budget; f(n)=((17*n+3)%11)-5. For each N start identical from zero-build of f, and compare sequences of four phases, each containing 32 operations: S static 32 queries X=(1+((53*t+9)%(2*N+2)))/2; E 16 point increments each followed by one query with same X rule; U 32 point increments; L 32 queries X=N+1. For edits i=1+((37*t+11)%N), delta=((13*t+7)%9)-4, t global event index 0..127 (advance on each operation; query immediately after each E edit uses its own event index). S,E,U,L orders: S-E-S-E, E-S-E-S, U-L-U-L, L-L-E-S, S-S-S-S, E-E-E-E. Compare always direct, prefix, Fenwick; offline shortest path over phase boundaries using measured state-specific stay/convert cost vectors (same logical f at boundary, verify exact equivalence); explicit enumerate all 3^4 paths for n16 first schedule as DP control; causal one-way direct-to-Fenwick rule: accumulate hypothetical direct-minus-Fenwick service cost from past events via separately charged cost estimator, switch at next boundary if cumulative excess >= measured conversion cost estimate from priced structural bound, never use future; alternatively no-switch if estimator unavailable, record obstacle. Offline uses future and is lower bound only for frozen phase-boundary states; separate planning/estimation costs and tariff from execution, compare to best fixed with identical cold construction and service. Compare two explicit tariffs: unweighted named operation count and sum of per-operation integer operand/output bit widths (not bit complexity); report vectors for arithmetic, gcd, compare, branch, index/read/write incl pair accesses, construction, conversion, oracle and verification, and retained/peak serialized integer payload, report any excluded overhead. Full independent direct rational oracle per query and decoded f at conversion/final boundaries. All inputs and rejection controls deterministic; verify failed operations leave state unchanged, no silent capability loss. No storage/runtimes beyond named model, no general optimality. Keep original N256, partial rational prefix, missing rational and dense-N16 weighted arms as separate unresolved debt. Prior source review and method are not validation of new economics. V1/V3 preliminary standing candidates outside inherited listed contributors, actual personal provenance and aliases must be checked before review. Prior art: multislope ski rental Lotker et al. SIAM J Discrete Math 26 (2012) doi:10.1137/100794018; analogy only, no imported guarantee or novelty claim.",
-      "status": "ready",
+      "status": "running",
       "stop": "10,000,000 new precharged named operations including failed arms, oracle, validation, planning and preflight; conservative 128 MiB serialized payload and 8192-bit integer cap before unsafe work; stop first unexplained mismatch or insufficient bound for next phase, retain exact cursor and partial costs. No paid compute, no scope expansion, no claim of complete accounting beyond declared meter.",
       "success": "Exact common full-service outputs and conversion roundtrips, explicit executable refusal for unsupported contracts, measured fixed vs phase-boundary offline and causal policies under both frozen tariffs or precise obstacle. Separate transition costs, planning, verification and lost-capability controls; preserve counterexamples, skipped arms and prior debt.",
       "target_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
@@ -40338,5 +40378,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T05:51:06.323395Z"
+  "updated_at": "2026-12-18T06:06:11.867777Z"
 }
