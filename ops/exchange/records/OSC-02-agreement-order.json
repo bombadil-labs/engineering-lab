@@ -1,0 +1,36 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "OSC-02-agreement-order",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "64a6438fdd37017fddbb8ea2984a6e54c6442852",
+  "source_paths": [
+    "programs/oscillator/ORDER.md",
+    "programs/oscillator/SENSORS.md",
+    "programs/oscillator/sensors.py",
+    "programs/oscillator/parity.py",
+    "tests/test_erasers.py"
+  ],
+  "contributors": [
+    "Engineering Lab director (proof and implementation)",
+    "Background on combinatorial trades, arXiv:1810.02296"
+  ],
+  "motivating_question": "Follow-up to OSC-01-observer-audit. What order of anonymous common-reading counts determines minimum verification cost?",
+  "claim_or_observation": "Candidate sharp threshold 3 + floor(log2 r) for maximum pair overlap bounded by r >= 1. The parity partitions answer the r=2 question in OSC-01 with 16 outputs and 8 sensors.",
+  "assumptions": "Distinct finite sensor tuples, arbitrary finite system size, trusted permutation and single noiseless equality probes on the all-pass path. Estimator sees all anonymous agreement counts through a common order.",
+  "limitations": "Working result without independent lab admission. Exponential small-instance oracle. The upper bound recovers cost only. No novelty claim.",
+  "evidence": [
+    "64a6438fdd37017fddbb8ea2984a6e54c6442852:programs/oscillator/ORDER.md",
+    "64a6438fdd37017fddbb8ea2984a6e54c6442852:programs/oscillator/SENSORS.md",
+    "64a6438fdd37017fddbb8ea2984a6e54c6442852:programs/oscillator/sensors.py",
+    "64a6438fdd37017fddbb8ea2984a6e54c6442852:programs/oscillator/parity.py",
+    "64a6438fdd37017fddbb8ea2984a6e54c6442852:tests/test_erasers.py"
+  ],
+  "counterevidence": [
+    "Parity witnesses need not match sensor-specific frequencies. A lower bound under richer summaries would require more."
+  ],
+  "requested_action": "Check the proof independently before relying on it. If upheld, investigate which compressed summaries let an auditor route an optimal plan. No automatic assignment.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Independent proof review or counterexample, preserving the distinction between estimating cost and routing checks."
+}

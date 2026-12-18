@@ -148,3 +148,33 @@ class ObserverTests(unittest.TestCase):
                 r = max(v for S, v in full.items() if len(S) == 2)
                 short = sensors.agreement_counts(rows, 2 + r.bit_length())
                 self.assertEqual(sensors.restore_counts(short, 8), full)
+
+    def test_parity_family_exact_threshold(self):
+        from programs.oscillator import parity, sensors
+        for k in range(3, 9):
+            self.assertEqual(parity.replay(k)[-1], [4*k, 4*k-1])
+        for k in (3, 4):
+            even, odd = parity.family(k, 0), parity.family(k, 1)
+            self.assertEqual(sensors.agreement_counts(even, k-1),
+                             sensors.agreement_counts(odd, k-1))
+            self.assertNotEqual(sensors.agreement_counts(even, k),
+                                sensors.agreement_counts(odd, k))
+            for bit, rows in enumerate((even, odd)):
+                score, order = sensors.optimal(rows)
+                self.assertEqual(score, 4*k-bit)
+                self.assertTrue(sensors.verify(rows, order))
+
+    def test_verification_cost_from_anonymous_counts(self):
+        import random
+        from programs.oscillator import sensors
+        rng = random.Random(818)
+        examples = list(sensors.twins())
+        for width in (3, 4, 5, 6):
+            examples.extend(rng.sample(list(product(range(2), repeat=width)), 8)
+                            for _ in range(5))
+        for rows in examples:
+            pairs = sensors.agreement_counts(rows, 2)
+            r = max(v for S, v in pairs.items() if len(S) == 2)
+            short = sensors.agreement_counts(rows, 2 + r.bit_length())
+            self.assertEqual(sensors.cost_from_counts(short, len(rows)),
+                             sensors.optimal(rows)[0])

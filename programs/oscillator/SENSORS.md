@@ -1,6 +1,8 @@
 # Same geometry, different cost of checking a prediction
 
-**Engineering Lab working result.** The setup is the [two-observer audit](AUDIT.md) with more sensors. This extension and the irreversible benchmark have local checks only.
+The [matching lower bound](ORDER.md) gives the exact agreement order for every positive overlap cap.
+
+**Engineering Lab working result.** The setup is the [two-observer audit](AUDIT.md) with more sensors. A separate agent checked the [general order proof](ORDER.md#review-scope). The 12-output example and irreversible benchmark have local checks only.
 
 Suppose a model assigns twelve packages to twelve destinations, each used once. A verifier can check one destination attribute for one package at a time. The question is how many successful checks certify the whole assignment. A known table lists each destination's attributes. We count checks on the all-pass path, with exact readings and no routing costs.
 
@@ -81,6 +83,6 @@ Recover the multiset of reading classes by descending size. For each S subtract 
 
 ### A smaller general upper bound
 
-For r ≥ 1 one can replace r+2 by **3 + floor(log₂ r)**. To see this, suppose two systems differ somewhere and take a smallest differing set S, of size k ≥ 3. Write δ for their nonzero difference in F(S). For each nonempty T ⊆ S count the classes whose intersection with S is exactly T. Inclusion-exclusion gives a difference of (−1)^(k−|T|) δ, since all proper-subset F values agree. Fix a pair in S. Of the supersets T of this pair, exactly 2^(k−3) have positive difference. These disjoint categories force at least that many classes containing the pair in the first system. Hence r ≥ 2^(k−3). This rules out a first difference above the stated order.
+For r ≥ 1 one can replace r+2 by **3 + floor(log₂ r)**. To see this, suppose two systems differ somewhere and take a smallest differing set S, of size k ≥ 3. Write δ for their nonzero difference in F(S). For each nonempty T ⊆ S count the classes whose intersection with S is exactly T. Inclusion-exclusion gives a difference of (−1)^(k−|T|) δ, since all proper-subset F values agree. Count classes with multiplicity, once for each sensor producing the class. Fix a pair P in S and write c(T) for the first system’s exact-intersection count. Each sensor constant on P contributes to exactly one such category containing P. Thus ∑_{P ⊆ T ⊆ S} c(T) = F(P) ≤ r. Of the supersets T of this pair, exactly 2^(k−3) have positive difference. These disjoint categories force at least that many classes containing the pair in the first system. Hence r ≥ 2^(k−3). This rules out a first difference above the stated order.
 
 There is also a constructive version. Compute missing counts in increasing order of set size. The unknown F(S) enters each exact-intersection count with coefficient +1 or −1. Each value must be an integer between zero and the smallest pair count on S. Test these candidates for nonnegative exact-intersection counts. Consistent data admit one, and the argument above excludes two for such large sets. [sensors.py](sensors.py) implements this small-instance reconstruction. Runtime still grows exponentially in the number of destinations.
