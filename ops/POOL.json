@@ -10946,6 +10946,16 @@
       "task_id": "review:RAMP-retarded-index",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-18T04:46:50.403398Z",
+      "id": "E3-claim-WEAVE-synthesis-r491-20261218",
+      "revision": 492,
+      "source_commit": "d4e3b3762dcd2c95f791d6ec8f836d09f741bf5f",
+      "source_path": "ops/commands/E3-claim-WEAVE-synthesis-r491-20261218.json",
+      "task_id": "synthesis:review:WEAVE-parity-exchange",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -17611,6 +17621,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-WEAVE-synthesis-r491-20261218": {
+      "command_blob": "702a30f558c5853b67cd0b7a1994b92621ee70ba",
+      "fingerprint": "1801c4487570f54f10c11e0e8712b3a192bcc0dabcba0e3b61347219e7d7b8f8",
+      "id": "E3-claim-WEAVE-synthesis-r491-20261218",
+      "recorded_at": "2026-12-18T04:46:50.403398Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-WEAVE-synthesis-r491-20261218",
+          "claimed_at": "2026-12-18T04:46:50.403398Z",
+          "expires_at": "2026-12-18T06:16:50.403398Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T04:46:50.403398Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:WEAVE-parity-exchange"
+      },
+      "revision": 492,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d4e3b3762dcd2c95f791d6ec8f836d09f741bf5f",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-ANVIL-synthesis-r298-20261216": {
       "command_blob": "8ad7ec8b1c0a24f37793b070377cf31ae296780e",
       "fingerprint": "e105d44233f5a3611a0f1805fb98afc1a534a6defc35e4c2e48a53a629e2d7bd",
@@ -22249,7 +22282,7 @@
       "worker": "V3"
     }
   },
-  "revision": 491,
+  "revision": 492,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -39345,15 +39378,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T00:50:18.958549Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:WEAVE-parity-exchange",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-WEAVE-synthesis-r491-20261218",
+        "claimed_at": "2026-12-18T04:46:50.403398Z",
+        "expires_at": "2026-12-18T06:16:50.403398Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T04:46:50.403398Z",
+        "worker": "E3"
+      },
       "program": "weave",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "759f37c83b5326e79bff8e891d386d30ba20b622",
@@ -39408,5 +39448,5 @@
       "target_task": "RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T04:39:52.821565Z"
+  "updated_at": "2026-12-18T04:46:50.403398Z"
 }
