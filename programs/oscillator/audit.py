@@ -29,6 +29,7 @@ def all_probes(cells):
 
 def minimum_plan(cells):
     """Build a minimum certificate using a tree in each support component."""
+    cells = set(cells)
     stars = incidence(cells)
     plan = all_probes(cells)
     seen = set()
@@ -57,6 +58,7 @@ def minimum_plan(cells):
 
 def alternative(cells, plan):
     """Return a concrete undetectable reassignment (changed cells only), or None."""
+    cells, plan = set(cells), set(plan)
     if not plan <= all_probes(cells):
         raise ValueError("probe outside support")
     links = {}
@@ -93,7 +95,7 @@ def alternative(cells, plan):
 
 def exact_minima(cells):
     """Independent oracle for tiny supports via exhaustive hidden permutations."""
-    cells = sorted(cells)
+    cells = sorted(set(cells))
     probes = sorted(all_probes(cells))
     # Mask marks probes that detect this permutation. A valid plan hits all masks.
     masks = set()
@@ -124,6 +126,8 @@ def square_survey(m):
 
 
 if __name__ == "__main__":
+    for r, c in ((2, 2), (2, 3), (3, 3)):
+        print(r, c, "permutation oracle (minimum, count)", exact_minima(product(range(r), range(c))))
     for side in (2, 3, 4):
         support = set(product(range(side), repeat=2))
         print(side, "checks", len(minimum_plan(support)), "successful local plans / total",

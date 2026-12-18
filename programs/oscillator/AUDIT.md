@@ -37,3 +37,7 @@ The direct permutation oracle in [audit.py](audit.py) gives 12 optimal plans on 
 ## Boundaries
 
 The pair labels must jointly identify the outputs. The support, proposed bijection and global one-to-one promise are trusted. With unrestricted many-to-one maps on a full square of side at least two, every omitted probe permits changing that one coordinate alone. Every check is then necessary. The argument concerns exact noiseless observations with no cost for routing, communication or obtaining the proposal.
+
+## Verification record
+
+A separate Neon 4 reviewer checked the proof and implementation at [10027e9](https://github.com/bombadil-labs/engineering-lab/commit/10027e938b692726aeb4cc4a2610b3c5a6bfbcff), including sparse disconnected supports. The reviewer found no mathematical counterexample and flagged duplicate inputs, container handling and incomplete CLI coverage. The director normalized inputs and added direct oracle runs. Replay with `python3 -m programs.oscillator.audit` at the repository root. This technical review predates the fixes and excludes the [additional sensors](SENSORS.md) and [eraser experiment](ERASERS.md).
