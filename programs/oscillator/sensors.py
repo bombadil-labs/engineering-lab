@@ -20,8 +20,8 @@ def optimal(rows):
         raise ValueError("need distinct sensor tuples of equal length")
     n = len(rows)
     width = len(rows[0])
-    if n > 18 or width > 6:
-        raise ValueError("exhaustive oracle for at most 18 outputs and 6 sensors")
+    if n > 18 or width > 8:
+        raise ValueError("exhaustive oracle for at most 18 outputs and 8 sensors")
     options = []
     for x in rows:
         choices = []

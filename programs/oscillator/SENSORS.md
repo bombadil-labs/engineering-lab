@@ -1,5 +1,7 @@
 # Same geometry, different cost of checking a prediction
 
+The [matching lower bound](ORDER.md) gives the exact agreement order for every positive overlap cap.
+
 **Engineering Lab working result.** The setup is the [two-observer audit](AUDIT.md) with more sensors. This extension and the irreversible benchmark have local checks only.
 
 Suppose a model assigns twelve packages to twelve destinations, each used once. A verifier can check one destination attribute for one package at a time. The question is how many successful checks certify the whole assignment. A known table lists each destination's attributes. We count checks on the all-pass path, with exact readings and no routing costs.

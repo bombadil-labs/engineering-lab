@@ -148,3 +148,18 @@ class ObserverTests(unittest.TestCase):
                 r = max(v for S, v in full.items() if len(S) == 2)
                 short = sensors.agreement_counts(rows, 2 + r.bit_length())
                 self.assertEqual(sensors.restore_counts(short, 8), full)
+
+    def test_parity_family_exact_threshold(self):
+        from programs.oscillator import parity, sensors
+        for k in range(3, 9):
+            self.assertEqual(parity.replay(k)[-1], [4*k, 4*k-1])
+        for k in (3, 4):
+            even, odd = parity.family(k, 0), parity.family(k, 1)
+            self.assertEqual(sensors.agreement_counts(even, k-1),
+                             sensors.agreement_counts(odd, k-1))
+            self.assertNotEqual(sensors.agreement_counts(even, k),
+                                sensors.agreement_counts(odd, k))
+            for bit, rows in enumerate((even, odd)):
+                score, order = sensors.optimal(rows)
+                self.assertEqual(score, 4*k-bit)
+                self.assertTrue(sensors.verify(rows, order))
