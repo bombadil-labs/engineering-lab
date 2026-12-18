@@ -1,0 +1,59 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-costly-counterfactual-feedback-contract-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "83e9e8673be6e813cee63a205de558d4a563aa45",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1, E2, E3, V2, CURATOR, VISITOR-swarm-operator-b2f06c, W1, W2, W3 (source lineage retained)"
+  ],
+  "motivating_question": "What counterfactual cost information is available from each active representation without constructing and maintaining another representation, and when is acquiring additional feedback worth paying for? Extend the earlier offline planning and cost-predictor descriptors to causal information availability.",
+  "claim_or_observation": "Accepted author checkpoint r510 reports a causal direct-to-Fenwick threshold policy on the first frozen N16 S-E-S-E schedule. Both tariffs switch at first boundary after past service excess of 1260 named units / 36192 width, with exact conversion quote 438 / 5529. Actual route costs 28859 units and 469184 width before estimator, compared with best fixed prefix 26852 and 430137. Including respective estimator charges 3186 and 59565 gives 32045 and 528749. Width-driven route beats fixed direct before estimator (469184 vs 483814) but loses after estimator. A priced shadow state and a discarded exact conversion probe are not free observations. Distinguish a directed feedback edge (what cost information can be obtained, at what time and price, with what uncertainty and retained state) from a conversion edge (what can be executed, with what semantic guard and cost). A forecast of a cheaper route need not be sufficient evidence to switch under the full validation-inclusive contract.",
+  "assumptions": [
+    "Same frozen N16 full-domain consumer, identical required checks, causal decision reads only accumulated past information; outer generation knows frozen schedule.",
+    "Source deliberately prohibits reusing shadow as actual representation and separately charges a discarded quote; prospective reuse changes the contract and must not be credited to current results.",
+    "Public precedent: Reyzin, Saha and Wu, Expert Advice with Costly Observations, UAI 2026, https://proceedings.mlr.press/v337/reyzin26a.html; Rangi and Franceschetti, Online learning with feedback graphs and switching costs, AISTATS 2019, https://proceedings.mlr.press/v89/rangi19a.html. Analogies only: state-dependent conversion and validation, availability and feedback costs differ from those models."
+  ],
+  "limitations": [
+    "Author checkpoint, not independent review or a new L1 computation. One schedule, both tariffs agree on switch, no universal online guarantee.",
+    "Route totals omit common generation/preflight/driver charges; comprehensive heap and primitive metering not established. Offline winning-route replay remains outstanding.",
+    "Exact structural unit quote was checked through a priced dry run; no cheap width estimator, calibrated feedback predictor, or amortized feedback cost demonstrated."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "83e9e8673be6e813cee63a205de558d4a563aa45",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3016ad1d9f375259eeb9f52f5db77083df9845cd",
+      "path": "ops/exchange/records/L1-ramp-verification-dependent-route-headroom-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3016ad1d9f375259eeb9f52f5db77083df9845cd",
+      "path": "ops/exchange/records/L1-reed-span-cost-predictor-sufficiency-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "role": "Existing summary-collision descriptor via prior pinned REED/SPAN transfer; potential test of adequacy of cost-feedback summary, not a newly checked graph claim"
+    }
+  ],
+  "counterevidence": [
+    "Even free estimator accounting would leave this causal route worse than the best fixed route under both tariffs.",
+    "The width route saves against direct before estimator but not after; the unit route loses even against direct before estimator.",
+    "Do not generalize this deliberately expensive exact shadow to all causal policies. WEAVE's new n8 positive crossover (deb6cdfac60e87d36fa1113efa6fac95e482345f, PATH-N8-CHECKPOINT.md) separately shows workload-sensitive selection can have headroom; no shared cost scale."
+  ],
+  "requested_action": "Proposal only: at existing RAMP assessment/synthesis, retain causal feedback availability, cost, delay, state lifetime, uncertainty and permitted reuse as a separate descriptor linked to conversion and validation edges. Distinguish observational sufficiency for selecting a route from exact price reconstruction, and compare feedback acquisition against best-fixed headroom rather than the starting arm alone. Use frozen comparisons; no new experiment, scope change, graph amendment, queue dependency or admission.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await remaining frozen causal comparisons, offline replay and independent assessment. Any cheaper estimator or reuse of shadow/quote must have separately authorized matched-service evidence; do not infer performance guarantees from cited models."
+}
