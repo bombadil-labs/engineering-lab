@@ -10780,6 +10780,16 @@
       "task_id": "review:WEAVE-parity-exchange",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-18T01:10:13.624035Z",
+      "id": "E1-checkpoint-GLASS-mixed-prefix-r481-20261218",
+      "revision": 482,
+      "source_commit": "0658bd0ee8e7efdaea68a55539d0aa9c8ef58f34",
+      "source_path": "ops/commands/E1-checkpoint-GLASS-mixed-prefix-r481-20261218.json",
+      "task_id": "GLASS-root-free-chart",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -10950,6 +10960,51 @@
       "revision": 462,
       "schema": "engineering-receipt-v1",
       "source_commit": "8f73fbe9825df51989b559bbeece74a7c95fb044",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-GLASS-mixed-prefix-r481-20261218": {
+      "command_blob": "0e84a85dd401e90899112b19863d2bd6a1871fdc",
+      "fingerprint": "8ca424ad3886efeeaf4df31ac1f4b95ae228824166db3adb0457c22b19ca9d9f",
+      "id": "E1-checkpoint-GLASS-mixed-prefix-r481-20261218",
+      "recorded_at": "2026-12-18T01:10:13.624035Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-GLASS-r460-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/FORWARD-PREFIX-CHECKPOINT.md",
+              "commit": "c0294b31874fe336f4e326a9c983539f8bc8320a"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX-CHECKPOINT.md",
+              "commit": "91038b7692f79192e9ffb363872324f78dbeaedb"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-CHECKPOINT.md",
+              "commit": "bcafb4c49a242446c5e4391c9d9af49da9620ac2"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/SPLIT-SUFFIX-CHECKPOINT.md",
+              "commit": "a40048d06d3ec02e8ed5e6be84a93b27b45934b4"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-PREFIX-CHECKPOINT.md",
+              "commit": "2e760b502e97cba08c136b0cf741f6c17bfe15ae"
+            }
+          ],
+          "claimed_at": "2026-12-17T21:08:10.596862Z",
+          "expires_at": "2026-12-18T02:40:13.624035Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T01:10:13.624035Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "GLASS-root-free-chart"
+      },
+      "revision": 482,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0658bd0ee8e7efdaea68a55539d0aa9c8ef58f34",
       "status": "accepted",
       "worker": "E1"
     },
@@ -21700,7 +21755,7 @@
       "worker": "V3"
     }
   },
-  "revision": 481,
+  "revision": 482,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38152,12 +38207,16 @@
           {
             "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/SPLIT-SUFFIX-CHECKPOINT.md",
             "commit": "a40048d06d3ec02e8ed5e6be84a93b27b45934b4"
+          },
+          {
+            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-PREFIX-CHECKPOINT.md",
+            "commit": "2e760b502e97cba08c136b0cf741f6c17bfe15ae"
           }
         ],
         "claimed_at": "2026-12-17T21:08:10.596862Z",
-        "expires_at": "2026-12-18T01:34:22.307893Z",
+        "expires_at": "2026-12-18T02:40:13.624035Z",
         "generation": 1,
-        "progress_at": "2026-12-18T00:04:22.307893Z",
+        "progress_at": "2026-12-18T01:10:13.624035Z",
         "worker": "E1"
       },
       "program": "glass",
@@ -38698,5 +38757,5 @@
       "target_task": "review:WEAVE-parity-exchange"
     }
   ],
-  "updated_at": "2026-12-18T00:50:18.958549Z"
+  "updated_at": "2026-12-18T01:10:13.624035Z"
 }
