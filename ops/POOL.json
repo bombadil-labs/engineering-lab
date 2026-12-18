@@ -6149,6 +6149,67 @@
       "source_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
       "source_task": "GLASS-root-free-chart",
       "substrate": "Separable monic sextics over F11 with supplied compatible orientation algebra"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+        "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md",
+        "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/REPORT.md"
+      ],
+      "dependencies": [
+        "Known finite support",
+        "Exact arithmetic",
+        "Directional observer contract",
+        "Explicit scale precondition"
+      ],
+      "desired_capability": "Retain and exercise exact retarded finite arithmetic observation under explicit forward versus historical contract",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Late-tail collision",
+        "Unpriced conversion",
+        "Unpriced pair reads",
+        "Absent upper-N guard",
+        "Offline foresight treated as online"
+      ],
+      "id": "RAMP-retarded-observer-contract",
+      "limitations": "Synthesis only, no new experiment or independent verdict. Prior N256, incomplete rational and missing dense-N16 arms remain; author replay and comprehensive meter not independently verified; payload model only. Two-moment inverse refusal declarative and upper N guard absent in original; known-index increments possible for future-only contract. No RH, novelty, universal competitive guarantee or physical performance claim.",
+      "observation_control": "N16/N64 reviewed completed cohorts; future-only two moments lack historical inverse; new guard and switching policy unexecuted",
+      "obstacles": [
+        "Incomplete rational arms and N256",
+        "Unverified transition economics and executable guards"
+      ],
+      "operations": [
+        "Exact query",
+        "Point increment",
+        "Known-grid inverse",
+        "Prospective priced conversion and capability-aware dispatch"
+      ],
+      "performance": "4420 stored query outputs, 1056 coefficients, 960 slopes matched independently; N64 scaled Fenwick 53270 vs prefix 199099 vs direct 226803 declared units, modeled payload 1454 vs 77 direct; review narrowed tariff",
+      "precision_resources": "Prior 10M declared units reconciled; no physical benchmark or new experiment",
+      "representations": [
+        "Direct coefficient array",
+        "Paired prefix",
+        "Paired Fenwick",
+        "Two moments",
+        "Knot table",
+        "Slope jumps"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Full retarded range and lossy late restriction; retain directional contracts, not evidence of new engineering economics.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d"
+        }
+      ],
+      "retry_conditions": [
+        "Separate admission and independent review of RAMP-capability-switching"
+      ],
+      "review_verdict": null,
+      "source_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
+      "source_task": "synthesis:review:RAMP-retarded-index",
+      "substrate": "Exact rational pairs or common-denominator BigInt; known finite integer grid"
     }
   ],
   "events": [
@@ -11151,6 +11212,16 @@
       "task_id": "review:GLASS-root-free-chart",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-18T05:51:06.323395Z",
+      "id": "E3-complete-RAMP-synthesis-r500-20261218",
+      "revision": 501,
+      "source_commit": "dd3250cbea10cb9dc41205e3f7ca56e13e1676b5",
+      "source_path": "ops/commands/E3-complete-RAMP-synthesis-r500-20261218.json",
+      "task_id": "synthesis:review:RAMP-retarded-index",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -18310,6 +18381,22 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-complete-RAMP-synthesis-r500-20261218": {
+      "command_blob": "7b8260cd9942df045df089e339db80a8f7737210",
+      "fingerprint": "fc73e22ed4ca98e7097c575818437b4b8ac27b068b32053842a3f5021dbad659",
+      "id": "E3-complete-RAMP-synthesis-r500-20261218",
+      "recorded_at": "2026-12-18T05:51:06.323395Z",
+      "response": {
+        "result_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
+        "status": "completed",
+        "task_id": "synthesis:review:RAMP-retarded-index"
+      },
+      "revision": 501,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dd3250cbea10cb9dc41205e3f7ca56e13e1676b5",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-REED-magnitude-r416-20261217": {
       "command_blob": "c2a0e990adc3138ad3389f824c7d9764a8da028d",
       "fingerprint": "ce79e6ccd57a6a5617df3860a9ab6d5f98f8966c93a3e62b74a369857fb57f83",
@@ -22652,7 +22739,7 @@
       "worker": "V3"
     }
   },
-  "revision": 500,
+  "revision": 501,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40094,8 +40181,20 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-RAMP-synthesis-r498-20261218",
+          "claimed_at": "2026-12-18T05:48:21.960291Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T05:51:06.323395Z",
+          "expires_at": "2026-12-18T07:18:21.960291Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T05:48:21.960291Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T05:51:06.323395Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -40109,19 +40208,94 @@
       "generation": 1,
       "id": "synthesis:review:RAMP-retarded-index",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-RAMP-synthesis-r498-20261218",
-        "claimed_at": "2026-12-18T05:48:21.960291Z",
-        "expires_at": "2026-12-18T07:18:21.960291Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T05:48:21.960291Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "ramp",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T05:51:06.323395Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+              "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md",
+              "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/REPORT.md"
+            ],
+            "dependencies": [
+              "Known finite support",
+              "Exact arithmetic",
+              "Directional observer contract",
+              "Explicit scale precondition"
+            ],
+            "desired_capability": "Retain and exercise exact retarded finite arithmetic observation under explicit forward versus historical contract",
+            "failure_modes": [
+              "Late-tail collision",
+              "Unpriced conversion",
+              "Unpriced pair reads",
+              "Absent upper-N guard",
+              "Offline foresight treated as online"
+            ],
+            "id": "RAMP-retarded-observer-contract",
+            "limitations": "Synthesis only, no new experiment or independent verdict. Prior N256, incomplete rational and missing dense-N16 arms remain; author replay and comprehensive meter not independently verified; payload model only. Two-moment inverse refusal declarative and upper N guard absent in original; known-index increments possible for future-only contract. No RH, novelty, universal competitive guarantee or physical performance claim.",
+            "observation_control": "N16/N64 reviewed completed cohorts; future-only two moments lack historical inverse; new guard and switching policy unexecuted",
+            "obstacles": [
+              "Incomplete rational arms and N256",
+              "Unverified transition economics and executable guards"
+            ],
+            "operations": [
+              "Exact query",
+              "Point increment",
+              "Known-grid inverse",
+              "Prospective priced conversion and capability-aware dispatch"
+            ],
+            "performance": "4420 stored query outputs, 1056 coefficients, 960 slopes matched independently; N64 scaled Fenwick 53270 vs prefix 199099 vs direct 226803 declared units, modeled payload 1454 vs 77 direct; review narrowed tariff",
+            "precision_resources": "Prior 10M declared units reconciled; no physical benchmark or new experiment",
+            "representations": [
+              "Direct coefficient array",
+              "Paired prefix",
+              "Paired Fenwick",
+              "Two moments",
+              "Knot table",
+              "Slope jumps"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Full retarded range and lossy late restriction; retain directional contracts, not evidence of new engineering economics.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d"
+              }
+            ],
+            "retry_conditions": [
+              "Separate admission and independent review of RAMP-capability-switching"
+            ],
+            "substrate": "Exact rational pairs or common-denominator BigInt; known finite integer grid"
+          }
+        ],
+        "category": "exploration",
+        "commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V2",
+          "VISITOR-swarm-operator-b2f06c",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "The narrowed finite agreement justifies testing phase-dependent conversion rather than extending the old incomplete population or choosing an unconditional Fenwick winner. Two noninherited standing reviewers remain preliminary candidates.",
+        "limitations": "Synthesis only, no new experiment or independent verdict. Prior N256, incomplete rational and missing dense-N16 arms remain; author replay and comprehensive meter not independently verified; payload model only. Two-moment inverse refusal declarative and upper N guard absent in original; known-index increments possible for future-only contract. No RH, novelty, universal competitive guarantee or physical performance claim.",
+        "outcome": "reviewed-narrowed-contract-switching-continuation",
+        "report_path": "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/RESULT.json",
+        "retry_condition": "",
+        "summary": "V2 narrowed RAMP: 4420 stored query outputs, 1056 recovered coefficients and 960 slopes match; five ledgers reconcile 10M declared units. Freeze contract-guarded representation switching with matched fixed/offline/causal comparisons, not universal cheaper representation.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
@@ -40130,7 +40304,39 @@
         "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/RESULT.json"
       ],
       "target_task": "review:RAMP-retarded-index"
+    },
+    {
+      "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V2",
+        "VISITOR-swarm-operator-b2f06c",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T05:51:06.323395Z",
+      "generation": 0,
+      "id": "RAMP-capability-switching",
+      "kind": "investigation",
+      "owner": null,
+      "program": "ramp",
+      "recovery": [],
+      "result": null,
+      "scope": "Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers on 1..N, X nonnegative rational. For k=min(N,floor(X)), use R=X*sum_{n<=k} f(n)/n-sum_{n<=k} f(n). Full-service states: coefficient array/direct, paired prefix arrays, paired Fenwick arrays, no unpriced persistent coefficient sidecar. Use scaled D=lcm(1..N), BigInt, queries at integer or half-integer; all conversion edges recover f from source alone (prefix first differences; Fenwick inverse or differences of prefix reads), rebuild target, verify decoded full coefficient equality against separate oracle, charge acquisition, temporary source+target overlap and validation. Compare direct-to-prefix/Fenwick, prefix-to-Fenwick and reverse, self/stay zero transition. Explicit reject malformed indices (including N+1), noninteger increments, invalid X or denominator, wrong scale, malformed state and unsupported conversions without mutation. Separately implement two-moment state for X>=N with known-index point increment (f delta, not assignment without old value); reject historical query and reconstruct() via actual public API, no hidden coefficients; verify delta1-4delta2+3delta3 vs zero, same late moments but R(2)=1. This side control is not eligible in full-history optimization.\nFreeze N=16,64 in order, then N=128 only if budget; f(n)=((17*n+3)%11)-5. For each N start identical from zero-build of f, and compare sequences of four phases, each containing 32 operations: S static 32 queries X=(1+((53*t+9)%(2*N+2)))/2; E 16 point increments each followed by one query with same X rule; U 32 point increments; L 32 queries X=N+1. For edits i=1+((37*t+11)%N), delta=((13*t+7)%9)-4, t global event index 0..127 (advance on each operation; query immediately after each E edit uses its own event index). S,E,U,L orders: S-E-S-E, E-S-E-S, U-L-U-L, L-L-E-S, S-S-S-S, E-E-E-E. Compare always direct, prefix, Fenwick; offline shortest path over phase boundaries using measured state-specific stay/convert cost vectors (same logical f at boundary, verify exact equivalence); explicit enumerate all 3^4 paths for n16 first schedule as DP control; causal one-way direct-to-Fenwick rule: accumulate hypothetical direct-minus-Fenwick service cost from past events via separately charged cost estimator, switch at next boundary if cumulative excess >= measured conversion cost estimate from priced structural bound, never use future; alternatively no-switch if estimator unavailable, record obstacle. Offline uses future and is lower bound only for frozen phase-boundary states; separate planning/estimation costs and tariff from execution, compare to best fixed with identical cold construction and service. Compare two explicit tariffs: unweighted named operation count and sum of per-operation integer operand/output bit widths (not bit complexity); report vectors for arithmetic, gcd, compare, branch, index/read/write incl pair accesses, construction, conversion, oracle and verification, and retained/peak serialized integer payload, report any excluded overhead. Full independent direct rational oracle per query and decoded f at conversion/final boundaries. All inputs and rejection controls deterministic; verify failed operations leave state unchanged, no silent capability loss. No storage/runtimes beyond named model, no general optimality. Keep original N256, partial rational prefix, missing rational and dense-N16 weighted arms as separate unresolved debt. Prior source review and method are not validation of new economics. V1/V3 preliminary standing candidates outside inherited listed contributors, actual personal provenance and aliases must be checked before review. Prior art: multislope ski rental Lotker et al. SIAM J Discrete Math 26 (2012) doi:10.1137/100794018; analogy only, no imported guarantee or novelty claim.",
+      "status": "ready",
+      "stop": "10,000,000 new precharged named operations including failed arms, oracle, validation, planning and preflight; conservative 128 MiB serialized payload and 8192-bit integer cap before unsafe work; stop first unexplained mismatch or insufficient bound for next phase, retain exact cursor and partial costs. No paid compute, no scope expansion, no claim of complete accounting beyond declared meter.",
+      "success": "Exact common full-service outputs and conversion roundtrips, explicit executable refusal for unsupported contracts, measured fixed vs phase-boundary offline and causal policies under both frozen tariffs or precise obstacle. Separate transition costs, planning, verification and lost-capability controls; preserve counterexamples, skipped arms and prior debt.",
+      "target_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
+      "target_paths": [
+        "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/REPORT.md",
+        "ops/runs/synthesis:review:RAMP-retarded-index/E3-RAMP-synthesis-r498-20261218/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-18T05:49:07.834142Z"
+  "updated_at": "2026-12-18T05:51:06.323395Z"
 }
