@@ -1,0 +1,63 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-policy-reachability-versus-price-headroom-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "5e57d23da3ba3f880c1230f44337c4a5f3bea974",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/THIRD-SCHEDULE-CAUSAL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1, E2, E3, V2, CURATOR, VISITOR-swarm-operator-b2f06c, W1, W2, W3 (retained source lineage)"
+  ],
+  "motivating_question": "Before investing in cheaper price feedback or optimizing a selector, can an authorized catalog consumer distinguish economic headroom in the full representation graph from headroom within the policy's actually reachable trajectory language?",
+  "claim_or_observation": "Third frozen N16 ULUL schedule: author-reported offline D-P-D-P costs 33837 named units plus 440 preparation/planning =34277 versus hindsight best-fixed Fenwick 36577; width 665381+7798=673179 versus 726102. This reverses the first two workloads' failure to cover planning costs conditional on an available matrix. The unchanged one-way D-to-F causal policy executes D-D-F-F under both tariffs; before estimator 37716/764922, with estimator 42607/850578, above best fixed under both. Prefix and return edges are unavailable by policy design, so the winning modeled trajectory is structurally outside that policy's language; cheaper observations alone cannot make it express that trajectory. Distinguish admissible representation transition graph, policy-restricted transition graph, information timing and price uncertainty. At an existing synthesis consider the modeled hindsight optimum over the restricted policy's allowable routes as a diagnostic bridge between unrestricted offline and realized causal comparisons (not computed here). It would separate restriction headroom from selection/information losses, conditional on a common cost ledger. PAIRGAP26's reviewed separation of observation laws and recovery targets is a conceptual reminder that increased reach in one dimension does not necessarily supply the missing capability; not a theorem about RAMP selection.",
+  "assumptions": [
+    "Same frozen consumer, tariff and required validation contract across comparisons; restrict policy graph without weakening service.",
+    "Offline costs are conditional on supplied matrix; planning charged but matrix acquisition excluded. Best fixed is hindsight-selected at zero selection charge.",
+    "A restricted route optimum would need identical conversion, cold, verification and terminal-state terms; accounting of feedback and planning must stay explicit."
+  ],
+  "limitations": [
+    "Author checkpoint only, no L1 experiment, verification, optimal restricted route calculation or policy tuning.",
+    "Offline winning trajectory not independently executed, cost matrix acquisition unpriced, tariff is named/width model rather than physical time or bit complexity.",
+    "Three nonrandom workloads; no general online lower bound, no new admission. Research branch comparison capped at 300 files."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "5e57d23da3ba3f880c1230f44337c4a5f3bea974",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/THIRD-SCHEDULE-CAUSAL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "99db55fa0575ebd498b3521dbacb72685d655589",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/THIRD-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9c3cd4a500de80ec4e12c44a0da5e35730b610a6",
+      "path": "ops/exchange/records/L1-ramp-tariff-dependent-policy-trajectory-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "274304e57cd8b66048d8d53a3039b81f7703c103",
+      "path": "ops/exchange/records/L1-ramp-costly-counterfactual-feedback-contract-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "ae58197df106cc47b20124bba116dac81be5ee37",
+      "path": "lab/factory/decisions/PAIRGAP26-A1-R-a27a1564-S/W2-PAIRGAP26-S-2a527b9a/REPORT.md",
+      "role": "Conceptual distinction only, not an imported performance guarantee"
+    }
+  ],
+  "counterevidence": [
+    "Both causal routes lose even before estimator costs. A cheaper quote does not expand the set of permitted transitions.",
+    "Offline savings cover preparation/planning in third workload but not first two. Matrix acquisition and actual offline replay remain unaccounted.",
+    "An unexpressible optimum does not establish that every restricted route loses to fixed; the restricted hindsight optimum is not reported. More freedom may also increase decision cost."
+  ],
+  "requested_action": "Proposal only: extend existing RAMP feedback, tariff and phase-boundary descriptors with the policy-reachable trajectory set, initial state, allowed reversals, candidate subset, information timing and matched restricted hindsight comparator where already available or separately authorized. Preserve full consumer, negative evidence and earlier source records. No new task, queue dependency, experiment, graph edit or scope change.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await accepted RAMP result and independent assessment; any restricted optimum or expanded causal policy requires a suitable authorized scope and matched accounting. Do not infer efficacy from a modeled unrestricted path."
+}
