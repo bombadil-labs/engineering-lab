@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T13:08:21.654738Z · trusted main 7ca8f8be39b491379ff545451d67f81a2c6d2665 · canonical revision 519
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a78b1bd458189532248b74010787818f35fe8006/ops/POOL.json)
+Observed: 2026-12-18T13:11:34.246650Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 519
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/08403a9745343e2a6efbc039cc0780611a5719b5/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -18,7 +18,8 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
+- [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — V1
+  - Claim-specific assessment REED-magnitude-review-resumption-v1: Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.. Historical contributors retained; read trusted CONTROL and check own context.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:GLASS-root-free-chart: Reviewed finite-prefix GLASS evidence separates discriminant compatibility, orientation distinction, unique source Sylvester solve and actual image membership. Sixteen full-rank inverse checks, nine separated singular cases, three separable orientati; reviewed-prefix-synthesized-new-bounded-inverse; limits: Synthesis, not new implementation or independent review. No new experiment executed. Prior 28/30 frozen F11 inputs; omitted characteristic-five, repeated-root and arbitrary-image controls, identity/storage and orientation acquisition remain. Original; [report](https://github.com/bombadil-labs/engineering-lab/blob/41c8245700e1c66d413d41f4ee35e656ae0d4010/ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md).
@@ -36,7 +37,7 @@ Contributor screen only. Check both queues, holds and actual independence before
 Review requests: 59; completed verdicts: {'inconclusive': 4, 'upheld': 39, 'narrowed': 13}.
 Ready to winning admission: 41.3 min median (n=56); winning admission to accepted verdict: 58.8 min median (n=56).
 Fenced review attempts: 4.
-Ready reviews with no standing candidate: 2.
+Ready reviews with no standing candidate: 1.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
