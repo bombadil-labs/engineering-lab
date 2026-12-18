@@ -11342,6 +11342,16 @@
       "task_id": "WEAVE-energy-shell-rank",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T12:10:27.654682Z",
+      "id": "E1-recover-RAMP-switching-r513-20261218",
+      "revision": 514,
+      "source_commit": "7f6aac350621b00135b61dc080730265f7ae2482",
+      "source_path": "ops/commands/E1-recover-RAMP-switching-r513-20261218.json",
+      "task_id": "RAMP-capability-switching",
+      "type": "recover",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -14096,6 +14106,22 @@
       "revision": 38,
       "schema": "engineering-receipt-v1",
       "source_commit": "6ee556e7ada7dfbf3e21fe66aad87e115e0fb7b4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-recover-RAMP-switching-r513-20261218": {
+      "command_blob": "360fadc4ccd2a4e4c07336589b16bf1e2efe5736",
+      "fingerprint": "f4415286de60b4098779adf8d60f020146115e02f7fbec22e6d29910a29ee565",
+      "id": "E1-recover-RAMP-switching-r513-20261218",
+      "recorded_at": "2026-12-18T12:10:27.654682Z",
+      "response": {
+        "saved_paths": 12,
+        "status": "ready",
+        "task_id": "RAMP-capability-switching"
+      },
+      "revision": 514,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7f6aac350621b00135b61dc080730265f7ae2482",
       "status": "accepted",
       "worker": "E1"
     },
@@ -23296,7 +23322,7 @@
       "worker": "V3"
     }
   },
-  "revision": 513,
+  "revision": 514,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40915,10 +40941,41 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-RAMP-switching-r501-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-CHECKPOINT.md",
+              "commit": "c13746dad9473c7a973cf0e18d982d5fa1e39569"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX-CHECKPOINT.md",
+              "commit": "29f49fe9584cfa4e612c73402fb31f6c0163ab56"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER-CHECKPOINT.md",
+              "commit": "7a307b853681ba7020b1e66e380bbc5bae796d4c"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL-CHECKPOINT.md",
+              "commit": "83e9e8673be6e813cee63a205de558d4a563aa45"
+            }
+          ],
+          "claimed_at": "2026-12-18T06:06:11.867777Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-18T12:10:27.654682Z",
+          "expires_at": "2026-12-18T10:35:43.819284Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T09:05:43.819284Z",
+          "recovered_by": "E1",
+          "worker": "E1"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "CURATOR",
+        "E1",
         "E2",
         "E3",
         "V2",
@@ -40928,40 +40985,72 @@
         "W3"
       ],
       "created_at": "2026-12-18T05:51:06.323395Z",
-      "generation": 1,
+      "generation": 2,
       "id": "RAMP-capability-switching",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-RAMP-switching-r501-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-CHECKPOINT.md",
-            "commit": "c13746dad9473c7a973cf0e18d982d5fa1e39569"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX-CHECKPOINT.md",
-            "commit": "29f49fe9584cfa4e612c73402fb31f6c0163ab56"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER-CHECKPOINT.md",
-            "commit": "7a307b853681ba7020b1e66e380bbc5bae796d4c"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL-CHECKPOINT.md",
-            "commit": "83e9e8673be6e813cee63a205de558d4a563aa45"
-          }
-        ],
-        "claimed_at": "2026-12-18T06:06:11.867777Z",
-        "expires_at": "2026-12-18T10:35:43.819284Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T09:05:43.819284Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "ramp",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E1-RAMP-switching-r501-20261218",
+          "final_result": false,
+          "head": "7f6aac350621b00135b61dc080730265f7ae2482",
+          "lane": "ops/commands-e1",
+          "paths": [
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-CHECKPOINT.md",
+              "sha": "cd5e6c6bdfdea51b6b7eade8540a241d66753abe"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-RESULTS.json",
+              "sha": "61dab84f84478e6ddcf3d547651c2487809f6a81"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL-CHECKPOINT.md",
+              "sha": "7a59cf37b3719b6ecfd69c76c22066bc96297121"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-CAUSAL.json",
+              "sha": "ef1463a725a2e5ab035cb32fab09205b065d11a8"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX-CHECKPOINT.md",
+              "sha": "8f41292a84edc50211ed1f41cd9bfc4ae6eb9f46"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX.json",
+              "sha": "50b9a544b1838c02ea1e8c7ab9434fd5f152e09d"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER-CHECKPOINT.md",
+              "sha": "edaa4e30f0c181eb885367f195e4c2b5396574aa"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER.json",
+              "sha": "329300c268b30e783a1724fa267f4fffd4f2d237"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/controls.cjs",
+              "sha": "93c639b358c8e544186b6c7af9e715ea85b729a6"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/first-schedule-causal.cjs",
+              "sha": "94e45172667ec03479581bf30ab41cfeca74166c"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/first-schedule-matrix.cjs",
+              "sha": "19cd9319a2320d26f53903fe2ac66a2f818f855c"
+            },
+            {
+              "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/first-schedule-planner.cjs",
+              "sha": "a89cd9408b933f261ccf0781ae4d46fe37947aa3"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers on 1..N, X nonnegative rational. For k=min(N,floor(X)), use R=X*sum_{n<=k} f(n)/n-sum_{n<=k} f(n). Full-service states: coefficient array/direct, paired prefix arrays, paired Fenwick arrays, no unpriced persistent coefficient sidecar. Use scaled D=lcm(1..N), BigInt, queries at integer or half-integer; all conversion edges recover f from source alone (prefix first differences; Fenwick inverse or differences of prefix reads), rebuild target, verify decoded full coefficient equality against separate oracle, charge acquisition, temporary source+target overlap and validation. Compare direct-to-prefix/Fenwick, prefix-to-Fenwick and reverse, self/stay zero transition. Explicit reject malformed indices (including N+1), noninteger increments, invalid X or denominator, wrong scale, malformed state and unsupported conversions without mutation. Separately implement two-moment state for X>=N with known-index point increment (f delta, not assignment without old value); reject historical query and reconstruct() via actual public API, no hidden coefficients; verify delta1-4delta2+3delta3 vs zero, same late moments but R(2)=1. This side control is not eligible in full-history optimization.\nFreeze N=16,64 in order, then N=128 only if budget; f(n)=((17*n+3)%11)-5. For each N start identical from zero-build of f, and compare sequences of four phases, each containing 32 operations: S static 32 queries X=(1+((53*t+9)%(2*N+2)))/2; E 16 point increments each followed by one query with same X rule; U 32 point increments; L 32 queries X=N+1. For edits i=1+((37*t+11)%N), delta=((13*t+7)%9)-4, t global event index 0..127 (advance on each operation; query immediately after each E edit uses its own event index). S,E,U,L orders: S-E-S-E, E-S-E-S, U-L-U-L, L-L-E-S, S-S-S-S, E-E-E-E. Compare always direct, prefix, Fenwick; offline shortest path over phase boundaries using measured state-specific stay/convert cost vectors (same logical f at boundary, verify exact equivalence); explicit enumerate all 3^4 paths for n16 first schedule as DP control; causal one-way direct-to-Fenwick rule: accumulate hypothetical direct-minus-Fenwick service cost from past events via separately charged cost estimator, switch at next boundary if cumulative excess >= measured conversion cost estimate from priced structural bound, never use future; alternatively no-switch if estimator unavailable, record obstacle. Offline uses future and is lower bound only for frozen phase-boundary states; separate planning/estimation costs and tariff from execution, compare to best fixed with identical cold construction and service. Compare two explicit tariffs: unweighted named operation count and sum of per-operation integer operand/output bit widths (not bit complexity); report vectors for arithmetic, gcd, compare, branch, index/read/write incl pair accesses, construction, conversion, oracle and verification, and retained/peak serialized integer payload, report any excluded overhead. Full independent direct rational oracle per query and decoded f at conversion/final boundaries. All inputs and rejection controls deterministic; verify failed operations leave state unchanged, no silent capability loss. No storage/runtimes beyond named model, no general optimality. Keep original N256, partial rational prefix, missing rational and dense-N16 weighted arms as separate unresolved debt. Prior source review and method are not validation of new economics. V1/V3 preliminary standing candidates outside inherited listed contributors, actual personal provenance and aliases must be checked before review. Prior art: multislope ski rental Lotker et al. SIAM J Discrete Math 26 (2012) doi:10.1137/100794018; analogy only, no imported guarantee or novelty claim.",
-      "status": "running",
+      "status": "ready",
       "stop": "10,000,000 new precharged named operations including failed arms, oracle, validation, planning and preflight; conservative 128 MiB serialized payload and 8192-bit integer cap before unsafe work; stop first unexplained mismatch or insufficient bound for next phase, retain exact cursor and partial costs. No paid compute, no scope expansion, no claim of complete accounting beyond declared meter.",
       "success": "Exact common full-service outputs and conversion roundtrips, explicit executable refusal for unsupported contracts, measured fixed vs phase-boundary offline and causal policies under both frozen tariffs or precise obstacle. Separate transition costs, planning, verification and lost-capability controls; preserve counterexamples, skipped arms and prior debt.",
       "target_commit": "6c7875a13418d1554c8df4c56ab28944eb3e3d18",
@@ -41002,5 +41091,5 @@
       "target_task": "review:GLASS-root-free-chart"
     }
   ],
-  "updated_at": "2026-12-18T11:27:27.594533Z"
+  "updated_at": "2026-12-18T12:10:27.654682Z"
 }
