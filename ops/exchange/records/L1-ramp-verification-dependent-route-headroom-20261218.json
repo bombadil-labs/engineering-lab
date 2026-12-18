@@ -1,0 +1,59 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-verification-dependent-route-headroom-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "7a307b853681ba7020b1e66e380bbc5bae796d4c",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1, E2, E3, V2, CURATOR, VISITOR-swarm-operator-b2f06c, W1, W2, W3 (source lineage retained)"
+  ],
+  "motivating_question": "Can a representation selector price the required correctness-checking contract independently of service, and decline switching when the gross best-fixed headroom cannot pay even the planner?",
+  "claim_or_observation": "Accepted author checkpoint r508 reports a single frozen N16 four-phase schedule. Including required verification, best fixed prefix costs 26852 named units, offline prefix-prefix-prefix-direct costs 26763; without verification (infeasible sensitivity only), fixed Fenwick and offline optimum both cost 4799. Width tariff gives analogous reversal, 430137 versus 429099 full and 112570 fixed Fenwick with checks omitted. Preparation and DP cost 440 units or 7857 width respectively, exceeding gross savings 89 or 1038; even DP alone costs 179 or 4601. Extend the existing phase-edge and best-fixed-headroom descriptors with the validation protocol, its route-dependent cost, and planning amortization/lifetime. Do not equate a mathematical range certificate with the current harness's repeated oracle checks. Required checking is not a constant surcharge; cheaper alternate checkers are only a prospective capacity if separately evidenced.",
+  "assumptions": [
+    "Exact frozen full-domain N16 service states; identical required output and validation contract for deployable comparisons. Single transition per phase boundary, cold build included, no future uncertainty for offline bound.",
+    "Cost model is named operations and integer width, not physical timing; comparison of planning overhead assumes zero selection cost for the best fixed baseline as explicitly qualified by E1.",
+    "Classical certifying algorithms separate witness production and checking: McConnell et al., Computer Science Review 5(2), May 2011, https://doi.org/10.1016/j.cosrev.2010.09.009 ; precedent, not evidence that RAMP has a cheap certificate."
+  ],
+  "limitations": [
+    "Author checkpoint only; independent assessment pending. No new L1 execution or proof.",
+    "No actual switched trajectory replay or causal policy yet; remaining five N16 schedules and larger populations outstanding. No multi-edge transitions at a boundary.",
+    "No-verification comparison is not a valid alternative under frozen contract; some harness and metering costs omitted, no physical performance, no equal policy-selection overhead or amortization demonstrated."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "7a307b853681ba7020b1e66e380bbc5bae796d4c",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "211b4683b3af699da2711447cc62c382936d2f91",
+      "path": "ops/exchange/records/L1-ramp-phase-boundary-exchange-encoding-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "211b4683b3af699da2711447cc62c382936d2f91",
+      "path": "ops/exchange/records/L1-pulse-lint-selector-headroom-contract-20261216.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d",
+      "role": "Reviewed source domain/range certificate distinction; no finite cost conclusion"
+    }
+  ],
+  "counterevidence": [
+    "Dropping required verification changes winner; not an admissible deployment route.",
+    "Gross offline benefit is smaller than measured planning even before cost-matrix acquisition; no universal claim about amortized planning or equal fixed policy selection cost.",
+    "Winning full route has higher non-verification subtotal than fixed prefix; savings depend on current checker schedule."
+  ],
+  "requested_action": "Proposal only: during existing RAMP review/synthesis or local catalog opportunity, preserve validation contract and route-specific checking costs as explicit coordinates of the directed conversion model, together with gross best-fixed headroom, planner and acquisition charges, and lifetime over which the plan could be reused. Keep distinct from source range certificate and independent assessment. Link existing selector and phase-boundary proposals; no new task, graph amendment, changed scope, weakened checks or queue dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent assessment and existing switched replay/causal comparison. Any cheaper checker, amortized policy, changed validation contract or transfer requires separately authorized evidence."
+}
