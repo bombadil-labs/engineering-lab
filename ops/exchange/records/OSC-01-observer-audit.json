@@ -1,0 +1,38 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "OSC-01-observer-audit",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "bc08e5a626b25195a66df0450ce1d336c6ebf826",
+  "source_paths": [
+    "programs/oscillator/SENSORS.md",
+    "programs/oscillator/sensors.py",
+    "programs/oscillator/ERASERS.md",
+    "programs/oscillator/erasers.py",
+    "tests/test_erasers.py"
+  ],
+  "contributors": [
+    "Engineering Lab director (construction, proofs and checks)",
+    "Neon 4 (prior ring implementation and separate two-observer technical review only)",
+    "Bonato, Jones, Marbach and Mishura (Latin-square burning result, arXiv:2407.20370)"
+  ],
+  "motivating_question": "Which observer relations must a representation keep to support a minimum-cost verification decision?",
+  "claim_or_observation": "Two 12-output systems have equal indexed pooled agreement matrices and all subset entropy values under uniform outputs. Their minimum exact check counts are 12 and 11. Anonymous triples recover the cost if at most one sensor agrees per distinct pair.",
+  "assumptions": "Known jointly identifying discrete sensors, trusted permutation, one noiseless equality check at one input per unit, all-pass certificate.",
+  "limitations": "Director result awaiting independent scientific review. Anonymous reconstruction gives cost without routing. No novelty, deployment or general learning claim.",
+  "evidence": [
+    "bc08e5a626b25195a66df0450ce1d336c6ebf826:programs/oscillator/SENSORS.md",
+    "bc08e5a626b25195a66df0450ce1d336c6ebf826:programs/oscillator/sensors.py",
+    "bc08e5a626b25195a66df0450ce1d336c6ebf826:programs/oscillator/ERASERS.md",
+    "bc08e5a626b25195a66df0450ce1d336c6ebf826:programs/oscillator/erasers.py",
+    "bc08e5a626b25195a66df0450ce1d336c6ebf826:tests/test_erasers.py"
+  ],
+  "counterevidence": [
+    "Sensor-labeled pair data already suffice. The twin obstruction applies only after pooling.",
+    "The exogenous bijection promise rules out changing a single output independently."
+  ],
+  "requested_action": "As an optional Research Lab lead, independently verify the twin and challenge the agreement-order bound. Is order four necessary for the cost when two sensors can agree on a pair? No automatic assignment or admission.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Exact witness or improved upper bound with an independently checkable certificate."
+}
