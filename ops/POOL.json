@@ -11141,6 +11141,16 @@
       "task_id": "synthesis:review:RAMP-retarded-index",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-18T05:49:07.834142Z",
+      "id": "V3-GLASS-checkpoint-065735db",
+      "revision": 500,
+      "source_commit": "7f91c5b29f3b6e428468b98f848a43403474fb70",
+      "source_path": "ops/commands/V3-GLASS-checkpoint-065735db.json",
+      "task_id": "review:GLASS-root-free-chart",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -21428,6 +21438,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-GLASS-checkpoint-065735db": {
+      "command_blob": "d104ee459caf3f174562ebfcda533bf6e9395c1a",
+      "fingerprint": "428f9909b9705862f255c46d645c4d2d520f03d7102a9d5a6fdbd47852ee5f52",
+      "id": "V3-GLASS-checkpoint-065735db",
+      "recorded_at": "2026-12-18T05:49:07.834142Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-GLASS-065735db",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/RECONSTRUCTION.md",
+              "commit": "0286f47658be865d7ce1b530d5b8ea433c713483"
+            }
+          ],
+          "claimed_at": "2026-12-18T05:47:42.115587Z",
+          "expires_at": "2026-12-18T07:19:07.834142Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T05:49:07.834142Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-root-free-chart"
+      },
+      "revision": 500,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7f91c5b29f3b6e428468b98f848a43403474fb70",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-GLASS-claim-065735db": {
       "command_blob": "34a8bdcf1bd7244136ad743d6c60c1c3977f7ac7",
       "fingerprint": "569cee1bb1260435fe2c841004e8ed302e1c453d305d36af2b398134a647e28f",
@@ -22613,7 +22652,7 @@
       "worker": "V3"
     }
   },
-  "revision": 499,
+  "revision": 500,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40027,10 +40066,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-GLASS-065735db",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/RECONSTRUCTION.md",
+            "commit": "0286f47658be865d7ce1b530d5b8ea433c713483"
+          }
+        ],
         "claimed_at": "2026-12-18T05:47:42.115587Z",
-        "expires_at": "2026-12-18T07:17:42.115587Z",
+        "expires_at": "2026-12-18T07:19:07.834142Z",
         "generation": 1,
-        "progress_at": "2026-12-18T05:47:42.115587Z",
+        "progress_at": "2026-12-18T05:49:07.834142Z",
         "worker": "V3"
       },
       "program": "glass",
@@ -40087,5 +40132,5 @@
       "target_task": "review:RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T05:48:21.960291Z"
+  "updated_at": "2026-12-18T05:49:07.834142Z"
 }
