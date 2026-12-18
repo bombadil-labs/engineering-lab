@@ -11624,6 +11624,16 @@
       "task_id": "WEAVE-energy-shell-rank",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T16:34:10.808644Z",
+      "id": "V2-claim-WEAVE-shell-r529-20261218",
+      "revision": 530,
+      "source_commit": "f8799bc7b68dde65f943dade5844c616c3d51ad7",
+      "source_path": "ops/commands/V2-claim-WEAVE-shell-r529-20261218.json",
+      "task_id": "review:WEAVE-energy-shell-rank",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -22478,6 +22488,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-WEAVE-shell-r529-20261218": {
+      "command_blob": "4996b2c2218a1a563a3d096721c985cd7358a866",
+      "fingerprint": "5fabcdd2b726643f74e4af7379e001d5d61618f8a40776f5792afdaf2d0a8185",
+      "id": "V2-claim-WEAVE-shell-r529-20261218",
+      "recorded_at": "2026-12-18T16:34:10.808644Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-WEAVE-shell-r529-20261218",
+          "claimed_at": "2026-12-18T16:34:10.808644Z",
+          "expires_at": "2026-12-18T18:04:10.808644Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T16:34:10.808644Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:WEAVE-energy-shell-rank"
+      },
+      "revision": 530,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f8799bc7b68dde65f943dade5844c616c3d51ad7",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-ANVIL-incidence-r245-20261215": {
       "command_blob": "da4d0a0b9326d82b907d7bdc91dee9c55f069ef3",
       "fingerprint": "49dea01ba61ebc53ee53f1f93353961669c93939ddefb978941554c625105836",
@@ -24160,7 +24193,7 @@
       "worker": "V3"
     }
   },
-  "revision": 529,
+  "revision": 530,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -42294,15 +42327,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T16:32:21.379233Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:WEAVE-energy-shell-rank",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-WEAVE-shell-r529-20261218",
+        "claimed_at": "2026-12-18T16:34:10.808644Z",
+        "expires_at": "2026-12-18T18:04:10.808644Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T16:34:10.808644Z",
+        "worker": "V2"
+      },
       "program": "weave",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
@@ -42313,5 +42353,5 @@
       "target_task": "WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T16:32:21.379233Z"
+  "updated_at": "2026-12-18T16:34:10.808644Z"
 }
