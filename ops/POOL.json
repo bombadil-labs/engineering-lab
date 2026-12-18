@@ -11808,6 +11808,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T20:24:03.857657Z",
+      "id": "E2-checkpoint-GLASS-cover-transport-r542-20261218",
+      "revision": 543,
+      "source_commit": "4b80f2afcf514310fbd3d2cf6e55906822712183",
+      "source_path": "ops/commands/E2-checkpoint-GLASS-cover-transport-r542-20261218.json",
+      "task_id": "GLASS-structured-image-inverse",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -15248,6 +15258,47 @@
       "revision": 405,
       "schema": "engineering-receipt-v1",
       "source_commit": "c28df06e5aa89db71713b399993bff24247c65fa",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-GLASS-cover-transport-r542-20261218": {
+      "command_blob": "3101f0ef7f3465f6142ddbe4b0e0456f322edd92",
+      "fingerprint": "59b7d7bc59858a4a34318d118b1477e3ea4abfcdb161a37584bff251d3fbfaa9",
+      "id": "E2-checkpoint-GLASS-cover-transport-r542-20261218",
+      "recorded_at": "2026-12-18T20:24:03.857657Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-GLASS-inverse-r534-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
+              "commit": "ef7153cde9333da16f6351263b38f66e878742be"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
+              "commit": "f57abf4827ac697b1a3f5904b095550be7a1dcaf"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
+              "commit": "a65bf620761068fb2c8a5fd74f4a360af6353472"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+              "commit": "e8697cbe89997e29b4e3dfadf7553bdffae92a59"
+            }
+          ],
+          "claimed_at": "2026-12-18T17:28:31.680283Z",
+          "expires_at": "2026-12-18T21:54:03.857657Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T20:24:03.857657Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "GLASS-structured-image-inverse"
+      },
+      "revision": 543,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4b80f2afcf514310fbd3d2cf6e55906822712183",
       "status": "accepted",
       "worker": "E2"
     },
@@ -24777,7 +24828,7 @@
       "worker": "V3"
     }
   },
-  "revision": 542,
+  "revision": 543,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -42879,12 +42930,16 @@
           {
             "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
             "commit": "a65bf620761068fb2c8a5fd74f4a360af6353472"
+          },
+          {
+            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+            "commit": "e8697cbe89997e29b4e3dfadf7553bdffae92a59"
           }
         ],
         "claimed_at": "2026-12-18T17:28:31.680283Z",
-        "expires_at": "2026-12-18T21:03:23.803961Z",
+        "expires_at": "2026-12-18T21:54:03.857657Z",
         "generation": 1,
-        "progress_at": "2026-12-18T19:33:23.803961Z",
+        "progress_at": "2026-12-18T20:24:03.857657Z",
         "worker": "E2"
       },
       "program": "glass",
@@ -43130,5 +43185,5 @@
       "target_task": "review:WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T20:13:59.446802Z"
+  "updated_at": "2026-12-18T20:24:03.857657Z"
 }
