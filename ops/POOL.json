@@ -11644,6 +11644,16 @@
       "task_id": "review:WEAVE-energy-shell-rank",
       "type": "checkpoint",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-18T16:39:38.955670Z",
+      "id": "E3-claim-REED-synthesis-r531-20261218",
+      "revision": 532,
+      "source_commit": "2ef521d1c51dc2989dc33929074a1ed5c9b39484",
+      "source_path": "ops/commands/E3-claim-REED-synthesis-r531-20261218.json",
+      "task_id": "synthesis:review:REED-magnitude-width-frontier",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -19084,6 +19094,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-REED-synthesis-r531-20261218": {
+      "command_blob": "d0064fc22244c040043528df5a996f4fccd43f8a",
+      "fingerprint": "3dd018c91c9fa4ba122e6634b4c949fbbfb742ecd8966b1e146b6315fd9b1d78",
+      "id": "E3-claim-REED-synthesis-r531-20261218",
+      "recorded_at": "2026-12-18T16:39:38.955670Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-REED-synthesis-r531-20261218",
+          "claimed_at": "2026-12-18T16:39:38.955670Z",
+          "expires_at": "2026-12-18T18:09:38.955670Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T16:39:38.955670Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:REED-magnitude-width-frontier"
+      },
+      "revision": 532,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2ef521d1c51dc2989dc33929074a1ed5c9b39484",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-SPAN-hybrid-r422-20261217": {
       "command_blob": "dc5391403a9fdffc23cd37f975022c77d97981a1",
       "fingerprint": "8fbf81af32f3400df7123f778c9c895311ffdaa8aa1ad46d0ddfe5c95501086f",
@@ -24232,7 +24265,7 @@
       "worker": "V3"
     }
   },
-  "revision": 531,
+  "revision": 532,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -42334,15 +42367,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T14:21:59.936035Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:REED-magnitude-width-frontier",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-REED-synthesis-r531-20261218",
+        "claimed_at": "2026-12-18T16:39:38.955670Z",
+        "expires_at": "2026-12-18T18:09:38.955670Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T16:39:38.955670Z",
+        "worker": "E3"
+      },
       "program": "reed",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "4b11db0992eeb362015e61d6c18b5537a32d8282",
@@ -42398,5 +42438,5 @@
       "target_task": "WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T16:37:09.496914Z"
+  "updated_at": "2026-12-18T16:39:38.955670Z"
 }
