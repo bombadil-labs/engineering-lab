@@ -11362,6 +11362,16 @@
       "task_id": "WEAVE-energy-shell-rank",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T12:47:25.868015Z",
+      "id": "E3-claim-GLASS-synthesis-r515-20261218",
+      "revision": 516,
+      "source_commit": "8ed45b1f60e248d658456a0ebf668df36b368d29",
+      "source_path": "ops/commands/E3-claim-GLASS-synthesis-r515-20261218.json",
+      "task_id": "synthesis:review:GLASS-root-free-chart",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -18014,6 +18024,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-GLASS-synthesis-r515-20261218": {
+      "command_blob": "3a90de45ff1c8ac846efa1e828ba5985213aaa12",
+      "fingerprint": "3de0635c60c9938a0e80c3e10f0b437c91d8bc69a98e5b2c9d26ac0d99acd3f4",
+      "id": "E3-claim-GLASS-synthesis-r515-20261218",
+      "recorded_at": "2026-12-18T12:47:25.868015Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-GLASS-synthesis-r515-20261218",
+          "claimed_at": "2026-12-18T12:47:25.868015Z",
+          "expires_at": "2026-12-18T14:17:25.868015Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T12:47:25.868015Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:GLASS-root-free-chart"
+      },
+      "revision": 516,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8ed45b1f60e248d658456a0ebf668df36b368d29",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-GRAFT-progressive-r349-20261216": {
       "command_blob": "00f7f3029b0461669aa1a195427c8f8248e004ba",
       "fingerprint": "5bcc74781518f218538ef13fdde8b9c2b92d6888406d37ed9522a88326f87525",
@@ -23389,7 +23422,7 @@
       "worker": "V3"
     }
   },
-  "revision": 515,
+  "revision": 516,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -41143,15 +41176,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T06:49:45.644503Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:GLASS-root-free-chart",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-GLASS-synthesis-r515-20261218",
+        "claimed_at": "2026-12-18T12:47:25.868015Z",
+        "expires_at": "2026-12-18T14:17:25.868015Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T12:47:25.868015Z",
+        "worker": "E3"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf",
@@ -41162,5 +41202,5 @@
       "target_task": "review:GLASS-root-free-chart"
     }
   ],
-  "updated_at": "2026-12-18T12:32:21.270627Z"
+  "updated_at": "2026-12-18T12:47:25.868015Z"
 }
