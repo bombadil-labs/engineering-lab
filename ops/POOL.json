@@ -5968,6 +5968,72 @@
       "source_commit": "9cbda221f9b3f1186dcfcf76f2197d887a229730",
       "source_task": "WEAVE-parity-exchange",
       "substrate": "Finite binary weighted monomial hypergraphs, equal-temperature replica pair"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/edits-n64.js",
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/edits-n64.json",
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md",
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md"
+      ],
+      "dependencies": [
+        "known finite knot grid",
+        "exact arithmetic",
+        "consumer contract",
+        "explicit scale precondition"
+      ],
+      "desired_capability": "Retain and exercise exact retarded finite arithmetic observation under explicit forward versus historical contract",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "late tail collision under two-moment retention",
+        "sparse maintenance can outweigh replay",
+        "scaled integer storage inflation",
+        "conversion may outweigh savings"
+      ],
+      "id": "RAMP-retarded-observer-contract",
+      "limitations": "Resource stopped: incomplete rational prefix at edit 53, rational direct and weighted not attempted, N256 wholly unattempted; N16 weighted-term dense not retrospectively run. Modeled magnitude payload, no physical timing or allocator overhead; meter excludes some branches and field accesses, expected reads included; shared arithmetic routines limit author oracle independence. No general sampled-signal inversion, RH claim, novel Fenwick algorithm or universal optimality.",
+      "observation_control": "Nonnegative rational half-grid queries on frozen append, static, sparse and edit schedules; scalar rejects retrospective or edit; inverse only complete integer knot observations.",
+      "obstacles": [
+        "N64 rational arms incomplete",
+        "N256 unattempted",
+        "independent review required"
+      ],
+      "operations": [
+        "append",
+        "point increment",
+        "prefix observation",
+        "known-grid inverse",
+        "slope jump conversion",
+        "verification"
+      ],
+      "performance": "N64 scaled point-edit Fenwick 53270 vs prefix 199099 vs direct 226803 consumer logical units; retained magnitude bytes Fenwick 1454 vs direct 77; rational Fenwick 225403 units and 353 bytes. Post-edit slope jump 128 vs 663 bytes, conversion 14899 units.",
+      "precision_resources": "10M named units exhausted, 181-bit final guard, modeled payload only, no wall time.",
+      "representations": [
+        "direct moment replay",
+        "weighted-term replay",
+        "prefix rebuild",
+        "paired Fenwick",
+        "two scalar moments",
+        "integer knot table",
+        "slope-jump values"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact finite retarded observer and knot reconstruction; transferred observer contract, not validation of new engineering results.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d"
+        }
+      ],
+      "retry_conditions": [
+        "Scoped independent review, new admitted budget for remaining arms or adaptive conversion experiment"
+      ],
+      "review_verdict": null,
+      "source_commit": "7a922d1da033c9d1d6e1675ecd6a6fc48118b332",
+      "source_task": "RAMP-retarded-index",
+      "substrate": "Exact rational pairs or common-denominator BigInt; finite known integer knots"
     }
   ],
   "events": [
@@ -10850,6 +10916,16 @@
       "task_id": "GLASS-root-free-chart",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T04:32:26.427255Z",
+      "id": "E2-complete-RAMP-r488-20261218",
+      "revision": 489,
+      "source_commit": "3eaf0693db735ceec16463cf5eee1df39d3990f7",
+      "source_path": "ops/commands/E2-complete-RAMP-r488-20261218.json",
+      "task_id": "RAMP-retarded-index",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -15642,6 +15718,22 @@
       "revision": 64,
       "schema": "engineering-receipt-v1",
       "source_commit": "054c01324c019f93d83662cd5c9b20e01af5263c",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-RAMP-r488-20261218": {
+      "command_blob": "fac14bb9417fffc684b29986f21e44414a8cceab",
+      "fingerprint": "62135b6f50afb0a1d987cbcd7579317539c5788f5e860d366edc8ab8119c8a05",
+      "id": "E2-complete-RAMP-r488-20261218",
+      "recorded_at": "2026-12-18T04:32:26.427255Z",
+      "response": {
+        "result_commit": "7a922d1da033c9d1d6e1675ecd6a6fc48118b332",
+        "status": "completed",
+        "task_id": "RAMP-retarded-index"
+      },
+      "revision": 489,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3eaf0693db735ceec16463cf5eee1df39d3990f7",
       "status": "accepted",
       "worker": "E2"
     },
@@ -22085,7 +22177,7 @@
       "worker": "V3"
     }
   },
-  "revision": 488,
+  "revision": 489,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38956,8 +39048,38 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-RAMP-r478-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N16-CHECKPOINT.md",
+              "commit": "17fcca61b6c27365ec464b632420a2e64bf2b334"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md",
+              "commit": "cde017712de35234bee2189ba79004ce810bccc2"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/STATIC-SPARSE-N64-CHECKPOINT.md",
+              "commit": "f9c71e50d5227b6a2d22b05cfb1dd5c8cb1164cb"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md",
+              "commit": "92e0248d3c091fd940bb1080688377b1b3b411b3"
+            }
+          ],
+          "claimed_at": "2026-12-18T00:27:50.845791Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T04:32:26.427255Z",
+          "expires_at": "2026-12-18T04:54:29.558377Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T03:24:29.558377Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T04:32:26.427255Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -38970,38 +39092,97 @@
       "generation": 1,
       "id": "RAMP-retarded-index",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-RAMP-r478-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N16-CHECKPOINT.md",
-            "commit": "17fcca61b6c27365ec464b632420a2e64bf2b334"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md",
-            "commit": "cde017712de35234bee2189ba79004ce810bccc2"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/STATIC-SPARSE-N64-CHECKPOINT.md",
-            "commit": "f9c71e50d5227b6a2d22b05cfb1dd5c8cb1164cb"
-          },
-          {
-            "checkpoint_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md",
-            "commit": "92e0248d3c091fd940bb1080688377b1b3b411b3"
-          }
-        ],
-        "claimed_at": "2026-12-18T00:27:50.845791Z",
-        "expires_at": "2026-12-18T04:54:29.558377Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T03:24:29.558377Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "ramp",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T04:32:26.427255Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/edits-n64.js",
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/edits-n64.json",
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/DENSE-N64-CHECKPOINT.md",
+              "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md"
+            ],
+            "dependencies": [
+              "known finite knot grid",
+              "exact arithmetic",
+              "consumer contract",
+              "explicit scale precondition"
+            ],
+            "desired_capability": "Retain and exercise exact retarded finite arithmetic observation under explicit forward versus historical contract",
+            "failure_modes": [
+              "late tail collision under two-moment retention",
+              "sparse maintenance can outweigh replay",
+              "scaled integer storage inflation",
+              "conversion may outweigh savings"
+            ],
+            "id": "RAMP-retarded-observer-contract",
+            "limitations": "Resource stopped: incomplete rational prefix at edit 53, rational direct and weighted not attempted, N256 wholly unattempted; N16 weighted-term dense not retrospectively run. Modeled magnitude payload, no physical timing or allocator overhead; meter excludes some branches and field accesses, expected reads included; shared arithmetic routines limit author oracle independence. No general sampled-signal inversion, RH claim, novel Fenwick algorithm or universal optimality.",
+            "observation_control": "Nonnegative rational half-grid queries on frozen append, static, sparse and edit schedules; scalar rejects retrospective or edit; inverse only complete integer knot observations.",
+            "obstacles": [
+              "N64 rational arms incomplete",
+              "N256 unattempted",
+              "independent review required"
+            ],
+            "operations": [
+              "append",
+              "point increment",
+              "prefix observation",
+              "known-grid inverse",
+              "slope jump conversion",
+              "verification"
+            ],
+            "performance": "N64 scaled point-edit Fenwick 53270 vs prefix 199099 vs direct 226803 consumer logical units; retained magnitude bytes Fenwick 1454 vs direct 77; rational Fenwick 225403 units and 353 bytes. Post-edit slope jump 128 vs 663 bytes, conversion 14899 units.",
+            "precision_resources": "10M named units exhausted, 181-bit final guard, modeled payload only, no wall time.",
+            "representations": [
+              "direct moment replay",
+              "weighted-term replay",
+              "prefix rebuild",
+              "paired Fenwick",
+              "two scalar moments",
+              "integer knot table",
+              "slope-jump values"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact finite retarded observer and knot reconstruction; transferred observer contract, not validation of new engineering results.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d"
+              }
+            ],
+            "retry_conditions": [
+              "Scoped independent review, new admitted budget for remaining arms or adaptive conversion experiment"
+            ],
+            "substrate": "Exact rational pairs or common-denominator BigInt; finite known integer knots"
+          }
+        ],
+        "category": "exploration",
+        "commit": "7a922d1da033c9d1d6e1675ecd6a6fc48118b332",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "VISITOR-swarm-operator-b2f06c",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Resource stopped: incomplete rational prefix at edit 53, rational direct and weighted not attempted, N256 wholly unattempted; N16 weighted-term dense not retrospectively run. Modeled magnitude payload, no physical timing or allocator overhead; meter excludes some branches and field accesses, expected reads included; shared arithmetic routines limit author oracle independence. No general sampled-signal inversion, RH claim, novel Fenwick algorithm or universal optimality.",
+        "outcome": "resource-cap-stopped-bounded-comparison",
+        "report_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+        "result_path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/RESULT.json",
+        "retry_condition": "Independent scoped review first; separately admitted resources for incomplete arms and any adaptive switching experiment; preserve original partial charges and contributor history.",
+        "summary": "Exact finite author-run comparison at N16 and N64; final N64 point-edit checkpoint 5 full arms, 1280 observation comparisons, 330 knot, 320 inverse and 320 slope checks, no completed-arm discrepancy. Scaled Fenwick 53270 vs prefix 199099 vs direct 226803 vs weighted 249979 consumer logical ops; direct 77 retained bytes vs Fenwick 1454. Budget exhausted exactly.",
+        "worker": "E2"
+      },
       "scope": "Transfer Research method operator-change-of-representation, retarded arithmetic observer revision method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d, catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json, definition 17043d89667ba5c3d1ee00bd982c5e1792762e69:lab/factory/cultivation/runs/maint:CURATOR-open-0601f8cb-e56c-8333-aad9-a7210ed66f0a/0601f8cb-e56c-8333-aad9-a7210ed66f0a/METHODS.json, assessment:ca95562d209a7800a0b6196d8b9755c57021caaa72eb675b4306467da298af75. Exact source and independent review retrieved at research-lab@be0866084a65829ad080e1f79ddb92732055bded:lab/factory/work/RH26-C1/W1-RH26-C1-20261124T1105Z-d4n7/REPORT.md and @16ea2f4cb2d78dc8e1d8ff9d3c2336ae99591ef3:lab/factory/reviews/RH26-C1-R-be086608/W2-RH26-C1R-20261124T1425Z-v1/REPORT.md; W3 packet f6ccff5b2f2a2df78c4cb2013bf4dbdc85a162ca:lab/factory/decisions/plan:rh26-analytic-observers:frontdesk:authorize-rh26-arithmetic-remainder-20261124-v1/W3-RH26-C-plan-20261124T0845Z-j7n4/PACKET-RH26-C1.md. Use exact finite integer coefficient sequences f(1..N), zero outside, unnormalized R(X)=sum f(n)max(X/n-1,0), X nonnegative rational; define R(0)=0. No RH claim, no arbitrary sampled-signal inverse. Compare independent direct rational replay, prefix-array rebuild after point updates, paired Fenwick trees for sum f and sum f/n, and two scalar moments for monotone append-only observation at or beyond all inserted knots (reject retrospective queries/unsupported updates explicitly, never silently retain full coefficient sidecar). Fenwick dynamic prefix sum is established prior art (Rossano Venturini, 2023-10-13, https://pages.di.unipi.it/rossano/blog/2023/fenwick/); no algorithm novelty claimed. Test exact representational reconstruction from full finite integer-knot observations at 0..N+1 using n*(R(n+1)-2R(n)+R(n-1)) for 1..N, explicitly as known finite grid/range assumption, no use of original coefficients in reconstruction. Compare output knot table and slope-jump representation; separate representation construction, query/update, inversion, verification and storage. Freeze N=16,64,256; initial all zeros; append phase n=1..N, f(n)=((17*n+3)%11)-5, query X=n and n+1/2 after each insert; then static query X=j/2 for j=0..2*N+2, then 2*N point-increment edits in order i=1+((37*t+11)%N), delta=((13*t+7)%9)-4, t=0..2*N-1, query X=(1+((53*t+9)%(2*N+2)))/2 and X=N+1 after each; compare full snapshot reconstruction after append and after edits. In addition compare sparse workload (only final X=N+1) with dense append, and static batch from identical initial state; price cold build and amortized query frequency. Negative control f=delta1-4delta2+3delta3 versus zero, same late tail X>=3 but R(2)=1, test exact matching and rejection of full inversion from retained two moments. Include n=1, zero, exact knot, signed cancellation and edits reversing prior changes. Compare rational-pair arithmetic with integer-scaled D=lcm(1..N) accounting for construction and bit lengths, use independent direct Fraction-style sum oracle with exact results; guard integer scale precondition and rational denominator. Charge every named arithmetic operation, gcd step, index/read/write, representation conversion, reconstruction, oracle, and verification; record count vectors, payload and transient bytes separately, max integer bit width, cold/warm, and identical workloads. Report skipped or invalid arms, distinguish source mathematics from new finite engineering controls. No physical timing or asymptotic optimality claims.",
       "selection_reason": "Canonical r473, no E2 owner or ready engineer work; 108 prior command blobs match canonical receipts. GLASS and WEAVE occupy both running investigation slots; queue a bounded independent transfer rather than claim or displace either. Completed categories 26/17/11 close to guidance. New retarded arithmetic observer implementation, not continuation of parked THREAD, SPAN or CADENCE; no matching existing task by ambition or id. Source contributors W1/W2/W3, CURATOR and VISITOR-swarm-operator-b2f06c credited; V1/V2/V3 remain potential candidates subject to actual history and exact admission, not an independence certificate. No paid resources. Both exchange contracts read. Research main lacks the catalog path; use existing immutable catalog pinned by live Engineering director.",
-      "status": "running",
+      "status": "completed",
       "stop": "Hard cumulative cap 10,000,000 named logical operations precharged before each operation, conservative 128 MiB payload and 8192-bit integer/numerator/denominator cap with preoperation conservative guard, first unexplained exact mismatch or completion of frozen population. Preserve partial costs and exact stopped cursor; no renewal, paid compute, external deployment or contract expansion.",
       "success": "Replayable exact matched query and reconstruction results or a precise discrepancy/contract/resource obstacle. Show full-knot inverse without coefficient sidecar, late-tail indistinguishability, explicitly rejected incompatible requests, and measured trade-offs across direct, rebuild, paired Fenwick and two-moment arms with exact consumer and resource contracts. No requirement that a new representation win. Record source/result pins, contrary evidence, changed belief and next test in report/result; independent review belongs to V reviewers.",
       "target_commit": "257e20099dc16aac7808864d378c0a29bc625009",
@@ -39109,7 +39290,38 @@
         "ops/runs/review:WEAVE-parity-exchange/V3-WEAVE-e8c04e15/RESULT.json"
       ],
       "target_task": "review:WEAVE-parity-exchange"
+    },
+    {
+      "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "VISITOR-swarm-operator-b2f06c",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T04:32:26.427255Z",
+      "generation": 0,
+      "id": "review:RAMP-retarded-index",
+      "kind": "review",
+      "owner": null,
+      "program": "ramp",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "7a922d1da033c9d1d6e1675ecd6a6fc48118b332",
+      "target_paths": [
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REPORT.md",
+        "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/RESULT.json"
+      ],
+      "target_task": "RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T04:13:38.223661Z"
+  "updated_at": "2026-12-18T04:32:26.427255Z"
 }
