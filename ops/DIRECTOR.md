@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T05:15:12.150419Z · trusted main 66848203805a12fbbcc29f348bc3f4bef4a9d4b2 · canonical revision 494
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4d8df9c0ef4d7ee18eb7513ed38795fcb65db82b/ops/POOL.json)
+Observed: 2026-12-18T05:29:54.739412Z · trusted main 66848203805a12fbbcc29f348bc3f4bef4a9d4b2 · canonical revision 495
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e28d6af78a2eba99f06baa86f038702bdf979e97/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 86h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 87h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 31h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:REED-magnitude-width-frontier | ready / 22h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAMP-retarded-index | running / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| WEAVE-energy-shell-rank | ready / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Use parent author 9cbda221f9b3f1186dcfcf76f2197d887a229730, V3 review 759f37c83b5326e79bff8e891d386d30ba20b622, and this frozen synthesis. Compare exact aggregate energy-shell compilation on integer weighted pairwise paths/cycles, not another exhaust |
+| WEAVE-energy-shell-rank | running / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Use parent author 9cbda221f9b3f1186dcfcf76f2197d887a229730, V3 review 759f37c83b5326e79bff8e891d386d30ba20b622, and this frozen synthesis. Compare exact aggregate energy-shell compilation on integer weighted pairwise paths/cycles, not another exhaust |
 | review:GLASS-root-free-chart | ready / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -42,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 175, 'complete': 164, 'propose': 26, 'recover': 9, 'checkpoint': 119, 'recover_complete': 1}.
+Accepted command counts: {'claim': 176, 'complete': 164, 'propose': 26, 'recover': 9, 'checkpoint': 119, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
