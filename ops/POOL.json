@@ -11748,6 +11748,16 @@
       "task_id": "GLASS-structured-image-inverse",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-18T17:33:49.850228Z",
+      "id": "V2-complete-WEAVE-shell-r536-20261218",
+      "revision": 537,
+      "source_commit": "c89868f89ebf90985e0012be671d382888de31ff",
+      "source_path": "ops/commands/V2-complete-WEAVE-shell-r536-20261218.json",
+      "task_id": "review:WEAVE-energy-shell-rank",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -23090,6 +23100,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-WEAVE-shell-r536-20261218": {
+      "command_blob": "51dbfd2ee53829a1d27fc0d8ba4d9b387ac5103f",
+      "fingerprint": "6e76d6f4b062fcb845c3ca66540e4a263570c52320caeec9a02c7767b898848d",
+      "id": "V2-complete-WEAVE-shell-r536-20261218",
+      "recorded_at": "2026-12-18T17:33:49.850228Z",
+      "response": {
+        "result_commit": "bfeeebb2984399edd40900ec4a1603a2b4a248cb",
+        "status": "completed",
+        "task_id": "review:WEAVE-energy-shell-rank"
+      },
+      "revision": 537,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c89868f89ebf90985e0012be671d382888de31ff",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-recover-MIRROR-locality-r384-20261216": {
       "command_blob": "2f98a3702f34b1a98cf9a4b763a0645257bf99d8",
       "fingerprint": "a534b43be1544de36b1821393de1c567de5d5572f8871b4357b25ad5890991a2",
@@ -24472,7 +24498,7 @@
       "worker": "V3"
     }
   },
-  "revision": 536,
+  "revision": 537,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -42699,8 +42725,26 @@
     },
     {
       "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-WEAVE-shell-r529-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/RECONSTRUCTION.md",
+              "commit": "42fa5de1fcb49f1afa5efb9c990c6e28724f6c9f"
+            }
+          ],
+          "claimed_at": "2026-12-18T16:34:10.808644Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T17:33:49.850228Z",
+          "expires_at": "2026-12-18T18:07:09.496914Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T16:37:09.496914Z",
+          "worker": "V2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-18T17:33:49.850228Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -42714,25 +42758,36 @@
       "generation": 1,
       "id": "review:WEAVE-energy-shell-rank",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-WEAVE-shell-r529-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/RECONSTRUCTION.md",
-            "commit": "42fa5de1fcb49f1afa5efb9c990c6e28724f6c9f"
-          }
-        ],
-        "claimed_at": "2026-12-18T16:34:10.808644Z",
-        "expires_at": "2026-12-18T18:07:09.496914Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T16:37:09.496914Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "weave",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T17:33:49.850228Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "bfeeebb2984399edd40900ec4a1603a2b4a248cb",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Literal ledger evidence audit, not full author code replay or root cause determination. Earlier independent tests 223 fixture invocations; 346 population rows plus 6 controls checked, 182 unexecuted remain. Cost arithmetic only, no physical timing, RNG, mixing or general hypergraph claim. First comparison misgrouped control labels; corrected by disaggregated pass.",
+        "outcome": "revision-required",
+        "report_path": "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/REPORT.md",
+        "result_path": "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/RESULT.json",
+        "retry_condition": "",
+        "summary": "Scoped rank construction survives staged independent reconstruction; 45 K and 13 shell-count discrepancies in 352 author rows, plus invalid sampled move. Numerical record requires revision.",
+        "verdict": "revision-required",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
@@ -42741,7 +42796,40 @@
         "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/RESULT.json"
       ],
       "target_task": "WEAVE-energy-shell-rank"
+    },
+    {
+      "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T17:33:49.850228Z",
+      "generation": 0,
+      "id": "synthesis:review:WEAVE-energy-shell-rank",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "weave",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "bfeeebb2984399edd40900ec4a1603a2b4a248cb",
+      "target_paths": [
+        "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/REPORT.md",
+        "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/RESULT.json"
+      ],
+      "target_task": "review:WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T17:32:58.273785Z"
+  "updated_at": "2026-12-18T17:33:49.850228Z"
 }
