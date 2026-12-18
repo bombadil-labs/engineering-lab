@@ -6091,6 +6091,64 @@
       "source_commit": "948a795be2e128abefd3cabef3a7571973b5d979",
       "source_task": "synthesis:review:WEAVE-parity-exchange",
       "substrate": "Finite binary weighted monomial hypergraphs; continuation only pairwise paths/cycles"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/REPORT.md",
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/nonsplit-fourth.cjs",
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-FOURTH-RESULTS.json",
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-MIDDLE-DIAGNOSTIC.md"
+      ],
+      "dependencies": [
+        "Separable f",
+        "Compatible supplied orientation",
+        "Shifted spectral guard",
+        "Matched logical tariffs"
+      ],
+      "desired_capability": "Realize guarded orientation-sensitive chart conversion in a lower-dimensional coefficient space; price guard rejection separately from conversion.",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Nonzero discriminant does not guarantee chart separation",
+        "Separated orientation does not guarantee inverse uniqueness",
+        "Compression may destroy distinction",
+        "Cost bound can reject affordable computation"
+      ],
+      "id": "GLASS-root-free-chart",
+      "limitations": "Nonrandom frozen prefix only. Two triple rows and all characteristic-five, repeated-root, arbitrary-chart mutation, identity-baseline and complete orientation-acquisition/serialization tests unexecuted; no physical timing, heap, bit-cost or equal-input C performance claim. Three earliest successes retained d during validation; three mixed prefix successes passed g directly; 10 successes exercised chart-only assembly and decode-first. Shared inverse/chart arithmetic; author evidence, not independent review. One invalid unconditional separation assertion preserved and localized. Actor login checked late in final wake (after execution, before completion), matched allowlist; prior exact admission and lane verified before execution.",
+      "observation_control": "28 frozen fixtures; independent supplied-root basis comparison, both signs and guard outcomes",
+      "obstacles": [
+        "Triple 5 guard 5500000 > 5475023 remaining; mutation and char5 controls outstanding"
+      ],
+      "operations": [
+        "Coefficient derivative conjugation",
+        "Trace Gram and Pfaffian",
+        "Sylvester guard and inverse",
+        "Witness-free decode"
+      ],
+      "performance": "16 successful matched A 2095832 vs B 1056106; 12 negative A 1331904 vs B 548522; exact A/B/C 28/28",
+      "precision_resources": "4524977/10000000 cumulative named logical units; 189397 new; 5475023 remaining; next bound 5500000, shortfall 24977. Mixed extension primitives aggregated under named budget convention only. No paid compute.",
+      "representations": [
+        "Tensor divided difference kernel",
+        "Power-basis polynomial representatives",
+        "Orientation quadratic algebra",
+        "Chart coordinates"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Inherited shifted spectral guard and written tensor chart; finite engineering evidence, not independent proof",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review and separately admitted certified pricing or new bounded control investigation"
+      ],
+      "review_verdict": null,
+      "source_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+      "source_task": "GLASS-root-free-chart",
+      "substrate": "Separable monic sextics over F11 with supplied compatible orientation algebra"
     }
   ],
   "events": [
@@ -11023,6 +11081,16 @@
       "task_id": "synthesis:review:WEAVE-parity-exchange",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-18T05:15:03.756996Z",
+      "id": "E1-complete-GLASS-r493-20261218",
+      "revision": 494,
+      "source_commit": "d815c6dd8422e06cc40a664deccd30d691dd6fa6",
+      "source_path": "ops/commands/E1-complete-GLASS-r493-20261218.json",
+      "task_id": "GLASS-root-free-chart",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -12962,6 +13030,22 @@
       "revision": 383,
       "schema": "engineering-receipt-v1",
       "source_commit": "62fc48de81bcd5996f7fe817ae29991ee1d6defe",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-GLASS-r493-20261218": {
+      "command_blob": "d0c37a24c1188c39e08646f92c67b6f6cb9143e5",
+      "fingerprint": "5ffed36515a85524ac08c70962016071d0f856c5c5d1cedc1f01c02cdcbf73de",
+      "id": "E1-complete-GLASS-r493-20261218",
+      "recorded_at": "2026-12-18T05:15:03.756996Z",
+      "response": {
+        "result_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+        "status": "completed",
+        "task_id": "GLASS-root-free-chart"
+      },
+      "revision": 494,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d815c6dd8422e06cc40a664deccd30d691dd6fa6",
       "status": "accepted",
       "worker": "E1"
     },
@@ -22365,7 +22449,7 @@
       "worker": "V3"
     }
   },
-  "revision": 493,
+  "revision": 494,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38787,8 +38871,54 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-GLASS-r460-20261217",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/FORWARD-PREFIX-CHECKPOINT.md",
+              "commit": "c0294b31874fe336f4e326a9c983539f8bc8320a"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX-CHECKPOINT.md",
+              "commit": "91038b7692f79192e9ffb363872324f78dbeaedb"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-CHECKPOINT.md",
+              "commit": "bcafb4c49a242446c5e4391c9d9af49da9620ac2"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/SPLIT-SUFFIX-CHECKPOINT.md",
+              "commit": "a40048d06d3ec02e8ed5e6be84a93b27b45934b4"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-PREFIX-CHECKPOINT.md",
+              "commit": "2e760b502e97cba08c136b0cf741f6c17bfe15ae"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-MIDDLE-DIAGNOSTIC.md",
+              "commit": "896fb5bf66831216f8fb1c517f6a0fbdd8940978"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-SUFFIX-CHECKPOINT.md",
+              "commit": "c452692edc91e1a73c5ce6a66f31310d50c484e5"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-PREFIX-CHECKPOINT.md",
+              "commit": "8b6b57ff4bd7d94e6cd555d53f75616dbfcbab54"
+            }
+          ],
+          "claimed_at": "2026-12-17T21:08:10.596862Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T05:15:03.756996Z",
+          "expires_at": "2026-12-18T05:43:38.223661Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T04:13:38.223661Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-18T05:15:03.756996Z",
       "contributors": [
         "E3",
         "W1",
@@ -38799,54 +38929,88 @@
       "generation": 1,
       "id": "GLASS-root-free-chart",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-GLASS-r460-20261217",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/FORWARD-PREFIX-CHECKPOINT.md",
-            "commit": "c0294b31874fe336f4e326a9c983539f8bc8320a"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX-CHECKPOINT.md",
-            "commit": "91038b7692f79192e9ffb363872324f78dbeaedb"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-CHECKPOINT.md",
-            "commit": "bcafb4c49a242446c5e4391c9d9af49da9620ac2"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/SPLIT-SUFFIX-CHECKPOINT.md",
-            "commit": "a40048d06d3ec02e8ed5e6be84a93b27b45934b4"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-PREFIX-CHECKPOINT.md",
-            "commit": "2e760b502e97cba08c136b0cf741f6c17bfe15ae"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-MIDDLE-DIAGNOSTIC.md",
-            "commit": "896fb5bf66831216f8fb1c517f6a0fbdd8940978"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-SUFFIX-CHECKPOINT.md",
-            "commit": "c452692edc91e1a73c5ce6a66f31310d50c484e5"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-PREFIX-CHECKPOINT.md",
-            "commit": "8b6b57ff4bd7d94e6cd555d53f75616dbfcbab54"
-          }
-        ],
-        "claimed_at": "2026-12-17T21:08:10.596862Z",
-        "expires_at": "2026-12-18T05:43:38.223661Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T04:13:38.223661Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T05:15:03.756996Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/REPORT.md",
+              "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/nonsplit-fourth.cjs",
+              "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-FOURTH-RESULTS.json",
+              "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-MIDDLE-DIAGNOSTIC.md"
+            ],
+            "dependencies": [
+              "Separable f",
+              "Compatible supplied orientation",
+              "Shifted spectral guard",
+              "Matched logical tariffs"
+            ],
+            "desired_capability": "Realize guarded orientation-sensitive chart conversion in a lower-dimensional coefficient space; price guard rejection separately from conversion.",
+            "failure_modes": [
+              "Nonzero discriminant does not guarantee chart separation",
+              "Separated orientation does not guarantee inverse uniqueness",
+              "Compression may destroy distinction",
+              "Cost bound can reject affordable computation"
+            ],
+            "id": "GLASS-root-free-chart",
+            "limitations": "Nonrandom frozen prefix only. Two triple rows and all characteristic-five, repeated-root, arbitrary-chart mutation, identity-baseline and complete orientation-acquisition/serialization tests unexecuted; no physical timing, heap, bit-cost or equal-input C performance claim. Three earliest successes retained d during validation; three mixed prefix successes passed g directly; 10 successes exercised chart-only assembly and decode-first. Shared inverse/chart arithmetic; author evidence, not independent review. One invalid unconditional separation assertion preserved and localized. Actor login checked late in final wake (after execution, before completion), matched allowlist; prior exact admission and lane verified before execution.",
+            "observation_control": "28 frozen fixtures; independent supplied-root basis comparison, both signs and guard outcomes",
+            "obstacles": [
+              "Triple 5 guard 5500000 > 5475023 remaining; mutation and char5 controls outstanding"
+            ],
+            "operations": [
+              "Coefficient derivative conjugation",
+              "Trace Gram and Pfaffian",
+              "Sylvester guard and inverse",
+              "Witness-free decode"
+            ],
+            "performance": "16 successful matched A 2095832 vs B 1056106; 12 negative A 1331904 vs B 548522; exact A/B/C 28/28",
+            "precision_resources": "4524977/10000000 cumulative named logical units; 189397 new; 5475023 remaining; next bound 5500000, shortfall 24977. Mixed extension primitives aggregated under named budget convention only. No paid compute.",
+            "representations": [
+              "Tensor divided difference kernel",
+              "Power-basis polynomial representatives",
+              "Orientation quadratic algebra",
+              "Chart coordinates"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Inherited shifted spectral guard and written tensor chart; finite engineering evidence, not independent proof",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review and separately admitted certified pricing or new bounded control investigation"
+            ],
+            "substrate": "Separable monic sextics over F11 with supplied compatible orientation algebra"
+          }
+        ],
+        "category": "exploration",
+        "commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+        "contributors": [
+          "E1",
+          "E3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Nonrandom frozen prefix only. Two triple rows and all characteristic-five, repeated-root, arbitrary-chart mutation, identity-baseline and complete orientation-acquisition/serialization tests unexecuted; no physical timing, heap, bit-cost or equal-input C performance claim. Three earliest successes retained d during validation; three mixed prefix successes passed g directly; 10 successes exercised chart-only assembly and decode-first. Shared inverse/chart arithmetic; author evidence, not independent review. One invalid unconditional separation assertion preserved and localized. Actor login checked late in final wake (after execution, before completion), matched allowlist; prior exact admission and lane verified before execution.",
+        "outcome": "resource-guard-stopped-bounded-comparison",
+        "report_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/REPORT.md",
+        "result_path": "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/RESULT.json",
+        "retry_condition": "",
+        "summary": "Frozen F11 prefix 28/30: exact A/B/C agreement on 28 rows, 16 full-rank genuine roundtrips, nine singular with separated orientation, three separable orientation collapses. Matched successful A 2095832 vs B 1056106; matched guard-negative A 1331904 vs B 548522. Stop before triple 5: inherited bound 5500000 exceeds remaining 5475023.",
+        "worker": "E1"
+      },
       "scope": "Research catalog research-lab@e6ac0f56febcddb143805ed4ab511dfbd7abb486:lab/factory/knowledge/METHODS.json method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4 (shifted-spectral-guard-oriented-chart), exact source 9c6dd045463854d88caacf69cf136aacf728afd1:lab/factory/work/ORIENT26-A1/30f00c6b-70cc-486a-9cd6-41197e9c259b/PROOF.md, independent assessment c6a80ba4142500942fc45b9d886c42a83619b0cf:lab/factory/reviews/ORIENT26-A1-R-2a830864/W2-ORIENT26-A1-review-68a3798d-c612-4ed0-9ae5-a9be6016df57/REPORT.md. Preserve W1/W3 design and proof, W2 review; no standing V material contributions identified, actual screening required. Exchange contracts engineering main f31a654414f57c1e18659fa218fbfc64c67af429:exchange/README.md and research main 389a8020c6e98e1218356e1593333ddfc1a12631:ops/exchange/README.md. Primary public context Scavia–Tschinkel–Zhang arXiv:2612.15264v1 (2026-12-09), no novelty claim. Odd characteristic only, monic separable sextics with supplied compatible d in orientation algebra, d²=disc(f), not a root-order oracle. Compare A source tensor divided-difference diagonal idempotent, 36-dimensional multiplication inversion and trace contraction for L; B candidate coefficient-native formula on A=Fp[X]/f with ordinary derivative ∂ of degree<6 representative and multiplication by a denoted m_a: L=m_(1/f') (∂-m_(f''/(2f'))) m_(f'); derive and check from Lagrange differentiation off-diagonal entries f'(xi)/(f'(xj)(xi-xj)) and diagonal f''(xi)/(2f'(xi)). This is a proposed generalization of the source's exceptional-family differentiation identity, not a proved or measured advantage. For each compute D=m_X, M=LD, g, even moments b0,b1,b2, shifted resultant or equivalent exact rank guard, Q via traced alternating form (B may use trace Gram times S=2M+J-I, J(h)=Tr(h)*1); validate Q skew and Pf(Q)^2=disc(f) det(I-2M). Compute orientation p=(Pf(Q)/d-1)/2, compare both branches. C supplied-root matrix oracle for split and mixed linear/quadratic fixtures, roots obtained from fixture generator independently and never passed to A/B. Separately price acquisition of roots by enumeration for this fixed small field only; do not compare an uncharged oracle to root-free cost as if equal input. For guard-positive charts use same companion Sylvester inverse, recover f and decode d=Pf(Q)/(1+2p), full recomputation and image checks; count common inverse cost once per matched arm, not omitted. Direct coefficient+orientation identity baseline for store/read consumer, explicitly not a chart-coordinate consumer; do not claim conversion beats no conversion. Freeze fixtures in this order: p=11 first 12 lexicographic 6-element subsets of 0..10, f product of distinct monic linear factors (include zero); then p=11 first 12 lexicographic pairs of irreducible monic quadratics q1<q2 (ordered by constant then linear coefficient; irreducible by exhaustive base-field roots), multiplied by X(X-1), plus first 6 lexicographic triples of distinct irreducible quadratics; supplied-root oracle in F121 using least nonsquare for quadratic extension and sorted base-p encoding. For nonsquare discriminant use explicit quadratic etale algebra Fp[d]/(d²-disc), no invented rational branch; compare p via compatible root Vandermonde evaluation into splitting field, both signs. p=5 exceptional f=X^6+A X^5+B X+C with first 6 lexicographic (A,B,C) in 0..4 satisfying C!=AB, plus repeated-root (X-1)^6 at p=11, and squarefree guard-negative controls encountered in frozen population. C only when supplied fixture roots available; A/B compare on exceptional and reject repeated roots before inversion. For first successful split and mixed fixture test one mutated c2, b0, p each (add one, recompute eliminated c1 as specified), validate whether accepted candidate truly roundtrips rather than assuming all mutations invalid; explicitly test invalid inconsistent orientation and missing descent. If no successful fixture report obstruction. Compare A/B matrices in identical power basis, C invariant outputs with verified basis/orientation correspondence. Counterevidence: p=5 source guard collapse is not repaired by faster forward computation; nonsplit orientation cannot be discarded; a cheaper forward algorithm may still lose after inverse and validation. Count exact field add/mul/inverse calls with inversion internals separately, polynomial reduction, matrix visits, trace, guards, orientation acquisition/storage, conversion, inverse/validation and serialized payload; use one declared meter and conservative phase preflight, no free root oracle, no physical runtime inference. Retain exact code, inputs, ledgers, guard rejections and first mismatch; no field sweep, char2, exceptional chart repair or general theorem claim.",
       "selection_reason": "Fresh canonical a965ee6e58c0b1eed24d9a234fcb4254102b1fc5 r458; V3 admitted THREAD review, no eligible engineer work. Original proposal r457 rejected stale, exact receipt matched command blob 1e939f0a4550293137ecb4c9075cc42753d4942f; no GLASS task exists. Trusted main and E3 lane reverified. Same frozen proposal unchanged. Canonical 4e4ec3bdb896f6c12b1306f2e046ecfaed0e909d r457; E1 SPAN and E2 THREAD released ownership, no ready engineer work and five review obligations. Latest E3 command and accepted receipt match lane head 5cbdb659446cf6bc69383fd02bcd145d69b9f732 and exact blob 07d96c0b97212f883896e2695e397b03aa3f5d78. Scheduler registration verified via alternate inspection, trusted main enabled. 26 continuation / 17 exploration / 11 obstacle completed; new engineering consumer of reviewed ORIENT26-A1 written construction and explicitly unmeasured implementation cost, not reopening any existing investigation or parked review. All standing reviewers preliminarily available subject to actual contributor/context screening. No execution before separately accepted claim.",
-      "status": "running",
+      "status": "completed",
       "stop": "10,000,000 cumulative precharged named logical primitive visits; conservative 128 MiB payload cap; stop at first unexplained discrepancy, failed precondition in candidate derivation (record exact obstacle), or frozen population end. Record partial phase/cursor and expenditure. No paid compute or external deployment.",
       "success": "Reproducible matched A/B forward matrices and chart invariants, independent supplied-root comparisons on frozen controls, exact guard decisions, branch-safe inverse and validation on successful prefix, and priced comparison including contrary cases. Decide whether lower-dimensional coefficient-native construction improves forward cost and whether that survives full chart roundtrip. A precise discrepancy or resource obstacle is acceptable evidence.",
       "target_commit": "1590e77f63f3760c9211c62da4154b029b04c5f1",
@@ -39640,7 +39804,37 @@
         "ops/runs/synthesis:review:WEAVE-parity-exchange/E3-WEAVE-synthesis-r491-20261218/REPORT.md",
         "ops/runs/synthesis:review:WEAVE-parity-exchange/E3-WEAVE-synthesis-r491-20261218/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T05:15:03.756996Z",
+      "generation": 0,
+      "id": "review:GLASS-root-free-chart",
+      "kind": "review",
+      "owner": null,
+      "program": "glass",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+      "target_paths": [
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/REPORT.md",
+        "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/RESULT.json"
+      ],
+      "target_task": "GLASS-root-free-chart"
     }
   ],
-  "updated_at": "2026-12-18T04:50:32.488153Z"
+  "updated_at": "2026-12-18T05:15:03.756996Z"
 }
