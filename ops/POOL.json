@@ -11460,6 +11460,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T13:18:42.130931Z",
+      "id": "V1-claim-REED-scoped-r519-72c8a01b",
+      "revision": 520,
+      "source_commit": "94b64f2f4a8d1baabbb6d4efd647725fc144c561",
+      "source_path": "ops/commands/V1-claim-REED-scoped-r519-72c8a01b.json",
+      "task_id": "review:REED-magnitude-width-frontier",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -20525,6 +20535,43 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-REED-scoped-r519-72c8a01b": {
+      "command_blob": "ab03dfe470e0a81c016cfd9a406ec10d0659f113",
+      "fingerprint": "b4e5c6262b59b18a31753fa9fea17275eaf87ef388fb680de7d6d60fc34aa14e",
+      "id": "V1-claim-REED-scoped-r519-72c8a01b",
+      "recorded_at": "2026-12-18T13:18:42.130931Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-REED-scoped-r519-72c8a01b",
+          "claimed_at": "2026-12-18T13:18:42.130931Z",
+          "expires_at": "2026-12-18T14:48:42.130931Z",
+          "generation": 3,
+          "progress_at": "2026-12-18T13:18:42.130931Z",
+          "review_adjudication": {
+            "id": "REED-magnitude-review-resumption-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "evidence": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2",
+                "rationale": "V1 entered this review after the target was sealed, independently reconstructed and was fenced before comparison. The disclosed related review is not an adopted method in the target. Recheck personal conflicts and any subsequent exposure before a new claim.",
+                "relationship": "fenced-comparison"
+              }
+            ],
+            "scope": "Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.",
+            "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea"
+          },
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:REED-magnitude-width-frontier"
+      },
+      "revision": 520,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "94b64f2f4a8d1baabbb6d4efd647725fc144c561",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-SEAM-coverage-r196-20261215T1312Z": {
       "command_blob": "0158e46c07dde9602af6f900c680fc08479381dc",
       "fingerprint": "cdcbb339d341338e216a1a0202461735602dad67ad62d6e1859b3e902d2fcbb7",
@@ -23578,7 +23625,7 @@
       "worker": "V3"
     }
   },
-  "revision": 519,
+  "revision": 520,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -38954,10 +39001,31 @@
         "W3"
       ],
       "created_at": "2026-12-17T06:45:59.348109Z",
-      "generation": 2,
+      "generation": 3,
       "id": "review:REED-magnitude-width-frontier",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-REED-scoped-r519-72c8a01b",
+        "claimed_at": "2026-12-18T13:18:42.130931Z",
+        "expires_at": "2026-12-18T14:48:42.130931Z",
+        "generation": 3,
+        "progress_at": "2026-12-18T13:18:42.130931Z",
+        "review_adjudication": {
+          "id": "REED-magnitude-review-resumption-v1",
+          "relationships": [
+            {
+              "actor": "V1",
+              "disposition": "eligible-for-scoped-review",
+              "evidence": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2",
+              "rationale": "V1 entered this review after the target was sealed, independently reconstructed and was fenced before comparison. The disclosed related review is not an adopted method in the target. Recheck personal conflicts and any subsequent exposure before a new claim.",
+              "relationship": "fenced-comparison"
+            }
+          ],
+          "scope": "Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.",
+          "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea"
+        },
+        "worker": "V1"
+      },
       "program": "reed",
       "recovery": [
         {
@@ -38983,7 +39051,7 @@
       ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
@@ -41483,5 +41551,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T13:08:12.259598Z"
+  "updated_at": "2026-12-18T13:18:42.130931Z"
 }
