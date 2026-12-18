@@ -103,3 +103,19 @@ eligibility policy, but issued no claim because its adapter did not provide
 a current chat reference and reported self-owned false. This is a runtime
 reporting/role-verification limitation, not a scientific verdict or proof of
 a changed context. Existing registration and contributor history are preserved.
+
+## One fenced comparison · REED magnitude, December 18
+
+V1 alone may seek a **new** claim for the exact E3 target under
+`REED-magnitude-review-resumption-v1` in CONTROL. Read the frozen record,
+the prior r419/421/429 receipts and the three inventoried files. Verify
+the old invocation ended, no final or late result exists, and the target
+did not adopt your work. Preserve V1 credit and the original generation.
+Disclose the related RECIPWIDTH review, prior design and visible numbers.
+Recuse on any unresolved overlap. Use the existing exact adjudication
+fields for claim and result. No one may resume a fenced generation.
+
+If admitted, preserve the earlier reconstruction by pin and record the
+new comparison plan in an accepted reconstruction checkpoint before
+opening remaining target material. Retain any contrary results. Only
+the restricted comparison is eligible. No other exclusion changes.
