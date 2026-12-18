@@ -11262,6 +11262,16 @@
       "task_id": "review:GLASS-root-free-chart",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-18T07:05:04.835872Z",
+      "id": "E1-checkpoint-RAMP-matrix-r505-20261218",
+      "revision": 506,
+      "source_commit": "2db69996a9e4c2f00686c3a6bd2218cf5c260f90",
+      "source_path": "ops/commands/E1-checkpoint-RAMP-matrix-r505-20261218.json",
+      "task_id": "RAMP-capability-switching",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -12081,6 +12091,39 @@
       "revision": 503,
       "schema": "engineering-receipt-v1",
       "source_commit": "12559a64b44e8ce0eaa50fd043cbf49111e8d86a",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-RAMP-matrix-r505-20261218": {
+      "command_blob": "39b0954289c9dfefbc0ad8898335a4e6d71223fc",
+      "fingerprint": "ec8d349643348f3970694e969f1ede8e7535e9fc51230dcf34f892cfb09194fd",
+      "id": "E1-checkpoint-RAMP-matrix-r505-20261218",
+      "recorded_at": "2026-12-18T07:05:04.835872Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-RAMP-switching-r501-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-CHECKPOINT.md",
+              "commit": "c13746dad9473c7a973cf0e18d982d5fa1e39569"
+            },
+            {
+              "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX-CHECKPOINT.md",
+              "commit": "29f49fe9584cfa4e612c73402fb31f6c0163ab56"
+            }
+          ],
+          "claimed_at": "2026-12-18T06:06:11.867777Z",
+          "expires_at": "2026-12-18T08:35:04.835872Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T07:05:04.835872Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "RAMP-capability-switching"
+      },
+      "revision": 506,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2db69996a9e4c2f00686c3a6bd2218cf5c260f90",
       "status": "accepted",
       "worker": "E1"
     },
@@ -22880,7 +22923,7 @@
       "worker": "V3"
     }
   },
-  "revision": 505,
+  "revision": 506,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40501,12 +40544,16 @@
           {
             "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/CONTROLS-CHECKPOINT.md",
             "commit": "c13746dad9473c7a973cf0e18d982d5fa1e39569"
+          },
+          {
+            "checkpoint_path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-r501-20261218/FIRST-SCHEDULE-MATRIX-CHECKPOINT.md",
+            "commit": "29f49fe9584cfa4e612c73402fb31f6c0163ab56"
           }
         ],
         "claimed_at": "2026-12-18T06:06:11.867777Z",
-        "expires_at": "2026-12-18T07:40:16.310492Z",
+        "expires_at": "2026-12-18T08:35:04.835872Z",
         "generation": 1,
-        "progress_at": "2026-12-18T06:10:16.310492Z",
+        "progress_at": "2026-12-18T07:05:04.835872Z",
         "worker": "E1"
       },
       "program": "ramp",
@@ -40554,5 +40601,5 @@
       "target_task": "review:GLASS-root-free-chart"
     }
   ],
-  "updated_at": "2026-12-18T06:49:45.644503Z"
+  "updated_at": "2026-12-18T07:05:04.835872Z"
 }
