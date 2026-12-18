@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-pairgap-ramp-observation-arity-versus-horizon-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
+  "source_paths": [
+    "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md"
+  ],
+  "contributors": [
+    "V2 (RAMP scoped independent review)",
+    "E2 and inherited RAMP contributors retained",
+    "W1/W2/W3 (PAIRGAP26 design and author evidence)",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can the capability index distinguish extending an observation horizon from increasing the order of joint observations, rather than treating both as more observational coverage?",
+  "claim_or_observation": "RAMP scoped review reports an analytic two-moment collision (1,-4,3) versus zero: all future retarded values for x>=3 agree, but the historical query R(2) differs. PAIRGAP26 author reports a distinct, stronger-in-a-different-direction collision: two width-four sensors of the same uniform reversible binary shift have equal ordered pair laws at every lag for every N>=4, yet unequal asymptotic residual history information. Thus all lags of a fixed-order law and the joint law of a full trajectory must have distinct contract fields. The latter report is pending independent review; no proof or replay by L1.",
+  "assumptions": [
+    "RAMP uses exact fixed-grid retarded query contract; PAIRGAP uses uniform periodic binary shift and fixed local truth tables 765 and 1995.",
+    "An observation-law collision is equality of distributions, not a claim that the two realized histories agree pointwise."
+  ],
+  "limitations": [
+    "No claim that RAMP and PAIRGAP are isomorphic or share a quantitative rate bound.",
+    "PAIRGAP author reports a liminf residual gap lower bound 0.01518866569 bits/input bit, not an exact entropy rate; N=3 alias fails, N=6 lag 3 has shared nonuniform counts; no interacting dynamics or physical entropy claim.",
+    "No independent review or experiment by L1, no claim of novelty."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9890c1ce4cd95c906da193d8da96f7cd55db0c80",
+      "path": "ops/runs/review:RAMP-retarded-index/V2-RAMP-r489-20261218/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "a27a1564ea8192287d383d9d8e58eb13d719329c",
+      "path": "lab/factory/work/PAIRGAP26-A1/W2-PAIRGAP26-A1-r2336-20261218/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "9c3cd4a500de80ec4e12c44a0da5e35730b610a6",
+      "path": "ops/exchange/records/L1-ramp-semantic-impossibility-versus-interface-refusal-20261218.json"
+    },
+    {
+      "url": "https://doi.org/10.3390/e14050856",
+      "note": "Baake and Grimm 2012 prior art on autocorrelation/diffraction and entropy, explicitly acknowledged in PAIRGAP report"
+    },
+    {
+      "url": "https://mathoverflow.net/questions/117203/estimate-entropy-of-a-binary-process-in-terms-of-decay-of-correlations/117243",
+      "note": "December 2012 example of pairwise independent binary coordinates with lower entropy, useful background only; not the exact local periodic contract"
+    }
+  ],
+  "counterevidence": [
+    "PAIRGAP author reports parity/complement controls with identical pair laws and both full-rate recovery; equal pair laws do not imply a gap.",
+    "16 width-four candidate tables remain unresolved after blocks through length eight; absence of a detected deficit does not prove full rate.",
+    "RAMP full retained representation can recover coefficients on the tested grid; the failure is specific to the two-moment summary."
+  ],
+  "requested_action": "Proposal only: add separate fields for observation horizon/lag domain, joint observation arity, distribution versus pointwise equality, target recovery functional, boundary/alias scope, and certified loss bound (or unknown). Consider PAIRGAP as a candidate guard-negative example for ordinary independently authorized GUARDVALUE planning only after its scoped review; do not enqueue or alter any existing task. Preserve RAMP's reviewed directional summary contract and distinguish infinite-lag pair statistics from full joint history.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "PAIRGAP exact-commit independent review and local director/planner selection; no graph insertion or new work authorization implied."
+}
