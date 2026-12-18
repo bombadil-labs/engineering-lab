@@ -1,0 +1,59 @@
+{
+  "task_id": "review:GLASS-root-free-chart",
+  "attempt_id": "V3-GLASS-065735db",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+  "reviewed_target_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+  "contributors": [
+    "E1",
+    "E3",
+    "V3",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Exact finite-prefix review. Independent root-space computations reproduce both coefficient matrices, chart coordinates and all 28 guard ranks. An independently assembled inverse returns the input polynomial on all 16 full-rank charts. Nine singular rows preserve orientation separation and three collapse. The target exercises the full chart-only assembly and witness-free decode path on ten positives.",
+  "outcome": "scoped-independent-review-complete",
+  "limitations": "Only 28 frozen F11 inputs. Unequal interfaces and heterogeneous validation contracts. No arbitrary-image, characteristic-five, repeated-root, physical-performance or end-to-end storage conclusion. Logical costs summed from recorded ledgers, not independently metered.",
+  "evidence_class": "Independent staged derivation, independent finite implementation and exact-target ledger inspection",
+  "commands_executed": [
+    "Staged split check at 0286f47658be865d7ce1b530d5b8ea433c713483",
+    "Executed audit(ledgers) in local JavaScript using nine GitHub files at reviewed_target_commit. Reconstructed forward operators and chart values; solved inverse on 16 positive fixtures; checked 28 guard ranks using polynomial gcd.",
+    "Summed the ledger phase totals by independently verified guard class."
+  ],
+  "replay_paths": [
+    "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/RECONSTRUCTION.md",
+    "ops/runs/review:GLASS-root-free-chart/V3-GLASS-065735db/audit.cjs",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/FORWARD-PREFIX.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/CHART-PREFIX.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/DECODE-FIRST-PREFIX.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/SPLIT-SUFFIX-RESULTS.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-PREFIX-RESULTS.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-MIDDLE-RESULTS.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/MIXED-SUFFIX-RESULTS.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-PREFIX-RESULTS.json",
+    "ops/runs/GLASS-root-free-chart/E1-GLASS-r460-20261217/NONSPLIT-FOURTH-RESULTS.json"
+  ],
+  "source_pins": {
+    "target": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
+    "staged": "0286f47658be865d7ce1b530d5b8ea433c713483",
+    "audit": "387e689ddcaebc4311707438615a1808e547df49",
+    "report": "175aab18619a02a45ca141ded6a88280e36ca0a3",
+    "proposal": "1590e77f63f3760c9211c62da4154b029b04c5f1",
+    "proof": "9c6dd045463854d88caacf69cf136aacf728afd1",
+    "upstream_assessment": "c6a80ba4142500942fc45b9d886c42a83619b0cf"
+  },
+  "counterevidence": [
+    "332/432 split controls fail when polynomial reduction is skipped.",
+    "Mixed row 8, triple rows 2 and 3 collapse at nonzero discriminant. Nine additional singular rows retain distinct orientations.",
+    "Six of sixteen positive executions had a supplied intermediate or witness."
+  ],
+  "resource_cost": "Local JavaScript only, no paid compute. Author ledger: 4,524,977 charged; 5,475,023 remaining versus 5,500,000 next-row bound. Matched positive A/B: 2095832/1056106; matched negative A/B: 1331904/548522.",
+  "changed_belief": "The cheaper coefficient construction survives direct nonsplit checks, and inverse guard failure can occur with either retained or lost orientation. Separable input alone is insufficient.",
+  "next_test": "Separately authorized checks could test arbitrary-chart rejection or a certified tighter admission bound. The two unexecuted triple fixtures remain unclassified.",
+  "invocation_uuid": "8ed65928-ee12-4c3b-9edd-a792d62b6d4b",
+  "first_clock": "2026-12-18T06:44:22Z"
+}
