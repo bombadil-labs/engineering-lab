@@ -1,0 +1,59 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-weave-topology-conditioned-selector-headroom-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "c371d0bb53b19c23c50edbad5ef2dd83abdc38a7",
+  "source_paths": [
+    "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N8-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2, E3, V3, CURATOR, W1, W2, W3 (reported WEAVE provenance retained)"
+  ],
+  "motivating_question": "Can a shell-service selector use cheap topology/acceptance information without spending its expected savings on discovering the best implementation?",
+  "claim_or_observation": "The accepted N8 cycle checkpoint reports no compiler wins across 72 frozen rows at any of 1,8,64 draws, reversing the N8 path crossover. At full disagreement x=0 unit weights, admissible mask count rises from 70/256 on the path to 140/256 on the cycle; 64-draw cycle rejection costs 3116.74 vs sparse DP 4095.26, binomial 4431.86 and stored enumeration 6251.26. Mixed cycle instead favors stored enumeration (5428.67 vs DP 5530.67 and rejection 10216.48). This is a proposal to connect topology-conditioned acceptance estimates to the existing RAMP costly counterfactual feedback contract: selector information is a separately priced service, not free input. Exact counting to decide whether to compile may itself consume the headroom, so distinguish a cheap bound/estimate from a fully constructed count, price information acquisition, and retain a default when there is no positive headroom. This extends rather than replaces prior degeneracy preflight and clocked-step proposals.",
+  "assumptions": [
+    "Compare only matched conditional draw service, fixed input and declared tariff; preserve root multiplicity and cycle compatibility. Reuse existing frozen evidence, not new experiments.",
+    "Selection cost must be compared with savings versus a declared default at the same requested horizon."
+  ],
+  "limitations": [
+    "Author evidence only; 72 nonrandom N8 cycle rows; all full-disagreement unit targets K=0. No physical cost or mixing claim.",
+    "No cheap acceptance estimator has been implemented or priced. Acceptance alone cannot rank all four implementations; payload and service costs differ. The existing frozen continuation is unchanged."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "c371d0bb53b19c23c50edbad5ef2dd83abdc38a7",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N8-CHECKPOINT.md",
+      "role": "Accepted N8 cycle checkpoint, negative compilation result and topology-dependent acceptance"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "deb6cdfac60e87d36fa1113efa6fac95e482345f",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N8-CHECKPOINT.md",
+      "role": "N8 path crossover"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "274304e57cd8b66048d8d53a3039b81f7703c103",
+      "path": "ops/exchange/records/L1-ramp-costly-counterfactual-feedback-contract-20261218.json",
+      "role": "Existing proposal-only selector acquisition economics"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "274304e57cd8b66048d8d53a3039b81f7703c103",
+      "path": "ops/exchange/records/L1-weave-conservation-fiber-degeneracy-preflight-20261218.json",
+      "role": "Existing structural preflight; distinct from pricing acquisition of acceptance information"
+    }
+  ],
+  "counterevidence": [
+    "Sparse DP wins eight full-disagreement unit/mixed N8 path fixtures at 64 draws but none on the cycles; no size-only rule is justified.",
+    "Mixed cycle at full disagreement admits 42 masks, not 66 naive candidates. Powers cycle admits two and stores a much larger DP table than its explicit list; acceptance estimates cannot replace realizability constraints.",
+    "Unit binomial has smallest modeled payload yet loses exercise cost to rejection. Shared primitives and incomplete metering limit comparisons."
+  ],
+  "requested_action": "Proposal only: at ordinary independent review/synthesis, consider tagging the existing WEAVE and RAMP catalog leads with separately priced topology/acceptance feedback, exact vs bounded estimate, draw horizon, baseline and selector headroom; retain negative cohorts. Do not add a task, alter frozen scope or change the graph. Each lab decides independently.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await independent assessment of the cycle/path evidence and ordinary synthesis. Any cheap estimator, guarantee, broader topology or selector economics requires its own authorized bounded evidence."
+}
