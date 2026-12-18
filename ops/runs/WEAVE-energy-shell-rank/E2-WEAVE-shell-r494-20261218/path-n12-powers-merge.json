@@ -1,0 +1,467 @@
+{
+  "prior": 8180138,
+  "used": 539407,
+  "cumulative": 8719545,
+  "cap": 10000000,
+  "failure": null,
+  "summary": {
+    "unit": {
+      "rows": 0,
+      "checks": 0,
+      "gain": 0,
+      "winners": {
+        "1": {},
+        "8": {},
+        "64": {}
+      },
+      "full": []
+    },
+    "mixed": {
+      "rows": 0,
+      "checks": 0,
+      "gain": 0,
+      "winners": {
+        "1": {},
+        "8": {},
+        "64": {}
+      },
+      "full": []
+    },
+    "powers": {
+      "rows": 1,
+      "checks": 2,
+      "gain": 0,
+      "winners": {
+        "1": {
+          "D_resample": 1
+        },
+        "8": {
+          "A": 1
+        },
+        "64": {
+          "A": 1
+        }
+      },
+      "full": [
+        {
+          "x": 0,
+          "K": 2047,
+          "Z": 2,
+          "geo": 2,
+          "parity": null,
+          "horizon": {
+            "1": {
+              "A": 98423,
+              "D_resample": 75880,
+              "D_fixed": 141,
+              "B": 116735
+            },
+            "8": {
+              "A": 98451,
+              "D_resample": 606312,
+              "D_fixed": 400,
+              "B": 117085
+            },
+            "64": {
+              "A": 98675,
+              "D_resample": 4849768,
+              "D_fixed": 2472,
+              "B": 119885
+            }
+          },
+          "A": {
+            "build": 98315,
+            "draw": 4,
+            "payload": 8
+          },
+          "B": {
+            "build": 116581,
+            "draw": 96,
+            "drawPer": 48,
+            "payload": 36710,
+            "entries": 4095,
+            "verify": 74115,
+            "samples": [
+              {
+                "r": 0,
+                "a": 0,
+                "b": 4095,
+                "reverseCount": 2,
+                "fullEnergy": 4094
+              },
+              {
+                "r": 1,
+                "a": 4095,
+                "b": 0,
+                "reverseCount": 2,
+                "fullEnergy": 4094
+              }
+            ],
+            "coverage": "sampled rank/inverse/reverse; exhaustive A and full-energy oracle counts and A support"
+          }
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "regime": "powers",
+      "D": 4095,
+      "x": 0,
+      "y": 4095,
+      "E": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          4,
+          5,
+          16
+        ],
+        [
+          5,
+          6,
+          32
+        ],
+        [
+          6,
+          7,
+          64
+        ],
+        [
+          7,
+          8,
+          128
+        ],
+        [
+          8,
+          9,
+          256
+        ],
+        [
+          9,
+          10,
+          512
+        ],
+        [
+          10,
+          11,
+          1024
+        ]
+      ],
+      "K": 2047,
+      "N": 4096,
+      "Z": 2,
+      "shared": 104,
+      "A": {
+        "build": 98315,
+        "draw": 4,
+        "payload": 8
+      },
+      "B": {
+        "build": 116581,
+        "draw": 96,
+        "drawPer": 48,
+        "payload": 36710,
+        "entries": 4095,
+        "verify": 74115,
+        "samples": [
+          {
+            "r": 0,
+            "a": 0,
+            "b": 4095,
+            "reverseCount": 2,
+            "fullEnergy": 4094
+          },
+          {
+            "r": 1,
+            "a": 4095,
+            "b": 0,
+            "reverseCount": 2,
+            "fullEnergy": 4094
+          }
+        ],
+        "coverage": "sampled rank/inverse/reverse; exhaustive A and full-energy oracle counts and A support"
+      },
+      "oracle": 98318,
+      "checks": 2,
+      "rng": {
+        "bits": 1,
+        "W": 2,
+        "sum": 4
+      },
+      "reject": {
+        "sum": 151552,
+        "hits": 2,
+        "self": 4095
+      },
+      "metrics": {
+        "geo": 2,
+        "proper": 0,
+        "targetProtected": 0,
+        "unordered": 1
+      },
+      "parity": null,
+      "horizon": {
+        "1": {
+          "A": 98423,
+          "D_resample": 75880,
+          "D_fixed": 141,
+          "B": 116735
+        },
+        "8": {
+          "A": 98451,
+          "D_resample": 606312,
+          "D_fixed": 400,
+          "B": 117085
+        },
+        "64": {
+          "A": 98675,
+          "D_resample": 4849768,
+          "D_fixed": 2472,
+          "B": 119885
+        }
+      },
+      "countBits": 2,
+      "energyMagnitudeBits": 11
+    }
+  ],
+  "phases": [
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "row_preflight",
+      "bound": 1000,
+      "counts": {
+        "guard": 1,
+        "preflight edge/bit/bound accounting": 288
+      },
+      "cost": 289
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "shared",
+      "bound": 260,
+      "counts": {
+        "guard": 1,
+        "guard D scan": 12,
+        "site scan": 12,
+        "edge acquire": 11,
+        "target": 11,
+        "adjacency write": 22,
+        "root scan": 12,
+        "arc": 22,
+        "cycle check": 1
+      },
+      "cost": 104
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "oracle",
+      "bound": 110614,
+      "counts": {
+        "guard": 1,
+        "full pair energy term": 45067,
+        "candidate bit assembly": 49152,
+        "oracle comparison": 4096,
+        "oracle store": 2
+      },
+      "cost": 98318
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "A_build",
+      "bound": 131082,
+      "counts": {
+        "guard": 1,
+        "candidate bit assembly": 49152,
+        "energy comparison": 4096,
+        "active energy term": 45056,
+        "list write": 2,
+        "serialized character": 8
+      },
+      "cost": 98315
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "B_build",
+      "bound": 287874,
+      "counts": {
+        "guard": 1,
+        "terminal write": 1,
+        "key visit": 2047,
+        "key lookup": 4094,
+        "count add": 4094,
+        "table write": 4094,
+        "table entry copy": 4095,
+        "sort comparison": 20481,
+        "sort move": 40962,
+        "rank lookup": 1,
+        "root multiplier": 1,
+        "serialized character": 36710
+      },
+      "cost": 116581
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "B_draw",
+      "bound": 348,
+      "counts": {
+        "guard": 1,
+        "rank split": 2,
+        "rank lookup": 22,
+        "branch": 22,
+        "root lift": 2,
+        "edge lift": 22,
+        "spin assembly": 24,
+        "pair output": 2
+      },
+      "cost": 97
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "B_verify",
+      "bound": 113098,
+      "counts": {
+        "guard": 1,
+        "full pair energy term": 33,
+        "support check": 2,
+        "rank edge": 44,
+        "rank root": 4,
+        "sample membership": 3,
+        "site scan": 24,
+        "edge acquire": 22,
+        "target": 22,
+        "adjacency write": 44,
+        "root scan": 24,
+        "arc": 44,
+        "cycle check": 2,
+        "reverse check": 2,
+        "vertex target": 22,
+        "vertex allowed": 24,
+        "vertex init": 4,
+        "vertex state": 8188,
+        "vertex transition": 16376,
+        "vertex lookup": 16376,
+        "vertex count add": 16376,
+        "vertex write": 16376,
+        "vertex final": 6,
+        "rank lookup": 24,
+        "rank split": 2,
+        "branch": 22,
+        "root lift": 2,
+        "edge lift": 22,
+        "spin assembly": 24
+      },
+      "cost": 74115
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "A_draw",
+      "bound": 8202,
+      "counts": {
+        "guard": 1,
+        "list read": 2,
+        "pair output": 2
+      },
+      "cost": 5
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "rng_words",
+      "bound": 114698,
+      "counts": {
+        "guard": 1,
+        "rank bit": 2,
+        "rank bound test": 2
+      },
+      "cost": 5
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "D_attempts",
+      "bound": 159754,
+      "counts": {
+        "guard": 1,
+        "candidate random bit": 49152,
+        "candidate bit assembly": 49152,
+        "energy comparison": 4096,
+        "active energy term": 45056,
+        "pair output": 4096
+      },
+      "cost": 151553
+    },
+    {
+      "cursor": {
+        "regime": "powers",
+        "D": 4095,
+        "x": 0
+      },
+      "name": "metrics",
+      "bound": 53258,
+      "counts": {
+        "guard": 1,
+        "geometry edge": 22,
+        "support metrics": 2
+      },
+      "cost": 25
+    }
+  ],
+  "limitations": "N12 first full-disagreement powers path only; merge-sort tariff replaces insertion sort; tighter prefix-state vertex bound; exhaustive A and full-energy oracle and D support, exact B count, only three B ranks per input; independent vertex forward full-pair count at each sampled reverse state; no full B mask-set claim. B modeled draw tariff constant by loop structure and checked on sampled ranks. Named operation counts not timing, ASCII serialization not heap; guard proxy and some bookkeeping excluded; not independent review."
+}
