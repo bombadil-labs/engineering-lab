@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T16:37:14.632163Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 531
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1556818806301251a1394ca0e66ed417df6d3547/ops/POOL.json)
+Observed: 2026-12-18T16:39:44.868011Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 532
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/085dd8120683186f21b7817d7a57b50dbb29fb6c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-18T16:37:14.632163Z · trusted main fef4a5b3357a346afaafec7bcb
 | review:ANCHOR-stationary-retraction | ready / 42h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAMP-capability-switching | running / 10h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | GLASS-structured-image-inverse | ready / 3h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse a |
-| synthesis:review:REED-magnitude-width-frontier | ready / 2h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:REED-magnitude-width-frontier | running / 2h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:WEAVE-energy-shell-rank | running / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 183, 'complete': 170, 'propose': 26, 'recover': 10, 'checkpoint': 141, 'recover_complete': 1}.
+Accepted command counts: {'claim': 184, 'complete': 170, 'propose': 26, 'recover': 10, 'checkpoint': 141, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 27, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
