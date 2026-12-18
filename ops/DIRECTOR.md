@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T13:11:34.246650Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 519
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/08403a9745343e2a6efbc039cc0780611a5719b5/ops/POOL.json)
+Observed: 2026-12-18T13:18:51.808435Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 520
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/589bc00f215d622207d5d3049b22816dc9416ce2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 94h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 95h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 39h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:REED-magnitude-width-frontier | ready / 30h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:REED-magnitude-width-frontier | running / 30h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | WEAVE-energy-shell-rank | running / 8h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Use parent author 9cbda221f9b3f1186dcfcf76f2197d887a229730, V3 review 759f37c83b5326e79bff8e891d386d30ba20b622, and this frozen synthesis. Compare exact aggregate energy-shell compilation on integer weighted pairwise paths/cycles, not another exhaust |
 | RAMP-capability-switching | running / 7h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | GLASS-structured-image-inverse | ready / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse a |
@@ -18,8 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:REED-magnitude-width-frontier](https://github.com/bombadil-labs/engineering-lab/commit/eeb174507a261104e89c8aa1b77a4ea3800382ea) — V1
-  - Claim-specific assessment REED-magnitude-review-resumption-v1: Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.. Historical contributors retained; read trusted CONTROL and check own context.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:GLASS-root-free-chart: Reviewed finite-prefix GLASS evidence separates discriminant compatibility, orientation distinction, unique source Sylvester solve and actual image membership. Sixteen full-rank inverse checks, nine separated singular cases, three separable orientati; reviewed-prefix-synthesized-new-bounded-inverse; limits: Synthesis, not new implementation or independent review. No new experiment executed. Prior 28/30 frozen F11 inputs; omitted characteristic-five, repeated-root and arbitrary-image controls, identity/storage and orientation acquisition remain. Original; [report](https://github.com/bombadil-labs/engineering-lab/blob/41c8245700e1c66d413d41f4ee35e656ae0d4010/ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md).
@@ -42,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 181, 'complete': 168, 'propose': 26, 'recover': 10, 'checkpoint': 133, 'recover_complete': 1}.
+Accepted command counts: {'claim': 182, 'complete': 168, 'propose': 26, 'recover': 10, 'checkpoint': 133, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 26, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
