@@ -11728,6 +11728,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T17:28:31.680283Z",
+      "id": "E2-claim-GLASS-inverse-r534-20261218",
+      "revision": 535,
+      "source_commit": "413a9f8548357df3886272041f2cbd7cd8fa5a61",
+      "source_path": "ops/commands/E2-claim-GLASS-inverse-r534-20261218.json",
+      "task_id": "GLASS-structured-image-inverse",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -16325,6 +16335,29 @@
       "revision": 257,
       "schema": "engineering-receipt-v1",
       "source_commit": "e4f4eb4bd80c21809180613ec3fd672c6f56ceea",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-GLASS-inverse-r534-20261218": {
+      "command_blob": "8dbe582312e83fc7bad08f54d4ea8a23c0a88b14",
+      "fingerprint": "6967b5cb004fc49e0e5ef773401a0830618890a74eb21ca69fa74f95f2ce100f",
+      "id": "E2-claim-GLASS-inverse-r534-20261218",
+      "recorded_at": "2026-12-18T17:28:31.680283Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-GLASS-inverse-r534-20261218",
+          "claimed_at": "2026-12-18T17:28:31.680283Z",
+          "expires_at": "2026-12-18T18:58:31.680283Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T17:28:31.680283Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "GLASS-structured-image-inverse"
+      },
+      "revision": 535,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "413a9f8548357df3886272041f2cbd7cd8fa5a61",
       "status": "accepted",
       "worker": "E2"
     },
@@ -24400,7 +24433,7 @@
       "worker": "V3"
     }
   },
-  "revision": 534,
+  "revision": 535,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -42473,15 +42506,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T12:51:10.034960Z",
-      "generation": 0,
+      "generation": 1,
       "id": "GLASS-structured-image-inverse",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-GLASS-inverse-r534-20261218",
+        "claimed_at": "2026-12-18T17:28:31.680283Z",
+        "expires_at": "2026-12-18T18:58:31.680283Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T17:28:31.680283Z",
+        "worker": "E2"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse and arbitrary-image validation instead of another tensor-forward sweep. Input is the six chart coordinates (c2,c3,b0,b1,b2,p) in identified compatible base or quadratic algebra, base field F11. Reconstruct c1=p^2+p-4c2-16c3; demand base descent, monic even g=z^6+c1*z^4+c2*z^2+c3, exact type/field/cover checks. No g, f, d, roots or hidden source witnesses passed into decoder. T=mult z in A=Fp[z]/g, U=T-I, e=1, phi(z^j)=b_(j/2) for j even, zero otherwise. Compare dense 36x36 Sylvester linear solve (reference), against recurrence B(z^j)=U^j*v+h_j, h_0=0, h_(j+1)=U*h_j+e*phi_j for j=0..5. For g=sum_{j=0}^6 g_j z^j, g_6=1, constraint sum g_j B(z^j)=0 implies g(U)*v=-sum g_j h_j. In the quotient g(U)=multiplication by g(z-1), so if gcd(g(z),g(z-1))=1 find v via polynomial extended Euclid and modular multiply, then assemble B columns. This is a proposed algebraic derivation; verify signs, recurrence, full linear residual on every admitted solution, rank/gcd agreement and B equality. On guard failure refuse unique-source-chart service in both arms; report exact rank via dense oracle when affordable, no universal no-inverse claim. Compute f via characteristic polynomial of B, check monic separability, forward recomputation of all chart coordinates using coefficient-native parent formula with reduction before differentiation, verify Pfaffian and compatible identified orientation algebra and d=Pf(Q)/(1+2p), d²=disc(f), branch equation and full input equality. Never assume squarefree, orientation separation or arbitrary chart validity. Compatible orientation is an explicitly typed base/degree-two etale object; malformed/missing identification, non-base symmetric coordinates and zero denominators must be rejected without coercion. For nonsplit candidates check reconstructed discriminant/cover compatibility by explicit identified algebra isomorphism or reject with exact contract; no supplied d or hidden f in decoder. A/B share forward validation, tariff, input; record optional guard-only C (gcd refusal, no decode) and direct coefficient+orientation storage as distinct services, not equal-input winners. Frozen population: use exact 28 immutable parent ledger rows in reviewer-listed order (FORWARD-PREFIX, CHART-PREFIX, DECODE-FIRST-PREFIX, SPLIT-SUFFIX-RESULTS, MIXED-PREFIX-RESULTS, MIXED-MIDDLE-RESULTS, MIXED-SUFFIX-RESULTS, NONSPLIT-PREFIX-RESULTS, NONSPLIT-FOURTH-RESULTS; reconcile overlapping partial phases by original family/row index and check exact input correspondence). Start first genuine full-rank split, mixed, and triple rows (both orientation signs), first separated singular split and collapsed mixed and triple rows, then remaining original 28 distinct rows in frozen family/index order as budget permits. Compare original f,d only in external oracle after decode; never pass them to arms. For first successful split and first successful nonsplit row generate one-at-a-time +1 mod 11 mutations of c2,c3,b0,b1,b2,p, recompute c1 from candidate p and c2,c3, no original g or d; include missing orientation algebra, malformed/non-base symmetric coordinate, p=-1/2 collapse, and wrong cover identification controls. Mutants that truly decode and forward-roundtrip are valid different images; do not demand rejection of every changed input. Use the reviewed mixed row 8 and triple rows 2,3 as hard negative orientation controls, preserve nine separated singular cases. Predeclare implementation and named operation counts per phase (gcd/inverse internals, coefficient shifts/reductions, all matrix visits, residual checks, characteristic polynomial, reconstruction and validation, input/cover handling; integer/field payload and peak simultaneous representations); conservative per-phase preflight derived from bounded loops and degree/field size, charge failed arms and all validation, no silent relaxation; no runtime or complete bit-cost claim. Independently validate dense reference on exact residual and external genuine row oracle. Distinguish unique linear solution from image membership. Stop at first unexplained mismatch, preserve exact row/branch/cursor, all parent omitted triple 5/6, characteristic-five, repeated-root, acquisition and storage debts remain separate; no factor/root oracle, char2, atlas, expanded field or paid compute. V1/V2 preliminary review candidates, V3 excluded as inherited material review contribution; actual overlap/aliases and exact adjudication screening required.",
-      "status": "ready",
+      "status": "running",
       "stop": "10,000,000 new precharged named logical operations, including failed arms, preflight, guard, oracle and validation; conservative 128 MiB serialized payload guard; stop on first unexplained discrepancy or unsafe next phase. No paid compute, new fields, relaxed old cap or physical timing claim.",
       "success": "Exact agreement of dense and structured inverse on admitted positive rows (including chart-only input, both signs and external f,d oracle), matching guard refusals and explicit arbitrary-image roundtrip or rejection reasons. Compare named costs and payload for equal validation service; preserve first mismatch, unsupported contracts and stopped cursor. No general novelty or field-wide claim.",
       "target_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
@@ -42658,5 +42698,5 @@
       "target_task": "WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T17:07:06.175720Z"
+  "updated_at": "2026-12-18T17:28:31.680283Z"
 }
