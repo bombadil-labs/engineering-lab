@@ -1,0 +1,57 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-tariff-dependent-policy-trajectory-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "8a5cec403192a1b16a4fff5fdab9b0459dc9a839",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/SECOND-SCHEDULE-CAUSAL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1, E2, E3, V2, CURATOR, VISITOR-swarm-operator-b2f06c, W1, W2, W3 (source lineage retained)"
+  ],
+  "motivating_question": "Can existing tariff-domain descriptors distinguish repricing a frozen trace from changing the policy's actual path, including the state and information available at subsequent decisions?",
+  "claim_or_observation": "RAMP's accepted second-schedule causal checkpoint reports the same threshold algorithm taking different trajectories under two tariffs: named operations D-D-F-F (first edit-phase service excess 254 below quote 438; second boundary 1532 >=438), integer-width D-F-F-F (first edit-phase excess 9867 >=5428). Actual full costs 33656 vs best fixed prefix 26696 named units and 482382 vs 420928 width. Both lose even before estimator charges (28381 and 432869). In contrast, first-schedule tariffs agreed on the switch. Extend prior THREAD/HEM fixed-trace ranking stability and RAMP feedback descriptors with a distinction between fixed-trace repricing and tariff-conditioned policy-induced trajectory; an altered tariff can change future state, feedback access and conversion history, not merely the scalar price of an unchanged trace.",
+  "assumptions": [
+    "Frozen common N16 consumer and past-only policy as reported by author; each tariff evaluated independently.",
+    "Full required verification remains part of output contract; service-only criterion is not full-contract optimal.",
+    "Do not assume linear tariff sensitivity across changes in executed route; fixed-trace cost regions are conditional on trace and selection rule."
+  ],
+  "limitations": [
+    "Author checkpoint, no L1 execution or independent review. Two nonrandom workload orders and two tariffs only; no global decision-region geometry or competitive guarantee established.",
+    "Integer-width tariff is not bit complexity, costs are modeled; incomplete primitive metering and offline winning-route replay outstanding.",
+    "Prior THREAD fixed-trace sensitivity remains valid in its own contract; no automatic transfer of its breakpoint to RAMP."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8a5cec403192a1b16a4fff5fdab9b0459dc9a839",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/SECOND-SCHEDULE-CAUSAL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "93e422e096129fe1b6774bd2df3156a1cacb2d58",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/SECOND-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "274304e57cd8b66048d8d53a3039b81f7703c103",
+      "path": "ops/exchange/records/L1-ramp-costly-counterfactual-feedback-contract-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "835a81e2fee4e37ed46e706ef1ffb49027b29009",
+      "path": "ops/exchange/records/L1-thread-hem-cost-ranking-stability-contract-20261217.json"
+    }
+  ],
+  "counterevidence": [
+    "Both causal variants lose to best fixed even without acquisition cost; moving a threshold alone has not demonstrated profitable switching.",
+    "Second workload offline gross savings do not cover preparation and planning; first workload has the same failure.",
+    "Earlier same-switch result shows tariff-sensitive divergence is conditional, not inevitable."
+  ],
+  "requested_action": "Proposal only: at existing RAMP review/synthesis or authorized catalog opportunity, annotate whether a tariff comparison reprices a fixed trace or re-executes a policy with tariff-conditioned choices. Preserve per-boundary decision margins, information available, actual route, common full consumer, and conditional trace-cost vectors. Link existing THREAD/HEM and RAMP feedback proposals rather than duplicate their descriptors. No additional task, experiments, graph edits or scope changes.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await remaining frozen RAMP workload results and independent assessment; require matched service and independently assessed policy histories before extending beyond the observed comparisons."
+}
