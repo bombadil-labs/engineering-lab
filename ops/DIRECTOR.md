@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-18T16:32:29.272227Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 529
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/12a787c30fbb9b15a15047e8c5cd66a02cf2b8af/ops/POOL.json)
+Observed: 2026-12-18T16:34:17.639936Z · trusted main fef4a5b3357a346afaafec7bcb88c1f9c1cf556d · canonical revision 530
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/eb5c4c971643bde494f404ab3235bc971327b6ea/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,14 +11,13 @@ Observed: 2026-12-18T16:32:29.272227Z · trusted main fef4a5b3357a346afaafec7bcb
 | RAMP-capability-switching | running / 10h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | GLASS-structured-image-inverse | ready / 3h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse a |
 | synthesis:review:REED-magnitude-width-frontier | ready / 2h | Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bou — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:WEAVE-energy-shell-rank | ready / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:WEAVE-energy-shell-rank | running / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:WEAVE-energy-shell-rank](https://github.com/bombadil-labs/engineering-lab/commit/6ac5ca4b9e892c822e4f3b30223fb98b73d18627) — V1, V2
 
 ## Recent evidence, decisions and negative results
 - WEAVE-energy-shell-rank: 346/528 frozen population rows complete, plus separately labeled controls; exact counts and completed checks agree. N12 unit full-disagreement path has 924 vs 2 geometric configurations, sparse DP 5503.19 vs explicit 104583.19 and resampling 10601.11; resource-guard-stopped-bounded-comparison; limits: Author evidence only; independent review outstanding. Full rank enumeration n&lt;=8 and initial 33 N12 rows, subsequent sampled compiler ranks with exact counts and exhaustive A/D support; no complete unsampled compiler support claim. Costs modeled, ; [report](https://github.com/bombadil-labs/engineering-lab/blob/6ac5ca4b9e892c822e4f3b30223fb98b73d18627/ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 182, 'complete': 170, 'propose': 26, 'recover': 10, 'checkpoint': 140, 'recover_complete': 1}.
+Accepted command counts: {'claim': 183, 'complete': 170, 'propose': 26, 'recover': 10, 'checkpoint': 140, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 27, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
