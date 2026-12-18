@@ -1,0 +1,934 @@
+{
+  "meter": "Named loop/body operations as explicit tick sites; guard one unit each phase; preflight bounds per phase checked against cap and actual spend; arithmetic/control/serialization and sorting unpriced unless explicitly ticked; deterministic unrank guard counted in draw sum, conservative. Counts safe exact integers <=2^16 within frozen domain. Expected cost horizons are rational quantities displayed as Number estimates.",
+  "spent": 2410,
+  "costs": {
+    "unsupported/star/guard": 1,
+    "unsupported/star/topology edge": 3,
+    "unsupported/star/degree check": 1,
+    "unsupported/triangle-tail/guard": 1,
+    "unsupported/triangle-tail/topology edge": 4,
+    "unsupported/triangle-tail/degree check": 3,
+    "n6-parent-witness/shared/guard": 1,
+    "n6-parent-witness/shared/topology edge": 5,
+    "n6-parent-witness/shared/degree check": 6,
+    "n6-parent-witness/shared/D site": 6,
+    "n6-parent-witness/shared/edge acquisition": 5,
+    "n6-parent-witness/shared/target term": 2,
+    "n6-parent-witness/shared/component root scan": 3,
+    "n6-parent-witness/shared/component arc": 4,
+    "n6-parent-witness/A_build/guard": 1,
+    "n6-parent-witness/A_build/full pair energy term": 45,
+    "n6-parent-witness/A_build/absolute candidate filter": 64,
+    "n6-parent-witness/A_build/shell list write": 4,
+    "n6-parent-witness/A_build/geometry edge": 8,
+    "n6-parent-witness/B_build/guard": 1,
+    "n6-parent-witness/B_build/DP terminal write": 1,
+    "n6-parent-witness/B_build/DP key visit": 3,
+    "n6-parent-witness/B_build/DP key lookup": 6,
+    "n6-parent-witness/B_build/DP count add": 6,
+    "n6-parent-witness/B_build/DP write": 6,
+    "n6-parent-witness/B_build/DP rank lookup": 1,
+    "n6-parent-witness/B_build/root count multiplication": 1,
+    "n6-parent-witness/B_unrank/guard": 1,
+    "n6-parent-witness/B_unrank/rank split": 4,
+    "n6-parent-witness/B_unrank/DP rank lookup": 8,
+    "n6-parent-witness/B_unrank/branch selection": 8,
+    "n6-parent-witness/B_unrank/root lift": 4,
+    "n6-parent-witness/B_unrank/edge lift": 8,
+    "n6-parent-witness/B_unrank/spin assembly": 12,
+    "n6-parent-witness/B_unrank/draw output": 4,
+    "n6-parent-witness/B_verify/guard": 1,
+    "n6-parent-witness/B_verify/support check": 4,
+    "n6-parent-witness/B_verify/full pair energy term": 20,
+    "n6-parent-witness/B_verify/rank edge product": 16,
+    "n6-parent-witness/B_verify/root rank": 8,
+    "n6-parent-witness/B_verify/topology edge": 20,
+    "n6-parent-witness/B_verify/degree check": 24,
+    "n6-parent-witness/B_verify/D site": 24,
+    "n6-parent-witness/B_verify/edge acquisition": 20,
+    "n6-parent-witness/B_verify/target term": 8,
+    "n6-parent-witness/B_verify/component root scan": 12,
+    "n6-parent-witness/B_verify/component arc": 16,
+    "n6-parent-witness/B_verify/reverse shell check": 4,
+    "n6-parent-witness/B_verify/DP rank lookup": 16,
+    "n6-parent-witness/B_verify/rank split": 4,
+    "n6-parent-witness/B_verify/branch selection": 8,
+    "n6-parent-witness/B_verify/root lift": 4,
+    "n6-parent-witness/B_verify/edge lift": 8,
+    "n6-parent-witness/B_verify/spin assembly": 12,
+    "n6-parent-witness/B_verify/support membership comparisons": 16,
+    "n6-parent-witness/C_build/guard": 1,
+    "n6-parent-witness/C_build/binomial terminal": 1,
+    "n6-parent-witness/C_build/binomial add": 5,
+    "n6-parent-witness/C_build/suffix sign": 2,
+    "n6-parent-witness/C_build/binomial rank lookup": 1,
+    "n6-parent-witness/C_build/root count multiplication": 1,
+    "n6-parent-witness/C_unrank/guard": 1,
+    "n6-parent-witness/C_unrank/rank split": 4,
+    "n6-parent-witness/C_unrank/binomial rank lookup": 8,
+    "n6-parent-witness/C_unrank/branch selection": 8,
+    "n6-parent-witness/C_unrank/root lift": 4,
+    "n6-parent-witness/C_unrank/edge lift": 8,
+    "n6-parent-witness/C_unrank/spin assembly": 12,
+    "n6-parent-witness/C_unrank/draw output": 4,
+    "n6-parent-witness/C_verify/guard": 1,
+    "n6-parent-witness/C_verify/support check": 4,
+    "n6-parent-witness/C_verify/full pair energy term": 20,
+    "n6-parent-witness/C_verify/rank edge product": 16,
+    "n6-parent-witness/C_verify/root rank": 8,
+    "n6-parent-witness/C_verify/topology edge": 20,
+    "n6-parent-witness/C_verify/degree check": 24,
+    "n6-parent-witness/C_verify/D site": 24,
+    "n6-parent-witness/C_verify/edge acquisition": 20,
+    "n6-parent-witness/C_verify/target term": 8,
+    "n6-parent-witness/C_verify/component root scan": 12,
+    "n6-parent-witness/C_verify/component arc": 16,
+    "n6-parent-witness/C_verify/reverse shell check": 4,
+    "n6-parent-witness/C_verify/binomial rank lookup": 16,
+    "n6-parent-witness/C_verify/rank split": 4,
+    "n6-parent-witness/C_verify/branch selection": 8,
+    "n6-parent-witness/C_verify/root lift": 4,
+    "n6-parent-witness/C_verify/edge lift": 8,
+    "n6-parent-witness/C_verify/spin assembly": 12,
+    "n6-parent-witness/C_verify/support membership comparisons": 16,
+    "n6-parent-witness/D_rejection/guard": 1,
+    "n6-parent-witness/D_rejection/candidate bit assembly": 24,
+    "n6-parent-witness/D_rejection/candidate energy term": 16,
+    "n6-parent-witness/D_rejection/energy comparison": 8,
+    "n6-parent-witness/D_rejection/self or candidate output": 8,
+    "n6-parent-witness/metrics/guard": 1,
+    "n6-parent-witness/metrics/support metric": 4,
+    "n4-single-pair-empty/shared/guard": 1,
+    "n4-single-pair-empty/shared/topology edge": 1,
+    "n4-single-pair-empty/shared/degree check": 4,
+    "n4-single-pair-empty/shared/D site": 4,
+    "n4-single-pair-empty/shared/edge acquisition": 1,
+    "n4-single-pair-empty/A_build/guard": 1,
+    "n4-single-pair-empty/A_build/full pair energy term": 2,
+    "n4-single-pair-empty/A_build/absolute candidate filter": 16,
+    "n4-single-pair-empty/A_build/shell list write": 1,
+    "n4-single-pair-empty/B_build/guard": 1,
+    "n4-single-pair-empty/B_build/DP terminal write": 1,
+    "n4-single-pair-empty/B_build/DP rank lookup": 1,
+    "n4-single-pair-empty/B_build/root count multiplication": 1,
+    "n4-single-pair-empty/B_unrank/guard": 1,
+    "n4-single-pair-empty/B_unrank/rank split": 1,
+    "n4-single-pair-empty/B_unrank/draw output": 1,
+    "n4-single-pair-empty/B_verify/guard": 1,
+    "n4-single-pair-empty/B_verify/support check": 1,
+    "n4-single-pair-empty/B_verify/full pair energy term": 1,
+    "n4-single-pair-empty/B_verify/topology edge": 1,
+    "n4-single-pair-empty/B_verify/degree check": 4,
+    "n4-single-pair-empty/B_verify/D site": 4,
+    "n4-single-pair-empty/B_verify/edge acquisition": 1,
+    "n4-single-pair-empty/B_verify/reverse shell check": 1,
+    "n4-single-pair-empty/B_verify/DP rank lookup": 1,
+    "n4-single-pair-empty/B_verify/rank split": 1,
+    "n4-single-pair-empty/B_verify/support membership comparisons": 1,
+    "n4-single-pair-empty/C_build/guard": 1,
+    "n4-single-pair-empty/C_build/binomial terminal": 1,
+    "n4-single-pair-empty/C_build/binomial rank lookup": 1,
+    "n4-single-pair-empty/C_build/root count multiplication": 1,
+    "n4-single-pair-empty/C_unrank/guard": 1,
+    "n4-single-pair-empty/C_unrank/rank split": 1,
+    "n4-single-pair-empty/C_unrank/draw output": 1,
+    "n4-single-pair-empty/C_verify/guard": 1,
+    "n4-single-pair-empty/C_verify/support check": 1,
+    "n4-single-pair-empty/C_verify/full pair energy term": 1,
+    "n4-single-pair-empty/C_verify/topology edge": 1,
+    "n4-single-pair-empty/C_verify/degree check": 4,
+    "n4-single-pair-empty/C_verify/D site": 4,
+    "n4-single-pair-empty/C_verify/edge acquisition": 1,
+    "n4-single-pair-empty/C_verify/reverse shell check": 1,
+    "n4-single-pair-empty/C_verify/binomial rank lookup": 1,
+    "n4-single-pair-empty/C_verify/rank split": 1,
+    "n4-single-pair-empty/C_verify/support membership comparisons": 1,
+    "n4-single-pair-empty/D_rejection/guard": 1,
+    "n4-single-pair-empty/D_rejection/energy comparison": 1,
+    "n4-single-pair-empty/D_rejection/self or candidate output": 1,
+    "n4-single-pair-empty/metrics/guard": 1,
+    "n4-single-pair-empty/metrics/support metric": 1,
+    "n4-single-pair-singleton/shared/guard": 1,
+    "n4-single-pair-singleton/shared/topology edge": 1,
+    "n4-single-pair-singleton/shared/degree check": 4,
+    "n4-single-pair-singleton/shared/D site": 4,
+    "n4-single-pair-singleton/shared/edge acquisition": 1,
+    "n4-single-pair-singleton/shared/component root scan": 1,
+    "n4-single-pair-singleton/A_build/guard": 1,
+    "n4-single-pair-singleton/A_build/full pair energy term": 3,
+    "n4-single-pair-singleton/A_build/absolute candidate filter": 16,
+    "n4-single-pair-singleton/A_build/shell list write": 2,
+    "n4-single-pair-singleton/B_build/guard": 1,
+    "n4-single-pair-singleton/B_build/DP terminal write": 1,
+    "n4-single-pair-singleton/B_build/DP rank lookup": 1,
+    "n4-single-pair-singleton/B_build/root count multiplication": 1,
+    "n4-single-pair-singleton/B_unrank/guard": 1,
+    "n4-single-pair-singleton/B_unrank/rank split": 2,
+    "n4-single-pair-singleton/B_unrank/root lift": 2,
+    "n4-single-pair-singleton/B_unrank/spin assembly": 2,
+    "n4-single-pair-singleton/B_unrank/draw output": 2,
+    "n4-single-pair-singleton/B_verify/guard": 1,
+    "n4-single-pair-singleton/B_verify/support check": 2,
+    "n4-single-pair-singleton/B_verify/full pair energy term": 2,
+    "n4-single-pair-singleton/B_verify/root rank": 4,
+    "n4-single-pair-singleton/B_verify/topology edge": 2,
+    "n4-single-pair-singleton/B_verify/degree check": 8,
+    "n4-single-pair-singleton/B_verify/D site": 8,
+    "n4-single-pair-singleton/B_verify/edge acquisition": 2,
+    "n4-single-pair-singleton/B_verify/component root scan": 2,
+    "n4-single-pair-singleton/B_verify/reverse shell check": 2,
+    "n4-single-pair-singleton/B_verify/DP rank lookup": 2,
+    "n4-single-pair-singleton/B_verify/rank split": 2,
+    "n4-single-pair-singleton/B_verify/root lift": 2,
+    "n4-single-pair-singleton/B_verify/spin assembly": 2,
+    "n4-single-pair-singleton/B_verify/support membership comparisons": 4,
+    "n4-single-pair-singleton/C_build/guard": 1,
+    "n4-single-pair-singleton/C_build/binomial terminal": 1,
+    "n4-single-pair-singleton/C_build/binomial rank lookup": 1,
+    "n4-single-pair-singleton/C_build/root count multiplication": 1,
+    "n4-single-pair-singleton/C_unrank/guard": 1,
+    "n4-single-pair-singleton/C_unrank/rank split": 2,
+    "n4-single-pair-singleton/C_unrank/root lift": 2,
+    "n4-single-pair-singleton/C_unrank/spin assembly": 2,
+    "n4-single-pair-singleton/C_unrank/draw output": 2,
+    "n4-single-pair-singleton/C_verify/guard": 1,
+    "n4-single-pair-singleton/C_verify/support check": 2,
+    "n4-single-pair-singleton/C_verify/full pair energy term": 2,
+    "n4-single-pair-singleton/C_verify/root rank": 4,
+    "n4-single-pair-singleton/C_verify/topology edge": 2,
+    "n4-single-pair-singleton/C_verify/degree check": 8,
+    "n4-single-pair-singleton/C_verify/D site": 8,
+    "n4-single-pair-singleton/C_verify/edge acquisition": 2,
+    "n4-single-pair-singleton/C_verify/component root scan": 2,
+    "n4-single-pair-singleton/C_verify/reverse shell check": 2,
+    "n4-single-pair-singleton/C_verify/binomial rank lookup": 2,
+    "n4-single-pair-singleton/C_verify/rank split": 2,
+    "n4-single-pair-singleton/C_verify/root lift": 2,
+    "n4-single-pair-singleton/C_verify/spin assembly": 2,
+    "n4-single-pair-singleton/C_verify/support membership comparisons": 4,
+    "n4-single-pair-singleton/D_rejection/guard": 1,
+    "n4-single-pair-singleton/D_rejection/candidate bit assembly": 2,
+    "n4-single-pair-singleton/D_rejection/energy comparison": 2,
+    "n4-single-pair-singleton/D_rejection/self or candidate output": 2,
+    "n4-single-pair-singleton/metrics/guard": 1,
+    "n4-single-pair-singleton/metrics/support metric": 2,
+    "n4-single-pair-full/shared/guard": 1,
+    "n4-single-pair-full/shared/topology edge": 1,
+    "n4-single-pair-full/shared/degree check": 4,
+    "n4-single-pair-full/shared/D site": 4,
+    "n4-single-pair-full/shared/edge acquisition": 1,
+    "n4-single-pair-full/shared/target term": 1,
+    "n4-single-pair-full/shared/component root scan": 4,
+    "n4-single-pair-full/shared/component arc": 2,
+    "n4-single-pair-full/A_build/guard": 1,
+    "n4-single-pair-full/A_build/full pair energy term": 17,
+    "n4-single-pair-full/A_build/absolute candidate filter": 16,
+    "n4-single-pair-full/A_build/shell list write": 8,
+    "n4-single-pair-full/A_build/geometry edge": 8,
+    "n4-single-pair-full/B_build/guard": 1,
+    "n4-single-pair-full/B_build/DP terminal write": 1,
+    "n4-single-pair-full/B_build/DP key visit": 1,
+    "n4-single-pair-full/B_build/DP key lookup": 2,
+    "n4-single-pair-full/B_build/DP count add": 2,
+    "n4-single-pair-full/B_build/DP write": 2,
+    "n4-single-pair-full/B_build/DP rank lookup": 1,
+    "n4-single-pair-full/B_build/root count multiplication": 1,
+    "n4-single-pair-full/B_unrank/guard": 1,
+    "n4-single-pair-full/B_unrank/rank split": 8,
+    "n4-single-pair-full/B_unrank/DP rank lookup": 8,
+    "n4-single-pair-full/B_unrank/branch selection": 8,
+    "n4-single-pair-full/B_unrank/root lift": 24,
+    "n4-single-pair-full/B_unrank/edge lift": 8,
+    "n4-single-pair-full/B_unrank/spin assembly": 32,
+    "n4-single-pair-full/B_unrank/draw output": 8,
+    "n4-single-pair-full/B_verify/guard": 1,
+    "n4-single-pair-full/B_verify/support check": 8,
+    "n4-single-pair-full/B_verify/full pair energy term": 8,
+    "n4-single-pair-full/B_verify/rank edge product": 16,
+    "n4-single-pair-full/B_verify/root rank": 48,
+    "n4-single-pair-full/B_verify/topology edge": 8,
+    "n4-single-pair-full/B_verify/degree check": 32,
+    "n4-single-pair-full/B_verify/D site": 32,
+    "n4-single-pair-full/B_verify/edge acquisition": 8,
+    "n4-single-pair-full/B_verify/target term": 8,
+    "n4-single-pair-full/B_verify/component root scan": 32,
+    "n4-single-pair-full/B_verify/component arc": 16,
+    "n4-single-pair-full/B_verify/reverse shell check": 8,
+    "n4-single-pair-full/B_verify/DP rank lookup": 16,
+    "n4-single-pair-full/B_verify/rank split": 8,
+    "n4-single-pair-full/B_verify/branch selection": 8,
+    "n4-single-pair-full/B_verify/root lift": 24,
+    "n4-single-pair-full/B_verify/edge lift": 8,
+    "n4-single-pair-full/B_verify/spin assembly": 32,
+    "n4-single-pair-full/B_verify/support membership comparisons": 64,
+    "n4-single-pair-full/C_build/guard": 1,
+    "n4-single-pair-full/C_build/binomial terminal": 1,
+    "n4-single-pair-full/C_build/binomial add": 2,
+    "n4-single-pair-full/C_build/suffix sign": 1,
+    "n4-single-pair-full/C_build/binomial rank lookup": 1,
+    "n4-single-pair-full/C_build/root count multiplication": 1,
+    "n4-single-pair-full/C_unrank/guard": 1,
+    "n4-single-pair-full/C_unrank/rank split": 8,
+    "n4-single-pair-full/C_unrank/binomial rank lookup": 8,
+    "n4-single-pair-full/C_unrank/branch selection": 8,
+    "n4-single-pair-full/C_unrank/root lift": 24,
+    "n4-single-pair-full/C_unrank/edge lift": 8,
+    "n4-single-pair-full/C_unrank/spin assembly": 32,
+    "n4-single-pair-full/C_unrank/draw output": 8,
+    "n4-single-pair-full/C_verify/guard": 1,
+    "n4-single-pair-full/C_verify/support check": 8,
+    "n4-single-pair-full/C_verify/full pair energy term": 8,
+    "n4-single-pair-full/C_verify/rank edge product": 16,
+    "n4-single-pair-full/C_verify/root rank": 48,
+    "n4-single-pair-full/C_verify/topology edge": 8,
+    "n4-single-pair-full/C_verify/degree check": 32,
+    "n4-single-pair-full/C_verify/D site": 32,
+    "n4-single-pair-full/C_verify/edge acquisition": 8,
+    "n4-single-pair-full/C_verify/target term": 8,
+    "n4-single-pair-full/C_verify/component root scan": 32,
+    "n4-single-pair-full/C_verify/component arc": 16,
+    "n4-single-pair-full/C_verify/reverse shell check": 8,
+    "n4-single-pair-full/C_verify/binomial rank lookup": 16,
+    "n4-single-pair-full/C_verify/rank split": 8,
+    "n4-single-pair-full/C_verify/branch selection": 8,
+    "n4-single-pair-full/C_verify/root lift": 24,
+    "n4-single-pair-full/C_verify/edge lift": 8,
+    "n4-single-pair-full/C_verify/spin assembly": 32,
+    "n4-single-pair-full/C_verify/support membership comparisons": 64,
+    "n4-single-pair-full/D_rejection/guard": 1,
+    "n4-single-pair-full/D_rejection/candidate bit assembly": 64,
+    "n4-single-pair-full/D_rejection/candidate energy term": 16,
+    "n4-single-pair-full/D_rejection/energy comparison": 16,
+    "n4-single-pair-full/D_rejection/self or candidate output": 16,
+    "n4-single-pair-full/metrics/guard": 1,
+    "n4-single-pair-full/metrics/support metric": 8,
+    "cycle-sign-control/guard": 1,
+    "cycle-sign-control/topology edge": 4,
+    "cycle-sign-control/degree check": 4,
+    "cycle-sign-control/D site": 4,
+    "cycle-sign-control/edge acquisition": 4,
+    "cycle-sign-control/target term": 4,
+    "cycle-sign-control/component root scan": 4,
+    "cycle-sign-control/component arc": 8,
+    "cycle-sign-control/DP terminal write": 1,
+    "cycle-sign-control/DP key visit": 10,
+    "cycle-sign-control/DP key lookup": 20,
+    "cycle-sign-control/DP count add": 20,
+    "cycle-sign-control/DP write": 20,
+    "cycle-sign-control/binomial terminal": 1,
+    "cycle-sign-control/binomial add": 14,
+    "cycle-sign-control/suffix sign": 4,
+    "cycle-sign-control/DP rank lookup": 9,
+    "cycle-sign-control/binomial rank lookup": 9
+  },
+  "rows": [
+    {
+      "label": "n6-parent-witness",
+      "n": 6,
+      "E": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          -1
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "x": 0,
+      "y": 7,
+      "D": 7,
+      "K": 0,
+      "active": [
+        [
+          3,
+          4,
+          -1
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "roots": [
+        3
+      ],
+      "Z": 4,
+      "N": 8,
+      "allMasks": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "geometryMasks": [
+        0,
+        7
+      ],
+      "proper": 2,
+      "unordered": 2,
+      "targetProtected": 0,
+      "shared": 32,
+      "arms": {
+        "A": {
+          "build": 122,
+          "tableEntries": 4,
+          "payload": 9,
+          "drawDeterministic": {
+            "sum": 4,
+            "denominator": 4
+          },
+          "rng": {
+            "bitsNumerator": 8,
+            "bitsDenominator": 4,
+            "attemptsNumerator": 4,
+            "attemptsDenominator": 4
+          }
+        },
+        "B": {
+          "build": 25,
+          "tableEntries": 6,
+          "payload": 69,
+          "drawDeterministic": {
+            "sum": 49,
+            "denominator": 4
+          },
+          "verification": 245,
+          "rng": {
+            "bitsNumerator": 8,
+            "bitsDenominator": 4,
+            "attemptsNumerator": 4,
+            "attemptsDenominator": 4
+          }
+        },
+        "C": {
+          "build": 11,
+          "tableEntries": 9,
+          "payload": 43,
+          "drawDeterministic": {
+            "sum": 49,
+            "denominator": 4
+          },
+          "verification": 245,
+          "rng": {
+            "bitsNumerator": 8,
+            "bitsDenominator": 4,
+            "attemptsNumerator": 4,
+            "attemptsDenominator": 4
+          }
+        },
+        "D": {
+          "build": 0,
+          "attemptDeterministic": {
+            "sum": 56,
+            "denominator": 8
+          },
+          "attemptBits": 3,
+          "success": {
+            "numerator": 4,
+            "denominator": 8
+          },
+          "resampleExpectedAttempts": {
+            "numerator": 8,
+            "denominator": 4
+          },
+          "selfLoop": {
+            "numerator": 5,
+            "denominator": 8
+          }
+        }
+      },
+      "horizon": {
+        "1": {
+          "A": 157,
+          "B": 71.25,
+          "C": 57.25,
+          "D_resample": 52,
+          "D_fixed": 42
+        },
+        "8": {
+          "A": 178,
+          "B": 171,
+          "C": 157,
+          "D_resample": 192,
+          "D_fixed": 112
+        },
+        "64": {
+          "A": 346,
+          "B": 969,
+          "C": 955,
+          "D_resample": 1312,
+          "D_fixed": 672
+        }
+      },
+      "keyBits": 2,
+      "countBits": 3
+    },
+    {
+      "label": "n4-single-pair-empty",
+      "n": 4,
+      "E": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "x": 0,
+      "y": 0,
+      "D": 0,
+      "K": 0,
+      "active": [],
+      "roots": [],
+      "Z": 1,
+      "N": 1,
+      "allMasks": [
+        0
+      ],
+      "geometryMasks": [
+        0
+      ],
+      "proper": 0,
+      "unordered": 1,
+      "targetProtected": 0,
+      "shared": 11,
+      "arms": {
+        "A": {
+          "build": 20,
+          "tableEntries": 1,
+          "payload": 3,
+          "drawDeterministic": {
+            "sum": 1,
+            "denominator": 1
+          },
+          "rng": {
+            "bitsNumerator": 0,
+            "bitsDenominator": 1,
+            "attemptsNumerator": 1,
+            "attemptsDenominator": 1
+          }
+        },
+        "B": {
+          "build": 4,
+          "tableEntries": 1,
+          "payload": 13,
+          "drawDeterministic": {
+            "sum": 3,
+            "denominator": 1
+          },
+          "verification": 17,
+          "rng": {
+            "bitsNumerator": 0,
+            "bitsDenominator": 1,
+            "attemptsNumerator": 1,
+            "attemptsDenominator": 1
+          }
+        },
+        "C": {
+          "build": 4,
+          "tableEntries": 2,
+          "payload": 24,
+          "drawDeterministic": {
+            "sum": 3,
+            "denominator": 1
+          },
+          "verification": 17,
+          "rng": {
+            "bitsNumerator": 0,
+            "bitsDenominator": 1,
+            "attemptsNumerator": 1,
+            "attemptsDenominator": 1
+          }
+        },
+        "D": {
+          "build": 0,
+          "attemptDeterministic": {
+            "sum": 2,
+            "denominator": 1
+          },
+          "attemptBits": 0,
+          "success": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "resampleExpectedAttempts": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "selfLoop": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        }
+      },
+      "horizon": {
+        "1": {
+          "A": 32,
+          "B": 18,
+          "C": 18,
+          "D_resample": 13,
+          "D_fixed": 13
+        },
+        "8": {
+          "A": 39,
+          "B": 39,
+          "C": 39,
+          "D_resample": 27,
+          "D_fixed": 27
+        },
+        "64": {
+          "A": 95,
+          "B": 207,
+          "C": 207,
+          "D_resample": 139,
+          "D_fixed": 139
+        }
+      },
+      "keyBits": 1,
+      "countBits": 1
+    },
+    {
+      "label": "n4-single-pair-singleton",
+      "n": 4,
+      "E": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "x": 0,
+      "y": 8,
+      "D": 8,
+      "K": 0,
+      "active": [],
+      "roots": [
+        0
+      ],
+      "Z": 2,
+      "N": 2,
+      "allMasks": [
+        0,
+        8
+      ],
+      "geometryMasks": [
+        0,
+        8
+      ],
+      "proper": 0,
+      "unordered": 1,
+      "targetProtected": 0,
+      "shared": 12,
+      "arms": {
+        "A": {
+          "build": 22,
+          "tableEntries": 2,
+          "payload": 5,
+          "drawDeterministic": {
+            "sum": 2,
+            "denominator": 2
+          },
+          "rng": {
+            "bitsNumerator": 2,
+            "bitsDenominator": 2,
+            "attemptsNumerator": 2,
+            "attemptsDenominator": 2
+          }
+        },
+        "B": {
+          "build": 4,
+          "tableEntries": 1,
+          "payload": 13,
+          "drawDeterministic": {
+            "sum": 9,
+            "denominator": 2
+          },
+          "verification": 45,
+          "rng": {
+            "bitsNumerator": 2,
+            "bitsDenominator": 2,
+            "attemptsNumerator": 2,
+            "attemptsDenominator": 2
+          }
+        },
+        "C": {
+          "build": 4,
+          "tableEntries": 2,
+          "payload": 24,
+          "drawDeterministic": {
+            "sum": 9,
+            "denominator": 2
+          },
+          "verification": 45,
+          "rng": {
+            "bitsNumerator": 2,
+            "bitsDenominator": 2,
+            "attemptsNumerator": 2,
+            "attemptsDenominator": 2
+          }
+        },
+        "D": {
+          "build": 0,
+          "attemptDeterministic": {
+            "sum": 6,
+            "denominator": 2
+          },
+          "attemptBits": 1,
+          "success": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "resampleExpectedAttempts": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "selfLoop": {
+            "numerator": 1,
+            "denominator": 2
+          }
+        }
+      },
+      "horizon": {
+        "1": {
+          "A": 36,
+          "B": 21.5,
+          "C": 21.5,
+          "D_resample": 16,
+          "D_fixed": 16
+        },
+        "8": {
+          "A": 50,
+          "B": 60,
+          "C": 60,
+          "D_resample": 44,
+          "D_fixed": 44
+        },
+        "64": {
+          "A": 162,
+          "B": 368,
+          "C": 368,
+          "D_resample": 268,
+          "D_fixed": 268
+        }
+      },
+      "keyBits": 1,
+      "countBits": 2
+    },
+    {
+      "label": "n4-single-pair-full",
+      "n": 4,
+      "E": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "x": 0,
+      "y": 15,
+      "D": 15,
+      "K": 1,
+      "active": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "roots": [
+        0,
+        2,
+        3
+      ],
+      "Z": 8,
+      "N": 16,
+      "allMasks": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      "geometryMasks": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proper": 6,
+      "unordered": 4,
+      "targetProtected": 2,
+      "shared": 18,
+      "arms": {
+        "A": {
+          "build": 50,
+          "tableEntries": 8,
+          "payload": 21,
+          "drawDeterministic": {
+            "sum": 8,
+            "denominator": 8
+          },
+          "rng": {
+            "bitsNumerator": 24,
+            "bitsDenominator": 8,
+            "attemptsNumerator": 8,
+            "attemptsDenominator": 8
+          }
+        },
+        "B": {
+          "build": 11,
+          "tableEntries": 3,
+          "payload": 36,
+          "drawDeterministic": {
+            "sum": 97,
+            "denominator": 8
+          },
+          "verification": 385,
+          "rng": {
+            "bitsNumerator": 24,
+            "bitsDenominator": 8,
+            "attemptsNumerator": 8,
+            "attemptsDenominator": 8
+          }
+        },
+        "C": {
+          "build": 7,
+          "tableEntries": 5,
+          "payload": 32,
+          "drawDeterministic": {
+            "sum": 97,
+            "denominator": 8
+          },
+          "verification": 385,
+          "rng": {
+            "bitsNumerator": 24,
+            "bitsDenominator": 8,
+            "attemptsNumerator": 8,
+            "attemptsDenominator": 8
+          }
+        },
+        "D": {
+          "build": 0,
+          "attemptDeterministic": {
+            "sum": 112,
+            "denominator": 16
+          },
+          "attemptBits": 4,
+          "success": {
+            "numerator": 8,
+            "denominator": 16
+          },
+          "resampleExpectedAttempts": {
+            "numerator": 16,
+            "denominator": 8
+          },
+          "selfLoop": {
+            "numerator": 9,
+            "denominator": 16
+          }
+        }
+      },
+      "horizon": {
+        "1": {
+          "A": 72,
+          "B": 44.125,
+          "C": 40.125,
+          "D_resample": 40,
+          "D_fixed": 29
+        },
+        "8": {
+          "A": 100,
+          "B": 150,
+          "C": 146,
+          "D_resample": 194,
+          "D_fixed": 106
+        },
+        "64": {
+          "A": 324,
+          "B": 997,
+          "C": 993,
+          "D_resample": 1426,
+          "D_fixed": 722
+        }
+      },
+      "keyBits": 1,
+      "countBits": 4
+    }
+  ],
+  "rejects": [
+    "star",
+    "triangle-tail"
+  ],
+  "cycleControls": [
+    [
+      -4,
+      1,
+      1
+    ],
+    [
+      -3,
+      0,
+      0
+    ],
+    [
+      -2,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      6
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      1
+    ]
+  ]
+}
