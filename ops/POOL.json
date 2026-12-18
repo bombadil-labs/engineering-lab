@@ -6268,6 +6268,70 @@
       "source_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
       "source_task": "synthesis:review:GLASS-root-free-chart",
       "substrate": "Exact finite fields F11, proposed simulation"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md",
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12.json",
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/cycle-n8.json",
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12-powers-second.json"
+      ],
+      "dependencies": [
+        "Fixed D/K",
+        "Cycle product consistency",
+        "Integer weights",
+        "Explicit uniform rank bit rejection"
+      ],
+      "desired_capability": "Compile exact reversible aggregate-energy shell count/rank and select economical representation",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Sparse energy-key explosion",
+        "Parity omission",
+        "Global relabel mistaken for useful motion",
+        "Reversibility confused with mixing",
+        "Verification resource cost"
+      ],
+      "id": "WEAVE-energy-shell-rank",
+      "limitations": "Finite author comparison only; sampled rank coverage explicitly limited; modeled costs, not physical runtime or mixing.",
+      "observation_control": "Full energy enumeration and exhaustive ranks through N8; N12 partial sampled ranks and separate vertex count; unsupported graphs rejected",
+      "obstacles": [
+        "182 frozen population rows unexecuted",
+        "Independent review outstanding",
+        "Direct decoder unmeasured"
+      ],
+      "operations": [
+        "Exact count",
+        "Rank/unrank",
+        "Root lift",
+        "Cycle closure",
+        "Reverse proposal check",
+        "Price construction/exercise separately"
+      ],
+      "performance": "N12 unit path Z=924 vs 2; h64 B5503.19 vs A104583.19; N8 cycles no compiler wins; powers shell Z2 DP4095 entries",
+      "precision_resources": "Exact integer counts; named operation and ASCII payload models; 9,258,999/10M units",
+      "representations": [
+        "Explicit disagreement assignments",
+        "Sparse suffix energy/product DP",
+        "Equal-magnitude binomial rank compiler",
+        "Uniform candidate rejection",
+        "Geometric components; proposed unmeasured structural decoder"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate reversible proposal correctness from quality; finite pairwise consumer only.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5"
+        }
+      ],
+      "retry_conditions": [
+        "Independent scoped review, then separate admission for targeted decoder vs matched arms and diverse energy targets; no automatic continuation"
+      ],
+      "review_verdict": null,
+      "source_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+      "source_task": "WEAVE-energy-shell-rank",
+      "substrate": "Finite binary equal-temperature pair replicas, weighted induced paths/isolates or single simple cycle"
     }
   ],
   "events": [
@@ -11550,6 +11614,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T16:32:21.379233Z",
+      "id": "E2-complete-WEAVE-shell-r528-20261218",
+      "revision": 529,
+      "source_commit": "3f1f8439124efe81a56edb22c312f2cf51aa983c",
+      "source_path": "ops/commands/E2-complete-WEAVE-shell-r528-20261218.json",
+      "task_id": "WEAVE-energy-shell-rank",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -17438,6 +17512,22 @@
       "revision": 172,
       "schema": "engineering-receipt-v1",
       "source_commit": "5057e9006199c5bc29091c2db00219ac81efa76a",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-WEAVE-shell-r528-20261218": {
+      "command_blob": "eb0a13b7c285f42391e3ba217c2d0b1976dae6fb",
+      "fingerprint": "8f6973ce5daa226077d7147890d912faf7209c550d02d26710aabda3fcf6dc13",
+      "id": "E2-complete-WEAVE-shell-r528-20261218",
+      "recorded_at": "2026-12-18T16:32:21.379233Z",
+      "response": {
+        "result_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+        "status": "completed",
+        "task_id": "WEAVE-energy-shell-rank"
+      },
+      "revision": 529,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3f1f8439124efe81a56edb22c312f2cf51aa983c",
       "status": "accepted",
       "worker": "E2"
     },
@@ -24070,7 +24160,7 @@
       "worker": "V3"
     }
   },
-  "revision": 528,
+  "revision": 529,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -41496,8 +41586,66 @@
     },
     {
       "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-WEAVE-shell-r494-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CONTROLS-CHECKPOINT.md",
+              "commit": "7e6b4892e4cf142d0745182a86b8897819d505d5"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/UNIT-N6-CHECKPOINT.md",
+              "commit": "6f1353a4dbf5edb1dc4f7f5138cb06ec01badcf5"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/WEIGHTED-N6-CHECKPOINT.md",
+              "commit": "ea9120d0866f5af5456606fbcf9dd43441e7a3de"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N6-CHECKPOINT.md",
+              "commit": "ee191ded7b7ecb0a7326198e56ca083653f06a01"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N8-CHECKPOINT.md",
+              "commit": "deb6cdfac60e87d36fa1113efa6fac95e482345f"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N8-CHECKPOINT.md",
+              "commit": "c371d0bb53b19c23c50edbad5ef2dd83abdc38a7"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md",
+              "commit": "3e7fb90161779833a142924d27be68a197975002"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/MIXED-N12-SAMPLED-CHECKPOINT.md",
+              "commit": "cb6ba5b88f9a5577725ca9f6cbe9e12e9e1f42f1"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/SPARSE-POWERS-N12-CHECKPOINT.md",
+              "commit": "6d489e5a7a53568f88fda9171268f14156b1a932"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/POWERS-N12-FULL-CHECKPOINT.md",
+              "commit": "e944d7d301d0a734b5236cd69f4bcd26a4cd3073"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/POWERS-N12-SECOND-CHECKPOINT.md",
+              "commit": "5d99aa9b3b8033d87d9041dcea0dcb0554a5d445"
+            }
+          ],
+          "claimed_at": "2026-12-18T05:29:44.374802Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T16:32:21.379233Z",
+          "expires_at": "2026-12-18T16:53:31.773163Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T15:23:31.773163Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-18T16:32:21.379233Z",
       "contributors": [
         "CURATOR",
         "E3",
@@ -41510,65 +41658,95 @@
       "generation": 1,
       "id": "WEAVE-energy-shell-rank",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-WEAVE-shell-r494-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CONTROLS-CHECKPOINT.md",
-            "commit": "7e6b4892e4cf142d0745182a86b8897819d505d5"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/UNIT-N6-CHECKPOINT.md",
-            "commit": "6f1353a4dbf5edb1dc4f7f5138cb06ec01badcf5"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/WEIGHTED-N6-CHECKPOINT.md",
-            "commit": "ea9120d0866f5af5456606fbcf9dd43441e7a3de"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N6-CHECKPOINT.md",
-            "commit": "ee191ded7b7ecb0a7326198e56ca083653f06a01"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N8-CHECKPOINT.md",
-            "commit": "deb6cdfac60e87d36fa1113efa6fac95e482345f"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N8-CHECKPOINT.md",
-            "commit": "c371d0bb53b19c23c50edbad5ef2dd83abdc38a7"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md",
-            "commit": "3e7fb90161779833a142924d27be68a197975002"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/MIXED-N12-SAMPLED-CHECKPOINT.md",
-            "commit": "cb6ba5b88f9a5577725ca9f6cbe9e12e9e1f42f1"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/SPARSE-POWERS-N12-CHECKPOINT.md",
-            "commit": "6d489e5a7a53568f88fda9171268f14156b1a932"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/POWERS-N12-FULL-CHECKPOINT.md",
-            "commit": "e944d7d301d0a734b5236cd69f4bcd26a4cd3073"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/POWERS-N12-SECOND-CHECKPOINT.md",
-            "commit": "5d99aa9b3b8033d87d9041dcea0dcb0554a5d445"
-          }
-        ],
-        "claimed_at": "2026-12-18T05:29:44.374802Z",
-        "expires_at": "2026-12-18T16:53:31.773163Z",
-        "generation": 1,
-        "progress_at": "2026-12-18T15:23:31.773163Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "weave",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T16:32:21.379233Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md",
+              "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12.json",
+              "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/cycle-n8.json",
+              "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/path-n12-powers-second.json"
+            ],
+            "dependencies": [
+              "Fixed D/K",
+              "Cycle product consistency",
+              "Integer weights",
+              "Explicit uniform rank bit rejection"
+            ],
+            "desired_capability": "Compile exact reversible aggregate-energy shell count/rank and select economical representation",
+            "failure_modes": [
+              "Sparse energy-key explosion",
+              "Parity omission",
+              "Global relabel mistaken for useful motion",
+              "Reversibility confused with mixing",
+              "Verification resource cost"
+            ],
+            "id": "WEAVE-energy-shell-rank",
+            "limitations": "Finite author comparison only; sampled rank coverage explicitly limited; modeled costs, not physical runtime or mixing.",
+            "observation_control": "Full energy enumeration and exhaustive ranks through N8; N12 partial sampled ranks and separate vertex count; unsupported graphs rejected",
+            "obstacles": [
+              "182 frozen population rows unexecuted",
+              "Independent review outstanding",
+              "Direct decoder unmeasured"
+            ],
+            "operations": [
+              "Exact count",
+              "Rank/unrank",
+              "Root lift",
+              "Cycle closure",
+              "Reverse proposal check",
+              "Price construction/exercise separately"
+            ],
+            "performance": "N12 unit path Z=924 vs 2; h64 B5503.19 vs A104583.19; N8 cycles no compiler wins; powers shell Z2 DP4095 entries",
+            "precision_resources": "Exact integer counts; named operation and ASCII payload models; 9,258,999/10M units",
+            "representations": [
+              "Explicit disagreement assignments",
+              "Sparse suffix energy/product DP",
+              "Equal-magnitude binomial rank compiler",
+              "Uniform candidate rejection",
+              "Geometric components; proposed unmeasured structural decoder"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate reversible proposal correctness from quality; finite pairwise consumer only.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5"
+              }
+            ],
+            "retry_conditions": [
+              "Independent scoped review, then separate admission for targeted decoder vs matched arms and diverse energy targets; no automatic continuation"
+            ],
+            "substrate": "Finite binary equal-temperature pair replicas, weighted induced paths/isolates or single simple cycle"
+          }
+        ],
+        "category": "continuation",
+        "commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Author evidence only; independent review outstanding. Full rank enumeration n<=8 and initial 33 N12 rows, subsequent sampled compiler ranks with exact counts and exhaustive A/D support; no complete unsampled compiler support claim. Costs modeled, not runtime/heap/bit-complexity; sorting/guard tariffs changed, no pooled absolute comparison. Duplicate N8 path execution charged both times. Limited cycle targets; no physical mixing, novelty, higher-order extension or N16 claim. Parent unexecuted debt retained. Direct original claim commit read 404, exact claim blob verified at current lane against canonical receipt.",
+        "outcome": "resource-guard-stopped-bounded-comparison",
+        "report_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md",
+        "result_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/RESULT.json",
+        "retry_condition": "",
+        "summary": "346/528 frozen population rows complete, plus separately labeled controls; exact counts and completed checks agree. N12 unit full-disagreement path has 924 vs 2 geometric configurations, sparse DP 5503.19 vs explicit 104583.19 and resampling 10601.11 at 64 draws; n8 cycle reverses compiler advantage; superincreasing weights collapse support to geometry while general DP grows. Resource-stopped before next N12 powers path, explicit remaining population.",
+        "worker": "E2"
+      },
       "scope": "Use parent author 9cbda221f9b3f1186dcfcf76f2197d887a229730, V3 review 759f37c83b5326e79bff8e891d386d30ba20b622, and this frozen synthesis. Compare exact aggregate energy-shell compilation on integer weighted pairwise paths/cycles, not another exhaustive higher-order sweep. For disagreement D, restrict active pair edges to both endpoints in D; other pair terms are constant or cancel. Given absolute first-replica spin t on D (second is -t), active half-pair energy is sum_e w_e t_u t_v, target K from original pair. For induced paths/isolates and at most one full cycle, introduce edge products z_e=t_u t_v; any assignment on a forest lifts by independent component root signs, and a full cycle additionally requires product z_e=+1. Count exactly with suffix DP keyed by (edge index, remaining signed energy, required product for cycle); rank/unrank via completion counts plus root sign bits. This is a proposed derivation to verify, not a reviewed result. Use exact integer counts; compare A exhaustive D assignments in lex bit order; B sparse suffix count/rank DP, C specialized equal-|w| binomial counts with cycle parity check (if signs absorbed into edge products, transform cycle product accordingly), and D uniform candidate/reject self-loop baseline separately, with exact success probability Z/2^|D|. Geometry as lower-support baseline, not equivalent service; termwise parity equals geometry on pairwise fixtures. Match B/C/A counts and mask sets, exact rank bijection, energy, reverse probability 1/Z after re-expressing target as absolute t, D unchanged, fixed agreed sites, both replicas swapped together. Report proper partial masks, unordered global-relabel quotient, target/protected site reach (site0 swapped/site last disagreement site unchanged when distinct), self-loop and rejection costs. Rank draws: uniform bounded integer by bit rejection with exact expected bits, no free random oracle; exact draw generation costs separate from deterministic rank tests. Frozen order: first n6 path alternating weights +1,-1,+1,..., x=0,y=7 (verify exact original fixture ordering/signs, otherwise separately label it), plus n4 single pair path with D=empty, singleton and full. Then n=6,8,12,16 in order; path then cycle; edges in increasing (u,v) lex order with cycle wrap (0,n-1), weight regimes (1) alternating sign unit, (2) alternating sign magnitudes 1+(edge index mod 3), (3) positive powers 2^edge index stress for n<=12 only; D masks in order empty, site0 singleton, full, even-index sites, first floor(n/2) sites, union of first two and last two sites (deduplicate in order); x masks in order 0, even-index mask, integer floor((2^n-1)/3), (0x9e37 mod 2^n), deduplicate; y=x xor D. n<=8 enumerate all D assignments and all valid ranks; n>=12 exhaustive arm as budget permits in full preflighted blocks, otherwise report exact unavailable comparisons, test deterministic ranks {0, Z-1, floor(Z/2)} deduplicated and validate independent full energy and exact reverse count; no claim of complete support agreement without exhaustive oracle or reviewed proof. For C compare only unit-magnitude regime, include cycle sign and parity infeasibility checks. D uniform proposal over all D assignments with rejection to self if wrong energy; compare both fixed attempt and analytically expected attempts to obtain shell draw (including self), distinguish resampling vs Markov step and never claim equal mixing. Include zero/one-site controls, cycle consistency, isolated vertices, mixed magnitudes and sparse-shell stress, explicit arbitrary non-path/cycle rejection (degree-three star and triangle with attached edge) before assuming independence. Compare cold build and 1/8/64 expected draws, actual deterministic rank checks separate; charge D/edge acquisition, target computation, DP table construction/key visits/count additions, ordered storage or sort, rank access, root lift, validation, inverse/reverse checks and RNG bits, exhaustive/rejection attempts. Predeclare named operation meter and conservative per-phase preflight (D-sensitive, charge guard work, no silent cap relaxation); compare table size/count and energy-key width, serialized representation, count bit widths, no runtime claim. Prior 9,769,609/10M units and omitted higher-order/n8 populations remain recorded as separate debt; new budget only by separate admission. No physical mixing or general hypergraph efficiency inference. V1/V2 preliminary reviewer candidates under inherited aliases (V3 excluded); actual material overlap and fresh queue checks required before review.",
-      "status": "running",
+      "status": "completed",
       "stop": "10,000,000 new named operations including preflight, failed work and verification; precharge each phase, conservative 128 MiB serialized payload guard, stop on first unexplained mismatch or unsafe next phase; no paid compute, unsupported topology expansion, physical timing or mixing claim. Retain parent unexecuted debt.",
       "success": "Exact matched finite shell counts, rank/unrank and reverse-proposal controls in completed matched arms, or precise obstruction with first failing input; explicit cost and payload comparisons at equal shell service versus exhaustive and rejection alternatives; geometry support/quality separated; full provenance and stopped cursor.",
       "target_commit": "948a795be2e128abefd3cabef3a7571973b5d979",
@@ -42101,7 +42279,39 @@
         "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/RESULT.json"
       ],
       "target_task": "review:REED-magnitude-width-frontier"
+    },
+    {
+      "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T16:32:21.379233Z",
+      "generation": 0,
+      "id": "review:WEAVE-energy-shell-rank",
+      "kind": "review",
+      "owner": null,
+      "program": "weave",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+      "target_paths": [
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md",
+        "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/RESULT.json"
+      ],
+      "target_task": "WEAVE-energy-shell-rank"
     }
   ],
-  "updated_at": "2026-12-18T16:06:05.285249Z"
+  "updated_at": "2026-12-18T16:32:21.379233Z"
 }
