@@ -11500,6 +11500,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T14:21:59.936035Z",
+      "id": "V1-complete-REED-scoped-r523-fdbae084",
+      "revision": 524,
+      "source_commit": "8a051dbb76ad1ab81485c03cb6bcc7a6cbcd58dc",
+      "source_path": "ops/commands/V1-complete-REED-scoped-r523-fdbae084.json",
+      "task_id": "review:REED-magnitude-width-frontier",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -21058,6 +21068,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-REED-scoped-r523-fdbae084": {
+      "command_blob": "4b6887560b384186a472b23589d41779472737d6",
+      "fingerprint": "d6d54ba9698663d510604ee19371788232d52688c18b44f1a03f267f31c49b7d",
+      "id": "V1-complete-REED-scoped-r523-fdbae084",
+      "recorded_at": "2026-12-18T14:21:59.936035Z",
+      "response": {
+        "result_commit": "4b11db0992eeb362015e61d6c18b5537a32d8282",
+        "status": "completed",
+        "task_id": "review:REED-magnitude-width-frontier"
+      },
+      "revision": 524,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8a051dbb76ad1ab81485c03cb6bcc7a6cbcd58dc",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-SEAM-coverage-2f69daaa": {
       "command_blob": "92d93c733250b5c9bc741bc67c2e1d1fcf9adfd3",
       "fingerprint": "f099487f4bbfcf58be63555dd2241fc58fa1a328011b7d6619fbde3c42891575",
@@ -23792,7 +23818,7 @@
       "worker": "V3"
     }
   },
-  "revision": 523,
+  "revision": 524,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -39153,9 +39179,40 @@
           "progress_at": "2026-12-17T07:14:29.385738Z",
           "recovered_by": "V1",
           "worker": "V1"
+        },
+        {
+          "attempt_id": "V1-REED-scoped-r519-72c8a01b",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/RECONSTRUCTION.md",
+              "commit": "4bfb3ba5dcb8ccdff4d8651bd76f2db549ecb4fc"
+            }
+          ],
+          "claimed_at": "2026-12-18T13:18:42.130931Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-18T14:21:59.936035Z",
+          "expires_at": "2026-12-18T14:50:54.874371Z",
+          "generation": 3,
+          "progress_at": "2026-12-18T13:20:54.874371Z",
+          "review_adjudication": {
+            "id": "REED-magnitude-review-resumption-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "evidence": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2",
+                "rationale": "V1 entered this review after the target was sealed, independently reconstructed and was fenced before comparison. The disclosed related review is not an adopted method in the target. Recheck personal conflicts and any subsequent exposure before a new claim.",
+                "relationship": "fenced-comparison"
+              }
+            ],
+            "scope": "Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.",
+            "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea"
+          },
+          "worker": "V1"
         }
       ],
       "category": "continuation",
+      "completed_at": "2026-12-18T14:21:59.936035Z",
       "contributors": [
         "E1",
         "E2",
@@ -39171,34 +39228,7 @@
       "generation": 3,
       "id": "review:REED-magnitude-width-frontier",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-REED-scoped-r519-72c8a01b",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/RECONSTRUCTION.md",
-            "commit": "4bfb3ba5dcb8ccdff4d8651bd76f2db549ecb4fc"
-          }
-        ],
-        "claimed_at": "2026-12-18T13:18:42.130931Z",
-        "expires_at": "2026-12-18T14:50:54.874371Z",
-        "generation": 3,
-        "progress_at": "2026-12-18T13:20:54.874371Z",
-        "review_adjudication": {
-          "id": "REED-magnitude-review-resumption-v1",
-          "relationships": [
-            {
-              "actor": "V1",
-              "disposition": "eligible-for-scoped-review",
-              "evidence": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2",
-              "rationale": "V1 entered this review after the target was sealed, independently reconstructed and was fenced before comparison. The disclosed related review is not an adopted method in the target. Recheck personal conflicts and any subsequent exposure before a new claim.",
-              "relationship": "fenced-comparison"
-            }
-          ],
-          "scope": "Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.",
-          "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea"
-        },
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "reed",
       "recovery": [
         {
@@ -39222,9 +39252,48 @@
           ]
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-18T14:21:59.936035Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "4b11db0992eeb362015e61d6c18b5537a32d8282",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Claim-specific adjudication only; retained prior RECIPWIDTH review, headline exposure and frozen design derivation. No fresh context, blind discovery, author code rerun, old witness replay, independent cost meter, physical cost, sparse support, arbitrary census, prior-review certification or unfinished 75-case original economics completion.",
+        "outcome": "finite-claim-corroborated-cost-scope-narrowed",
+        "report_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/REPORT.md",
+        "result_path": "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/RESULT.json",
+        "retry_condition": "",
+        "review_adjudication": {
+          "id": "REED-magnitude-review-resumption-v1",
+          "relationships": [
+            {
+              "actor": "V1",
+              "disposition": "eligible-for-scoped-review",
+              "evidence": "9ba01fc195a6ef80c89568b18895614a4fe5b6f2",
+              "rationale": "V1 entered this review after the target was sealed, independently reconstructed and was fenced before comparison. The disclosed related review is not an adopted method in the target. Recheck personal conflicts and any subsequent exposure before a new claim.",
+              "relationship": "fenced-comparison"
+            }
+          ],
+          "scope": "Only compare the pinned E3 magnitude/width prefix against V1 reconstruction 9ba01fc and independently check disputed rows and scope. Disclose prior RECIPWIDTH review and headline exposure. No fresh-context claim, prior-review certification or unexecuted cases.",
+          "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea"
+        },
+        "summary": "All 236 frozen windows and certificates match sealed independent reconstruction exactly; 233 feasible, 3 cycle obstructions, 49464 primal rows, 1267 path and 18 cycle edges. Direct 4160 boundary union checks pass. Six of eight B=5 tables require one more contiguous site to attain 2.5 rather than 3.5; orientation matters. Finite scientific claim corroborated; cost comparisons limited to metadata arithmetic and unmatched accounting.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "eeb174507a261104e89c8aa1b77a4ea3800382ea",
@@ -41730,7 +41799,41 @@
         "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/REPORT.md",
         "ops/runs/synthesis:review:GLASS-root-free-chart/E3-GLASS-synthesis-r515-20261218/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile exact strict-sign reciprocal nearest-neighbor binary cellular automata into actuator-compatible finite-local rules with explicitly priced information acquisition, storage and execution, identifying whether the available constructive upper bound can be tightened without changing the physical interaction graph.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-18T14:21:59.936035Z",
+      "generation": 0,
+      "id": "synthesis:review:REED-magnitude-width-frontier",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "reed",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "4b11db0992eeb362015e61d6c18b5537a32d8282",
+      "target_paths": [
+        "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/REPORT.md",
+        "ops/runs/review:REED-magnitude-width-frontier/V1-REED-scoped-r519-72c8a01b/RESULT.json"
+      ],
+      "target_task": "review:REED-magnitude-width-frontier"
     }
   ],
-  "updated_at": "2026-12-18T14:13:51.343583Z"
+  "updated_at": "2026-12-18T14:21:59.936035Z"
 }
