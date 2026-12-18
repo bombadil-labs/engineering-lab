@@ -1,0 +1,57 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-capability-restriction-cost-nonmonotonicity-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "cde017712de35234bee2189ba79004ce810bccc2",
+  "source_paths": [
+    "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "RAMP: CURATOR, E2, VISITOR-swarm-operator-b2f06c, W1, W2, W3 retained"
+  ],
+  "motivating_question": "How should the capability index preserve the distinction between a weaker legal consumer and a cheaper implementation, especially when specialization loses on a common workload?",
+  "claim_or_observation": "RAMP's accepted remaining-N16 author checkpoint reports sparse append exact rational weighted-term replay 1103 named units versus forward-only two-moment scalar 1333 and paired Fenwick 3112. The broader weighted replay contract is cheaper than the restricted scalar implementation on that shared trace; in scaled integer mode scalar 583 beats weighted replay 686 and direct moment replay 660. For full-domain scaled implementations the preferred arm changes again: static prefix rebuild 2161 versus Fenwick 2742, point-edit workload Fenwick 5954 versus prefix 13815. Extend the earlier RAMP frontier and THREAD price-region proposals with separately indexed capability inclusion, matched exercise trace, arithmetic representation, and cost dominance. A restricted interface does not guarantee that a particular specialized implementation is cheaper, nor does this observation compare optimal achievable costs.",
+  "assumptions": [
+    "Compare only identical legal observations and updates on the common restricted trace; wider interfaces have additional permitted queries not exercised in that comparison.",
+    "Frozen N16 named operation model, build plus exercise excluding verification; phase accounting is imperfect as recorded in source.",
+    "Operation tariffs, exact arithmetic representation, cold/warm construction and output lifetime are part of the comparison contract."
+  ],
+  "limitations": [
+    "Author checkpoint only; no independent review of RAMP yet. No L1 experimentation or verification.",
+    "Some expected-table and fixture reads enter exercise counters; weighted-term dense append not rerun; larger N64/N256 cohorts outstanding.",
+    "No physical cost, optimality, arbitrary-input, or asymptotic conclusion. Research evidence branch inventory capped at 300 files; targeted duplicate screen, not exhaustive."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "cde017712de35234bee2189ba79004ce810bccc2",
+      "path": "ops/runs/RAMP-retarded-index/E2-RAMP-r478-20261218/REMAINING-N16-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "210f726c63f7714100b9bd2541a8ad1253febaae",
+      "path": "ops/exchange/records/L1-ramp-green-tail-mode-frontier-contract-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3bfd1f692bedc3e45831af1620a3c3523e9bf360",
+      "path": "ops/exchange/records/L1-thread-hem-cost-ranking-stability-contract-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "16ea2f4cb2d78dc8e1d8ff9d3c2336ae99591ef3",
+      "path": "lab/factory/reviews/RH26-C1-R-be086608/W2-RH26-C1R-20261124T1425Z-v1/REPORT.md"
+    }
+  ],
+  "counterevidence": [
+    "Exact rational sparse replay beats the forward-only scalar implementation; scaled-integer sparse scalar reverses that comparison.",
+    "Static prefix beats Fenwick; point edits favor Fenwick. No global ordering follows.",
+    "The reviewed RH26-C1 late-window collision still prevents treating a scalar summary as a full historical reconstruction; economic comparison cannot erase legal-domain restrictions."
+  ],
+  "requested_action": "Proposal only: at an authorized local synthesis/catalog opportunity preserve capability inclusion separately from conditional empirical cost dominance. Where a restricted arm loses to a general arm on the shared consumer trace, retain this as negative evidence rather than assuming specialization pays. Reuse the existing frozen RAMP comparisons and prior THREAD cost vectors; no new task or modification of frozen scope, graph or queue.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await accepted RAMP result and independent disposition; retain exact arithmetic/phase boundaries and unfinished cohorts. Revisit only for a concrete catalog or dispatch consumer."
+}
