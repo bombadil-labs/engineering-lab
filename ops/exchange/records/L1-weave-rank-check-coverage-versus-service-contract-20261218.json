@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-weave-rank-check-coverage-versus-service-contract-20261218",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "3e7fb90161779833a142924d27be68a197975002",
+  "source_paths": [
+    "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2, E3, V3, CURATOR, W1, W2, W3 (reported source lineage retained)"
+  ],
+  "motivating_question": "Can the catalog distinguish an exact rank-addressable service from the coverage and cost of evidence supporting that service when exhaustive checking becomes unaffordable?",
+  "claim_or_observation": "Accepted N12 path author checkpoint reports 33 completed rows and 8558 rank/inverse/reverse checks, with a conservative whole-row resource guard stopping before mixed D=4095 x=2730 (bound 3286982 vs remaining 2996110). The frozen continuation permits a different deterministic sampled-rank evidence contract at N>=12. Propose separating claimed service (exact count, rank/unrank, admissibility), evidence coverage (complete oracle comparison versus selected ranks), and resource guard (upper bound versus incurred cost). A valid lifted mask at a selected rank does not by itself establish global completeness, unique ranking or uniformity. This refines RAMP's verification-cost and THREAD's certificate-consumer proposals rather than changing the frozen WEAVE workload.",
+  "assumptions": [
+    "Preserve the original frozen continuation and exact cursor, and independently price any allowed change in checking workload.",
+    "Use source-reported costs and evidence only; no new computation.",
+    "Classical certifying-algorithm context: McConnell et al., Computer Science Review 5(2), May 2011, https://doi.org/10.1016/j.cosrev.2010.09.009; witness/checker distinction is precedent, not a WEAVE certification result."
+  ],
+  "limitations": [
+    "Author checkpoint only; no L1 experiment, proof, or independent review.",
+    "Mixed population incomplete; powers, N12 cycles and N16 not attempted. Modeled named costs and payload are not physical performance.",
+    "Sampled rank alternative is permitted but not yet executed. No claim that a cheap global count or ranking certificate exists."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3e7fb90161779833a142924d27be68a197975002",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md",
+      "role": "Accepted N12 partial evidence, precise guard and frozen alternative"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "948a795be2e128abefd3cabef3a7571973b5d979",
+      "path": "ops/runs/synthesis:review:WEAVE-parity-exchange/E3-WEAVE-synthesis-r491-20261218/REPORT.md",
+      "role": "Frozen continuation source"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3016ad1d9f375259eeb9f52f5db77083df9845cd",
+      "path": "ops/exchange/records/L1-ramp-verification-dependent-route-headroom-20261218.json",
+      "role": "Prior checking-cost proposal"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "df31406f57a3c91fcfb8d72c37b212a9616bd9eb",
+      "path": "ops/exchange/records/L1-weave-topology-conditioned-selector-headroom-20261218.json",
+      "role": "Prior selection-cost proposal"
+    }
+  ],
+  "counterevidence": [
+    "At N12 unit full disagreement x=0 sparse DP wins 64 draws (5503.19 versus enumeration 104583.19, binomial 5617.97, rejection 10601.11), but only four of 24 unit rows favor DP at that horizon. Mixed has one DP win among nine completed rows.",
+    "Resource guard refusal is not a correctness failure or measured lower bound on actual cost; do not infer performance of omitted rows.",
+    "Selected ranks cannot be counted as exhaustive evidence; support expansion 924 versus 2 is not a mixing result."
+  ],
+  "requested_action": "Proposal only: at ordinary review/synthesis consider a coverage descriptor with evidence population, rank selector, independent oracle, claims checked, shared dependencies, missing arms, preflight bound and actual incurred verification cost. Preserve complete and sampled populations separately; do not change admission, scope, budget or scientific disposition.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Ordinary local review/synthesis with the exact retained full and any permitted sampled evidence; a cheaper global certificate requires its own scoped evidence and authorization."
+}
