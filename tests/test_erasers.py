@@ -163,3 +163,18 @@ class ObserverTests(unittest.TestCase):
                 score, order = sensors.optimal(rows)
                 self.assertEqual(score, 4*k-bit)
                 self.assertTrue(sensors.verify(rows, order))
+
+    def test_verification_cost_from_anonymous_counts(self):
+        import random
+        from programs.oscillator import sensors
+        rng = random.Random(818)
+        examples = list(sensors.twins())
+        for width in (3, 4, 5, 6):
+            examples.extend(rng.sample(list(product(range(2), repeat=width)), 8)
+                            for _ in range(5))
+        for rows in examples:
+            pairs = sensors.agreement_counts(rows, 2)
+            r = max(v for S, v in pairs.items() if len(S) == 2)
+            short = sensors.agreement_counts(rows, 2 + r.bit_length())
+            self.assertEqual(sensors.cost_from_counts(short, len(rows)),
+                             sensors.optimal(rows)[0])

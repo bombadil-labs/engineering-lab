@@ -43,3 +43,10 @@ For any r in the stated range, set k to the proposed threshold. The construction
 Run `python3 -m programs.oscillator.parity` from the repository root. For k=3 through 8 it compares sparse count maps, treating absent entries as zero, checks the four exceptional subsets, verifies the overlap and absence of even singleton classes, and checks concrete elimination certificates. The reported subset count includes implicit zeros. The test suite also uses the general subset optimizer for k=3 and 4 and compares dense counts directly.
 
 The two systems can differ in sensor-specific frequency profiles. They are a lower bound for anonymous common-reading counts alone. The [12-output example](SENSORS.md) separately matches all subset entropy values at order two. A larger required order says nothing by itself about the number of stored bytes, approximate performance, or how best to encode the measurements.
+
+For up to twelve outputs, `cost_from_counts` in [sensors.py](sensors.py) implements the upper bound end to end. Supply consistent observations indexed by nonempty frozensets of output IDs starting at zero, including zero counts. It reconstructs class multiplicities, intersects classes to force each candidate and minimizes over elimination orders. It does not infer a physical sensor assignment or validate that arbitrary input data admit one. The tests compare it with the named-sensor optimizer for the geometry twins and twenty seeded binary tables.
+
+```sh
+python3 -m programs.oscillator.parity
+python3 -m unittest discover -s tests -p test_erasers.py
+```

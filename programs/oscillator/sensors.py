@@ -190,6 +190,40 @@ def restore_counts(counts, n):
     return result
 
 
+def cost_from_counts(counts, n):
+    """Recover minimum cost from consistent anonymous counts, without sensor IDs."""
+    multiplicities = restore_counts(counts, n)
+    # Möbius inversion on nonempty subsets recovers exact reading classes.
+    for i in range(n):
+        for block in multiplicities:
+            if i not in block:
+                multiplicities[block] -= multiplicities[block | {i}]
+    if any(v < 0 for v in multiplicities.values()):
+        raise ValueError("negative class multiplicity")
+    incident = [[block for block, count in multiplicities.items() if count and i in block]
+                for i in range(n)]
+
+    @lru_cache(None)
+    def force(i, candidates):
+        if len(candidates) == 1:
+            return 0
+        choices = [candidates & block for block in incident[i] if not candidates <= block]
+        if not choices:
+            raise ValueError("sensors do not identify the outputs")
+        return 1 + min(force(i, reduced) for reduced in choices)
+
+    @lru_cache(None)
+    def eliminate(left):
+        if len(left) <= 1:
+            return 0
+        return min(force(i, left) + eliminate(left - {i}) for i in left)
+
+    cost = eliminate(frozenset(range(n)))
+    eliminate.cache_clear()
+    force.cache_clear()
+    return cost
+
+
 if __name__ == "__main__":
     cyclic, klein = pair_of_tables()
     assert signatures(cyclic) == signatures(klein)
