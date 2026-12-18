@@ -11352,6 +11352,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "recover",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-18T12:32:21.270627Z",
+      "id": "E2-checkpoint-WEAVE-mixed-n12-sampled-r514-20261218",
+      "revision": 515,
+      "source_commit": "350d89250fe234854229f79104f1d86587fce0db",
+      "source_path": "ops/commands/E2-checkpoint-WEAVE-mixed-n12-sampled-r514-20261218.json",
+      "task_id": "WEAVE-energy-shell-rank",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -15108,6 +15118,63 @@
       "revision": 512,
       "schema": "engineering-receipt-v1",
       "source_commit": "c7a5e4250fa2cd4c8f1d7172e1a7381fe1c7ddbd",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-WEAVE-mixed-n12-sampled-r514-20261218": {
+      "command_blob": "7e7be9945998258c1df0115aa815493ba6bf1c87",
+      "fingerprint": "a8c70f69cc4e58b92cb784f68f9ff83b12c38e2d6c6fd5a1a3182102739d2c48",
+      "id": "E2-checkpoint-WEAVE-mixed-n12-sampled-r514-20261218",
+      "recorded_at": "2026-12-18T12:32:21.270627Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-WEAVE-shell-r494-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CONTROLS-CHECKPOINT.md",
+              "commit": "7e6b4892e4cf142d0745182a86b8897819d505d5"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/UNIT-N6-CHECKPOINT.md",
+              "commit": "6f1353a4dbf5edb1dc4f7f5138cb06ec01badcf5"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/WEIGHTED-N6-CHECKPOINT.md",
+              "commit": "ea9120d0866f5af5456606fbcf9dd43441e7a3de"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N6-CHECKPOINT.md",
+              "commit": "ee191ded7b7ecb0a7326198e56ca083653f06a01"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N8-CHECKPOINT.md",
+              "commit": "deb6cdfac60e87d36fa1113efa6fac95e482345f"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/CYCLE-N8-CHECKPOINT.md",
+              "commit": "c371d0bb53b19c23c50edbad5ef2dd83abdc38a7"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md",
+              "commit": "3e7fb90161779833a142924d27be68a197975002"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/MIXED-N12-SAMPLED-CHECKPOINT.md",
+              "commit": "cb6ba5b88f9a5577725ca9f6cbe9e12e9e1f42f1"
+            }
+          ],
+          "claimed_at": "2026-12-18T05:29:44.374802Z",
+          "expires_at": "2026-12-18T14:02:21.270627Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T12:32:21.270627Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "WEAVE-energy-shell-rank"
+      },
+      "revision": 515,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "350d89250fe234854229f79104f1d86587fce0db",
       "status": "accepted",
       "worker": "E2"
     },
@@ -23322,7 +23389,7 @@
       "worker": "V3"
     }
   },
-  "revision": 514,
+  "revision": 515,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -40722,12 +40789,16 @@
           {
             "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/PATH-N12-CHECKPOINT.md",
             "commit": "3e7fb90161779833a142924d27be68a197975002"
+          },
+          {
+            "checkpoint_path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/MIXED-N12-SAMPLED-CHECKPOINT.md",
+            "commit": "cb6ba5b88f9a5577725ca9f6cbe9e12e9e1f42f1"
           }
         ],
         "claimed_at": "2026-12-18T05:29:44.374802Z",
-        "expires_at": "2026-12-18T12:57:27.594533Z",
+        "expires_at": "2026-12-18T14:02:21.270627Z",
         "generation": 1,
-        "progress_at": "2026-12-18T11:27:27.594533Z",
+        "progress_at": "2026-12-18T12:32:21.270627Z",
         "worker": "E2"
       },
       "program": "weave",
@@ -41091,5 +41162,5 @@
       "target_task": "review:GLASS-root-free-chart"
     }
   ],
-  "updated_at": "2026-12-18T12:10:27.654682Z"
+  "updated_at": "2026-12-18T12:32:21.270627Z"
 }
