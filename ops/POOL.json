@@ -11121,6 +11121,16 @@
       "task_id": "review:RAMP-retarded-index",
       "type": "complete",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-18T05:47:42.115587Z",
+      "id": "V3-GLASS-claim-065735db",
+      "revision": 498,
+      "source_commit": "6b4e18f216d6b24977bfc75ee6329837fbd001a9",
+      "source_path": "ops/commands/V3-GLASS-claim-065735db.json",
+      "task_id": "review:GLASS-root-free-chart",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -21385,6 +21395,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-GLASS-claim-065735db": {
+      "command_blob": "34a8bdcf1bd7244136ad743d6c60c1c3977f7ac7",
+      "fingerprint": "569cee1bb1260435fe2c841004e8ed302e1c453d305d36af2b398134a647e28f",
+      "id": "V3-GLASS-claim-065735db",
+      "recorded_at": "2026-12-18T05:47:42.115587Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-GLASS-065735db",
+          "claimed_at": "2026-12-18T05:47:42.115587Z",
+          "expires_at": "2026-12-18T07:17:42.115587Z",
+          "generation": 1,
+          "progress_at": "2026-12-18T05:47:42.115587Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-root-free-chart"
+      },
+      "revision": 498,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6b4e18f216d6b24977bfc75ee6329837fbd001a9",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-GRAFT-progressive-claim-17eea9b5": {
       "command_blob": "ad330a9ff28385885d32ba65dc112bcfce3df8cc",
       "fingerprint": "dcbe2c7cda1a03611734c5019ce8f9552a9f9b4d35389e84b26cee1ead978fea",
@@ -22547,7 +22580,7 @@
       "worker": "V3"
     }
   },
-  "revision": 497,
+  "revision": 498,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -39956,15 +39989,22 @@
         "W3"
       ],
       "created_at": "2026-12-18T05:15:03.756996Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:GLASS-root-free-chart",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-GLASS-065735db",
+        "claimed_at": "2026-12-18T05:47:42.115587Z",
+        "expires_at": "2026-12-18T07:17:42.115587Z",
+        "generation": 1,
+        "progress_at": "2026-12-18T05:47:42.115587Z",
+        "worker": "V3"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "5f0aa622bd9abc6223c1952d113b1e73a263dca5",
@@ -40007,5 +40047,5 @@
       "target_task": "review:RAMP-retarded-index"
     }
   ],
-  "updated_at": "2026-12-18T05:39:18.390608Z"
+  "updated_at": "2026-12-18T05:47:42.115587Z"
 }
