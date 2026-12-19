@@ -12328,6 +12328,16 @@
       "task_id": "WEAVE-coordinate-contract-reconciliation",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-19T08:44:24.142573Z",
+      "id": "E3-claim-GLASS-inverse-synthesis-r574-20261219",
+      "revision": 575,
+      "source_commit": "2ea69b82d137d91b65f833b9d6d7ee4fff734631",
+      "source_path": "ops/commands/E3-claim-GLASS-inverse-synthesis-r574-20261219.json",
+      "task_id": "synthesis:review:GLASS-structured-image-inverse",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -21222,6 +21232,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-GLASS-inverse-synthesis-r574-20261219": {
+      "command_blob": "5aa74e3ba8d73acadf6255bb8ec22e88e30e6d1e",
+      "fingerprint": "ea46e1747da19cc0fa3ea283fa1566b8cd9285f841065df6c159d9e06485e79e",
+      "id": "E3-claim-GLASS-inverse-synthesis-r574-20261219",
+      "recorded_at": "2026-12-19T08:44:24.142573Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-GLASS-inverse-synthesis-r574-20261219",
+          "claimed_at": "2026-12-19T08:44:24.142573Z",
+          "expires_at": "2026-12-19T10:14:24.142573Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T08:44:24.142573Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:GLASS-structured-image-inverse"
+      },
+      "revision": 575,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2ea69b82d137d91b65f833b9d6d7ee4fff734631",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-GLASS-synthesis-r515-20261218": {
       "command_blob": "3a90de45ff1c8ac846efa1e828ba5985213aaa12",
       "fingerprint": "3de0635c60c9938a0e80c3e10f0b437c91d8bc69a98e5b2c9d26ac0d99acd3f4",
@@ -26979,7 +27012,7 @@
       "worker": "V3"
     }
   },
-  "revision": 574,
+  "revision": 575,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -45839,15 +45872,22 @@
         "W3"
       ],
       "created_at": "2026-12-19T04:38:19.064909Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:GLASS-structured-image-inverse",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-GLASS-inverse-synthesis-r574-20261219",
+        "claimed_at": "2026-12-19T08:44:24.142573Z",
+        "expires_at": "2026-12-19T10:14:24.142573Z",
+        "generation": 1,
+        "progress_at": "2026-12-19T08:44:24.142573Z",
+        "worker": "E3"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "c411eddf8a3bbbd9c5e1354a564b8978a8aae226",
@@ -45891,5 +45931,5 @@
       "target_task": "WEAVE-coordinate-contract-reconciliation"
     }
   ],
-  "updated_at": "2026-12-19T08:30:27.976879Z"
+  "updated_at": "2026-12-19T08:44:24.142573Z"
 }
