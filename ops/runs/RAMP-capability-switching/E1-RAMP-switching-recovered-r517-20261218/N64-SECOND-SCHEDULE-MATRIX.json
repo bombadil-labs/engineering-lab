@@ -1,0 +1,6948 @@
+{
+  "N": 64,
+  "scale": "1182266884102822267511361600",
+  "order": [
+    "E",
+    "S",
+    "E",
+    "S"
+  ],
+  "cap": 5000000,
+  "envelope": 3918736,
+  "phaseBound": 1000000,
+  "counts": {
+    "preflight": 6,
+    "branch": 6754,
+    "gcd": 9508,
+    "compare": 186443,
+    "mod": 151445,
+    "div": 26131,
+    "mul": 63227,
+    "index-add": 38991,
+    "allocation": 96,
+    "index-write": 16694,
+    "add": 27992,
+    "sub": 14628,
+    "construction": 21,
+    "index-read": 38499,
+    "dispatch": 2944,
+    "index-lowbit": 4710,
+    "index-sub": 4148,
+    "event": 128
+  },
+  "widths": {
+    "preflight": 269,
+    "branch": 0,
+    "gcd": 650798,
+    "compare": 4794070,
+    "mod": 11800436,
+    "div": 2517952,
+    "mul": 3415753,
+    "index-add": 440337,
+    "allocation": 672,
+    "index-write": 371817,
+    "add": 3282441,
+    "sub": 932651,
+    "construction": 147,
+    "index-read": 1009213,
+    "dispatch": 0,
+    "index-lowbit": 41133,
+    "index-sub": 53183,
+    "event": 1576
+  },
+  "phases": {
+    "preflight": {
+      "units": 1107,
+      "width": 26698
+    },
+    "cold-build": {
+      "units": 2960,
+      "width": 140881
+    },
+    "cold-verify": {
+      "units": 4004,
+      "width": 188333
+    },
+    "event-generation": {
+      "units": 256,
+      "width": 3251
+    },
+    "service": {
+      "units": 47200,
+      "width": 4935663
+    },
+    "oracle-verification": {
+      "units": 446244,
+      "width": 19603161
+    },
+    "boundary-verification": {
+      "units": 16016,
+      "width": 755736
+    },
+    "cross-arm-truth": {
+      "units": 2608,
+      "width": 15432
+    },
+    "conversion-verification": {
+      "units": 36036,
+      "width": 1699083
+    },
+    "conversion": {
+      "units": 35934,
+      "width": 1944210
+    }
+  },
+  "total": 592365,
+  "totalWidth": 29312448,
+  "maxBits": 100,
+  "cold": [
+    {
+      "kind": "direct",
+      "service": {
+        "units": 326,
+        "width": 2787
+      },
+      "vector": {
+        "branch": {
+          "units": 2,
+          "width": 0
+        },
+        "index-add": {
+          "units": 129,
+          "width": 1455
+        },
+        "allocation": {
+          "units": 1,
+          "width": 7
+        },
+        "index-write": {
+          "units": 129,
+          "width": 856
+        },
+        "construction": {
+          "units": 1,
+          "width": 7
+        },
+        "index-read": {
+          "units": 64,
+          "width": 462
+        }
+      },
+      "verify": {
+        "units": 650,
+        "width": 4707
+      },
+      "verifyVector": {
+        "branch": {
+          "units": 67,
+          "width": 0
+        },
+        "compare": {
+          "units": 65,
+          "width": 270
+        },
+        "index-add": {
+          "units": 194,
+          "width": 2184
+        },
+        "allocation": {
+          "units": 1,
+          "width": 7
+        },
+        "index-write": {
+          "units": 129,
+          "width": 856
+        },
+        "index-read": {
+          "units": 194,
+          "width": 1390
+        }
+      },
+      "bytes": 354
+    },
+    {
+      "kind": "prefix",
+      "service": {
+        "units": 1225,
+        "width": 68657
+      },
+      "vector": {
+        "branch": {
+          "units": 2,
+          "width": 0
+        },
+        "div": {
+          "units": 64,
+          "width": 11581
+        },
+        "mul": {
+          "units": 64,
+          "width": 10692
+        },
+        "index-add": {
+          "units": 258,
+          "width": 2910
+        },
+        "allocation": {
+          "units": 2,
+          "width": 14
+        },
+        "index-write": {
+          "units": 386,
+          "width": 13343
+        },
+        "add": {
+          "units": 128,
+          "width": 17196
+        },
+        "construction": {
+          "units": 1,
+          "width": 7
+        },
+        "index-read": {
+          "units": 320,
+          "width": 12914
+        }
+      },
+      "verify": {
+        "units": 1162,
+        "width": 60544
+      },
+      "verifyVector": {
+        "branch": {
+          "units": 131,
+          "width": 0
+        },
+        "compare": {
+          "units": 129,
+          "width": 10400
+        },
+        "div": {
+          "units": 64,
+          "width": 11581
+        },
+        "mul": {
+          "units": 64,
+          "width": 10692
+        },
+        "index-add": {
+          "units": 194,
+          "width": 2184
+        },
+        "allocation": {
+          "units": 1,
+          "width": 7
+        },
+        "index-write": {
+          "units": 129,
+          "width": 856
+        },
+        "sub": {
+          "units": 128,
+          "width": 17196
+        },
+        "index-read": {
+          "units": 258,
+          "width": 7628
+        },
+        "dispatch": {
+          "units": 64,
+          "width": 0
+        }
+      },
+      "bytes": 2325
+    },
+    {
+      "kind": "fenwick",
+      "service": {
+        "units": 1409,
+        "width": 69437
+      },
+      "vector": {
+        "branch": {
+          "units": 2,
+          "width": 0
+        },
+        "compare": {
+          "units": 64,
+          "width": 798
+        },
+        "div": {
+          "units": 64,
+          "width": 11581
+        },
+        "mul": {
+          "units": 64,
+          "width": 10692
+        },
+        "index-add": {
+          "units": 322,
+          "width": 3715
+        },
+        "allocation": {
+          "units": 2,
+          "width": 14
+        },
+        "index-write": {
+          "units": 384,
+          "width": 13039
+        },
+        "add": {
+          "units": 126,
+          "width": 16530
+        },
+        "construction": {
+          "units": 1,
+          "width": 7
+        },
+        "index-read": {
+          "units": 316,
+          "width": 12606
+        },
+        "index-lowbit": {
+          "units": 64,
+          "width": 455
+        }
+      },
+      "verify": {
+        "units": 2192,
+        "width": 123082
+      },
+      "verifyVector": {
+        "branch": {
+          "units": 131,
+          "width": 0
+        },
+        "compare": {
+          "units": 129,
+          "width": 10400
+        },
+        "div": {
+          "units": 64,
+          "width": 11581
+        },
+        "mul": {
+          "units": 64,
+          "width": 10692
+        },
+        "index-add": {
+          "units": 194,
+          "width": 2184
+        },
+        "allocation": {
+          "units": 1,
+          "width": 7
+        },
+        "index-write": {
+          "units": 129,
+          "width": 856
+        },
+        "add": {
+          "units": 386,
+          "width": 45766
+        },
+        "sub": {
+          "units": 128,
+          "width": 17196
+        },
+        "index-read": {
+          "units": 516,
+          "width": 20216
+        },
+        "dispatch": {
+          "units": 64,
+          "width": 0
+        },
+        "index-lowbit": {
+          "units": 193,
+          "width": 1709
+        },
+        "index-sub": {
+          "units": 193,
+          "width": 2475
+        }
+      },
+      "bytes": 2215
+    }
+  ],
+  "matrix": [
+    [],
+    [
+      {
+        "from": "direct",
+        "to": "direct",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 354
+      },
+      {
+        "from": "direct",
+        "to": "prefix",
+        "service": {
+          "units": 1550,
+          "width": 71397
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14189
+          },
+          "add": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 384,
+            "width": 13366
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2981
+      },
+      {
+        "from": "direct",
+        "to": "fenwick",
+        "service": {
+          "units": 1734,
+          "width": 72253
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 798
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13904
+          },
+          "add": {
+            "units": 126,
+            "width": 16549
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 380,
+            "width": 13077
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2862
+      },
+      {
+        "from": "prefix",
+        "to": "direct",
+        "service": {
+          "units": 1163,
+          "width": 61373
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1712
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 192,
+            "width": 7153
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 2981
+      },
+      {
+        "from": "prefix",
+        "to": "prefix",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2337
+      },
+      {
+        "from": "prefix",
+        "to": "fenwick",
+        "service": {
+          "units": 2246,
+          "width": 128059
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 128,
+            "width": 10926
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21382
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13904
+          },
+          "add": {
+            "units": 126,
+            "width": 16549
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 444,
+            "width": 19306
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 4845
+      },
+      {
+        "from": "fenwick",
+        "to": "direct",
+        "service": {
+          "units": 2193,
+          "width": 124133
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1712
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 450,
+            "width": 19822
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 2862
+      },
+      {
+        "from": "fenwick",
+        "to": "prefix",
+        "service": {
+          "units": 3092,
+          "width": 189963
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21382
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14189
+          },
+          "add": {
+            "units": 514,
+            "width": 63084
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 706,
+            "width": 32264
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 4845
+      },
+      {
+        "from": "fenwick",
+        "to": "fenwick",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2218
+      }
+    ],
+    [
+      {
+        "from": "direct",
+        "to": "direct",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 354
+      },
+      {
+        "from": "direct",
+        "to": "prefix",
+        "service": {
+          "units": 1550,
+          "width": 71397
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14189
+          },
+          "add": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 384,
+            "width": 13366
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2981
+      },
+      {
+        "from": "direct",
+        "to": "fenwick",
+        "service": {
+          "units": 1734,
+          "width": 72253
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 798
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13904
+          },
+          "add": {
+            "units": 126,
+            "width": 16549
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 380,
+            "width": 13077
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2862
+      },
+      {
+        "from": "prefix",
+        "to": "direct",
+        "service": {
+          "units": 1163,
+          "width": 61373
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1712
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 192,
+            "width": 7153
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 2981
+      },
+      {
+        "from": "prefix",
+        "to": "prefix",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2337
+      },
+      {
+        "from": "prefix",
+        "to": "fenwick",
+        "service": {
+          "units": 2246,
+          "width": 128059
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 128,
+            "width": 10926
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21382
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13904
+          },
+          "add": {
+            "units": 126,
+            "width": 16549
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 444,
+            "width": 19306
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 4845
+      },
+      {
+        "from": "fenwick",
+        "to": "direct",
+        "service": {
+          "units": 2193,
+          "width": 124133
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1712
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 450,
+            "width": 19822
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4707
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 270
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1390
+          }
+        },
+        "peakModeledBytes": 2862
+      },
+      {
+        "from": "fenwick",
+        "to": "prefix",
+        "service": {
+          "units": 3092,
+          "width": 189963
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10128
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21382
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14189
+          },
+          "add": {
+            "units": 514,
+            "width": 63084
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 706,
+            "width": 32264
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60513
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7619
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 4845
+      },
+      {
+        "from": "fenwick",
+        "to": "fenwick",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 2192,
+          "width": 123273
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10398
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10691
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 856
+          },
+          "add": {
+            "units": 386,
+            "width": 45907
+          },
+          "sub": {
+            "units": 128,
+            "width": 17177
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20288
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2218
+      }
+    ],
+    [
+      {
+        "from": "direct",
+        "to": "direct",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 650,
+          "width": 4713
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 272
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1393
+          }
+        },
+        "peakModeledBytes": 354
+      },
+      {
+        "from": "direct",
+        "to": "prefix",
+        "service": {
+          "units": 1550,
+          "width": 71742
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14276
+          },
+          "add": {
+            "units": 128,
+            "width": 17346
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 384,
+            "width": 13453
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60775
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7705
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2969
+      },
+      {
+        "from": "direct",
+        "to": "fenwick",
+        "service": {
+          "units": 1734,
+          "width": 72378
+        },
+        "vector": {
+          "branch": {
+            "units": 4,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 798
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13936
+          },
+          "add": {
+            "units": 126,
+            "width": 16608
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 380,
+            "width": 13109
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123887
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "add": {
+            "units": 386,
+            "width": 46204
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20429
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2859
+      },
+      {
+        "from": "prefix",
+        "to": "direct",
+        "service": {
+          "units": 1163,
+          "width": 61633
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10130
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1714
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 192,
+            "width": 7238
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4713
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 272
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1393
+          }
+        },
+        "peakModeledBytes": 2969
+      },
+      {
+        "from": "prefix",
+        "to": "prefix",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 1162,
+          "width": 60775
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7705
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 2325
+      },
+      {
+        "from": "prefix",
+        "to": "fenwick",
+        "service": {
+          "units": 2246,
+          "width": 128440
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 128,
+            "width": 10928
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21386
+          },
+          "index-add": {
+            "units": 451,
+            "width": 5170
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 513,
+            "width": 13936
+          },
+          "add": {
+            "units": 126,
+            "width": 16608
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 444,
+            "width": 19421
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 64,
+            "width": 455
+          }
+        },
+        "verify": {
+          "units": 2192,
+          "width": 123887
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "add": {
+            "units": 386,
+            "width": 46204
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20429
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 4830
+      },
+      {
+        "from": "fenwick",
+        "to": "direct",
+        "service": {
+          "units": 2193,
+          "width": 124745
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10130
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 258,
+            "width": 2910
+          },
+          "allocation": {
+            "units": 2,
+            "width": 14
+          },
+          "index-write": {
+            "units": 258,
+            "width": 1714
+          },
+          "add": {
+            "units": 386,
+            "width": 46204
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 450,
+            "width": 19962
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 650,
+          "width": 4713
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 67,
+            "width": 0
+          },
+          "compare": {
+            "units": 65,
+            "width": 272
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "index-read": {
+            "units": 194,
+            "width": 1393
+          }
+        },
+        "peakModeledBytes": 2859
+      },
+      {
+        "from": "fenwick",
+        "to": "prefix",
+        "service": {
+          "units": 3092,
+          "width": 190916
+        },
+        "vector": {
+          "branch": {
+            "units": 68,
+            "width": 0
+          },
+          "compare": {
+            "units": 64,
+            "width": 10130
+          },
+          "div": {
+            "units": 128,
+            "width": 23162
+          },
+          "mul": {
+            "units": 128,
+            "width": 21386
+          },
+          "index-add": {
+            "units": 387,
+            "width": 4365
+          },
+          "allocation": {
+            "units": 3,
+            "width": 21
+          },
+          "index-write": {
+            "units": 515,
+            "width": 14276
+          },
+          "add": {
+            "units": 514,
+            "width": 63550
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "construction": {
+            "units": 1,
+            "width": 7
+          },
+          "index-read": {
+            "units": 706,
+            "width": 32489
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "verify": {
+          "units": 1162,
+          "width": 60775
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 258,
+            "width": 7705
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          }
+        },
+        "peakModeledBytes": 4830
+      },
+      {
+        "from": "fenwick",
+        "to": "fenwick",
+        "service": {
+          "units": 0,
+          "width": 0
+        },
+        "vector": {},
+        "verify": {
+          "units": 2192,
+          "width": 123887
+        },
+        "verifyVector": {
+          "branch": {
+            "units": 131,
+            "width": 0
+          },
+          "compare": {
+            "units": 129,
+            "width": 10402
+          },
+          "div": {
+            "units": 64,
+            "width": 11581
+          },
+          "mul": {
+            "units": 64,
+            "width": 10693
+          },
+          "index-add": {
+            "units": 194,
+            "width": 2184
+          },
+          "allocation": {
+            "units": 1,
+            "width": 7
+          },
+          "index-write": {
+            "units": 129,
+            "width": 857
+          },
+          "add": {
+            "units": 386,
+            "width": 46204
+          },
+          "sub": {
+            "units": 128,
+            "width": 17346
+          },
+          "index-read": {
+            "units": 516,
+            "width": 20429
+          },
+          "dispatch": {
+            "units": 64,
+            "width": 0
+          },
+          "index-lowbit": {
+            "units": 193,
+            "width": 1709
+          },
+          "index-sub": {
+            "units": 193,
+            "width": 2475
+          }
+        },
+        "peakModeledBytes": 2215
+      }
+    ]
+  ],
+  "service": [
+    {
+      "phase": 0,
+      "type": "E",
+      "events": [
+        {
+          "t": 0,
+          "type": "edit",
+          "i": 12,
+          "d": "3"
+        },
+        {
+          "t": 1,
+          "type": "query",
+          "num": "63"
+        },
+        {
+          "t": 2,
+          "type": "edit",
+          "i": 22,
+          "d": "2"
+        },
+        {
+          "t": 3,
+          "type": "query",
+          "num": "39"
+        },
+        {
+          "t": 4,
+          "type": "edit",
+          "i": 32,
+          "d": "1"
+        },
+        {
+          "t": 5,
+          "type": "query",
+          "num": "15"
+        },
+        {
+          "t": 6,
+          "type": "edit",
+          "i": 42,
+          "d": "0"
+        },
+        {
+          "t": 7,
+          "type": "query",
+          "num": "121"
+        },
+        {
+          "t": 8,
+          "type": "edit",
+          "i": 52,
+          "d": "-1"
+        },
+        {
+          "t": 9,
+          "type": "query",
+          "num": "97"
+        },
+        {
+          "t": 10,
+          "type": "edit",
+          "i": 62,
+          "d": "-2"
+        },
+        {
+          "t": 11,
+          "type": "query",
+          "num": "73"
+        },
+        {
+          "t": 12,
+          "type": "edit",
+          "i": 8,
+          "d": "-3"
+        },
+        {
+          "t": 13,
+          "type": "query",
+          "num": "49"
+        },
+        {
+          "t": 14,
+          "type": "edit",
+          "i": 18,
+          "d": "-4"
+        },
+        {
+          "t": 15,
+          "type": "query",
+          "num": "25"
+        },
+        {
+          "t": 16,
+          "type": "edit",
+          "i": 28,
+          "d": "4"
+        },
+        {
+          "t": 17,
+          "type": "query",
+          "num": "1"
+        },
+        {
+          "t": 18,
+          "type": "edit",
+          "i": 38,
+          "d": "3"
+        },
+        {
+          "t": 19,
+          "type": "query",
+          "num": "107"
+        },
+        {
+          "t": 20,
+          "type": "edit",
+          "i": 48,
+          "d": "2"
+        },
+        {
+          "t": 21,
+          "type": "query",
+          "num": "83"
+        },
+        {
+          "t": 22,
+          "type": "edit",
+          "i": 58,
+          "d": "1"
+        },
+        {
+          "t": 23,
+          "type": "query",
+          "num": "59"
+        },
+        {
+          "t": 24,
+          "type": "edit",
+          "i": 4,
+          "d": "0"
+        },
+        {
+          "t": 25,
+          "type": "query",
+          "num": "35"
+        },
+        {
+          "t": 26,
+          "type": "edit",
+          "i": 14,
+          "d": "-1"
+        },
+        {
+          "t": 27,
+          "type": "query",
+          "num": "11"
+        },
+        {
+          "t": 28,
+          "type": "edit",
+          "i": 24,
+          "d": "-2"
+        },
+        {
+          "t": 29,
+          "type": "query",
+          "num": "117"
+        },
+        {
+          "t": 30,
+          "type": "edit",
+          "i": 34,
+          "d": "-3"
+        },
+        {
+          "t": 31,
+          "type": "query",
+          "num": "93"
+        }
+      ],
+      "arms": [
+        {
+          "kind": "direct",
+          "service": {
+            "units": 3976,
+            "width": 429299
+          },
+          "verify": {
+            "units": 24566,
+            "width": 1048720
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "index-write": {
+              "units": 16,
+              "width": 118
+            },
+            "add": {
+              "units": 988,
+              "width": 130156
+            },
+            "index-read": {
+              "units": 502,
+              "width": 3326
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 16,
+              "width": 2928
+            },
+            "compare": {
+              "units": 394,
+              "width": 24742
+            },
+            "mod": {
+              "units": 362,
+              "width": 71614
+            },
+            "div": {
+              "units": 550,
+              "width": 94368
+            },
+            "mul": {
+              "units": 566,
+              "width": 92862
+            },
+            "index-add": {
+              "units": 486,
+              "width": 4926
+            },
+            "sub": {
+              "units": 16,
+              "width": 4259
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 974
+            },
+            "add": {
+              "units": 502,
+              "width": 48316
+            },
+            "index-read": {
+              "units": 696,
+              "width": 4716
+            },
+            "branch": {
+              "units": 83,
+              "width": 0
+            },
+            "gcd": {
+              "units": 486,
+              "width": 31670
+            },
+            "compare": {
+              "units": 9308,
+              "width": 208578
+            },
+            "mod": {
+              "units": 7701,
+              "width": 556495
+            },
+            "div": {
+              "units": 972,
+              "width": 64027
+            },
+            "mul": {
+              "units": 2968,
+              "width": 111644
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 486,
+              "width": 8493
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            }
+          },
+          "bytes": 354,
+          "results": [
+            {
+              "t": 1,
+              "value": [
+                "11964884834809",
+                "91684795488"
+              ]
+            },
+            {
+              "t": 3,
+              "value": [
+                "938913053",
+                "11938080"
+              ]
+            },
+            {
+              "t": 5,
+              "value": [
+                "395",
+                "14"
+              ]
+            },
+            {
+              "t": 7,
+              "value": [
+                "105168514843790907772231",
+                "403561077948495885600"
+              ]
+            },
+            {
+              "t": 9,
+              "value": [
+                "99124349954129260435",
+                "478616911852663584"
+              ]
+            },
+            {
+              "t": 11,
+              "value": [
+                "4433802847003787",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 13,
+              "value": [
+                "143760236869",
+                "1529779680"
+              ]
+            },
+            {
+              "t": 15,
+              "value": [
+                "170251",
+                "3696"
+              ]
+            },
+            {
+              "t": 17,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 19,
+              "value": [
+                "928810917844827912126937",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 21,
+              "value": [
+                "189892621754711399",
+                "1184109133727520"
+              ]
+            },
+            {
+              "t": 23,
+              "value": [
+                "104579583595219",
+                "931635825120"
+              ]
+            },
+            {
+              "t": 25,
+              "value": [
+                "15531995",
+                "233376"
+              ]
+            },
+            {
+              "t": 27,
+              "value": [
+                "239",
+                "12"
+              ]
+            },
+            {
+              "t": 29,
+              "value": [
+                "8493972500221131526721",
+                "37941639807123544800"
+              ]
+            },
+            {
+              "t": 31,
+              "value": [
+                "19193398420188743",
+                "109498263979104"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "prefix",
+          "service": {
+            "units": 4884,
+            "width": 396889
+          },
+          "verify": {
+            "units": 25078,
+            "width": 1104526
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "div": {
+              "units": 80,
+              "width": 9305
+            },
+            "mul": {
+              "units": 96,
+              "width": 14473
+            },
+            "index-add": {
+              "units": 544,
+              "width": 6821
+            },
+            "index-write": {
+              "units": 1088,
+              "width": 58107
+            },
+            "add": {
+              "units": 1088,
+              "width": 144937
+            },
+            "index-read": {
+              "units": 1120,
+              "width": 59703
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 16,
+              "width": 2928
+            },
+            "compare": {
+              "units": 394,
+              "width": 24742
+            },
+            "mod": {
+              "units": 362,
+              "width": 71614
+            },
+            "sub": {
+              "units": 16,
+              "width": 4259
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 974
+            },
+            "add": {
+              "units": 502,
+              "width": 48316
+            },
+            "index-read": {
+              "units": 760,
+              "width": 10945
+            },
+            "branch": {
+              "units": 147,
+              "width": 0
+            },
+            "gcd": {
+              "units": 486,
+              "width": 31670
+            },
+            "compare": {
+              "units": 9372,
+              "width": 218706
+            },
+            "mod": {
+              "units": 7701,
+              "width": 556495
+            },
+            "div": {
+              "units": 1036,
+              "width": 75608
+            },
+            "mul": {
+              "units": 3032,
+              "width": 122335
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 614,
+              "width": 25670
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            }
+          },
+          "bytes": 2337,
+          "results": [
+            {
+              "t": 1,
+              "value": [
+                "11964884834809",
+                "91684795488"
+              ]
+            },
+            {
+              "t": 3,
+              "value": [
+                "938913053",
+                "11938080"
+              ]
+            },
+            {
+              "t": 5,
+              "value": [
+                "395",
+                "14"
+              ]
+            },
+            {
+              "t": 7,
+              "value": [
+                "105168514843790907772231",
+                "403561077948495885600"
+              ]
+            },
+            {
+              "t": 9,
+              "value": [
+                "99124349954129260435",
+                "478616911852663584"
+              ]
+            },
+            {
+              "t": 11,
+              "value": [
+                "4433802847003787",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 13,
+              "value": [
+                "143760236869",
+                "1529779680"
+              ]
+            },
+            {
+              "t": 15,
+              "value": [
+                "170251",
+                "3696"
+              ]
+            },
+            {
+              "t": 17,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 19,
+              "value": [
+                "928810917844827912126937",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 21,
+              "value": [
+                "189892621754711399",
+                "1184109133727520"
+              ]
+            },
+            {
+              "t": 23,
+              "value": [
+                "104579583595219",
+                "931635825120"
+              ]
+            },
+            {
+              "t": 25,
+              "value": [
+                "15531995",
+                "233376"
+              ]
+            },
+            {
+              "t": 27,
+              "value": [
+                "239",
+                "12"
+              ]
+            },
+            {
+              "t": 29,
+              "value": [
+                "8493972500221131526721",
+                "37941639807123544800"
+              ]
+            },
+            {
+              "t": 31,
+              "value": [
+                "19193398420188743",
+                "109498263979104"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fenwick",
+          "service": {
+            "units": 1776,
+            "width": 172488
+          },
+          "verify": {
+            "units": 26108,
+            "width": 1167286
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "div": {
+              "units": 80,
+              "width": 9305
+            },
+            "mul": {
+              "units": 96,
+              "width": 14473
+            },
+            "index-add": {
+              "units": 57,
+              "width": 995
+            },
+            "index-write": {
+              "units": 114,
+              "width": 5940
+            },
+            "add": {
+              "units": 206,
+              "width": 26014
+            },
+            "index-read": {
+              "units": 206,
+              "width": 10615
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 103,
+              "width": 1019
+            },
+            "gcd": {
+              "units": 16,
+              "width": 2928
+            },
+            "compare": {
+              "units": 394,
+              "width": 24742
+            },
+            "mod": {
+              "units": 362,
+              "width": 71614
+            },
+            "sub": {
+              "units": 16,
+              "width": 4259
+            },
+            "index-sub": {
+              "units": 46,
+              "width": 584
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 974
+            },
+            "add": {
+              "units": 888,
+              "width": 94223
+            },
+            "index-read": {
+              "units": 1018,
+              "width": 23614
+            },
+            "branch": {
+              "units": 147,
+              "width": 0
+            },
+            "gcd": {
+              "units": 486,
+              "width": 31670
+            },
+            "compare": {
+              "units": 9372,
+              "width": 218706
+            },
+            "mod": {
+              "units": 7701,
+              "width": 556495
+            },
+            "div": {
+              "units": 1036,
+              "width": 75608
+            },
+            "mul": {
+              "units": 3032,
+              "width": 122335
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 614,
+              "width": 25670
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 193,
+              "width": 1709
+            },
+            "index-sub": {
+              "units": 193,
+              "width": 2475
+            }
+          },
+          "bytes": 2218,
+          "results": [
+            {
+              "t": 1,
+              "value": [
+                "11964884834809",
+                "91684795488"
+              ]
+            },
+            {
+              "t": 3,
+              "value": [
+                "938913053",
+                "11938080"
+              ]
+            },
+            {
+              "t": 5,
+              "value": [
+                "395",
+                "14"
+              ]
+            },
+            {
+              "t": 7,
+              "value": [
+                "105168514843790907772231",
+                "403561077948495885600"
+              ]
+            },
+            {
+              "t": 9,
+              "value": [
+                "99124349954129260435",
+                "478616911852663584"
+              ]
+            },
+            {
+              "t": 11,
+              "value": [
+                "4433802847003787",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 13,
+              "value": [
+                "143760236869",
+                "1529779680"
+              ]
+            },
+            {
+              "t": 15,
+              "value": [
+                "170251",
+                "3696"
+              ]
+            },
+            {
+              "t": 17,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 19,
+              "value": [
+                "928810917844827912126937",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 21,
+              "value": [
+                "189892621754711399",
+                "1184109133727520"
+              ]
+            },
+            {
+              "t": 23,
+              "value": [
+                "104579583595219",
+                "931635825120"
+              ]
+            },
+            {
+              "t": 25,
+              "value": [
+                "15531995",
+                "233376"
+              ]
+            },
+            {
+              "t": 27,
+              "value": [
+                "239",
+                "12"
+              ]
+            },
+            {
+              "t": 29,
+              "value": [
+                "8493972500221131526721",
+                "37941639807123544800"
+              ]
+            },
+            {
+              "t": 31,
+              "value": [
+                "19193398420188743",
+                "109498263979104"
+              ]
+            }
+          ]
+        }
+      ],
+      "phaseUnits": 87104
+    },
+    {
+      "phase": 1,
+      "type": "S",
+      "events": [
+        {
+          "t": 32,
+          "type": "query",
+          "num": "16"
+        },
+        {
+          "t": 33,
+          "type": "query",
+          "num": "69"
+        },
+        {
+          "t": 34,
+          "type": "query",
+          "num": "122"
+        },
+        {
+          "t": 35,
+          "type": "query",
+          "num": "45"
+        },
+        {
+          "t": 36,
+          "type": "query",
+          "num": "98"
+        },
+        {
+          "t": 37,
+          "type": "query",
+          "num": "21"
+        },
+        {
+          "t": 38,
+          "type": "query",
+          "num": "74"
+        },
+        {
+          "t": 39,
+          "type": "query",
+          "num": "127"
+        },
+        {
+          "t": 40,
+          "type": "query",
+          "num": "50"
+        },
+        {
+          "t": 41,
+          "type": "query",
+          "num": "103"
+        },
+        {
+          "t": 42,
+          "type": "query",
+          "num": "26"
+        },
+        {
+          "t": 43,
+          "type": "query",
+          "num": "79"
+        },
+        {
+          "t": 44,
+          "type": "query",
+          "num": "2"
+        },
+        {
+          "t": 45,
+          "type": "query",
+          "num": "55"
+        },
+        {
+          "t": 46,
+          "type": "query",
+          "num": "108"
+        },
+        {
+          "t": 47,
+          "type": "query",
+          "num": "31"
+        },
+        {
+          "t": 48,
+          "type": "query",
+          "num": "84"
+        },
+        {
+          "t": 49,
+          "type": "query",
+          "num": "7"
+        },
+        {
+          "t": 50,
+          "type": "query",
+          "num": "60"
+        },
+        {
+          "t": 51,
+          "type": "query",
+          "num": "113"
+        },
+        {
+          "t": 52,
+          "type": "query",
+          "num": "36"
+        },
+        {
+          "t": 53,
+          "type": "query",
+          "num": "89"
+        },
+        {
+          "t": 54,
+          "type": "query",
+          "num": "12"
+        },
+        {
+          "t": 55,
+          "type": "query",
+          "num": "65"
+        },
+        {
+          "t": 56,
+          "type": "query",
+          "num": "118"
+        },
+        {
+          "t": 57,
+          "type": "query",
+          "num": "41"
+        },
+        {
+          "t": 58,
+          "type": "query",
+          "num": "94"
+        },
+        {
+          "t": 59,
+          "type": "query",
+          "num": "17"
+        },
+        {
+          "t": 60,
+          "type": "query",
+          "num": "70"
+        },
+        {
+          "t": 61,
+          "type": "query",
+          "num": "123"
+        },
+        {
+          "t": 62,
+          "type": "query",
+          "num": "46"
+        },
+        {
+          "t": 63,
+          "type": "query",
+          "num": "99"
+        }
+      ],
+      "arms": [
+        {
+          "kind": "direct",
+          "service": {
+            "units": 8244,
+            "width": 907847
+          },
+          "verify": {
+            "units": 51608,
+            "width": 2323630
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 5953
+            },
+            "compare": {
+              "units": 820,
+              "width": 50827
+            },
+            "mod": {
+              "units": 756,
+              "width": 147295
+            },
+            "div": {
+              "units": 1170,
+              "width": 201535
+            },
+            "mul": {
+              "units": 1202,
+              "width": 198168
+            },
+            "index-add": {
+              "units": 1042,
+              "width": 10643
+            },
+            "add": {
+              "units": 2084,
+              "width": 277543
+            },
+            "sub": {
+              "units": 32,
+              "width": 8961
+            },
+            "index-read": {
+              "units": 1042,
+              "width": 6922
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 99,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1026,
+              "width": 68218
+            },
+            "compare": {
+              "units": 19919,
+              "width": 466476
+            },
+            "mod": {
+              "units": 16716,
+              "width": 1255215
+            },
+            "div": {
+              "units": 2052,
+              "width": 137900
+            },
+            "mul": {
+              "units": 6152,
+              "width": 238992
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1026,
+              "width": 104185
+            },
+            "sub": {
+              "units": 1026,
+              "width": 18165
+            },
+            "index-read": {
+              "units": 1220,
+              "width": 8200
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 856
+            }
+          },
+          "bytes": 354,
+          "results": [
+            {
+              "t": 32,
+              "value": [
+                "632",
+                "21"
+              ]
+            },
+            {
+              "t": 33,
+              "value": [
+                "10838809661209",
+                "83712204576"
+              ]
+            },
+            {
+              "t": 34,
+              "value": [
+                "513892623247688607612881",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 35,
+              "value": [
+                "872322727",
+                "10346336"
+              ]
+            },
+            {
+              "t": 36,
+              "value": [
+                "6328840368308741401",
+                "34186922275190256"
+              ]
+            },
+            {
+              "t": 37,
+              "value": [
+                "3107",
+                "80"
+              ]
+            },
+            {
+              "t": 38,
+              "value": [
+                "2007406631622773",
+                "14440355289360"
+              ]
+            },
+            {
+              "t": 39,
+              "value": [
+                "65295940825282563904161887",
+                "270789483303440739237600"
+              ]
+            },
+            {
+              "t": 40,
+              "value": [
+                "100198777387",
+                "1070845776"
+              ]
+            },
+            {
+              "t": 41,
+              "value": [
+                "16317358887738573966991",
+                "83757959574216127200"
+              ]
+            },
+            {
+              "t": 42,
+              "value": [
+                "444131",
+                "9240"
+              ]
+            },
+            {
+              "t": 43,
+              "value": [
+                "4293931635920111",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 44,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 45,
+              "value": [
+                "60240412621",
+                "584097696"
+              ]
+            },
+            {
+              "t": 46,
+              "value": [
+                "8399555801198498823641",
+                "41103443124383840200"
+              ]
+            },
+            {
+              "t": 47,
+              "value": [
+                "14009621",
+                "240240"
+              ]
+            },
+            {
+              "t": 48,
+              "value": [
+                "2229933237604273",
+                "14096537306280"
+              ]
+            },
+            {
+              "t": 49,
+              "value": [
+                "121",
+                "12"
+              ]
+            },
+            {
+              "t": 50,
+              "value": [
+                "1747552586933",
+                "15527263752"
+              ]
+            },
+            {
+              "t": 51,
+              "value": [
+                "949682762387578221955273",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 52,
+              "value": [
+                "46479297",
+                "680680"
+              ]
+            },
+            {
+              "t": 53,
+              "value": [
+                "8535095038329969971",
+                "50916692750283360"
+              ]
+            },
+            {
+              "t": 54,
+              "value": [
+                "22",
+                "1"
+              ]
+            },
+            {
+              "t": 55,
+              "value": [
+                "54174428796149",
+                "444318624288"
+              ]
+            },
+            {
+              "t": 56,
+              "value": [
+                "496494852740800282152739",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 57,
+              "value": [
+                "35922643919",
+                "465585120"
+              ]
+            },
+            {
+              "t": 58,
+              "value": [
+                "902253973144839577",
+                "5091669275028336"
+              ]
+            },
+            {
+              "t": 59,
+              "value": [
+                "10723",
+                "336"
+              ]
+            },
+            {
+              "t": 60,
+              "value": [
+                "54200027749229",
+                "412581579696"
+              ]
+            },
+            {
+              "t": 61,
+              "value": [
+                "514000895732016252850481",
+                "2201540514662119831200"
+              ]
+            },
+            {
+              "t": 62,
+              "value": [
+                "20047903217",
+                "232792560"
+              ]
+            },
+            {
+              "t": 63,
+              "value": [
+                "6330566980544862121",
+                "33841599827966112"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "prefix",
+          "service": {
+            "units": 2056,
+            "width": 253579
+          },
+          "verify": {
+            "units": 52120,
+            "width": 2379436
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 5953
+            },
+            "compare": {
+              "units": 820,
+              "width": 50827
+            },
+            "mod": {
+              "units": 756,
+              "width": 147295
+            },
+            "div": {
+              "units": 128,
+              "width": 12952
+            },
+            "mul": {
+              "units": 160,
+              "width": 24245
+            },
+            "sub": {
+              "units": 32,
+              "width": 8961
+            },
+            "index-read": {
+              "units": 64,
+              "width": 3346
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 163,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1026,
+              "width": 68218
+            },
+            "compare": {
+              "units": 19983,
+              "width": 476604
+            },
+            "mod": {
+              "units": 16716,
+              "width": 1255215
+            },
+            "div": {
+              "units": 2116,
+              "width": 149481
+            },
+            "mul": {
+              "units": 6216,
+              "width": 249683
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1026,
+              "width": 104185
+            },
+            "sub": {
+              "units": 1154,
+              "width": 35342
+            },
+            "index-read": {
+              "units": 1284,
+              "width": 14429
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 856
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            }
+          },
+          "bytes": 2337,
+          "results": [
+            {
+              "t": 32,
+              "value": [
+                "632",
+                "21"
+              ]
+            },
+            {
+              "t": 33,
+              "value": [
+                "10838809661209",
+                "83712204576"
+              ]
+            },
+            {
+              "t": 34,
+              "value": [
+                "513892623247688607612881",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 35,
+              "value": [
+                "872322727",
+                "10346336"
+              ]
+            },
+            {
+              "t": 36,
+              "value": [
+                "6328840368308741401",
+                "34186922275190256"
+              ]
+            },
+            {
+              "t": 37,
+              "value": [
+                "3107",
+                "80"
+              ]
+            },
+            {
+              "t": 38,
+              "value": [
+                "2007406631622773",
+                "14440355289360"
+              ]
+            },
+            {
+              "t": 39,
+              "value": [
+                "65295940825282563904161887",
+                "270789483303440739237600"
+              ]
+            },
+            {
+              "t": 40,
+              "value": [
+                "100198777387",
+                "1070845776"
+              ]
+            },
+            {
+              "t": 41,
+              "value": [
+                "16317358887738573966991",
+                "83757959574216127200"
+              ]
+            },
+            {
+              "t": 42,
+              "value": [
+                "444131",
+                "9240"
+              ]
+            },
+            {
+              "t": 43,
+              "value": [
+                "4293931635920111",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 44,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 45,
+              "value": [
+                "60240412621",
+                "584097696"
+              ]
+            },
+            {
+              "t": 46,
+              "value": [
+                "8399555801198498823641",
+                "41103443124383840200"
+              ]
+            },
+            {
+              "t": 47,
+              "value": [
+                "14009621",
+                "240240"
+              ]
+            },
+            {
+              "t": 48,
+              "value": [
+                "2229933237604273",
+                "14096537306280"
+              ]
+            },
+            {
+              "t": 49,
+              "value": [
+                "121",
+                "12"
+              ]
+            },
+            {
+              "t": 50,
+              "value": [
+                "1747552586933",
+                "15527263752"
+              ]
+            },
+            {
+              "t": 51,
+              "value": [
+                "949682762387578221955273",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 52,
+              "value": [
+                "46479297",
+                "680680"
+              ]
+            },
+            {
+              "t": 53,
+              "value": [
+                "8535095038329969971",
+                "50916692750283360"
+              ]
+            },
+            {
+              "t": 54,
+              "value": [
+                "22",
+                "1"
+              ]
+            },
+            {
+              "t": 55,
+              "value": [
+                "54174428796149",
+                "444318624288"
+              ]
+            },
+            {
+              "t": 56,
+              "value": [
+                "496494852740800282152739",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 57,
+              "value": [
+                "35922643919",
+                "465585120"
+              ]
+            },
+            {
+              "t": 58,
+              "value": [
+                "902253973144839577",
+                "5091669275028336"
+              ]
+            },
+            {
+              "t": 59,
+              "value": [
+                "10723",
+                "336"
+              ]
+            },
+            {
+              "t": 60,
+              "value": [
+                "54200027749229",
+                "412581579696"
+              ]
+            },
+            {
+              "t": 61,
+              "value": [
+                "514000895732016252850481",
+                "2201540514662119831200"
+              ]
+            },
+            {
+              "t": 62,
+              "value": [
+                "20047903217",
+                "232792560"
+              ]
+            },
+            {
+              "t": 63,
+              "value": [
+                "6330566980544862121",
+                "33841599827966112"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fenwick",
+          "service": {
+            "units": 2592,
+            "width": 285769
+          },
+          "verify": {
+            "units": 53150,
+            "width": 2442196
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 5953
+            },
+            "compare": {
+              "units": 820,
+              "width": 50827
+            },
+            "mod": {
+              "units": 756,
+              "width": 147295
+            },
+            "div": {
+              "units": 128,
+              "width": 12952
+            },
+            "mul": {
+              "units": 160,
+              "width": 24245
+            },
+            "add": {
+              "units": 200,
+              "width": 23473
+            },
+            "sub": {
+              "units": 32,
+              "width": 8961
+            },
+            "index-read": {
+              "units": 200,
+              "width": 9893
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 100,
+              "width": 882
+            },
+            "index-sub": {
+              "units": 100,
+              "width": 1288
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 163,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1026,
+              "width": 68218
+            },
+            "compare": {
+              "units": 19983,
+              "width": 476604
+            },
+            "mod": {
+              "units": 16716,
+              "width": 1255215
+            },
+            "div": {
+              "units": 2116,
+              "width": 149481
+            },
+            "mul": {
+              "units": 6216,
+              "width": 249683
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1412,
+              "width": 150092
+            },
+            "sub": {
+              "units": 1154,
+              "width": 35342
+            },
+            "index-read": {
+              "units": 1542,
+              "width": 27098
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 856
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 193,
+              "width": 1709
+            },
+            "index-sub": {
+              "units": 193,
+              "width": 2475
+            }
+          },
+          "bytes": 2218,
+          "results": [
+            {
+              "t": 32,
+              "value": [
+                "632",
+                "21"
+              ]
+            },
+            {
+              "t": 33,
+              "value": [
+                "10838809661209",
+                "83712204576"
+              ]
+            },
+            {
+              "t": 34,
+              "value": [
+                "513892623247688607612881",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 35,
+              "value": [
+                "872322727",
+                "10346336"
+              ]
+            },
+            {
+              "t": 36,
+              "value": [
+                "6328840368308741401",
+                "34186922275190256"
+              ]
+            },
+            {
+              "t": 37,
+              "value": [
+                "3107",
+                "80"
+              ]
+            },
+            {
+              "t": 38,
+              "value": [
+                "2007406631622773",
+                "14440355289360"
+              ]
+            },
+            {
+              "t": 39,
+              "value": [
+                "65295940825282563904161887",
+                "270789483303440739237600"
+              ]
+            },
+            {
+              "t": 40,
+              "value": [
+                "100198777387",
+                "1070845776"
+              ]
+            },
+            {
+              "t": 41,
+              "value": [
+                "16317358887738573966991",
+                "83757959574216127200"
+              ]
+            },
+            {
+              "t": 42,
+              "value": [
+                "444131",
+                "9240"
+              ]
+            },
+            {
+              "t": 43,
+              "value": [
+                "4293931635920111",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 44,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 45,
+              "value": [
+                "60240412621",
+                "584097696"
+              ]
+            },
+            {
+              "t": 46,
+              "value": [
+                "8399555801198498823641",
+                "41103443124383840200"
+              ]
+            },
+            {
+              "t": 47,
+              "value": [
+                "14009621",
+                "240240"
+              ]
+            },
+            {
+              "t": 48,
+              "value": [
+                "2229933237604273",
+                "14096537306280"
+              ]
+            },
+            {
+              "t": 49,
+              "value": [
+                "121",
+                "12"
+              ]
+            },
+            {
+              "t": 50,
+              "value": [
+                "1747552586933",
+                "15527263752"
+              ]
+            },
+            {
+              "t": 51,
+              "value": [
+                "949682762387578221955273",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 52,
+              "value": [
+                "46479297",
+                "680680"
+              ]
+            },
+            {
+              "t": 53,
+              "value": [
+                "8535095038329969971",
+                "50916692750283360"
+              ]
+            },
+            {
+              "t": 54,
+              "value": [
+                "22",
+                "1"
+              ]
+            },
+            {
+              "t": 55,
+              "value": [
+                "54174428796149",
+                "444318624288"
+              ]
+            },
+            {
+              "t": 56,
+              "value": [
+                "496494852740800282152739",
+                "2219585928716727370800"
+              ]
+            },
+            {
+              "t": 57,
+              "value": [
+                "35922643919",
+                "465585120"
+              ]
+            },
+            {
+              "t": 58,
+              "value": [
+                "902253973144839577",
+                "5091669275028336"
+              ]
+            },
+            {
+              "t": 59,
+              "value": [
+                "10723",
+                "336"
+              ]
+            },
+            {
+              "t": 60,
+              "value": [
+                "54200027749229",
+                "412581579696"
+              ]
+            },
+            {
+              "t": 61,
+              "value": [
+                "514000895732016252850481",
+                "2201540514662119831200"
+              ]
+            },
+            {
+              "t": 62,
+              "value": [
+                "20047903217",
+                "232792560"
+              ]
+            },
+            {
+              "t": 63,
+              "value": [
+                "6330566980544862121",
+                "33841599827966112"
+              ]
+            }
+          ]
+        }
+      ],
+      "phaseUnits": 194476
+    },
+    {
+      "phase": 2,
+      "type": "E",
+      "events": [
+        {
+          "t": 64,
+          "type": "edit",
+          "i": 12,
+          "d": "-2"
+        },
+        {
+          "t": 65,
+          "type": "query",
+          "num": "75"
+        },
+        {
+          "t": 66,
+          "type": "edit",
+          "i": 22,
+          "d": "-3"
+        },
+        {
+          "t": 67,
+          "type": "query",
+          "num": "51"
+        },
+        {
+          "t": 68,
+          "type": "edit",
+          "i": 32,
+          "d": "-4"
+        },
+        {
+          "t": 69,
+          "type": "query",
+          "num": "27"
+        },
+        {
+          "t": 70,
+          "type": "edit",
+          "i": 42,
+          "d": "4"
+        },
+        {
+          "t": 71,
+          "type": "query",
+          "num": "3"
+        },
+        {
+          "t": 72,
+          "type": "edit",
+          "i": 52,
+          "d": "3"
+        },
+        {
+          "t": 73,
+          "type": "query",
+          "num": "109"
+        },
+        {
+          "t": 74,
+          "type": "edit",
+          "i": 62,
+          "d": "2"
+        },
+        {
+          "t": 75,
+          "type": "query",
+          "num": "85"
+        },
+        {
+          "t": 76,
+          "type": "edit",
+          "i": 8,
+          "d": "1"
+        },
+        {
+          "t": 77,
+          "type": "query",
+          "num": "61"
+        },
+        {
+          "t": 78,
+          "type": "edit",
+          "i": 18,
+          "d": "0"
+        },
+        {
+          "t": 79,
+          "type": "query",
+          "num": "37"
+        },
+        {
+          "t": 80,
+          "type": "edit",
+          "i": 28,
+          "d": "-1"
+        },
+        {
+          "t": 81,
+          "type": "query",
+          "num": "13"
+        },
+        {
+          "t": 82,
+          "type": "edit",
+          "i": 38,
+          "d": "-2"
+        },
+        {
+          "t": 83,
+          "type": "query",
+          "num": "119"
+        },
+        {
+          "t": 84,
+          "type": "edit",
+          "i": 48,
+          "d": "-3"
+        },
+        {
+          "t": 85,
+          "type": "query",
+          "num": "95"
+        },
+        {
+          "t": 86,
+          "type": "edit",
+          "i": 58,
+          "d": "-4"
+        },
+        {
+          "t": 87,
+          "type": "query",
+          "num": "71"
+        },
+        {
+          "t": 88,
+          "type": "edit",
+          "i": 4,
+          "d": "4"
+        },
+        {
+          "t": 89,
+          "type": "query",
+          "num": "47"
+        },
+        {
+          "t": 90,
+          "type": "edit",
+          "i": 14,
+          "d": "3"
+        },
+        {
+          "t": 91,
+          "type": "query",
+          "num": "23"
+        },
+        {
+          "t": 92,
+          "type": "edit",
+          "i": 24,
+          "d": "2"
+        },
+        {
+          "t": 93,
+          "type": "query",
+          "num": "129"
+        },
+        {
+          "t": 94,
+          "type": "edit",
+          "i": 34,
+          "d": "1"
+        },
+        {
+          "t": 95,
+          "type": "query",
+          "num": "105"
+        }
+      ],
+      "arms": [
+        {
+          "kind": "direct",
+          "service": {
+            "units": 4248,
+            "width": 460543
+          },
+          "verify": {
+            "units": 25823,
+            "width": 1097559
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "index-write": {
+              "units": 16,
+              "width": 119
+            },
+            "add": {
+              "units": 1050,
+              "width": 138205
+            },
+            "index-read": {
+              "units": 533,
+              "width": 3559
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 16,
+              "width": 3022
+            },
+            "compare": {
+              "units": 437,
+              "width": 27473
+            },
+            "mod": {
+              "units": 405,
+              "width": 79791
+            },
+            "div": {
+              "units": 581,
+              "width": 100089
+            },
+            "mul": {
+              "units": 597,
+              "width": 98387
+            },
+            "index-add": {
+              "units": 517,
+              "width": 5283
+            },
+            "sub": {
+              "units": 16,
+              "width": 4615
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 976
+            },
+            "add": {
+              "units": 533,
+              "width": 50935
+            },
+            "index-read": {
+              "units": 727,
+              "width": 4952
+            },
+            "branch": {
+              "units": 83,
+              "width": 0
+            },
+            "gcd": {
+              "units": 517,
+              "width": 33314
+            },
+            "compare": {
+              "units": 9797,
+              "width": 217985
+            },
+            "mod": {
+              "units": 8159,
+              "width": 582136
+            },
+            "div": {
+              "units": 1034,
+              "width": 67368
+            },
+            "mul": {
+              "units": 3092,
+              "width": 116917
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 517,
+              "width": 9169
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            }
+          },
+          "bytes": 354,
+          "results": [
+            {
+              "t": 65,
+              "value": [
+                "263218391729101",
+                "1925380705248"
+              ]
+            },
+            {
+              "t": 67,
+              "value": [
+                "19479708863",
+                "209969760"
+              ]
+            },
+            {
+              "t": 69,
+              "value": [
+                "3986399",
+                "80080"
+              ]
+            },
+            {
+              "t": 71,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 73,
+              "value": [
+                "857996978844286823219219",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 75,
+              "value": [
+                "2102389728003415",
+                "13930695690912"
+              ]
+            },
+            {
+              "t": 77,
+              "value": [
+                "21056813283043",
+                "186327165024"
+              ]
+            },
+            {
+              "t": 79,
+              "value": [
+                "1721946199",
+                "24504480"
+              ]
+            },
+            {
+              "t": 81,
+              "value": [
+                "145",
+                "6"
+              ]
+            },
+            {
+              "t": 83,
+              "value": [
+                "8038293345116083150121",
+                "37303965188516426400"
+              ]
+            },
+            {
+              "t": 85,
+              "value": [
+                "4335404548643942849",
+                "25190363781719136"
+              ]
+            },
+            {
+              "t": 87,
+              "value": [
+                "3760825318222519",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 89,
+              "value": [
+                "1149331896589",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 91,
+              "value": [
+                "77443",
+                "1540"
+              ]
+            },
+            {
+              "t": 93,
+              "value": [
+                "2576530031937619055522099",
+                "8396573125688084937600"
+              ]
+            },
+            {
+              "t": 95,
+              "value": [
+                "5237839975430096339",
+                "20991969818099280"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "prefix",
+          "service": {
+            "units": 4970,
+            "width": 410535
+          },
+          "verify": {
+            "units": 26335,
+            "width": 1153621
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "div": {
+              "units": 80,
+              "width": 9417
+            },
+            "mul": {
+              "units": 96,
+              "width": 14920
+            },
+            "index-add": {
+              "units": 544,
+              "width": 6821
+            },
+            "index-write": {
+              "units": 1088,
+              "width": 57743
+            },
+            "add": {
+              "units": 1088,
+              "width": 147400
+            },
+            "index-read": {
+              "units": 1120,
+              "width": 59333
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 16,
+              "width": 3022
+            },
+            "compare": {
+              "units": 437,
+              "width": 27473
+            },
+            "mod": {
+              "units": 405,
+              "width": 79791
+            },
+            "sub": {
+              "units": 16,
+              "width": 4615
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 976
+            },
+            "add": {
+              "units": 533,
+              "width": 50935
+            },
+            "index-read": {
+              "units": 791,
+              "width": 11264
+            },
+            "branch": {
+              "units": 147,
+              "width": 0
+            },
+            "gcd": {
+              "units": 517,
+              "width": 33314
+            },
+            "compare": {
+              "units": 9861,
+              "width": 228115
+            },
+            "mod": {
+              "units": 8159,
+              "width": 582136
+            },
+            "div": {
+              "units": 1098,
+              "width": 78949
+            },
+            "mul": {
+              "units": 3156,
+              "width": 127610
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 645,
+              "width": 26515
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            }
+          },
+          "bytes": 2325,
+          "results": [
+            {
+              "t": 65,
+              "value": [
+                "263218391729101",
+                "1925380705248"
+              ]
+            },
+            {
+              "t": 67,
+              "value": [
+                "19479708863",
+                "209969760"
+              ]
+            },
+            {
+              "t": 69,
+              "value": [
+                "3986399",
+                "80080"
+              ]
+            },
+            {
+              "t": 71,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 73,
+              "value": [
+                "857996978844286823219219",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 75,
+              "value": [
+                "2102389728003415",
+                "13930695690912"
+              ]
+            },
+            {
+              "t": 77,
+              "value": [
+                "21056813283043",
+                "186327165024"
+              ]
+            },
+            {
+              "t": 79,
+              "value": [
+                "1721946199",
+                "24504480"
+              ]
+            },
+            {
+              "t": 81,
+              "value": [
+                "145",
+                "6"
+              ]
+            },
+            {
+              "t": 83,
+              "value": [
+                "8038293345116083150121",
+                "37303965188516426400"
+              ]
+            },
+            {
+              "t": 85,
+              "value": [
+                "4335404548643942849",
+                "25190363781719136"
+              ]
+            },
+            {
+              "t": 87,
+              "value": [
+                "3760825318222519",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 89,
+              "value": [
+                "1149331896589",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 91,
+              "value": [
+                "77443",
+                "1540"
+              ]
+            },
+            {
+              "t": 93,
+              "value": [
+                "2576530031937619055522099",
+                "8396573125688084937600"
+              ]
+            },
+            {
+              "t": 95,
+              "value": [
+                "5237839975430096339",
+                "20991969818099280"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fenwick",
+          "service": {
+            "units": 1880,
+            "width": 185172
+          },
+          "verify": {
+            "units": 27365,
+            "width": 1216733
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 48,
+              "width": 0
+            },
+            "div": {
+              "units": 80,
+              "width": 9417
+            },
+            "mul": {
+              "units": 96,
+              "width": 14920
+            },
+            "index-add": {
+              "units": 57,
+              "width": 995
+            },
+            "index-write": {
+              "units": 114,
+              "width": 5946
+            },
+            "add": {
+              "units": 212,
+              "width": 26591
+            },
+            "index-read": {
+              "units": 212,
+              "width": 10746
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 106,
+              "width": 1038
+            },
+            "gcd": {
+              "units": 16,
+              "width": 3022
+            },
+            "compare": {
+              "units": 437,
+              "width": 27473
+            },
+            "mod": {
+              "units": 405,
+              "width": 79791
+            },
+            "sub": {
+              "units": 16,
+              "width": 4615
+            },
+            "index-sub": {
+              "units": 49,
+              "width": 618
+            }
+          },
+          "verifyVector": {
+            "index-write": {
+              "units": 145,
+              "width": 976
+            },
+            "add": {
+              "units": 919,
+              "width": 97139
+            },
+            "index-read": {
+              "units": 1049,
+              "width": 23988
+            },
+            "branch": {
+              "units": 147,
+              "width": 0
+            },
+            "gcd": {
+              "units": 517,
+              "width": 33314
+            },
+            "compare": {
+              "units": 9861,
+              "width": 228115
+            },
+            "mod": {
+              "units": 8159,
+              "width": 582136
+            },
+            "div": {
+              "units": 1098,
+              "width": 78949
+            },
+            "mul": {
+              "units": 3156,
+              "width": 127610
+            },
+            "index-add": {
+              "units": 1218,
+              "width": 13800
+            },
+            "sub": {
+              "units": 645,
+              "width": 26515
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 193,
+              "width": 1709
+            },
+            "index-sub": {
+              "units": 193,
+              "width": 2475
+            }
+          },
+          "bytes": 2215,
+          "results": [
+            {
+              "t": 65,
+              "value": [
+                "263218391729101",
+                "1925380705248"
+              ]
+            },
+            {
+              "t": 67,
+              "value": [
+                "19479708863",
+                "209969760"
+              ]
+            },
+            {
+              "t": 69,
+              "value": [
+                "3986399",
+                "80080"
+              ]
+            },
+            {
+              "t": 71,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 73,
+              "value": [
+                "857996978844286823219219",
+                "4439171857433454741600"
+              ]
+            },
+            {
+              "t": 75,
+              "value": [
+                "2102389728003415",
+                "13930695690912"
+              ]
+            },
+            {
+              "t": 77,
+              "value": [
+                "21056813283043",
+                "186327165024"
+              ]
+            },
+            {
+              "t": 79,
+              "value": [
+                "1721946199",
+                "24504480"
+              ]
+            },
+            {
+              "t": 81,
+              "value": [
+                "145",
+                "6"
+              ]
+            },
+            {
+              "t": 83,
+              "value": [
+                "8038293345116083150121",
+                "37303965188516426400"
+              ]
+            },
+            {
+              "t": 85,
+              "value": [
+                "4335404548643942849",
+                "25190363781719136"
+              ]
+            },
+            {
+              "t": 87,
+              "value": [
+                "3760825318222519",
+                "28880710578720"
+              ]
+            },
+            {
+              "t": 89,
+              "value": [
+                "1149331896589",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 91,
+              "value": [
+                "77443",
+                "1540"
+              ]
+            },
+            {
+              "t": 93,
+              "value": [
+                "2576530031937619055522099",
+                "8396573125688084937600"
+              ]
+            },
+            {
+              "t": 95,
+              "value": [
+                "5237839975430096339",
+                "20991969818099280"
+              ]
+            }
+          ]
+        }
+      ],
+      "phaseUnits": 115327
+    },
+    {
+      "phase": 3,
+      "type": "S",
+      "events": [
+        {
+          "t": 96,
+          "type": "query",
+          "num": "28"
+        },
+        {
+          "t": 97,
+          "type": "query",
+          "num": "81"
+        },
+        {
+          "t": 98,
+          "type": "query",
+          "num": "4"
+        },
+        {
+          "t": 99,
+          "type": "query",
+          "num": "57"
+        },
+        {
+          "t": 100,
+          "type": "query",
+          "num": "110"
+        },
+        {
+          "t": 101,
+          "type": "query",
+          "num": "33"
+        },
+        {
+          "t": 102,
+          "type": "query",
+          "num": "86"
+        },
+        {
+          "t": 103,
+          "type": "query",
+          "num": "9"
+        },
+        {
+          "t": 104,
+          "type": "query",
+          "num": "62"
+        },
+        {
+          "t": 105,
+          "type": "query",
+          "num": "115"
+        },
+        {
+          "t": 106,
+          "type": "query",
+          "num": "38"
+        },
+        {
+          "t": 107,
+          "type": "query",
+          "num": "91"
+        },
+        {
+          "t": 108,
+          "type": "query",
+          "num": "14"
+        },
+        {
+          "t": 109,
+          "type": "query",
+          "num": "67"
+        },
+        {
+          "t": 110,
+          "type": "query",
+          "num": "120"
+        },
+        {
+          "t": 111,
+          "type": "query",
+          "num": "43"
+        },
+        {
+          "t": 112,
+          "type": "query",
+          "num": "96"
+        },
+        {
+          "t": 113,
+          "type": "query",
+          "num": "19"
+        },
+        {
+          "t": 114,
+          "type": "query",
+          "num": "72"
+        },
+        {
+          "t": 115,
+          "type": "query",
+          "num": "125"
+        },
+        {
+          "t": 116,
+          "type": "query",
+          "num": "48"
+        },
+        {
+          "t": 117,
+          "type": "query",
+          "num": "101"
+        },
+        {
+          "t": 118,
+          "type": "query",
+          "num": "24"
+        },
+        {
+          "t": 119,
+          "type": "query",
+          "num": "77"
+        },
+        {
+          "t": 120,
+          "type": "query",
+          "num": "130"
+        },
+        {
+          "t": 121,
+          "type": "query",
+          "num": "53"
+        },
+        {
+          "t": 122,
+          "type": "query",
+          "num": "106"
+        },
+        {
+          "t": 123,
+          "type": "query",
+          "num": "29"
+        },
+        {
+          "t": 124,
+          "type": "query",
+          "num": "82"
+        },
+        {
+          "t": 125,
+          "type": "query",
+          "num": "5"
+        },
+        {
+          "t": 126,
+          "type": "query",
+          "num": "58"
+        },
+        {
+          "t": 127,
+          "type": "query",
+          "num": "111"
+        }
+      ],
+      "arms": [
+        {
+          "kind": "direct",
+          "service": {
+            "units": 8136,
+            "width": 904954
+          },
+          "verify": {
+            "units": 49351,
+            "width": 2083318
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 6052
+            },
+            "compare": {
+              "units": 778,
+              "width": 49514
+            },
+            "mod": {
+              "units": 714,
+              "width": 143499
+            },
+            "div": {
+              "units": 1166,
+              "width": 200920
+            },
+            "mul": {
+              "units": 1198,
+              "width": 198421
+            },
+            "index-add": {
+              "units": 1038,
+              "width": 10599
+            },
+            "add": {
+              "units": 2076,
+              "width": 279919
+            },
+            "sub": {
+              "units": 32,
+              "width": 9085
+            },
+            "index-read": {
+              "units": 1038,
+              "width": 6945
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 99,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1023,
+              "width": 64724
+            },
+            "compare": {
+              "units": 18804,
+              "width": 411830
+            },
+            "mod": {
+              "units": 15604,
+              "width": 1095809
+            },
+            "div": {
+              "units": 2046,
+              "width": 130874
+            },
+            "mul": {
+              "units": 6140,
+              "width": 228308
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1023,
+              "width": 99121
+            },
+            "sub": {
+              "units": 1023,
+              "width": 18142
+            },
+            "index-read": {
+              "units": 1217,
+              "width": 8230
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 857
+            }
+          },
+          "bytes": 354,
+          "results": [
+            {
+              "t": 96,
+              "value": [
+                "267743",
+                "4290"
+              ]
+            },
+            {
+              "t": 97,
+              "value": [
+                "10774670750761",
+                "56297681440"
+              ]
+            },
+            {
+              "t": 98,
+              "value": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": 99,
+              "value": [
+                "75405268639",
+                "563603040"
+              ]
+            },
+            {
+              "t": 100,
+              "value": [
+                "277847721501075145387",
+                "1062002836706568120"
+              ]
+            },
+            {
+              "t": 101,
+              "value": [
+                "1102497",
+                "14560"
+              ]
+            },
+            {
+              "t": 102,
+              "value": [
+                "6333773338228561",
+                "31160766677040"
+              ]
+            },
+            {
+              "t": 103,
+              "value": [
+                "63",
+                "4"
+              ]
+            },
+            {
+              "t": 104,
+              "value": [
+                "13595583616729",
+                "93163582512"
+              ]
+            },
+            {
+              "t": 105,
+              "value": [
+                "5284514567685810379933",
+                "19300747206232411920"
+              ]
+            },
+            {
+              "t": 106,
+              "value": [
+                "1079166793",
+                "12252240"
+              ]
+            },
+            {
+              "t": 107,
+              "value": [
+                "1268326991024117",
+                "5889727327968"
+              ]
+            },
+            {
+              "t": 108,
+              "value": [
+                "88",
+                "3"
+              ]
+            },
+            {
+              "t": 109,
+              "value": [
+                "911660703536395",
+                "5776142115744"
+              ]
+            },
+            {
+              "t": 110,
+              "value": [
+                "5291419576384591803163",
+                "18496549405972728090"
+              ]
+            },
+            {
+              "t": 111,
+              "value": [
+                "46516455127",
+                "465585120"
+              ]
+            },
+            {
+              "t": 112,
+              "value": [
+                "59728797684183832",
+                "262399622726241"
+              ]
+            },
+            {
+              "t": 113,
+              "value": [
+                "575",
+                "14"
+              ]
+            },
+            {
+              "t": 114,
+              "value": [
+                "68070110965049",
+                "401120980260"
+              ]
+            },
+            {
+              "t": 115,
+              "value": [
+                "1614744074671581140002763",
+                "5415789666068814784752"
+              ]
+            },
+            {
+              "t": 116,
+              "value": [
+                "24936672947",
+                "223092870"
+              ]
+            },
+            {
+              "t": 117,
+              "value": [
+                "528685918508205756919",
+                "2204156830900424400"
+              ]
+            },
+            {
+              "t": 118,
+              "value": [
+                "20236",
+                "385"
+              ]
+            },
+            {
+              "t": 119,
+              "value": [
+                "3589823743211",
+                "19740745440"
+              ]
+            },
+            {
+              "t": 120,
+              "value": [
+                "2584062251947427484657299",
+                "8331984101644330438080"
+              ]
+            },
+            {
+              "t": 121,
+              "value": [
+                "1328202596569",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 122,
+              "value": [
+                "277668494607249403807",
+                "1102078415450212200"
+              ]
+            },
+            {
+              "t": 123,
+              "value": [
+                "7820317",
+                "120120"
+              ]
+            },
+            {
+              "t": 124,
+              "value": [
+                "147244450646827",
+                "760018699440"
+              ]
+            },
+            {
+              "t": 125,
+              "value": [
+                "23",
+                "4"
+              ]
+            },
+            {
+              "t": 126,
+              "value": [
+                "2188725401171",
+                "16062686640"
+              ]
+            },
+            {
+              "t": 127,
+              "value": [
+                "10281781699322055803479",
+                "38940104012574164400"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "prefix",
+          "service": {
+            "units": 1972,
+            "width": 248898
+          },
+          "verify": {
+            "units": 49863,
+            "width": 2139380
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 6052
+            },
+            "compare": {
+              "units": 778,
+              "width": 49514
+            },
+            "mod": {
+              "units": 714,
+              "width": 143499
+            },
+            "div": {
+              "units": 128,
+              "width": 13062
+            },
+            "mul": {
+              "units": 160,
+              "width": 24305
+            },
+            "sub": {
+              "units": 32,
+              "width": 9085
+            },
+            "index-read": {
+              "units": 64,
+              "width": 3381
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 163,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1023,
+              "width": 64724
+            },
+            "compare": {
+              "units": 18868,
+              "width": 421960
+            },
+            "mod": {
+              "units": 15604,
+              "width": 1095809
+            },
+            "div": {
+              "units": 2110,
+              "width": 142455
+            },
+            "mul": {
+              "units": 6204,
+              "width": 239001
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1023,
+              "width": 99121
+            },
+            "sub": {
+              "units": 1151,
+              "width": 35488
+            },
+            "index-read": {
+              "units": 1281,
+              "width": 14542
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 857
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            }
+          },
+          "bytes": 2325,
+          "results": [
+            {
+              "t": 96,
+              "value": [
+                "267743",
+                "4290"
+              ]
+            },
+            {
+              "t": 97,
+              "value": [
+                "10774670750761",
+                "56297681440"
+              ]
+            },
+            {
+              "t": 98,
+              "value": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": 99,
+              "value": [
+                "75405268639",
+                "563603040"
+              ]
+            },
+            {
+              "t": 100,
+              "value": [
+                "277847721501075145387",
+                "1062002836706568120"
+              ]
+            },
+            {
+              "t": 101,
+              "value": [
+                "1102497",
+                "14560"
+              ]
+            },
+            {
+              "t": 102,
+              "value": [
+                "6333773338228561",
+                "31160766677040"
+              ]
+            },
+            {
+              "t": 103,
+              "value": [
+                "63",
+                "4"
+              ]
+            },
+            {
+              "t": 104,
+              "value": [
+                "13595583616729",
+                "93163582512"
+              ]
+            },
+            {
+              "t": 105,
+              "value": [
+                "5284514567685810379933",
+                "19300747206232411920"
+              ]
+            },
+            {
+              "t": 106,
+              "value": [
+                "1079166793",
+                "12252240"
+              ]
+            },
+            {
+              "t": 107,
+              "value": [
+                "1268326991024117",
+                "5889727327968"
+              ]
+            },
+            {
+              "t": 108,
+              "value": [
+                "88",
+                "3"
+              ]
+            },
+            {
+              "t": 109,
+              "value": [
+                "911660703536395",
+                "5776142115744"
+              ]
+            },
+            {
+              "t": 110,
+              "value": [
+                "5291419576384591803163",
+                "18496549405972728090"
+              ]
+            },
+            {
+              "t": 111,
+              "value": [
+                "46516455127",
+                "465585120"
+              ]
+            },
+            {
+              "t": 112,
+              "value": [
+                "59728797684183832",
+                "262399622726241"
+              ]
+            },
+            {
+              "t": 113,
+              "value": [
+                "575",
+                "14"
+              ]
+            },
+            {
+              "t": 114,
+              "value": [
+                "68070110965049",
+                "401120980260"
+              ]
+            },
+            {
+              "t": 115,
+              "value": [
+                "1614744074671581140002763",
+                "5415789666068814784752"
+              ]
+            },
+            {
+              "t": 116,
+              "value": [
+                "24936672947",
+                "223092870"
+              ]
+            },
+            {
+              "t": 117,
+              "value": [
+                "528685918508205756919",
+                "2204156830900424400"
+              ]
+            },
+            {
+              "t": 118,
+              "value": [
+                "20236",
+                "385"
+              ]
+            },
+            {
+              "t": 119,
+              "value": [
+                "3589823743211",
+                "19740745440"
+              ]
+            },
+            {
+              "t": 120,
+              "value": [
+                "2584062251947427484657299",
+                "8331984101644330438080"
+              ]
+            },
+            {
+              "t": 121,
+              "value": [
+                "1328202596569",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 122,
+              "value": [
+                "277668494607249403807",
+                "1102078415450212200"
+              ]
+            },
+            {
+              "t": 123,
+              "value": [
+                "7820317",
+                "120120"
+              ]
+            },
+            {
+              "t": 124,
+              "value": [
+                "147244450646827",
+                "760018699440"
+              ]
+            },
+            {
+              "t": 125,
+              "value": [
+                "23",
+                "4"
+              ]
+            },
+            {
+              "t": 126,
+              "value": [
+                "2188725401171",
+                "16062686640"
+              ]
+            },
+            {
+              "t": 127,
+              "value": [
+                "10281781699322055803479",
+                "38940104012574164400"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fenwick",
+          "service": {
+            "units": 2466,
+            "width": 279690
+          },
+          "verify": {
+            "units": 50893,
+            "width": 2202492
+          },
+          "serviceVector": {
+            "branch": {
+              "units": 32,
+              "width": 0
+            },
+            "gcd": {
+              "units": 32,
+              "width": 6052
+            },
+            "compare": {
+              "units": 778,
+              "width": 49514
+            },
+            "mod": {
+              "units": 714,
+              "width": 143499
+            },
+            "div": {
+              "units": 128,
+              "width": 13062
+            },
+            "mul": {
+              "units": 160,
+              "width": 24305
+            },
+            "add": {
+              "units": 186,
+              "width": 22610
+            },
+            "sub": {
+              "units": 32,
+              "width": 9085
+            },
+            "index-read": {
+              "units": 186,
+              "width": 9541
+            },
+            "dispatch": {
+              "units": 32,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 93,
+              "width": 829
+            },
+            "index-sub": {
+              "units": 93,
+              "width": 1193
+            }
+          },
+          "verifyVector": {
+            "branch": {
+              "units": 163,
+              "width": 0
+            },
+            "gcd": {
+              "units": 1023,
+              "width": 64724
+            },
+            "compare": {
+              "units": 18868,
+              "width": 421960
+            },
+            "mod": {
+              "units": 15604,
+              "width": 1095809
+            },
+            "div": {
+              "units": 2110,
+              "width": 142455
+            },
+            "mul": {
+              "units": 6204,
+              "width": 239001
+            },
+            "index-add": {
+              "units": 2242,
+              "width": 25416
+            },
+            "add": {
+              "units": 1409,
+              "width": 145325
+            },
+            "sub": {
+              "units": 1151,
+              "width": 35488
+            },
+            "index-read": {
+              "units": 1539,
+              "width": 27266
+            },
+            "allocation": {
+              "units": 1,
+              "width": 7
+            },
+            "index-write": {
+              "units": 129,
+              "width": 857
+            },
+            "dispatch": {
+              "units": 64,
+              "width": 0
+            },
+            "index-lowbit": {
+              "units": 193,
+              "width": 1709
+            },
+            "index-sub": {
+              "units": 193,
+              "width": 2475
+            }
+          },
+          "bytes": 2215,
+          "results": [
+            {
+              "t": 96,
+              "value": [
+                "267743",
+                "4290"
+              ]
+            },
+            {
+              "t": 97,
+              "value": [
+                "10774670750761",
+                "56297681440"
+              ]
+            },
+            {
+              "t": 98,
+              "value": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": 99,
+              "value": [
+                "75405268639",
+                "563603040"
+              ]
+            },
+            {
+              "t": 100,
+              "value": [
+                "277847721501075145387",
+                "1062002836706568120"
+              ]
+            },
+            {
+              "t": 101,
+              "value": [
+                "1102497",
+                "14560"
+              ]
+            },
+            {
+              "t": 102,
+              "value": [
+                "6333773338228561",
+                "31160766677040"
+              ]
+            },
+            {
+              "t": 103,
+              "value": [
+                "63",
+                "4"
+              ]
+            },
+            {
+              "t": 104,
+              "value": [
+                "13595583616729",
+                "93163582512"
+              ]
+            },
+            {
+              "t": 105,
+              "value": [
+                "5284514567685810379933",
+                "19300747206232411920"
+              ]
+            },
+            {
+              "t": 106,
+              "value": [
+                "1079166793",
+                "12252240"
+              ]
+            },
+            {
+              "t": 107,
+              "value": [
+                "1268326991024117",
+                "5889727327968"
+              ]
+            },
+            {
+              "t": 108,
+              "value": [
+                "88",
+                "3"
+              ]
+            },
+            {
+              "t": 109,
+              "value": [
+                "911660703536395",
+                "5776142115744"
+              ]
+            },
+            {
+              "t": 110,
+              "value": [
+                "5291419576384591803163",
+                "18496549405972728090"
+              ]
+            },
+            {
+              "t": 111,
+              "value": [
+                "46516455127",
+                "465585120"
+              ]
+            },
+            {
+              "t": 112,
+              "value": [
+                "59728797684183832",
+                "262399622726241"
+              ]
+            },
+            {
+              "t": 113,
+              "value": [
+                "575",
+                "14"
+              ]
+            },
+            {
+              "t": 114,
+              "value": [
+                "68070110965049",
+                "401120980260"
+              ]
+            },
+            {
+              "t": 115,
+              "value": [
+                "1614744074671581140002763",
+                "5415789666068814784752"
+              ]
+            },
+            {
+              "t": 116,
+              "value": [
+                "24936672947",
+                "223092870"
+              ]
+            },
+            {
+              "t": 117,
+              "value": [
+                "528685918508205756919",
+                "2204156830900424400"
+              ]
+            },
+            {
+              "t": 118,
+              "value": [
+                "20236",
+                "385"
+              ]
+            },
+            {
+              "t": 119,
+              "value": [
+                "3589823743211",
+                "19740745440"
+              ]
+            },
+            {
+              "t": 120,
+              "value": [
+                "2584062251947427484657299",
+                "8331984101644330438080"
+              ]
+            },
+            {
+              "t": 121,
+              "value": [
+                "1328202596569",
+                "10708457760"
+              ]
+            },
+            {
+              "t": 122,
+              "value": [
+                "277668494607249403807",
+                "1102078415450212200"
+              ]
+            },
+            {
+              "t": 123,
+              "value": [
+                "7820317",
+                "120120"
+              ]
+            },
+            {
+              "t": 124,
+              "value": [
+                "147244450646827",
+                "760018699440"
+              ]
+            },
+            {
+              "t": 125,
+              "value": [
+                "23",
+                "4"
+              ]
+            },
+            {
+              "t": 126,
+              "value": [
+                "2188725401171",
+                "16062686640"
+              ]
+            },
+            {
+              "t": 127,
+              "value": [
+                "10281781699322055803479",
+                "38940104012574164400"
+              ]
+            }
+          ]
+        }
+      ],
+      "phaseUnits": 187387
+    }
+  ],
+  "queries": 288,
+  "coeffChecks": 2688,
+  "cursor": 128,
+  "finalTruth": [
+    "0",
+    "4",
+    "-1",
+    "5",
+    "4",
+    "-5",
+    "1",
+    "-4",
+    "0",
+    "-3",
+    "3",
+    "-2",
+    "5",
+    "-1",
+    "7",
+    "0",
+    "-5",
+    "1",
+    "-8",
+    "2",
+    "-3",
+    "3",
+    "-3",
+    "4",
+    "-1",
+    "5",
+    "0",
+    "-5",
+    "4",
+    "-4",
+    "2",
+    "-3",
+    "0",
+    "-2",
+    "2",
+    "-1",
+    "5",
+    "0",
+    "-4",
+    "1",
+    "-4",
+    "2",
+    "1",
+    "3",
+    "-2",
+    "4",
+    "-1",
+    "5",
+    "-1",
+    "-5",
+    "1",
+    "-4",
+    "4",
+    "-3",
+    "3",
+    "-2",
+    "4",
+    "-1",
+    "2",
+    "0",
+    "-5",
+    "1",
+    "-4",
+    "2",
+    "-3"
+  ],
+  "next": "DP plus exhaustive 81 routes and causal policy, separately charged; no policy result yet"
+}
