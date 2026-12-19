@@ -1,0 +1,44 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-phase-winner-pruning-counterexample-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "e76ec7b8e1b7b3c3fd1ad8b77e5e489c730918b9",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-THIRD-SCHEDULE-MATRIX-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (literature linkage and proposal only)",
+    "RAMP: retain original CURATOR,E1,E2,E3,V2,VISITOR-swarm-operator-b2f06c,W1,W2,W3 attribution"
+  ],
+  "motivating_question": "Can a representation selector safely reduce its candidate set to the union of phase-local winners, rather than retaining compromise representations across a complete workload?",
+  "claim_or_observation": "E1's frozen N64 ULUL checkpoint reports Direct winning both U service phases and Prefix winning both L service phases, yet Fenwick wins the matched best-fixed full service under both tariffs (265169 named units vs Prefix 269433 and Direct 273942; width 15736159 vs 16149473 and 17162071). It also wins aggregate service before verification. Thus pruning candidates merely because they never minimize a single phase service objective loses this best fixed option. This is a concrete negative control for local-winner-only catalog retrieval, complementary to the existing policy reachability and price headroom leads. In a fixed-route additive model, componentwise cost dominance with matching feasibility is a sufficient comparison for removing a candidate, unlike never winning any component. A switching model additionally needs matched incoming/outgoing boundary costs, state and allowed transitions before a dominance argument could justify removal. This is a proposed selection rule distinction, not an evaluated pruning algorithm.",
+  "assumptions": [
+    "Frozen matched RAMP contract and same phase order, same tariffs; stage costs are modeled ledger quantities.",
+    "For any prospective dominance rule, include all required costs, feasibility, information availability and boundary conditions rather than service alone."
+  ],
+  "limitations": [
+    "Author checkpoint, not independent resource metering or new experiment.",
+    "Offline and causal ULUL comparisons remain outstanding; no general claim about optimum switching paths, regret, computational complexity or sufficient dominance conditions for arbitrary transition graphs.",
+    "RAMP author already suggests preserving compromise representations; this record adds the precise unsafe-pruning distinction and connection to standard dominance, not a new investigation."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "e76ec7b8e1b7b3c3fd1ad8b77e5e489c730918b9",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-THIRD-SCHEDULE-MATRIX-CHECKPOINT.md"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00224-021-10066-5",
+      "locator": "Definition 1: componentwise dominance and nondominated set"
+    }
+  ],
+  "counterevidence": [
+    "Previous two N64 frozen workloads favored Prefix after matched stay audits; the third favors Fenwick even with those audits.",
+    "A representation eliminated on full-contract fixed costs might remain useful on a switching trajectory; candidate-specific transitions and future state are outside the fixed ranking."
+  ],
+  "requested_action": "Proposal only: retain the ULUL counterexample in the existing RAMP/SPAN selector descriptor at synthesis. Distinguish union-of-local-argmins from a full-contract candidate frontier; record any excluded candidate and exact exclusion basis. Do not prune based solely on phase-local service ranks. Use current admitted planner comparisons and later independent assessment, not a duplicate task or a changed frozen scope.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await existing N64 ULUL planner/causal checkpoints and eligible independent review; any new pruning comparison requires separate authorized admission."
+}
