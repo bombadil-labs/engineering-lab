@@ -1,0 +1,1689 @@
+{
+  "schema": "GLASS-typed-storage-named-liveness-v1",
+  "start": 4726658,
+  "consumed": 4929691,
+  "newOps": 203033,
+  "stop": null,
+  "results": [
+    {
+      "label": "CHART-PREFIX:2:0",
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 0
+      },
+      "rank": 36,
+      "classification": "genuine-image",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              0,
+              1,
+              0,
+              6,
+              7,
+              5,
+              2
+            ],
+            "bytes": [
+              1,
+              6,
+              117,
+              32
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 6,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              0,
+              0,
+              8,
+              0,
+              2,
+              6,
+              5,
+              2
+            ],
+            "bytes": [
+              0,
+              128,
+              38,
+              82
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 58
+        },
+        "total": 58,
+        "label": "CHART-PREFIX:2:0:storage",
+        "ok": true,
+        "consumed": 4726717
+      },
+      "arms": {
+        "dense": {
+          "solve": {
+            "result": {
+              "status": "linear-solved",
+              "rank": 36,
+              "gcdDegree": null,
+              "certificate": null,
+              "B": [
+                [
+                  7,
+                  10,
+                  1,
+                  6,
+                  5,
+                  0
+                ],
+                [
+                  0,
+                  7,
+                  3,
+                  9,
+                  8,
+                  8
+                ],
+                [
+                  4,
+                  9,
+                  3,
+                  3,
+                  6,
+                  7
+                ],
+                [
+                  3,
+                  1,
+                  8,
+                  6,
+                  8,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  8,
+                  6,
+                  0,
+                  7
+                ],
+                [
+                  9,
+                  6,
+                  8,
+                  0,
+                  6,
+                  5
+                ]
+              ],
+              "f": [
+                0,
+                8,
+                0,
+                2,
+                6,
+                5,
+                1
+              ],
+              "residualZero": true,
+              "payload": {
+                "linearRepresentationSlots": 1332,
+                "peakSolveSlotsLowerBound": 2664
+              },
+              "memory": {
+                "samples": [
+                  {
+                    "label": "dense-system",
+                    "slots": 1428,
+                    "arrays": 57
+                  },
+                  {
+                    "label": "dense-augmented",
+                    "slots": 2760,
+                    "arrays": 94
+                  },
+                  {
+                    "label": "dense-output",
+                    "slots": 1500,
+                    "arrays": 65
+                  },
+                  {
+                    "label": "common-residual",
+                    "slots": 240,
+                    "arrays": 41
+                  }
+                ],
+                "meterVisits": 6185,
+                "maxSampleSlots": 2760
+              }
+            },
+            "cost": {
+              "add": 6937,
+              "mul": 7036,
+              "inverse": 42,
+              "inverseMul": 210,
+              "reduction": 30,
+              "visit": 14839
+            },
+            "total": 29094,
+            "label": "CHART-PREFIX:2:0:dense",
+            "ok": true,
+            "consumed": 4755812
+          },
+          "validation": {
+            "result": {
+              "status": "accepted",
+              "d": 2,
+              "pAgain": 2,
+              "disc": 4,
+              "g": [
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1
+              ],
+              "b": [
+                6,
+                7,
+                5
+              ],
+              "pf": 10,
+              "transport": null
+            },
+            "cost": {
+              "add": 7499,
+              "mul": 7281,
+              "inverse": 27,
+              "inverseMul": 135,
+              "reduction": 1020,
+              "visit": 6392
+            },
+            "total": 22354,
+            "label": "CHART-PREFIX:2:0:dense:validation",
+            "ok": true,
+            "consumed": 4778167
+          },
+          "oracle": {
+            "result": {
+              "valid": true
+            },
+            "cost": {
+              "add": 0,
+              "mul": 0,
+              "inverse": 0,
+              "inverseMul": 0,
+              "reduction": 0,
+              "visit": 8
+            },
+            "total": 8,
+            "label": "CHART-PREFIX:2:0:dense:external",
+            "ok": true,
+            "consumed": 4778176
+          }
+        },
+        "structured": {
+          "solve": {
+            "result": {
+              "status": "linear-solved",
+              "rank": 36,
+              "gcdDegree": 0,
+              "certificate": [
+                1
+              ],
+              "B": [
+                [
+                  7,
+                  10,
+                  1,
+                  6,
+                  5,
+                  0
+                ],
+                [
+                  0,
+                  7,
+                  3,
+                  9,
+                  8,
+                  8
+                ],
+                [
+                  4,
+                  9,
+                  3,
+                  3,
+                  6,
+                  7
+                ],
+                [
+                  3,
+                  1,
+                  8,
+                  6,
+                  8,
+                  9
+                ],
+                [
+                  4,
+                  3,
+                  8,
+                  6,
+                  0,
+                  7
+                ],
+                [
+                  9,
+                  6,
+                  8,
+                  0,
+                  6,
+                  5
+                ]
+              ],
+              "f": [
+                0,
+                8,
+                0,
+                2,
+                6,
+                5,
+                1
+              ],
+              "residualZero": true,
+              "payload": {
+                "linearRepresentationSlots": 20,
+                "euclidIterations": 6,
+                "inversePolynomialSlots": 6,
+                "closureVectorSlots": 42,
+                "outputSlots": 36
+              },
+              "memory": {
+                "samples": [
+                  {
+                    "label": "structured-system",
+                    "slots": 123,
+                    "arrays": 25
+                  },
+                  {
+                    "label": "structured-euclid-1",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-2",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-3",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-4",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-5",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-6",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-closure",
+                    "slots": 178,
+                    "arrays": 36
+                  },
+                  {
+                    "label": "structured-output",
+                    "slots": 250,
+                    "arrays": 50
+                  },
+                  {
+                    "label": "common-residual",
+                    "slots": 240,
+                    "arrays": 41
+                  }
+                ],
+                "meterVisits": 1862,
+                "maxSampleSlots": 250
+              }
+            },
+            "cost": {
+              "add": 2784,
+              "mul": 2587,
+              "inverse": 17,
+              "inverseMul": 85,
+              "reduction": 149,
+              "visit": 4791
+            },
+            "total": 10413,
+            "label": "CHART-PREFIX:2:0:structured",
+            "ok": true,
+            "consumed": 4788590
+          },
+          "validation": {
+            "result": {
+              "status": "accepted",
+              "d": 2,
+              "pAgain": 2,
+              "disc": 4,
+              "g": [
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1
+              ],
+              "b": [
+                6,
+                7,
+                5
+              ],
+              "pf": 10,
+              "transport": null
+            },
+            "cost": {
+              "add": 7499,
+              "mul": 7281,
+              "inverse": 27,
+              "inverseMul": 135,
+              "reduction": 1020,
+              "visit": 6392
+            },
+            "total": 22354,
+            "label": "CHART-PREFIX:2:0:structured:validation",
+            "ok": true,
+            "consumed": 4810945
+          },
+          "oracle": {
+            "result": {
+              "valid": true
+            },
+            "cost": {
+              "add": 0,
+              "mul": 0,
+              "inverse": 0,
+              "inverseMul": 0,
+              "reduction": 0,
+              "visit": 8
+            },
+            "total": 8,
+            "label": "CHART-PREFIX:2:0:structured:external",
+            "ok": true,
+            "consumed": 4810954
+          }
+        }
+      },
+      "equalB": {
+        "result": {
+          "valid": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 36
+        },
+        "total": 36,
+        "label": "CHART-PREFIX:2:0:B-equality",
+        "ok": true,
+        "consumed": 4810991
+      }
+    },
+    {
+      "label": "CHART-PREFIX:2:1",
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 1
+      },
+      "rank": 36,
+      "classification": "genuine-image",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              0,
+              1,
+              0,
+              6,
+              7,
+              5,
+              8
+            ],
+            "bytes": [
+              1,
+              6,
+              117,
+              128
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 6,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              0,
+              0,
+              8,
+              0,
+              2,
+              6,
+              5,
+              9
+            ],
+            "bytes": [
+              0,
+              128,
+              38,
+              89
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 58
+        },
+        "total": 58,
+        "label": "CHART-PREFIX:2:1:storage",
+        "ok": true,
+        "consumed": 4811050
+      }
+    },
+    {
+      "label": "DECODE-FIRST-PREFIX:0:0",
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 4
+      },
+      "rank": 34,
+      "classification": "guard-refusal",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              0,
+              6,
+              0,
+              8,
+              8,
+              4,
+              2
+            ],
+            "bytes": [
+              6,
+              8,
+              132,
+              32
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 6,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              0,
+              0,
+              4,
+              1,
+              9,
+              4,
+              3,
+              1
+            ],
+            "bytes": [
+              0,
+              65,
+              148,
+              49
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": false
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 58
+        },
+        "total": 58,
+        "label": "DECODE-FIRST-PREFIX:0:0:storage",
+        "ok": true,
+        "consumed": 4811109
+      },
+      "arms": {
+        "dense": {
+          "solve": {
+            "result": {
+              "status": "guard-refusal",
+              "rank": 34,
+              "payload": {
+                "linearRepresentationSlots": 1332,
+                "peakSolveSlotsLowerBound": 2664
+              },
+              "g": [
+                0,
+                0,
+                6,
+                0,
+                4,
+                0,
+                1
+              ],
+              "orientationCollapsed": false,
+              "memory": {
+                "samples": [
+                  {
+                    "label": "dense-system",
+                    "slots": 1428,
+                    "arrays": 57
+                  },
+                  {
+                    "label": "dense-augmented",
+                    "slots": 2760,
+                    "arrays": 94
+                  }
+                ],
+                "meterVisits": 4339,
+                "maxSampleSlots": 2760
+              }
+            },
+            "cost": {
+              "add": 7939,
+              "mul": 8167,
+              "inverse": 34,
+              "inverseMul": 170,
+              "reduction": 30,
+              "visit": 13986
+            },
+            "total": 30326,
+            "label": "DECODE-FIRST-PREFIX:0:0:dense",
+            "ok": true,
+            "consumed": 4841436
+          }
+        },
+        "structured": {
+          "solve": {
+            "result": {
+              "status": "guard-refusal",
+              "rank": 34,
+              "gcdDegree": 2,
+              "payload": {
+                "linearRepresentationSlots": 20,
+                "euclidIterations": 4
+              },
+              "g": [
+                0,
+                0,
+                6,
+                0,
+                4,
+                0,
+                1
+              ],
+              "orientationCollapsed": false,
+              "memory": {
+                "samples": [
+                  {
+                    "label": "structured-system",
+                    "slots": 123,
+                    "arrays": 25
+                  },
+                  {
+                    "label": "structured-euclid-1",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-2",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-3",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-4",
+                    "slots": 123,
+                    "arrays": 26
+                  }
+                ],
+                "meterVisits": 758,
+                "maxSampleSlots": 125
+              }
+            },
+            "cost": {
+              "add": 225,
+              "mul": 159,
+              "inverse": 5,
+              "inverseMul": 25,
+              "reduction": 73,
+              "visit": 986
+            },
+            "total": 1473,
+            "label": "DECODE-FIRST-PREFIX:0:0:structured",
+            "ok": true,
+            "consumed": 4842910
+          }
+        }
+      }
+    },
+    {
+      "label": "DECODE-FIRST-PREFIX:0:1",
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 5
+      },
+      "rank": 34,
+      "classification": "guard-refusal",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              0,
+              6,
+              0,
+              8,
+              8,
+              4,
+              8
+            ],
+            "bytes": [
+              6,
+              8,
+              132,
+              128
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 6,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              0,
+              0,
+              4,
+              1,
+              9,
+              4,
+              3,
+              10
+            ],
+            "bytes": [
+              0,
+              65,
+              148,
+              58
+            ],
+            "byteCount": 4,
+            "coverHeaderSlots": 1,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": false
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 58
+        },
+        "total": 58,
+        "label": "DECODE-FIRST-PREFIX:0:1:storage",
+        "ok": true,
+        "consumed": 4842969
+      }
+    },
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0:0",
+      "pin": {
+        "path": "INVERSE-TRIPLE-FOURTH.json",
+        "ref": "7cf6da7cc10bc59836f5f6221469f027339a30b2",
+        "blob": "3981b6efced4f6977ff07aef358ca556c9eb5dec",
+        "index": 0
+      },
+      "rank": 36,
+      "classification": "genuine-image",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              1,
+              10,
+              10,
+              5,
+              8,
+              1,
+              8,
+              5,
+              3
+            ],
+            "bytes": [
+              26,
+              165,
+              129,
+              133,
+              48
+            ],
+            "byteCount": 5,
+            "coverHeaderSlots": 2,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              1,
+              10,
+              2,
+              4,
+              7,
+              7,
+              6,
+              3,
+              0,
+              1
+            ],
+            "bytes": [
+              26,
+              36,
+              119,
+              99,
+              1
+            ],
+            "byteCount": 5,
+            "coverHeaderSlots": 2,
+            "fieldPayloadSlots": 8,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 72
+        },
+        "total": 72,
+        "label": "NONSPLIT-FOURTH-RESULTS:0:0:storage",
+        "ok": true,
+        "consumed": 4843042
+      },
+      "arms": {
+        "dense": {
+          "solve": {
+            "result": {
+              "status": "linear-solved",
+              "rank": 36,
+              "gcdDegree": null,
+              "certificate": null,
+              "B": [
+                [
+                  7,
+                  2,
+                  3,
+                  6,
+                  3,
+                  5
+                ],
+                [
+                  10,
+                  8,
+                  5,
+                  9,
+                  8,
+                  6
+                ],
+                [
+                  10,
+                  2,
+                  5,
+                  5,
+                  0,
+                  8
+                ],
+                [
+                  5,
+                  5,
+                  8,
+                  8,
+                  8,
+                  3
+                ],
+                [
+                  1,
+                  4,
+                  1,
+                  7,
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  10,
+                  5,
+                  7,
+                  0,
+                  1
+                ]
+              ],
+              "f": [
+                2,
+                4,
+                7,
+                7,
+                6,
+                3,
+                1
+              ],
+              "residualZero": true,
+              "payload": {
+                "linearRepresentationSlots": 1332,
+                "peakSolveSlotsLowerBound": 2664
+              },
+              "memory": {
+                "samples": [
+                  {
+                    "label": "dense-system",
+                    "slots": 1428,
+                    "arrays": 57
+                  },
+                  {
+                    "label": "dense-augmented",
+                    "slots": 2760,
+                    "arrays": 94
+                  },
+                  {
+                    "label": "dense-output",
+                    "slots": 1500,
+                    "arrays": 65
+                  },
+                  {
+                    "label": "common-residual",
+                    "slots": 240,
+                    "arrays": 41
+                  }
+                ],
+                "meterVisits": 6185,
+                "maxSampleSlots": 2760
+              }
+            },
+            "cost": {
+              "add": 7658,
+              "mul": 7757,
+              "inverse": 42,
+              "inverseMul": 210,
+              "reduction": 30,
+              "visit": 15559
+            },
+            "total": 31256,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:dense",
+            "ok": true,
+            "consumed": 4874299
+          },
+          "validation": {
+            "result": {
+              "status": "accepted",
+              "d": [
+                0,
+                1
+              ],
+              "pAgain": [
+                5,
+                3
+              ],
+              "disc": 10,
+              "g": [
+                5,
+                0,
+                10,
+                0,
+                0,
+                0,
+                1
+              ],
+              "b": [
+                8,
+                1,
+                8
+              ],
+              "pf": 5,
+              "transport": {
+                "source": {
+                  "field": 11,
+                  "generator": "s",
+                  "square": 10
+                },
+                "destination": {
+                  "field": 11,
+                  "generator": "t",
+                  "square": 10
+                },
+                "k": 1,
+                "ki": 1,
+                "nativeP": [
+                  5,
+                  3
+                ],
+                "forward": [
+                  5,
+                  3
+                ],
+                "back": [
+                  5,
+                  3
+                ],
+                "opposite": [
+                  5,
+                  8
+                ],
+                "choices": [
+                  {
+                    "k": 1,
+                    "p": [
+                      5,
+                      3
+                    ]
+                  },
+                  {
+                    "k": 10,
+                    "p": [
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "matchingMaps": 1
+              }
+            },
+            "cost": {
+              "add": 7502,
+              "mul": 7316,
+              "inverse": 29,
+              "inverseMul": 145,
+              "reduction": 1020,
+              "visit": 6411
+            },
+            "total": 22423,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:dense:validation",
+            "ok": true,
+            "consumed": 4896723
+          },
+          "oracle": {
+            "result": {
+              "valid": true
+            },
+            "cost": {
+              "add": 0,
+              "mul": 0,
+              "inverse": 0,
+              "inverseMul": 0,
+              "reduction": 0,
+              "visit": 9
+            },
+            "total": 9,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:dense:external",
+            "ok": true,
+            "consumed": 4896733
+          }
+        },
+        "structured": {
+          "solve": {
+            "result": {
+              "status": "linear-solved",
+              "rank": 36,
+              "gcdDegree": 0,
+              "certificate": [
+                1
+              ],
+              "B": [
+                [
+                  7,
+                  2,
+                  3,
+                  6,
+                  3,
+                  5
+                ],
+                [
+                  10,
+                  8,
+                  5,
+                  9,
+                  8,
+                  6
+                ],
+                [
+                  10,
+                  2,
+                  5,
+                  5,
+                  0,
+                  8
+                ],
+                [
+                  5,
+                  5,
+                  8,
+                  8,
+                  8,
+                  3
+                ],
+                [
+                  1,
+                  4,
+                  1,
+                  7,
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  10,
+                  5,
+                  7,
+                  0,
+                  1
+                ]
+              ],
+              "f": [
+                2,
+                4,
+                7,
+                7,
+                6,
+                3,
+                1
+              ],
+              "residualZero": true,
+              "payload": {
+                "linearRepresentationSlots": 20,
+                "euclidIterations": 6,
+                "inversePolynomialSlots": 6,
+                "closureVectorSlots": 42,
+                "outputSlots": 36
+              },
+              "memory": {
+                "samples": [
+                  {
+                    "label": "structured-system",
+                    "slots": 123,
+                    "arrays": 25
+                  },
+                  {
+                    "label": "structured-euclid-1",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-2",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-3",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-4",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-5",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-euclid-6",
+                    "slots": 125,
+                    "arrays": 26
+                  },
+                  {
+                    "label": "structured-closure",
+                    "slots": 178,
+                    "arrays": 36
+                  },
+                  {
+                    "label": "structured-output",
+                    "slots": 250,
+                    "arrays": 50
+                  },
+                  {
+                    "label": "common-residual",
+                    "slots": 240,
+                    "arrays": 41
+                  }
+                ],
+                "meterVisits": 1862,
+                "maxSampleSlots": 250
+              }
+            },
+            "cost": {
+              "add": 2784,
+              "mul": 2587,
+              "inverse": 17,
+              "inverseMul": 85,
+              "reduction": 149,
+              "visit": 4791
+            },
+            "total": 10413,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:structured",
+            "ok": true,
+            "consumed": 4907147
+          },
+          "validation": {
+            "result": {
+              "status": "accepted",
+              "d": [
+                0,
+                1
+              ],
+              "pAgain": [
+                5,
+                3
+              ],
+              "disc": 10,
+              "g": [
+                5,
+                0,
+                10,
+                0,
+                0,
+                0,
+                1
+              ],
+              "b": [
+                8,
+                1,
+                8
+              ],
+              "pf": 5,
+              "transport": {
+                "source": {
+                  "field": 11,
+                  "generator": "s",
+                  "square": 10
+                },
+                "destination": {
+                  "field": 11,
+                  "generator": "t",
+                  "square": 10
+                },
+                "k": 1,
+                "ki": 1,
+                "nativeP": [
+                  5,
+                  3
+                ],
+                "forward": [
+                  5,
+                  3
+                ],
+                "back": [
+                  5,
+                  3
+                ],
+                "opposite": [
+                  5,
+                  8
+                ],
+                "choices": [
+                  {
+                    "k": 1,
+                    "p": [
+                      5,
+                      3
+                    ]
+                  },
+                  {
+                    "k": 10,
+                    "p": [
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "matchingMaps": 1
+              }
+            },
+            "cost": {
+              "add": 7502,
+              "mul": 7316,
+              "inverse": 29,
+              "inverseMul": 145,
+              "reduction": 1020,
+              "visit": 6411
+            },
+            "total": 22423,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:structured:validation",
+            "ok": true,
+            "consumed": 4929571
+          },
+          "oracle": {
+            "result": {
+              "valid": true
+            },
+            "cost": {
+              "add": 0,
+              "mul": 0,
+              "inverse": 0,
+              "inverseMul": 0,
+              "reduction": 0,
+              "visit": 9
+            },
+            "total": 9,
+            "label": "NONSPLIT-FOURTH-RESULTS:0:0:structured:external",
+            "ok": true,
+            "consumed": 4929581
+          }
+        }
+      },
+      "equalB": {
+        "result": {
+          "valid": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 36
+        },
+        "total": 36,
+        "label": "NONSPLIT-FOURTH-RESULTS:0:0:B-equality",
+        "ok": true,
+        "consumed": 4929618
+      }
+    },
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0:1",
+      "pin": {
+        "path": "INVERSE-TRIPLE-FOURTH.json",
+        "ref": "7cf6da7cc10bc59836f5f6221469f027339a30b2",
+        "blob": "3981b6efced4f6977ff07aef358ca556c9eb5dec",
+        "index": 1
+      },
+      "rank": 36,
+      "classification": "genuine-image",
+      "storage": {
+        "result": {
+          "chart": {
+            "digits": [
+              1,
+              10,
+              10,
+              5,
+              8,
+              1,
+              8,
+              5,
+              8
+            ],
+            "bytes": [
+              26,
+              165,
+              129,
+              133,
+              128
+            ],
+            "byteCount": 5,
+            "coverHeaderSlots": 2,
+            "fieldPayloadSlots": 7,
+            "roundtrip": true
+          },
+          "direct": {
+            "digits": [
+              1,
+              10,
+              2,
+              4,
+              7,
+              7,
+              6,
+              3,
+              0,
+              10
+            ],
+            "bytes": [
+              26,
+              36,
+              119,
+              99,
+              10
+            ],
+            "byteCount": 5,
+            "coverHeaderSlots": 2,
+            "fieldPayloadSlots": 8,
+            "roundtrip": true
+          },
+          "uniqueChartInverse": true
+        },
+        "cost": {
+          "add": 0,
+          "mul": 0,
+          "inverse": 0,
+          "inverseMul": 0,
+          "reduction": 0,
+          "visit": 72
+        },
+        "total": 72,
+        "label": "NONSPLIT-FOURTH-RESULTS:0:1:storage",
+        "ok": true,
+        "consumed": 4929691
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 0
+      },
+      "label": "CHART-PREFIX:2:0",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          1,
+          0,
+          6,
+          7,
+          5,
+          2
+        ]
+      },
+      "oracle": {
+        "rank": 36,
+        "f": [
+          0,
+          8,
+          0,
+          2,
+          6,
+          5,
+          1
+        ],
+        "d": 2
+      },
+      "classification": "genuine-image"
+    },
+    {
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 1
+      },
+      "label": "CHART-PREFIX:2:1",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          1,
+          0,
+          6,
+          7,
+          5,
+          8
+        ]
+      },
+      "oracle": {
+        "rank": 36,
+        "f": [
+          0,
+          8,
+          0,
+          2,
+          6,
+          5,
+          1
+        ],
+        "d": 9
+      },
+      "classification": "genuine-image"
+    },
+    {
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 4
+      },
+      "label": "DECODE-FIRST-PREFIX:0:0",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          6,
+          0,
+          8,
+          8,
+          4,
+          2
+        ]
+      },
+      "oracle": {
+        "rank": 34,
+        "f": [
+          0,
+          4,
+          1,
+          9,
+          4,
+          3,
+          1
+        ],
+        "d": 1
+      },
+      "classification": "guard-refusal"
+    },
+    {
+      "pin": {
+        "path": "INVERSE-SPLIT-SUFFIX.json",
+        "ref": "05d7da2b7d534bf6955df8f4df186641e3161a34",
+        "blob": "26b5ce79d9e08c21a269edb79d920e7374336be1",
+        "index": 5
+      },
+      "label": "DECODE-FIRST-PREFIX:0:1",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          6,
+          0,
+          8,
+          8,
+          4,
+          8
+        ]
+      },
+      "oracle": {
+        "rank": 34,
+        "f": [
+          0,
+          4,
+          1,
+          9,
+          4,
+          3,
+          1
+        ],
+        "d": 10
+      },
+      "classification": "guard-refusal"
+    },
+    {
+      "pin": {
+        "path": "INVERSE-TRIPLE-FOURTH.json",
+        "ref": "7cf6da7cc10bc59836f5f6221469f027339a30b2",
+        "blob": "3981b6efced4f6977ff07aef358ca556c9eb5dec",
+        "index": 0
+      },
+      "label": "NONSPLIT-FOURTH-RESULTS:0:0",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "quadratic",
+          "D": 10,
+          "identification": "F11[t]/(t^2-D)"
+        },
+        "coordinates": [
+          10,
+          5,
+          8,
+          1,
+          8,
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "oracle": {
+        "rank": 36,
+        "f": [
+          2,
+          4,
+          7,
+          7,
+          6,
+          3,
+          1
+        ],
+        "d": [
+          0,
+          1
+        ]
+      },
+      "classification": "genuine-image"
+    },
+    {
+      "pin": {
+        "path": "INVERSE-TRIPLE-FOURTH.json",
+        "ref": "7cf6da7cc10bc59836f5f6221469f027339a30b2",
+        "blob": "3981b6efced4f6977ff07aef358ca556c9eb5dec",
+        "index": 1
+      },
+      "label": "NONSPLIT-FOURTH-RESULTS:0:1",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "quadratic",
+          "D": 10,
+          "identification": "F11[t]/(t^2-D)"
+        },
+        "coordinates": [
+          10,
+          5,
+          8,
+          1,
+          8,
+          [
+            5,
+            8
+          ]
+        ]
+      },
+      "oracle": {
+        "rank": 36,
+        "f": [
+          2,
+          4,
+          7,
+          7,
+          6,
+          3,
+          1
+        ],
+        "d": [
+          0,
+          10
+        ]
+      },
+      "classification": "genuine-image"
+    }
+  ],
+  "limits": {
+    "storage": 1000,
+    "solve": 260000,
+    "validation": 300000,
+    "oracle": 1000,
+    "preflight": 1
+  },
+  "limitations": "Selected named field-array snapshots only, no complete liveness or physical heap; snapshot instrumentation charged as visit; storage assumes acquired objects and fixed schema, not equivalent conversion services."
+}
