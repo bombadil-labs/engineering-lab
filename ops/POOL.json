@@ -12131,6 +12131,16 @@
       "task_id": "WEAVE-coordinate-contract-reconciliation",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-19T03:24:52.652500Z",
+      "id": "E2-checkpoint-WEAVE-coordinate-prefix-r561-20261219",
+      "revision": 562,
+      "source_commit": "5a786c32cab5c64e9ed761f5f85ae94b0e5c1f8f",
+      "source_path": "ops/commands/E2-checkpoint-WEAVE-coordinate-prefix-r561-20261219.json",
+      "task_id": "WEAVE-coordinate-contract-reconciliation",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -17080,6 +17090,35 @@
       "revision": 445,
       "schema": "engineering-receipt-v1",
       "source_commit": "07dc19993ef32a28a0a95713c9855e96217ad5a1",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-WEAVE-coordinate-prefix-r561-20261219": {
+      "command_blob": "70b1785061075f3e80a2d1e6a9f22feac3855716",
+      "fingerprint": "c9c223591b85f27a39f222b9b9311546314086aab2ce8237d4fc8fc79ed203e6",
+      "id": "E2-checkpoint-WEAVE-coordinate-prefix-r561-20261219",
+      "recorded_at": "2026-12-19T03:24:52.652500Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+              "commit": "bd24c28dc7354fbf04d0f163667ff067e1f7c029"
+            }
+          ],
+          "claimed_at": "2026-12-19T03:21:28.412470Z",
+          "expires_at": "2026-12-19T04:54:52.652500Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T03:24:52.652500Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 562,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5a786c32cab5c64e9ed761f5f85ae94b0e5c1f8f",
       "status": "accepted",
       "worker": "E2"
     },
@@ -26047,7 +26086,7 @@
       "worker": "V3"
     }
   },
-  "revision": 561,
+  "revision": 562,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -44706,10 +44745,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+            "commit": "bd24c28dc7354fbf04d0f163667ff067e1f7c029"
+          }
+        ],
         "claimed_at": "2026-12-19T03:21:28.412470Z",
-        "expires_at": "2026-12-19T04:51:28.412470Z",
+        "expires_at": "2026-12-19T04:54:52.652500Z",
         "generation": 1,
-        "progress_at": "2026-12-19T03:21:28.412470Z",
+        "progress_at": "2026-12-19T03:24:52.652500Z",
         "worker": "E2"
       },
       "program": "weave",
@@ -44726,5 +44771,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T03:21:28.412470Z"
+  "updated_at": "2026-12-19T03:24:52.652500Z"
 }
