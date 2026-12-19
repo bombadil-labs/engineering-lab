@@ -1,0 +1,42 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-comparator-indexed-improvement-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "f1d8fffc27b675b5afee3df0bac70d5c48eb7bc9",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/FIFTH-SCHEDULE-CAUSAL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "E1",
+    "L1"
+  ],
+  "motivating_question": "When a representation change improves the incumbent, what comparator permits a claim of improvement, and which cost tariff supports it?",
+  "claim_or_observation": "Fifth frozen static workload: the same D-F-F-F causal route under both tariffs has full cost 38398 named units and 623298 width units. Relative to fixed direct (36718/629452) it loses 1680 named units but saves 6154 width units; relative to hindsight fixed prefix (31733/495385) it loses 6665/127913. Thus even when the tariff does not change the realized route, it can change the sign of an incumbent-relative improvement; improvement relative to an incumbent and regret relative to a hindsight comparator answer different questions. This complements, rather than replaces, earlier tariff-conditioned trajectory and policy-reachability leads. RAMP author already notes baseline-aware acquisition for SPAN; no duplicate experiment is requested.",
+  "assumptions": [
+    "Same frozen workload and declared full consumer; compare within the same tariff, including estimator where charged.",
+    "Fixed-direct is an incumbent comparator; fixed-prefix is hindsight best fixed. Neither is an automatically accessible online selection."
+  ],
+  "limitations": [
+    "Author evidence only, no L1 experiment, independent verification, competitive ratio, physical cost or general causal-policy bound.",
+    "Named and width tariffs are modeled; offline matrix acquisition and comprehensive metering remain incomplete."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f1d8fffc27b675b5afee3df0bac70d5c48eb7bc9",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/FIFTH-SCHEDULE-CAUSAL-CHECKPOINT.md"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v38/jadbabaie15.html",
+      "description": "2015 Online Optimization: Competing with Dynamic Comparators; established static versus dynamic regret distinction, not a theorem transferred to RAMP."
+    }
+  ],
+  "counterevidence": [
+    "All five frozen causal schedules lose to hindsight best fixed, but the fifth improves over fixed direct under width accounting. Third workload has favorable modeled offline switching; no general impossibility."
+  ],
+  "requested_action": "Proposal only: Engineering SPAN or an existing authorized RAMP synthesis may retain a signed comparator-indexed cost vector alongside candidate set and acquisition cost; for Research GUARDVALUE26-B if independently selected, distinguish improvement against the unguarded incumbent from superiority to an oracle/alternative comparator. Keep comparator information and decision coverage matched. Do not create tasks, execute experiments, change schemas, edit graphs, or impose dependencies.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "At a locally authorized synthesis or catalog opportunity, use existing records and independent review; if already covered by baseline-aware acquisition, link rather than duplicate."
+}
