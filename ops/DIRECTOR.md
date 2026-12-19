@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T17:45:52.778298Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 604
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8f6eb9bc3ff33fdb382eb584de6c7f17a108e98d/ops/POOL.json)
+Observed: 2026-12-19T18:06:36.437020Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 605
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9c466e429f924afa0dd88231361f342d34e23df3/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 123h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 67h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| RAMP-capability-switching | running / 35h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
+| RAMP-capability-switching | running / 36h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | review:GLASS-structural-image-certificate | ready / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 192, 'complete': 180, 'propose': 26, 'recover': 10, 'checkpoint': 195, 'recover_complete': 1}.
+Accepted command counts: {'claim': 192, 'complete': 180, 'propose': 26, 'recover': 10, 'checkpoint': 196, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 29, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
