@@ -12231,6 +12231,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T07:29:26.973147Z",
+      "id": "E2-checkpoint-WEAVE-n12-powers-suffix-r571-20261219",
+      "revision": 572,
+      "source_commit": "923c03bdadd1f7e86689b67771ec9c356566e745",
+      "source_path": "ops/commands/E2-checkpoint-WEAVE-n12-powers-suffix-r571-20261219.json",
+      "task_id": "WEAVE-coordinate-contract-reconciliation",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -17814,6 +17824,51 @@
       "revision": 568,
       "schema": "engineering-receipt-v1",
       "source_commit": "db2960cbd1c44e5e1f4e96a11080e38abc1086c7",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-WEAVE-n12-powers-suffix-r571-20261219": {
+      "command_blob": "7117cc224b0bf2b69a82a5709631771f824bfbda",
+      "fingerprint": "ff9de8cb566ff81faeaf18875d8e649cfe2d3a5026f29f56f56d693cae3df956",
+      "id": "E2-checkpoint-WEAVE-n12-powers-suffix-r571-20261219",
+      "recorded_at": "2026-12-19T07:29:26.973147Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+              "commit": "bd24c28dc7354fbf04d0f163667ff067e1f7c029"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-SMALL-POPULATION-CHECKPOINT.md",
+              "commit": "78915f8b3652447fdb5a3d714e0d7f231b37d638"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-PATH-SPARSE-CHECKPOINT.md",
+              "commit": "192ac39733493e2cf3d3d6b56a59b1d451608e1d"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
+              "commit": "6039ed1e4769c75f0a008f3a2cff93634d7602ca"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md",
+              "commit": "42187ec1f9e23aef52cd8f9ce1eea6ac5a5fe9bf"
+            }
+          ],
+          "claimed_at": "2026-12-19T03:21:28.412470Z",
+          "expires_at": "2026-12-19T08:59:26.973147Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T07:29:26.973147Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 572,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "923c03bdadd1f7e86689b67771ec9c356566e745",
       "status": "accepted",
       "worker": "E2"
     },
@@ -26716,7 +26771,7 @@
       "worker": "V3"
     }
   },
-  "revision": 571,
+  "revision": 572,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -45440,12 +45495,16 @@
           {
             "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
             "commit": "6039ed1e4769c75f0a008f3a2cff93634d7602ca"
+          },
+          {
+            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md",
+            "commit": "42187ec1f9e23aef52cd8f9ce1eea6ac5a5fe9bf"
           }
         ],
         "claimed_at": "2026-12-19T03:21:28.412470Z",
-        "expires_at": "2026-12-19T07:55:32.714412Z",
+        "expires_at": "2026-12-19T08:59:26.973147Z",
         "generation": 1,
-        "progress_at": "2026-12-19T06:25:32.714412Z",
+        "progress_at": "2026-12-19T07:29:26.973147Z",
         "worker": "E2"
       },
       "program": "weave",
@@ -45495,5 +45554,5 @@
       "target_task": "review:GLASS-structured-image-inverse"
     }
   ],
-  "updated_at": "2026-12-19T07:12:41.209703Z"
+  "updated_at": "2026-12-19T07:29:26.973147Z"
 }
