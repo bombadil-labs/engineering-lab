@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T20:08:42.214140Z · trusted main 7bf6ca6f713847f99b9b52692dcc3059d11fef92 · canonical revision 609
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/09f8200eb38bd911170ca14aada64aa84b890f2a/ops/POOL.json)
+Observed: 2026-12-19T21:07:51.723064Z · trusted main 7bf6ca6f713847f99b9b52692dcc3059d11fef92 · canonical revision 610
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5dc2cb1be922d9fa432e43de62ccb9077e86ceb1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 125h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 70h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| RAMP-capability-switching | running / 38h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
-| review:GLASS-structural-image-certificate | running / 2h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 126h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 71h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| RAMP-capability-switching | running / 39h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
+| review:GLASS-structural-image-certificate | running / 3h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -38,7 +38,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 193, 'complete': 180, 'propose': 26, 'recover': 10, 'checkpoint': 199, 'recover_complete': 1}.
+Accepted command counts: {'claim': 193, 'complete': 180, 'propose': 26, 'recover': 10, 'checkpoint': 200, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 29, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
