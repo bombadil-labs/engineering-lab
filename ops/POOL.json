@@ -6519,6 +6519,73 @@
       "source_commit": "5efda384939c025c811a16fddbedaab64dddb55c",
       "source_task": "synthesis:review:WEAVE-energy-shell-rank",
       "substrate": "Frozen finite binary pairwise weighted path and cycle ledger"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/REPORT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-SMALL-POPULATION-CHECKPOINT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-PATH-SPARSE-CHECKPOINT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md"
+      ],
+      "dependencies": [
+        "Known width",
+        "Explicit convention",
+        "Labeled edges",
+        "Immutable source and ledger",
+        "Independent review"
+      ],
+      "desired_capability": "Compare exact energy-shell operations under identified vertex-bit representations with discriminating correctness tests",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Wrong bit ordering",
+        "Wrong nominal width",
+        "Reflection not a symmetry of weighted graph",
+        "Non-discriminating endpoints",
+        "Reverse enumeration mistaken for compiler draw"
+      ],
+      "id": "WEAVE-coordinate-contract-audit",
+      "limitations": "Finite contributor audit; no general sufficiency theorem, independent verdict or performance superiority.",
+      "observation_control": "352 unique rows, 51951 original masks, 61 stored samples; deliberate untransported LSB and explicit width negatives; two unchanged program replays",
+      "obstacles": [
+        "Independent review",
+        "CLI wrappers not separately executed",
+        "Full rank, cost and mixing claims unresolved",
+        "182 original unexecuted rows"
+      ],
+      "operations": [
+        "Typed coordinate transport",
+        "Exact pair-energy enumeration",
+        "Shell support and membership comparison",
+        "Reverse shell enumeration",
+        "Metadata rejection",
+        "Invalid-binding discrimination"
+      ],
+      "performance": "Zero unexplained equivalent-arm discrepancies; wrong binding changes 7936/8192 forward candidate energies in two powers rows while aggregate/sample observables agree. No compiler speed claim.",
+      "precision_resources": "Exact integer arithmetic; 320865 candidate visits and 3421050 edge terms separate from 2688570 original named-operation proxy units",
+      "representations": [
+        "Width-aware MSB",
+        "Explicit bit-reversed LSB",
+        "Literal labeled weighted edges",
+        "Vertex arrays"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Separate proposal correctness from proposal quality; coordinate binding and discriminating negative controls precede comparison of correctness.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5"
+        }
+      ],
+      "retry_conditions": [
+        "Independent scoped review first; only separate admission for smaller discriminating test set or further compiler work"
+      ],
+      "review_verdict": null,
+      "source_commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
+      "source_task": "WEAVE-coordinate-contract-reconciliation",
+      "substrate": "Frozen finite binary pairwise weighted paths and cycles"
     }
   ],
   "events": [
@@ -12251,6 +12318,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T08:30:27.976879Z",
+      "id": "E2-complete-WEAVE-coordinate-r573-20261219",
+      "revision": 574,
+      "source_commit": "fbee3a8ca15db8c0490932978d7b0b9fe30ce20e",
+      "source_path": "ops/commands/E2-complete-WEAVE-coordinate-r573-20261219.json",
+      "task_id": "WEAVE-coordinate-contract-reconciliation",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -19994,6 +20071,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-WEAVE-coordinate-r573-20261219": {
+      "command_blob": "3e0575283a3da77c7ea614543da6ef3d1533bd3e",
+      "fingerprint": "6c3edcf1583889c6c2c74f60a0142c6b6d94389aefbf327687e98c96f6246b2b",
+      "id": "E2-complete-WEAVE-coordinate-r573-20261219",
+      "recorded_at": "2026-12-19T08:30:27.976879Z",
+      "response": {
+        "result_commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
+        "status": "completed",
+        "task_id": "WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 574,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fbee3a8ca15db8c0490932978d7b0b9fe30ce20e",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-WEAVE-shell-r528-20261218": {
       "command_blob": "eb0a13b7c285f42391e3ba217c2d0b1976dae6fb",
       "fingerprint": "8f6973ce5daa226077d7147890d912faf7209c550d02d26710aabda3fcf6dc13",
@@ -26886,7 +26979,7 @@
       "worker": "V3"
     }
   },
-  "revision": 573,
+  "revision": 574,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -45580,8 +45673,42 @@
     },
     {
       "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+              "commit": "bd24c28dc7354fbf04d0f163667ff067e1f7c029"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-SMALL-POPULATION-CHECKPOINT.md",
+              "commit": "78915f8b3652447fdb5a3d714e0d7f231b37d638"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-PATH-SPARSE-CHECKPOINT.md",
+              "commit": "192ac39733493e2cf3d3d6b56a59b1d451608e1d"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
+              "commit": "6039ed1e4769c75f0a008f3a2cff93634d7602ca"
+            },
+            {
+              "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md",
+              "commit": "42187ec1f9e23aef52cd8f9ce1eea6ac5a5fe9bf"
+            }
+          ],
+          "claimed_at": "2026-12-19T03:21:28.412470Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-19T08:30:27.976879Z",
+          "expires_at": "2026-12-19T08:59:26.973147Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T07:29:26.973147Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-19T08:30:27.976879Z",
       "contributors": [
         "CURATOR",
         "E2",
@@ -45596,41 +45723,99 @@
       "generation": 1,
       "id": "WEAVE-coordinate-contract-reconciliation",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
-            "commit": "bd24c28dc7354fbf04d0f163667ff067e1f7c029"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-SMALL-POPULATION-CHECKPOINT.md",
-            "commit": "78915f8b3652447fdb5a3d714e0d7f231b37d638"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-PATH-SPARSE-CHECKPOINT.md",
-            "commit": "192ac39733493e2cf3d3d6b56a59b1d451608e1d"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
-            "commit": "6039ed1e4769c75f0a008f3a2cff93634d7602ca"
-          },
-          {
-            "checkpoint_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md",
-            "commit": "42187ec1f9e23aef52cd8f9ce1eea6ac5a5fe9bf"
-          }
-        ],
-        "claimed_at": "2026-12-19T03:21:28.412470Z",
-        "expires_at": "2026-12-19T08:59:26.973147Z",
-        "generation": 1,
-        "progress_at": "2026-12-19T07:29:26.973147Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "weave",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-19T08:30:27.976879Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/REPORT.md",
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-PREFIX-CHECKPOINT.md",
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-SMALL-POPULATION-CHECKPOINT.md",
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-PATH-SPARSE-CHECKPOINT.md",
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-MIXED-SUFFIX-CHECKPOINT.md",
+              "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/COORDINATE-N12-POWERS-SUFFIX-CHECKPOINT.md"
+            ],
+            "dependencies": [
+              "Known width",
+              "Explicit convention",
+              "Labeled edges",
+              "Immutable source and ledger",
+              "Independent review"
+            ],
+            "desired_capability": "Compare exact energy-shell operations under identified vertex-bit representations with discriminating correctness tests",
+            "failure_modes": [
+              "Wrong bit ordering",
+              "Wrong nominal width",
+              "Reflection not a symmetry of weighted graph",
+              "Non-discriminating endpoints",
+              "Reverse enumeration mistaken for compiler draw"
+            ],
+            "id": "WEAVE-coordinate-contract-audit",
+            "limitations": "Finite contributor audit; no general sufficiency theorem, independent verdict or performance superiority.",
+            "observation_control": "352 unique rows, 51951 original masks, 61 stored samples; deliberate untransported LSB and explicit width negatives; two unchanged program replays",
+            "obstacles": [
+              "Independent review",
+              "CLI wrappers not separately executed",
+              "Full rank, cost and mixing claims unresolved",
+              "182 original unexecuted rows"
+            ],
+            "operations": [
+              "Typed coordinate transport",
+              "Exact pair-energy enumeration",
+              "Shell support and membership comparison",
+              "Reverse shell enumeration",
+              "Metadata rejection",
+              "Invalid-binding discrimination"
+            ],
+            "performance": "Zero unexplained equivalent-arm discrepancies; wrong binding changes 7936/8192 forward candidate energies in two powers rows while aggregate/sample observables agree. No compiler speed claim.",
+            "precision_resources": "Exact integer arithmetic; 320865 candidate visits and 3421050 edge terms separate from 2688570 original named-operation proxy units",
+            "representations": [
+              "Width-aware MSB",
+              "Explicit bit-reversed LSB",
+              "Literal labeled weighted edges",
+              "Vertex arrays"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Separate proposal correctness from proposal quality; coordinate binding and discriminating negative controls precede comparison of correctness.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:b882930ed3f903ef28b3bee1c49bdb12891f15a4e95a847527b1f8d4ac6048b5"
+              }
+            ],
+            "retry_conditions": [
+              "Independent scoped review first; only separate admission for smaller discriminating test set or further compiler work"
+            ],
+            "substrate": "Frozen finite binary pairwise weighted paths and cycles"
+          }
+        ],
+        "category": "obstacle",
+        "commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
+        "contributors": [
+          "CURATOR",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Contributor reconciliation, not independent review; original revision-required verdict retained. No all-program replay, separate CLI execution, actual reverse compiler draw, exhaustive rank audit, independently metered tariff, physical timing, mixing, higher-order generalization or 182 originally unexecuted rows. Resource proxies distinct; no new experimental run in consolidation.",
+        "outcome": "bounded-coordinate-contract-reconciliation-complete",
+        "report_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/REPORT.md",
+        "result_path": "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 352 frozen emitted rows (346 population + six supplemental), 51951 unique original masks and 61 stored samples reconciled under author MSB and explicitly transported LSB with no unexplained discrepancies. Two original programs replayed unchanged twice, 75 rows byte-identical. Deliberately wrong coordinate binding reproduces decisive prior discrepancies; final powers fixtures conceal 7936/8192 wrong forward candidate energies despite aggregate and sampled agreement.",
+        "worker": "E2"
+      },
       "scope": "Use pinned synthesis and its ten exact author source/ledger pairs, review compare-ledgers.cjs and disaggregated evidence. Freeze explicit per-row n, vertex-index-to-bit convention, literal edge list and orientation, and source/ledger hash binding. Compare author MSB, equivalent LSB with explicit bit reversal (or relabeled edges), and intentionally mismatched LSB as negative. Reproduce two decisive n6 cycle and n12 mixed counterexamples, byte-exact original code replay where safe under existing local resource bound (or bounded exact phase with explicit differences). Separate independent vertex-array full-energy oracle from compiler. Verify all 352 existing ledger rows (346 population + six supplemental; correct n4 widths), 51,951 masks and 61 stored samples under both equivalent representations, including K,Z,N, geometry, membership, energy, reverse-count field and XOR. Check rejection of inconsistent width/convention and asymmetrically weighted reflection negative; no silent adaptation. Report remaining evidence gap and cost model separately, do not promote prior broad price ranking, execute new population, or claim mixing. V1 only listed possible reviewer; actual overlap and availability must be screened. V2/V3 inherited, excluded. Preserve prior verdict and immutable ledgers. No paid compute.",
-      "status": "running",
+      "status": "completed",
       "stop": "First unexplained mismatch, original replay unavailable or conservative local resource guard; record precise obstacle and next test. No additional original population rows.",
       "success": "Exact semantic transport and replayable paired comparison, or pinpoint any remaining discrepancy; preserve mismatched control and independent-review boundary.",
       "target_commit": "5efda384939c025c811a16fddbedaab64dddb55c",
@@ -45671,7 +45856,40 @@
         "ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/RESULT.json"
       ],
       "target_task": "review:GLASS-structured-image-inverse"
+    },
+    {
+      "ambition": "Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; distinguish nontrivial exchange from mere global replica relabeling.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "CURATOR",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-19T08:30:27.976879Z",
+      "generation": 0,
+      "id": "review:WEAVE-coordinate-contract-reconciliation",
+      "kind": "review",
+      "owner": null,
+      "program": "weave",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
+      "target_paths": [
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/REPORT.md",
+        "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/RESULT.json"
+      ],
+      "target_task": "WEAVE-coordinate-contract-reconciliation"
     }
   ],
-  "updated_at": "2026-12-19T08:10:57.776322Z"
+  "updated_at": "2026-12-19T08:30:27.976879Z"
 }
