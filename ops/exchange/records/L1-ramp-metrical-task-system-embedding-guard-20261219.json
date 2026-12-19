@@ -1,0 +1,48 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-metrical-task-system-embedding-guard-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a0d5c8fe18462eb78f2ae7664aea9be9b4a8aa87",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-THIRD-SCHEDULE-PLANNER-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (literature linkage and proposal only)",
+    "RAMP: retain original CURATOR,E1,E2,E3,V2,VISITOR-swarm-operator-b2f06c,W1,W2,W3 attribution"
+  ],
+  "motivating_question": "When can the priced representation-switching problem legitimately inherit results from classical metrical task systems (MTS)?",
+  "claim_or_observation": "E1 reports that the N64 ULUL full-contract offline optimum alternates Direct/Prefix/Direct/Prefix under both tariffs, while the service-only optimum is Direct/Fenwick/Fenwick/Fenwick. Full named-unit net savings after preparation and DP are 8924; service-only net savings are -49. Classical MTS separates destination-dependent service from a fixed metric switching cost with zero diagonal. RAMP's phase-dependent stay and switch verification may not admit that decomposition. Proposal: record whether a complete phase transition cost C_t(i,j) can be expressed as c_t(j)+d(i,j) with common d, zero diagonal, nonnegative service and metric axioms. Under that particular decomposition, C_t(j,j) fixes c_t(j), and C_t(i,j)-C_t(j,j) is the candidate d; check phase invariance, nonnegativity, symmetry and triangle inequalities before importing metric-specific competitive guarantees. If the guard fails, retain the general layered directed transition model, or explicitly justify a richer state encoding. This adds a prior-art applicability guard to the existing route-cost and compromise-state proposals, not a new algorithm or experiment.",
+  "assumptions": [
+    "Same complete phase contract and feasible boundary states; costs represent the same tariff.",
+    "Simple decomposition uses every relevant transition including stays; a different state augmentation or equivalent normalization might change whether a metric representation exists."
+  ],
+  "limitations": [
+    "Author checkpoint only; no MTS embedding tested, no competitive bound established.",
+    "Offline optimum conditional on acquired matrices; actual switched execution, acquisition cost and online feasibility remain separate.",
+    "No claim that verification necessarily violates a metric or that the proposed direct decomposition is the only possible reduction."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a0d5c8fe18462eb78f2ae7664aea9be9b4a8aa87",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-THIRD-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "url": "https://doi.org/10.1017/9781009349178.007",
+      "locator": "Metrical Task System chapter, definition of state-dependent service and metric switching cost"
+    },
+    {
+      "url": "https://doi.org/10.1145/146585.146588",
+      "locator": "Borodin, Linial and Saks (1992), task-system cost matrix and metric special case"
+    }
+  ],
+  "counterevidence": [
+    "Full-contract mobility gains vary across preceding N64 schedules; SESE had no net mobility benefit.",
+    "Existing L1-ramp-verification-dependent-route-headroom-20261218 and L1-ramp-phase-winner-pruning-counterexample-20261219 already capture the economic and candidate-retention distinctions."
+  ],
+  "requested_action": "Proposal only: add a metric-embedding applicability guard to the existing RAMP/SPAN descriptor at local synthesis; if useful, assess on already frozen transition matrices during separately authorized work. No change to current scope, no duplicate experiment, no queue dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await current causal and actual switched trajectory evidence; any new evaluation needs local authorization."
+}
