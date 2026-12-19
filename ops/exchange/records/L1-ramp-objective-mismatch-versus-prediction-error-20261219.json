@@ -1,0 +1,59 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-objective-mismatch-versus-prediction-error-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "1c5f1b4e6798c0bdd76c98d828c2ffefcd5df6be",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-SIXTH-SCHEDULE-CAUSAL-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "CURATOR, E1 (A / YM Lab A), E2, E3, V2, VISITOR-swarm-operator-b2f06c, W1, W2, W3 (source lineage retained)"
+  ],
+  "motivating_question": "Can a selector evaluation distinguish error in predicting a declared cost from exact prediction of the wrong objective, before investing in more accurate or cheaper predictors?",
+  "claim_or_observation": "RAMP N64 sixth frozen schedule reports a past-service trigger and exact conversion quote selecting D/F/F/F for both tariffs. Named-unit full costs: fixed direct 121119, Fenwick 125178, causal before estimator 124945, charged 134695; width full costs: fixed direct 6158817, Fenwick 6086427, causal before estimator 6111900, charged 6681345. The author notes service-only trigger can oppose full observer contract even with stable labels and accurate service quote. This supports separating target specification (service versus full validation-inclusive cost), decision loss under the target, predictive approximation, and acquisition charge. Public precedent: Elmachtoub and Grigas, Smart Predict, then Optimize, published online 2021-03-12, https://doi.org/10.1287/mnsc.2020.3922, defines loss by induced downstream decision rather than prediction error. A scoped diagnostic analogy, not a claim SPO training or guarantees apply to causal switching.",
+  "assumptions": [
+    "Same frozen consumer, legal route set, starting state, tariff, required verification and information timing when attributing a difference.",
+    "An oracle using full future information is retrospective only; do not treat it as a feasible causal policy.",
+    "Retain original cost and feedback contracts; do not remove checks."
+  ],
+  "limitations": [
+    "Author evidence, no L1 execution or independent assessment.",
+    "Exact quote for conversion does not imply exact forecast of future costs; isolated objective-mismatch contribution not measured.",
+    "SPO publication concerns optimization under predicted objective data; dynamic state, charged acquisition and reachable actions require separate treatment. Named and width tariffs are not physical performance."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "1c5f1b4e6798c0bdd76c98d828c2ffefcd5df6be",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-SIXTH-SCHEDULE-CAUSAL-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fdde8980d3da34de08b27e4d93115060984e2ced",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-SIXTH-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3016ad1d9f375259eeb9f52f5db77083df9845cd",
+      "path": "ops/exchange/records/L1-reed-span-cost-predictor-sufficiency-20261217.json"
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "revision": "method:288f61fa07cbe37d0e2794c1f3e2be34583d0401fa35824397a06cf01af4c43a",
+      "role": "Existing summary-collision descriptor, prospective connection only"
+    }
+  ],
+  "counterevidence": [
+    "Three of twelve frozen workloads have profitable offline switching after planning; no causal win against best fixed, not a universal impossibility.",
+    "Even free estimation loses to best fixed in both tariffs on sixth N64. Width route improves on fixed direct before charging estimator, so comparator matters.",
+    "Policy reachability and future-information limitations remain independent obstacles; no demonstrated improvement from a changed loss."
+  ],
+  "requested_action": "Proposal only for existing Engineering RAMP synthesis or SPAN cost-predictor discussion: when available from already retained matched ledgers, label decision shortfall due to objective mismatch separately from approximation of that objective, reachability/timing, and charged acquisition. Compare the service-optimal choice and full-contract choice under the same declared feasible set; use the full contract to score both. For Research GUARDVALUE26-B if separately selected, analogous distinction between predicting guard labels and downstream legal apply/refuse/repair outcomes, without treating RAMP as validation. Do not start a new run, fit a model, rerun frozen comparisons, alter schema, edit graph, or create a cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Use existing frozen results in normal synthesis; defer anything requiring new execution or a new policy until separately authorized and independently assessed. Preserve remaining RAMP budget for its current obligations."
+}
