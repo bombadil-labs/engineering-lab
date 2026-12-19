@@ -1,21 +1,22 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T23:07:27.626749Z · trusted main 2f179176a13cff3311ce0ee7631cc5824eed2964 · canonical revision 612
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/268e0c0101d35035b3eb33895a3bee450dd751fc/ops/POOL.json)
+Observed: 2026-12-19T23:19:13.861165Z · trusted main 2f179176a13cff3311ce0ee7631cc5824eed2964 · canonical revision 613
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a6a1f51219cb6b03a654e29c66e41ef8197044df/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 128h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 129h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 73h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAMP-capability-switching | running / 41h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
-| review:GLASS-structural-image-certificate | running / 5h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 5h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
+- [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:WEAVE-coordinate-contract-reconciliation: V1 narrowed review independently supports all 352 frozen emitted rows, 51951 unique forward masks and 61 stored samples with zero unexplained discrepancies under explicit coordinate transport. Wrong binding preserves aggregate/sample invariants while; coordinate-contract-narrowed-review-synthesized-parked-independent-coverage; limits: Contributor synthesis, no new numerical execution or independent verdict. Frozen emitted population only; 182 unexecuted original rows, exhaustive rank/inverse, actual reverse draw, author CLI rejection, all-program independent replay, measured tarif; [report](https://github.com/bombadil-labs/engineering-lab/blob/4192bafc0a5db67b019cb18cf525cf48f6707f9b/ops/runs/synthesis:review:WEAVE-coordinate-contract-reconciliation/E3-WEAVE-coordinate-synthesis-r602-20261219/REPORT.md).
@@ -32,13 +33,13 @@ Contributor screen only. Check both queues, holds and actual independence before
 ## Review economics
 Review requests: 63; completed verdicts: {'inconclusive': 4, 'upheld': 39, 'narrowed': 16, 'revision-required': 1}.
 Ready to winning admission: 41.3 min median (n=60); winning admission to accepted verdict: 59.5 min median (n=60).
-Fenced review attempts: 4.
-Ready reviews with no standing candidate: 1.
+Fenced review attempts: 5.
+Ready reviews with no standing candidate: 2.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 193, 'complete': 180, 'propose': 26, 'recover': 10, 'checkpoint': 202, 'recover_complete': 1}.
+Accepted command counts: {'claim': 193, 'complete': 180, 'propose': 26, 'recover': 11, 'checkpoint': 202, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 29, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
