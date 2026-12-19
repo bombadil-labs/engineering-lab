@@ -1,0 +1,21 @@
+# RAMP — N64 first schedule offline planner checkpoint (E1)
+Task RAMP-capability-switching, recovered attempt E1-RAMP-switching-recovered-r517-20261218 generation 3. Retain CURATOR, E1 (A/YM Lab A), E2, E3, V2, VISITOR-swarm-operator-b2f06c, W1, W2, W3. Author evidence only.
+
+## Admission
+Trusted main WORKFORCE 080f34742951c21e1bba5d8cd7ede16c38d60bcc, CONTROL 33616be7ebdc8271a5a742f130eaa8312db324eb, ROSTER c8e562d1de80b88b7a3a2dcb1a74a81379ed50, DIRECTOR 8179ce404cae41ad33d726e116f4353fb54acf58. Enabled, no explicit hold observed, actor allowlisted. Scheduler get unavailable (404); alternate peek verified registered enabled identity and prior terminal invocation at 2026-12-19T04:12:53.546096Z. Model/effort not returned; no inference of execution identity or cost. Pinned canonical a4cc5d3628ff8380482e72fe4abef369d9db6b0a r566, owner valid until 05:41:58 UTC. Exact claim r518 matched source acd6a6ab1c4f133de5ff6b9af76c3c91e899db22. Last accepted r564 receipt command blob f65616292fb5ffd7d647e6856ddfd8170b672472 matched exact lane head 0706814bc6b889ed7b2a5351a5a79e5df2944baf; prior full inventory reconciliation inherited. Live director and synthesis result 6c7875a13418d1554c8df4c56ab28944eb3e3d18 read. Both exchange contracts read (Engineering eaf1be031132cb9d6ad320241d628cbac6862ac9; Research d160e3cb330d8f7614145191e570a7ea91823caf), pinned Research method:fbbc66dd5ff2afe024b97c72da2ef6c183a5e3f2e6d9a9c974794d1271a93c3d at e6ac0f56febcddb143805ed4ab511dfbd7abb486 blob 2424d557556bd406cb8d2e29fa43a9d9603b4acc: directional contract attribution, not economics validation.
+
+## Execution
+Pinned sixth planner e4c1c87aee55e7242cf7fb680eba2c90d303ca73, blob ade15c57009edd224c2dd3384f2e421fab2254ed; two guarded replacements (matrix guard, default input filename), exact N64 matrix 151dd463e938f2a272a598d5d9e5632d03a1fb80 blob c884d667abefd87e82675bcf53ff2c2df29bcb33. Invoked exact experiment function once in JS isolate, not CLI. Replay: node n64-first-schedule-planner.cjs N64-FIRST-SCHEDULE-MATRIX.json. Source 6deb569a9b5bae905825adfdd34aba37f20f6ddc blob bdf7bc2956fca7ec885708c2ca8fbc1aa711253a; result 350807f9433029b6a63fbcbc66cedb8ae719317d blob d7582d5514591ddb51e5bddcba8f90facd798d2d; both read back byte-for-byte. 324 trajectory evaluations, 4/4 DP and enumeration agreement; no mismatch. Full disaggregated costs, every route and ties in ledger.
+
+| Tariff | Contract | Optimum | Cost | Best fixed | Best nonconstant | Preparation + DP | Net advantage over best fixed after DP |
+|---|---|---|---:|---:|---:|---:|---:|
+| units | full | prefix → prefix → prefix → direct | 171190 | 171427 | 171190 | 440 | -203 |
+| units | service | fenwick → fenwick → fenwick → fenwick | 9957 | 9957 | 11507 | 398 | -398 |
+| width | full | prefix → prefix → prefix → prefix | 8283948 | 8283948 | 8309619 | 9871 | -9871 |
+| width | service | fenwick → fenwick → fenwick → fenwick | 973750 | 973750 | 1069582 | 6788 | -6788 |
+
+## Changed belief, contrary evidence, next check
+units: gross advantage 237, net after measured preparation and DP -203; optimal route prefix/prefix/prefix/direct. width: gross advantage 0, net after measured preparation and DP -9871; optimal route prefix/prefix/prefix/prefix. These are conditional on known matrix and frozen phase boundaries, not prospective performance. SPAN transfer lead: retain vector-valued stability bounds and explicitly include verification and price acquisition; classical metrical task systems (Borodin, Linial, Saks, https://www.cs.huji.ac.il/~nati/PAPERS/bls_online.pdf) assume metric transitions, not established here. No new certificate or imported guarantee. Next: unchanged N64 causal policy, with separate preflight and charge. Preserve N16 results, N64 rejection-control debt, original rational/dense/N256 debt.
+
+## Resources
+Precharge 200000 named planner operations against remaining 8082233; actual 13937, width 419932, largest metered integer 24 bits. Cumulative 1931704/10000000, remaining 8068296. Matrix acquisition charged separately in preceding checkpoint, not included in policy route or planner cost. Enumeration validation charged to investigation, not to DP policy. No actual switched-trajectory replay, comprehensive native overhead, physical performance or independent review. No paid compute, schedule/control changes or direct canonical edits.
