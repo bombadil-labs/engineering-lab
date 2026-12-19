@@ -12141,6 +12141,16 @@
       "task_id": "WEAVE-coordinate-contract-reconciliation",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-19T03:30:01.575304Z",
+      "id": "V2-checkpoint-GLASS-orientation-r562-20261219",
+      "revision": 563,
+      "source_commit": "eddfc2c955b979c1d7c27577420cbc054ac70559",
+      "source_path": "ops/commands/V2-checkpoint-GLASS-orientation-r562-20261219.json",
+      "task_id": "review:GLASS-structured-image-inverse",
+      "type": "checkpoint",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -23476,6 +23486,39 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-checkpoint-GLASS-orientation-r562-20261219": {
+      "command_blob": "2b57c5fa22607f868006b333fb27cd91b0f23311",
+      "fingerprint": "ae77d4ce04978ee10c24bb250784db731e7501b94c03b4d4f5bc07a92f774149",
+      "id": "V2-checkpoint-GLASS-orientation-r562-20261219",
+      "recorded_at": "2026-12-19T03:30:01.575304Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-GLASS-r555-20261219-6e21e6f5",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/RECONSTRUCTION.md",
+              "commit": "b26268c072548ce00ad4c7d1a372024b0e2a2ffb"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/ORIENTATION-AUDIT.md",
+              "commit": "51bb1e53d48431ca38ea876f01ab50c671fc6960"
+            }
+          ],
+          "claimed_at": "2026-12-19T02:31:30.516425Z",
+          "expires_at": "2026-12-19T05:00:01.575304Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T03:30:01.575304Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-structured-image-inverse"
+      },
+      "revision": 563,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "eddfc2c955b979c1d7c27577420cbc054ac70559",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-checkpoint-GRAFT-r332-20261216": {
       "command_blob": "e7f6a87d08ed59a57f842b129235299dc0377b94",
       "fingerprint": "456eb324ae93a5ef91049f3752b2331ee7c4145fda524459fa2977ee6cb24ba1",
@@ -26086,7 +26129,7 @@
       "worker": "V3"
     }
   },
-  "revision": 562,
+  "revision": 563,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -44703,12 +44746,16 @@
           {
             "checkpoint_path": "ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/RECONSTRUCTION.md",
             "commit": "b26268c072548ce00ad4c7d1a372024b0e2a2ffb"
+          },
+          {
+            "checkpoint_path": "ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/ORIENTATION-AUDIT.md",
+            "commit": "51bb1e53d48431ca38ea876f01ab50c671fc6960"
           }
         ],
         "claimed_at": "2026-12-19T02:31:30.516425Z",
-        "expires_at": "2026-12-19T04:08:35.006568Z",
+        "expires_at": "2026-12-19T05:00:01.575304Z",
         "generation": 1,
-        "progress_at": "2026-12-19T02:38:35.006568Z",
+        "progress_at": "2026-12-19T03:30:01.575304Z",
         "worker": "V2"
       },
       "program": "glass",
@@ -44771,5 +44818,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T03:24:52.652500Z"
+  "updated_at": "2026-12-19T03:30:01.575304Z"
 }
