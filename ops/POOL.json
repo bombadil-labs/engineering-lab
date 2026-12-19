@@ -12636,6 +12636,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T16:33:03.111115Z",
+      "id": "E2-checkpoint-GLASS-sampled-liveness-r599-20261219",
+      "revision": 600,
+      "source_commit": "6935fe84b09c3d9729908e7c3aefd6cd7cf8ed64",
+      "source_path": "ops/commands/E2-checkpoint-GLASS-sampled-liveness-r599-20261219.json",
+      "task_id": "GLASS-structural-image-certificate",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -18552,6 +18562,63 @@
       "revision": 539,
       "schema": "engineering-receipt-v1",
       "source_commit": "a33434dcdff979834701b684d8527b0a5c9d27b9",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-GLASS-sampled-liveness-r599-20261219": {
+      "command_blob": "af96ca85b1be264afe20f724dbaa0598e5fd92e8",
+      "fingerprint": "ab98577a78b486bac71b1a1cea8fe47c685d9938737283b57cc80d477163f909",
+      "id": "E2-checkpoint-GLASS-sampled-liveness-r599-20261219",
+      "recorded_at": "2026-12-19T16:33:03.111115Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-GLASS-certificate-r579-20261219",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-PREFLIGHT-CHECKPOINT.md",
+              "commit": "6fc4c4e79f8fa1075e5cdf03426adb55e5d78678"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-MATCHED-PREFIX-CHECKPOINT.md",
+              "commit": "0cbed12e8856ee6f11dc97c004ab8e8dadcf09a5"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SHARED-ELIMINATION-CHECKPOINT.md",
+              "commit": "3901e0d6df7e99a6e1fb96ab81c55f90590c83ff"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-IDENTITY-REUSE-CHECKPOINT.md",
+              "commit": "20c61096e60f0b478484479077a5d03044802e93"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH1-CHECKPOINT.md",
+              "commit": "5430ffd841a647e740ab61c43956ccbf65b2ff70"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH2-CHECKPOINT.md",
+              "commit": "ade544685219172ae4f8c3d1c2cb11ccef6eae6a"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
+              "commit": "b5f9d7ec874c6fe5306d2d6fd8d7f535a14eb356"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md",
+              "commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb"
+            }
+          ],
+          "claimed_at": "2026-12-19T09:26:37.650690Z",
+          "expires_at": "2026-12-19T18:03:03.111115Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T16:33:03.111115Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "GLASS-structural-image-certificate"
+      },
+      "revision": 600,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6935fe84b09c3d9729908e7c3aefd6cd7cf8ed64",
       "status": "accepted",
       "worker": "E2"
     },
@@ -28844,7 +28911,7 @@
       "worker": "V3"
     }
   },
-  "revision": 599,
+  "revision": 600,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -47985,12 +48052,16 @@
           {
             "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
             "commit": "b5f9d7ec874c6fe5306d2d6fd8d7f535a14eb356"
+          },
+          {
+            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md",
+            "commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb"
           }
         ],
         "claimed_at": "2026-12-19T09:26:37.650690Z",
-        "expires_at": "2026-12-19T16:56:58.499983Z",
+        "expires_at": "2026-12-19T18:03:03.111115Z",
         "generation": 1,
-        "progress_at": "2026-12-19T15:26:58.499983Z",
+        "progress_at": "2026-12-19T16:33:03.111115Z",
         "worker": "E2"
       },
       "program": "glass",
@@ -48041,5 +48112,5 @@
       "target_task": "review:WEAVE-coordinate-contract-reconciliation"
     }
   ],
-  "updated_at": "2026-12-19T16:15:53.279685Z"
+  "updated_at": "2026-12-19T16:33:03.111115Z"
 }
