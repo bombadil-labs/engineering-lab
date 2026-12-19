@@ -6385,5 +6385,81 @@
     "source_commit": "1da1a9687b9e3b9a91ada1c800f3599cd5a2032d",
     "source_task": "synthesis:review:REED-magnitude-width-frontier",
     "substrate": "Full binary shift; reciprocal nearest-neighbor, no bias/self/hidden state, unit margin"
+  },
+  {
+    "demonstrations": [
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-SPLIT-SUFFIX-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MIXED-SUFFIX-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-TRIPLE-FOURTH-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-GUARD-FAULT-CHECKPOINT.md",
+      "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-STORAGE-LIVENESS-CHECKPOINT.md"
+    ],
+    "dependencies": [
+      "Identified field/cover",
+      "Base descent",
+      "Coprime shift for unique inverse",
+      "Monic separable f",
+      "Exact forward image check",
+      "Nonzero orientation denominator"
+    ],
+    "desired_capability": "Construct a certified root-free inverse of identified orientation-sensitive chart, with cheap exact applicability and explicit transport",
+    "evidence_status": "reported",
+    "failure_modes": [
+      "Singularity with orientation retained",
+      "Full-rank nonseparable reconstructed f",
+      "Invalid or unidentified cover",
+      "Ambiguous abstract isomorphism without orientation selector",
+      "Common validator and arithmetic errors",
+      "Compactness without byte savings"
+    ],
+    "id": "GLASS-structured-image-inverse",
+    "limitations": "Author-run finite comparison, shared validator, varying external oracle depth and sampled liveness; no novelty or universal cost claim.",
+    "observation_control": "28 frozen source polynomials, 53 distinct chart/sign tests; 19 mutation/typing checks and 13 transport checks; matched residual and shared validation; external frozen comparisons as recorded; fault and codec controls",
+    "obstacles": [
+      "Independent scoped review",
+      "Full allocation trace",
+      "Acquisition economics",
+      "Parent omitted fields and source types",
+      "Process-level interruption persistence"
+    ],
+    "operations": [
+      "Type and descent",
+      "Polynomial GCD rank certificate",
+      "Bezout inversion",
+      "Recurrence reconstruction",
+      "Residual and forward image certification",
+      "Signed cover transport",
+      "Typed encoding"
+    ],
+    "performance": "Successful equal-validation service 1448464 vs 987998 named operations; singular refusal 508746 vs 13701. On 3 selected singular controls guard-only 1357 vs dense 61861 vs structured 2007. Fixed-schema 4/5 bytes equal; sampled live arrays 2760 vs 250, not true peak.",
+    "precision_resources": "Exact finite-field algebra; 4,929,691/10M named operations; bounded serialized payload; no timing, complete bit cost or heap measure.",
+    "representations": [
+      "Dense 36x36 Sylvester linear operator",
+      "Companion quotient polynomial and recurrence",
+      "GCD-only applicability certificate",
+      "Identified quadratic cover and signed transport",
+      "Direct coefficient+orientation storage (separate service)"
+    ],
+    "research_method_refs": [
+      {
+        "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+        "path": "lab/factory/knowledge/METHODS.json",
+        "relationship": "Implementation comparison for structured image inversion and identified orientation transport; price applicability, construction and certification separately.",
+        "repository": "bombadil-labs/research-lab",
+        "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+      }
+    ],
+    "retry_conditions": [
+      "Independent review first; if upheld, separately admit a matched certificate optimization or independently reconstruct disputed claims; no automatic continuation"
+    ],
+    "review_verdict": null,
+    "source_commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
+    "source_task": "GLASS-structured-image-inverse",
+    "substrate": "F11 sextic chart with identified base or quadratic cover"
   }
 ]
