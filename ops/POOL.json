@@ -12436,6 +12436,16 @@
       "task_id": "review:WEAVE-coordinate-contract-reconciliation",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-19T09:26:37.650690Z",
+      "id": "E2-claim-GLASS-certificate-r579-20261219",
+      "revision": 580,
+      "source_commit": "5c6b02b77b3b8a6e6392b500a5435566341c5ac6",
+      "source_path": "ops/commands/E2-claim-GLASS-certificate-r579-20261219.json",
+      "task_id": "GLASS-structural-image-certificate",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -18887,6 +18897,29 @@
       "revision": 257,
       "schema": "engineering-receipt-v1",
       "source_commit": "e4f4eb4bd80c21809180613ec3fd672c6f56ceea",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-GLASS-certificate-r579-20261219": {
+      "command_blob": "c491fea613c2f837904aaf3980859061e6505fe4",
+      "fingerprint": "6509bf11266910a965e0f9beb25d96665a0dfabe8931c8577d7c5721c2678bca",
+      "id": "E2-claim-GLASS-certificate-r579-20261219",
+      "recorded_at": "2026-12-19T09:26:37.650690Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-GLASS-certificate-r579-20261219",
+          "claimed_at": "2026-12-19T09:26:37.650690Z",
+          "expires_at": "2026-12-19T10:56:37.650690Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T09:26:37.650690Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "GLASS-structural-image-certificate"
+      },
+      "revision": 580,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5c6b02b77b3b8a6e6392b500a5435566341c5ac6",
       "status": "accepted",
       "worker": "E2"
     },
@@ -27287,7 +27320,7 @@
       "worker": "V3"
     }
   },
-  "revision": 579,
+  "revision": 580,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -46321,15 +46354,22 @@
         "W3"
       ],
       "created_at": "2026-12-19T08:48:58.723685Z",
-      "generation": 0,
+      "generation": 1,
       "id": "GLASS-structural-image-certificate",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-GLASS-certificate-r579-20261219",
+        "claimed_at": "2026-12-19T09:26:37.650690Z",
+        "expires_at": "2026-12-19T10:56:37.650690Z",
+        "generation": 1,
+        "progress_at": "2026-12-19T09:26:37.650690Z",
+        "worker": "E2"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Use exact pinned synthesis, E2 author e887f7d10bb6a7369ceade9584e50ce7291301d8 and V2 narrowed review c411eddf8a3bbbd9c5e1354a564b8978a8aae226. Freeze same five ledgers, 53 chart/sign cases, 19 mutation/typing and 13 identified transport controls. First a discriminating prefix: split, mixed, triple quadratic, nonseparable full-rank, conjugate transport, singular and noncyclic candidate, deliberately bad residual and commuting diagonal perturbation in synthetic separable basis. Compare A existing coefficient-native derivative makeL and full forward certificate vs B exact Sylvester residual, separable f, ordered P=[e,Be,...,B^5e], trace(B^k T)=0 k=0..5, trace(B T^(2j))=b_j, chart g and parity, coefficient-basis transported M and Gram/Pfaffian/discriminant, signed identified cover and exact p roundtrip. Verify candidate equivalence or identify precise obstacle before expanding. Charge same candidate construction, f recovery, residual, basis, certification and transport boundary via fresh common meter; distinguish named operation categories and logical liveness. No root oracle input, hidden witness, omitted parent cases or weaker validator. Root oracle only comparator. V1 sole potential independent reviewer; actual overlap and aliases must be checked; V2/V3 inherited exclusions. No paid compute.",
-      "status": "ready",
+      "status": "running",
       "stop": "First unexplained mismatch, failure of equivalence proof, cap 5,000,000 named operations or 128 MiB serialized local bound; retain precise partial charges and next test. No arbitrary-image completeness, singular nonlinear reconstruction, new parent population, external compute or paid services.",
       "success": "Replayable matched exact predicate and output comparison on frozen prefix then remaining cases if consistent within bounds, with charge categories and countercontrols; cheaper, equal or costlier certificate all informative. Preserve exact discrepancy or obstruction if any.",
       "target_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
@@ -46339,5 +46379,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T09:20:30.275276Z"
+  "updated_at": "2026-12-19T09:26:37.650690Z"
 }
