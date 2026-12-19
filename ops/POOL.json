@@ -6644,6 +6644,77 @@
       "source_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
       "source_task": "synthesis:review:GLASS-structured-image-inverse",
       "substrate": "F11 separable sextic chart and identified quadratic cover"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-PREFLIGHT-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-MATCHED-PREFIX-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SHARED-ELIMINATION-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-IDENTITY-REUSE-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH1-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH2-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md"
+      ],
+      "dependencies": [
+        "Full-rank shifted spectral guard",
+        "Separable f",
+        "Verified cyclic coordinate transport",
+        "Exact residual and moments",
+        "Signed identified cover"
+      ],
+      "desired_capability": "Certify orientation-sensitive chart image membership via exact identified evidence reuse rather than rebuild every forward intermediate.",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Incorrect coordinate/cover map",
+        "Nonseparable recovered f",
+        "Singular guard",
+        "Missing cyclic identification",
+        "Shared implementation fault",
+        "Extra elimination payload"
+      ],
+      "id": "GLASS-structural-image-certificate",
+      "limitations": "Exact F11 sextic, full-rank guarded and identified-cover contract only. No arbitrary or singular image completeness, new parent population, universal cost, physical time, memory, bit complexity or money claims. Four historical native-only refusals are accepted under a broader identified-cover contract, not bugs. Synthetic partial-predicate controls do not establish irredundancy under the full contract. Shared arithmetic and candidate construction can share faults. No standalone Node CLI replay, complete last-use/temporary accounting, or independent verdict. Consolidates accepted author reports rather than new execution or independent audit. V1 sole potential reviewer, actual eligibility to be verified by reviewer; retain all exclusions.",
+      "observation_control": "53 original chart/sign inputs and 24 deduplicated mutation/transport inputs covering 19+13 labels; four synthetic partial-predicate controls; matched outputs and charge categories; four sampled replays.",
+      "obstacles": [
+        "Independent scoped review",
+        "Standalone CLI replay",
+        "Complete liveness instrumentation",
+        "Cheap rejection versus positive certificate tradeoff"
+      ],
+      "operations": [
+        "Sylvester residual and shifted spectral guard",
+        "Separability and six trace moments",
+        "Shared elimination",
+        "BP=PD and PM=TP",
+        "Transport moments/determinants",
+        "Pfaffian and signed roundtrip"
+      ],
+      "performance": "46 success-only validation A 1029954 B3 801881; full A 1421838 B3 1193765. Nonseparable validation A 397/428 B3 5505 each; shared guard refusals equal. Selected slots A132 B3 207, not true peak.",
+      "precision_resources": "Exact finite arithmetic; 4,135,519 named ops of 5M; 128 MiB serialized bound; no timing or heap measurement.",
+      "representations": [
+        "Coefficient-native makeL(f)D",
+        "Companion chart B,T,e,phi",
+        "Ordered cyclic basis P",
+        "Identified quadratic cover with signed map"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact spectral guard, cyclic identification and orientation; transport checked evidence rather than reconstruct it; separate acceptance/refusal and residency costs.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review first; separately admit hybrid rejection screen plus evidence reuse and whole-path liveness if warranted."
+      ],
+      "review_verdict": null,
+      "source_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+      "source_task": "GLASS-structural-image-certificate",
+      "substrate": "Exact F11 sextics and identified base/quadratic cover"
     }
   ],
   "events": [
@@ -12656,6 +12727,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T17:32:20.132461Z",
+      "id": "E2-complete-GLASS-certificate-r601-20261219",
+      "revision": 602,
+      "source_commit": "1151973cd73d83c990de3c84735230277f1c4469",
+      "source_path": "ops/commands/E2-complete-GLASS-certificate-r601-20261219.json",
+      "task_id": "GLASS-structural-image-certificate",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -21411,6 +21492,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-GLASS-certificate-r601-20261219": {
+      "command_blob": "5722e9d15a441fc697dfb692bdaa64d4dc8acd21",
+      "fingerprint": "685abd34db7a16a6d1a98fa5d4e42fc0fe2915e978147bcf04cacaee5291a0ca",
+      "id": "E2-complete-GLASS-certificate-r601-20261219",
+      "recorded_at": "2026-12-19T17:32:20.132461Z",
+      "response": {
+        "result_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+        "status": "completed",
+        "task_id": "GLASS-structural-image-certificate"
+      },
+      "revision": 602,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1151973cd73d83c990de3c84735230277f1c4469",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-GLASS-inverse-r554-20261219": {
       "command_blob": "b398405397ee4bf767b6a108d9562c29c32a477e",
       "fingerprint": "a38dcac133c6c75903ce3e9c1a1d535ae7bc5bca413e99054d079813be03fc93",
@@ -29062,7 +29159,7 @@
       "worker": "V3"
     }
   },
-  "revision": 601,
+  "revision": 602,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -48161,8 +48258,54 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-GLASS-certificate-r579-20261219",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-PREFLIGHT-CHECKPOINT.md",
+              "commit": "6fc4c4e79f8fa1075e5cdf03426adb55e5d78678"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-MATCHED-PREFIX-CHECKPOINT.md",
+              "commit": "0cbed12e8856ee6f11dc97c004ab8e8dadcf09a5"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SHARED-ELIMINATION-CHECKPOINT.md",
+              "commit": "3901e0d6df7e99a6e1fb96ab81c55f90590c83ff"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-IDENTITY-REUSE-CHECKPOINT.md",
+              "commit": "20c61096e60f0b478484479077a5d03044802e93"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH1-CHECKPOINT.md",
+              "commit": "5430ffd841a647e740ab61c43956ccbf65b2ff70"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH2-CHECKPOINT.md",
+              "commit": "ade544685219172ae4f8c3d1c2cb11ccef6eae6a"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
+              "commit": "b5f9d7ec874c6fe5306d2d6fd8d7f535a14eb356"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md",
+              "commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb"
+            }
+          ],
+          "claimed_at": "2026-12-19T09:26:37.650690Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-19T17:32:20.132461Z",
+          "expires_at": "2026-12-19T18:03:03.111115Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T16:33:03.111115Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-19T17:32:20.132461Z",
       "contributors": [
         "E1",
         "E2",
@@ -48177,53 +48320,103 @@
       "generation": 1,
       "id": "GLASS-structural-image-certificate",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-GLASS-certificate-r579-20261219",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-PREFLIGHT-CHECKPOINT.md",
-            "commit": "6fc4c4e79f8fa1075e5cdf03426adb55e5d78678"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-MATCHED-PREFIX-CHECKPOINT.md",
-            "commit": "0cbed12e8856ee6f11dc97c004ab8e8dadcf09a5"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SHARED-ELIMINATION-CHECKPOINT.md",
-            "commit": "3901e0d6df7e99a6e1fb96ab81c55f90590c83ff"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-IDENTITY-REUSE-CHECKPOINT.md",
-            "commit": "20c61096e60f0b478484479077a5d03044802e93"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH1-CHECKPOINT.md",
-            "commit": "5430ffd841a647e740ab61c43956ccbf65b2ff70"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH2-CHECKPOINT.md",
-            "commit": "ade544685219172ae4f8c3d1c2cb11ccef6eae6a"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
-            "commit": "b5f9d7ec874c6fe5306d2d6fd8d7f535a14eb356"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md",
-            "commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb"
-          }
-        ],
-        "claimed_at": "2026-12-19T09:26:37.650690Z",
-        "expires_at": "2026-12-19T18:03:03.111115Z",
-        "generation": 1,
-        "progress_at": "2026-12-19T16:33:03.111115Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-19T17:32:20.132461Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-PREFLIGHT-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-MATCHED-PREFIX-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SHARED-ELIMINATION-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-IDENTITY-REUSE-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH1-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-BATCH2-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-FROZEN-CONTROLS-CHECKPOINT.md",
+              "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md"
+            ],
+            "dependencies": [
+              "Full-rank shifted spectral guard",
+              "Separable f",
+              "Verified cyclic coordinate transport",
+              "Exact residual and moments",
+              "Signed identified cover"
+            ],
+            "desired_capability": "Certify orientation-sensitive chart image membership via exact identified evidence reuse rather than rebuild every forward intermediate.",
+            "failure_modes": [
+              "Incorrect coordinate/cover map",
+              "Nonseparable recovered f",
+              "Singular guard",
+              "Missing cyclic identification",
+              "Shared implementation fault",
+              "Extra elimination payload"
+            ],
+            "id": "GLASS-structural-image-certificate",
+            "limitations": "Exact F11 sextic, full-rank guarded and identified-cover contract only. No arbitrary or singular image completeness, new parent population, universal cost, physical time, memory, bit complexity or money claims. Four historical native-only refusals are accepted under a broader identified-cover contract, not bugs. Synthetic partial-predicate controls do not establish irredundancy under the full contract. Shared arithmetic and candidate construction can share faults. No standalone Node CLI replay, complete last-use/temporary accounting, or independent verdict. Consolidates accepted author reports rather than new execution or independent audit. V1 sole potential reviewer, actual eligibility to be verified by reviewer; retain all exclusions.",
+            "observation_control": "53 original chart/sign inputs and 24 deduplicated mutation/transport inputs covering 19+13 labels; four synthetic partial-predicate controls; matched outputs and charge categories; four sampled replays.",
+            "obstacles": [
+              "Independent scoped review",
+              "Standalone CLI replay",
+              "Complete liveness instrumentation",
+              "Cheap rejection versus positive certificate tradeoff"
+            ],
+            "operations": [
+              "Sylvester residual and shifted spectral guard",
+              "Separability and six trace moments",
+              "Shared elimination",
+              "BP=PD and PM=TP",
+              "Transport moments/determinants",
+              "Pfaffian and signed roundtrip"
+            ],
+            "performance": "46 success-only validation A 1029954 B3 801881; full A 1421838 B3 1193765. Nonseparable validation A 397/428 B3 5505 each; shared guard refusals equal. Selected slots A132 B3 207, not true peak.",
+            "precision_resources": "Exact finite arithmetic; 4,135,519 named ops of 5M; 128 MiB serialized bound; no timing or heap measurement.",
+            "representations": [
+              "Coefficient-native makeL(f)D",
+              "Companion chart B,T,e,phi",
+              "Ordered cyclic basis P",
+              "Identified quadratic cover with signed map"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact spectral guard, cyclic identification and orientation; transport checked evidence rather than reconstruct it; separate acceptance/refusal and residency costs.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review first; separately admit hybrid rejection screen plus evidence reuse and whole-path liveness if warranted."
+            ],
+            "substrate": "Exact F11 sextics and identified base/quadratic cover"
+          }
+        ],
+        "category": "continuation",
+        "commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Exact F11 sextic, full-rank guarded and identified-cover contract only. No arbitrary or singular image completeness, new parent population, universal cost, physical time, memory, bit complexity or money claims. Four historical native-only refusals are accepted under a broader identified-cover contract, not bugs. Synthetic partial-predicate controls do not establish irredundancy under the full contract. Shared arithmetic and candidate construction can share faults. No standalone Node CLI replay, complete last-use/temporary accounting, or independent verdict. Consolidates accepted author reports rather than new execution or independent audit. V1 sole potential reviewer, actual eligibility to be verified by reviewer; retain all exclusions.",
+        "outcome": "bounded-author-comparison-complete",
+        "report_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md",
+        "result_path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/RESULT.json",
+        "retry_condition": "",
+        "summary": "Matched A/B3 finite author evidence on 77 distinct chart/control inputs (53 original chart/sign and 24 deduplicated mutation/transport inputs, representing all 19+13 control labels); 46 successful signed conversions, 24 guard refusals, 5 typed input rejections and 2 full-rank nonseparable rejections. No unexplained mismatch in accepted checkpoint reports. Success-only validation 1,029,954 vs 801,881 named operations (22.14% saving), full service 1,421,838 vs 1,193,765 (16.04%). Nonseparable validation costs 397/428 vs 5,505 each. Candidate acceptance equivalence proof uses spectral guard, cyclic identification, Vandermonde trace constraints and verified similarities. Selected payload samples 132 vs 207 slots are not full peak liveness.",
+        "worker": "E2"
+      },
       "scope": "Use exact pinned synthesis, E2 author e887f7d10bb6a7369ceade9584e50ce7291301d8 and V2 narrowed review c411eddf8a3bbbd9c5e1354a564b8978a8aae226. Freeze same five ledgers, 53 chart/sign cases, 19 mutation/typing and 13 identified transport controls. First a discriminating prefix: split, mixed, triple quadratic, nonseparable full-rank, conjugate transport, singular and noncyclic candidate, deliberately bad residual and commuting diagonal perturbation in synthetic separable basis. Compare A existing coefficient-native derivative makeL and full forward certificate vs B exact Sylvester residual, separable f, ordered P=[e,Be,...,B^5e], trace(B^k T)=0 k=0..5, trace(B T^(2j))=b_j, chart g and parity, coefficient-basis transported M and Gram/Pfaffian/discriminant, signed identified cover and exact p roundtrip. Verify candidate equivalence or identify precise obstacle before expanding. Charge same candidate construction, f recovery, residual, basis, certification and transport boundary via fresh common meter; distinguish named operation categories and logical liveness. No root oracle input, hidden witness, omitted parent cases or weaker validator. Root oracle only comparator. V1 sole potential independent reviewer; actual overlap and aliases must be checked; V2/V3 inherited exclusions. No paid compute.",
-      "status": "running",
+      "status": "completed",
       "stop": "First unexplained mismatch, failure of equivalence proof, cap 5,000,000 named operations or 128 MiB serialized local bound; retain precise partial charges and next test. No arbitrary-image completeness, singular nonlinear reconstruction, new parent population, external compute or paid services.",
       "success": "Replayable matched exact predicate and output comparison on frozen prefix then remaining cases if consistent within bounds, with charge categories and countercontrols; cheaper, equal or costlier certificate all informative. Preserve exact discrepancy or obstruction if any.",
       "target_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
@@ -48265,7 +48458,40 @@
         "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/RESULT.json"
       ],
       "target_task": "review:WEAVE-coordinate-contract-reconciliation"
+    },
+    {
+      "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-19T17:32:20.132461Z",
+      "generation": 0,
+      "id": "review:GLASS-structural-image-certificate",
+      "kind": "review",
+      "owner": null,
+      "program": "glass",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+      "target_paths": [
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md",
+        "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/RESULT.json"
+      ],
+      "target_task": "GLASS-structural-image-certificate"
     }
   ],
-  "updated_at": "2026-12-19T17:11:12.717578Z"
+  "updated_at": "2026-12-19T17:32:20.132461Z"
 }
