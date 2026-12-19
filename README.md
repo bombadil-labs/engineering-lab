@@ -1,3 +1,5 @@
+<img align="right" width="84" height="84" src="assets/lab-seal.svg" alt="">
+
 # Bombadil Engineering Lab
 
 **What can we build now that we couldn't build yesterday?**
