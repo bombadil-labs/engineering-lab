@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T09:20:36.109298Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 579
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a00d177f7edbb77fe9aa1170b63441a708761bdc/ops/POOL.json)
+Observed: 2026-12-19T09:26:43.231294Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 580
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8f1a8f13ed1a408be9d0b00ca326dcf4c44009a9/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-19T09:20:36.109298Z · trusted main a2b000f52de7c677c6c9720e6f
 | review:ANCHOR-stationary-retraction | ready / 59h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAMP-capability-switching | running / 27h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | review:WEAVE-coordinate-contract-reconciliation | running / 0h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| GLASS-structural-image-certificate | ready / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Use exact pinned synthesis, E2 author e887f7d10bb6a7369ceade9584e50ce7291301d8 and V2 narrowed review c411eddf8a3bbbd9c5e1354a564b8978a8aae226. Freeze same five ledgers, 53 chart/sign cases, 19 mutation/typing and 13 identified transport controls. Fi |
+| GLASS-structural-image-certificate | running / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Use exact pinned synthesis, E2 author e887f7d10bb6a7369ceade9584e50ce7291301d8 and V2 narrowed review c411eddf8a3bbbd9c5e1354a564b8978a8aae226. Freeze same five ledgers, 53 chart/sign cases, 19 mutation/typing and 13 identified transport controls. Fi |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 190, 'complete': 177, 'propose': 26, 'recover': 10, 'checkpoint': 175, 'recover_complete': 1}.
+Accepted command counts: {'claim': 191, 'complete': 177, 'propose': 26, 'recover': 10, 'checkpoint': 175, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 28, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
