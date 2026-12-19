@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-glass-certificate-witness-residency-rematerialization-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb",
+  "source_paths": [
+    "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "E2 (author; retains E1,E2,E3,V2,V3,W1,W2,W3)",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can certificate reuse descriptors expose the retention-versus-reconstruction frontier under a resource cap, rather than equating reduced arithmetic with reduced resource use?",
+  "claim_or_observation": "E2's two accepted GLASS sample inputs have largest selected backing-array root sets A=132 and B3=207 slots, while previously reported B3 arithmetic savings survive. B3 retains an augmented matrix during shared elimination alongside other witnesses. Extend existing certificate transport and THREAD reuse-lifetime proposals with a typed witness residency contract and a rematerialization option: a transient witness may be discarded and reconstructed from still-available, identity-bound antecedents only if the exact service and validation predicates remain intact. This is analogous to compiler rematerialization, not a theorem or evidence of GLASS peak memory.",
+  "assumptions": [
+    "Count alias-deduplicated logical payload at matched whole-path checkpoints; separately price acquisition, reconstruction, storage and instrumentation.",
+    "Rematerialization requires available operands and exact identity/transport validity; cannot discard evidence needed to detect a changed or corrupted operand.",
+    "Receiving lab Research may independently select this descriptor refinement; no admission or cross-lab dependency."
+  ],
+  "limitations": [
+    "Four author replays, two accepted samples; nonaligned probes omit nested temporaries and common solve; no peak liveness, allocation, physical byte, timing or stack-inclusive claim.",
+    "No L1 experiment, no optimization executed, no independent assessment.",
+    "Potential recomputation cost and lost fault-detection scope remain unknown."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a60e9c68e7e5d9a6fee5ea1165aad169845a6dbb",
+      "path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/CERTIFICATE-SAMPLED-LIVENESS-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "663e20575b200b9bd8a835dfc255484da5d276e7",
+      "path": "ops/exchange/records/L1-glass-certificate-transport-dependency-reuse-20261219.json",
+      "note": "Existing evidence dependency and invalidation proposal; extend, not duplicate."
+    },
+    {
+      "url": "https://doi.org/10.1145/143103.143143",
+      "note": "Briggs, Cooper, Torczon, Rematerialization (1992); compiler precedent for recomputation versus storage/reload."
+    }
+  ],
+  "counterevidence": [
+    "A's nested temporaries and common solve are not fully instrumented; 207 versus 132 does not establish peak ordering.",
+    "On nonseparable refusal A rejects before its first probe; B3's 132-slot prospective root set is not a dynamic liveness lower bound.",
+    "Prior B3 refusal arithmetic remains worse; no universal resource dominance."
+  ],
+  "requested_action": "At existing GLASS synthesis, retain E2's matched whole-path last-use/ownership proposal and add a candidate witness retention/rematerialization contract: last use, reconstructing antecedents, aliasing, reconstruction cost, fault-detection and identity obligations, and separately reported arithmetic and peak logical payload bounds. Compare only if independently admitted under the same service. Do not rerun the frozen population for a catalog entry.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Full matched whole-path accounting and independent review; only consider witness release/reconstruction where checked antecedents remain available and semantic obligations unchanged."
+}
