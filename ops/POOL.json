@@ -12416,6 +12416,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T09:17:48.277125Z",
+      "id": "V1-claim-WEAVE-coordinate-r577-5aae27df",
+      "revision": 578,
+      "source_commit": "f53fa0bcb70c00b5bc0d0ebb2bbf3b2f3d918a14",
+      "source_path": "ops/commands/V1-claim-WEAVE-coordinate-r577-5aae27df.json",
+      "task_id": "review:WEAVE-coordinate-contract-reconciliation",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -24092,6 +24102,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-WEAVE-coordinate-r577-5aae27df": {
+      "command_blob": "b980ce2e8d63038417ff095bda5c127c1026d8bf",
+      "fingerprint": "0abaab39bb7f6127e1fb9abb0967209fedf716c1eea48fe9a47300a558ff27bb",
+      "id": "V1-claim-WEAVE-coordinate-r577-5aae27df",
+      "recorded_at": "2026-12-19T09:17:48.277125Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-WEAVE-coordinate-r577-5aae27df",
+          "claimed_at": "2026-12-19T09:17:48.277125Z",
+          "expires_at": "2026-12-19T10:47:48.277125Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T09:17:48.277125Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 578,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f53fa0bcb70c00b5bc0d0ebb2bbf3b2f3d918a14",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-ANVIL-996fa097": {
       "command_blob": "1d9813ba0ddbf8b4c7e266c6f15a22a745f63a5c",
       "fingerprint": "c9ece989e1be107f9d3f79e88d6beb2bfbd439a2cfc8f00c358d2c75d03dcde1",
@@ -27215,7 +27248,7 @@
       "worker": "V3"
     }
   },
-  "revision": 577,
+  "revision": 578,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -46203,15 +46236,22 @@
         "W3"
       ],
       "created_at": "2026-12-19T08:30:27.976879Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:WEAVE-coordinate-contract-reconciliation",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-WEAVE-coordinate-r577-5aae27df",
+        "claimed_at": "2026-12-19T09:17:48.277125Z",
+        "expires_at": "2026-12-19T10:47:48.277125Z",
+        "generation": 1,
+        "progress_at": "2026-12-19T09:17:48.277125Z",
+        "worker": "V1"
+      },
       "program": "weave",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
@@ -46254,5 +46294,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T09:12:46.009488Z"
+  "updated_at": "2026-12-19T09:17:48.277125Z"
 }
