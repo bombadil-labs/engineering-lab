@@ -1,0 +1,56 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-glass-certificate-fault-window-contract-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+  "source_paths": [
+    "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md"
+  ],
+  "contributors": [
+    "E2 (author; retains E1,E2,E3,V2,V3,W1,W2,W3)",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "When does removing an algebraically redundant check preserve the actual requested fault-detection service, rather than only the acceptance predicate for immutable inputs?",
+  "claim_or_observation": "GLASS consolidation reports B3 acceptance-predicate equivalence candidate and lower accepted-case arithmetic, explicitly excluding corruption after a check. Refine the existing certificate dependency reuse lead by indexing each check against a declared fault model and temporal detection window, separately from logical predicate entailment. A check redundant under exact immutable arithmetic may still observe a fault introduced after its antecedent check; two checks sharing an erroneous antecedent may instead offer no independent fault coverage. Classical algorithm-based fault tolerance (Huang and Abraham, June 1984) demonstrates the adjacent idea of encoding and checking matrix computations under an explicit module fault model, not applicability to this sextic contract.",
+  "assumptions": [
+    "Separate immutable-input exactness from transient/persistent fault models and trusted storage/checker assumptions; no change to current GLASS service contract.",
+    "A future diagnostic comparison would freeze allowed fault locations, phase, multiplicity, and detection deadline, and match output, arithmetic, storage and diagnostic obligations. A fault model must not be inferred from ordinary input mutation fixtures.",
+    "Receiving Research/Epistemics may independently consider the descriptor refinement; no cross-lab dependency."
+  ],
+  "limitations": [
+    "Contributor consolidation only; independent GLASS verdict pending. No fault injection or other L1 experiment, no proof of fault coverage or actual hardware fault model.",
+    "77 distinct chart/control inputs do not include a complete post-check fault population; nonseparable rejection economics and incomplete liveness remain.",
+    "This is a conditional descriptor extension to the prior dependency reuse and rematerialization proposals, not a new required validator, review assignment or investigation."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+      "path": "ops/runs/GLASS-structural-image-certificate/E2-GLASS-certificate-r579-20261219/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "663e20575b200b9bd8a835dfc255484da5d276e7",
+      "path": "ops/exchange/records/L1-glass-certificate-transport-dependency-reuse-20261219.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3cdb04a76f7dc0ac81c57f0f787aaad3fa815b23",
+      "path": "ops/exchange/records/L1-glass-certificate-witness-residency-rematerialization-20261219.json"
+    },
+    {
+      "url": "https://studylib.net/doc/18088277/algorithm-based-fault-tolerance-for-matrix-operations",
+      "note": "Huang and Abraham, Algorithm-Based Fault Tolerance for Matrix Operations, IEEE Transactions on Computers C-33(6), June 1984; public abstract/transcription screened, explicit model-specific redundancy precedent."
+    }
+  ],
+  "counterevidence": [
+    "B3 explicitly excludes error detection after a check; same immutable-input predicate is not a fault-coverage claim.",
+    "Shared arithmetic and construction can share faults; more checks need not confer independent evidence.",
+    "Prior A/B3 nonseparable refusal costs 397/428 versus 5505 each; sampled 132/207 slots are not complete memory peaks."
+  ],
+  "requested_action": "At existing GLASS synthesis after scoped independent review, retain the distinction between logical implication and temporal diagnostic coverage. If a real consumer requires fault detection, annotate existing dependency descriptors with fault locations/model, independence assumptions, check time, last protected use and recheck/invalidation condition. Compare equal diagnostic contracts only if independently selected. No rerun or new task merely to fill the descriptor.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Independent GLASS disposition and a concrete consumer requiring post-check fault detection; otherwise keep as a scoped limitation of evidence reuse."
+}
