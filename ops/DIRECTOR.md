@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T06:11:57.972624Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 569
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/09ce94f5ab7fbec8754bd3a622e682dbda3f7bb3/ops/POOL.json)
+Observed: 2026-12-19T06:25:39.664815Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 570
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b9384519b4573d6eda73607cc3d253bcb6147cbe/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 111h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 112h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 56h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAMP-capability-switching | running / 24h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
 | WEAVE-coordinate-contract-reconciliation | running / 3h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Use pinned synthesis and its ten exact author source/ledger pairs, review compare-ledgers.cjs and disaggregated evidence. Freeze explicit per-row n, vertex-index-to-bit convention, literal edge list and orientation, and source/ledger hash binding. Co |
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 2; late evidence: 0.
-Accepted command counts: {'claim': 188, 'complete': 175, 'propose': 26, 'recover': 10, 'checkpoint': 169, 'recover_complete': 1}.
+Accepted command counts: {'claim': 188, 'complete': 175, 'propose': 26, 'recover': 10, 'checkpoint': 170, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 28, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
