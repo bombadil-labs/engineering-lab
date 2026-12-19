@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-19T02:31:37.677690Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 556
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3d744ed859e8ae8b6b7635d7f2bfc21f44f3256a/ops/POOL.json)
+Observed: 2026-12-19T02:38:41.434717Z · trusted main a2b000f52de7c677c6c9720e6feb4eef4190f3e3 · canonical revision 557
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b91d2fc478c79ab3645f6a2886e4083c78e1e1b2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-19T02:31:37.677690Z · trusted main a2b000f52de7c677c6c9720e6f
 | review:TRANSFER-BABEL-unknown-gap | ready / 108h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 52h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAMP-capability-switching | running / 20h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Use exact parent 7a922d1da033c9d1d6e1675ecd6a6fc48118b332 and narrowed review 9890c1ce4cd95c906da193d8da96f7cd55db0c80. Freeze a new bounded consumer of the reviewed retarded ramp, not a rerun of omitted arms. R(X)=sum f(n) max(X/n-1,0), f integers o |
-| synthesis:review:WEAVE-energy-shell-rank | ready / 8h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:WEAVE-energy-shell-rank | ready / 9h | Compile local energy-preserving exchange capabilities for two replicas of finite binary higher-order interaction systems, with exact reversible proposal contracts and priced construction and exercise against geometric clustering and exhaustive masks; — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | review:GLASS-structured-image-inverse | running / 0h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -39,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 186, 'complete': 173, 'propose': 26, 'recover': 10, 'checkpoint': 160, 'recover_complete': 1}.
+Accepted command counts: {'claim': 186, 'complete': 173, 'propose': 26, 'recover': 10, 'checkpoint': 161, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 28, 'exploration': 20, 'obstacle': 11} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
