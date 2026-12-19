@@ -12496,6 +12496,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T11:14:46.809680Z",
+      "id": "V1-checkpoint-WEAVE-powers-c51f2d6a",
+      "revision": 586,
+      "source_commit": "3d39682f35e5727d691d1bc76ab9293aec00b17c",
+      "source_path": "ops/commands/V1-checkpoint-WEAVE-powers-c51f2d6a.json",
+      "task_id": "review:WEAVE-coordinate-contract-reconciliation",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -24021,6 +24031,43 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-checkpoint-WEAVE-powers-c51f2d6a": {
+      "command_blob": "9592a3a3a283e70f29071d0eb155574c9d6953ae",
+      "fingerprint": "a89348568a622e59443c8b3e3ed02070503fbd11164604944337ae044965ae81",
+      "id": "V1-checkpoint-WEAVE-powers-c51f2d6a",
+      "recorded_at": "2026-12-19T11:14:46.809680Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-WEAVE-coordinate-r577-5aae27df",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/RECONSTRUCTION.md",
+              "commit": "d30746e95f12b1fca05695ca01116e6ddfad7e60"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/LEDGER-PREFIX.md",
+              "commit": "36037e67042dc2a01a4b62816f6e3e09c3590509"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/POWERS-CONTROLS.md",
+              "commit": "685366cdad515a1b702838e6c79217b86e319eb2"
+            }
+          ],
+          "claimed_at": "2026-12-19T09:17:48.277125Z",
+          "expires_at": "2026-12-19T12:44:46.809680Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T11:14:46.809680Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 586,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3d39682f35e5727d691d1bc76ab9293aec00b17c",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-ANVIL-r211-20261215": {
       "command_blob": "fc2407c62ede4d3337e66a7af62668a351c1ea06",
       "fingerprint": "ed142714ef6d2754006d549a7bfbeb30e2ce7d1a372a8e183493020fa2d757f8",
@@ -27695,7 +27742,7 @@
       "worker": "V3"
     }
   },
-  "revision": 585,
+  "revision": 586,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -46704,12 +46751,16 @@
           {
             "checkpoint_path": "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/LEDGER-PREFIX.md",
             "commit": "36037e67042dc2a01a4b62816f6e3e09c3590509"
+          },
+          {
+            "checkpoint_path": "ops/runs/review:WEAVE-coordinate-contract-reconciliation/V1-WEAVE-coordinate-r577-5aae27df/POWERS-CONTROLS.md",
+            "commit": "685366cdad515a1b702838e6c79217b86e319eb2"
           }
         ],
         "claimed_at": "2026-12-19T09:17:48.277125Z",
-        "expires_at": "2026-12-19T11:48:28.234719Z",
+        "expires_at": "2026-12-19T12:44:46.809680Z",
         "generation": 1,
-        "progress_at": "2026-12-19T10:18:28.234719Z",
+        "progress_at": "2026-12-19T11:14:46.809680Z",
         "worker": "V1"
       },
       "program": "weave",
@@ -46776,5 +46827,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T11:11:51.504809Z"
+  "updated_at": "2026-12-19T11:14:46.809680Z"
 }
