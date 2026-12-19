@@ -1,0 +1,1371 @@
+{
+  "N": 16,
+  "scale": "720720",
+  "order": [
+    "E",
+    "E",
+    "E",
+    "E"
+  ],
+  "cap": 3000000,
+  "envelope": 1073296,
+  "counts": {
+    "preflight": 11,
+    "branch": 1385,
+    "gcd": 1208,
+    "compare": 9716,
+    "mod": 5185,
+    "div": 3606,
+    "mul": 7893,
+    "index-add": 4998,
+    "allocation": 43,
+    "index-write": 2445,
+    "add": 4365,
+    "sub": 1688,
+    "construction": 9,
+    "index-read": 5150,
+    "index-lowbit": 1225,
+    "dispatch": 592,
+    "index-sub": 745,
+    "event": 256,
+    "estimator-sub": 96,
+    "estimator-add": 96
+  },
+  "widths": {
+    "preflight": 460,
+    "branch": 0,
+    "gcd": 27154,
+    "compare": 89609,
+    "mod": 134451,
+    "div": 94638,
+    "mul": 155454,
+    "index-add": 42453,
+    "allocation": 215,
+    "index-write": 22529,
+    "add": 122936,
+    "sub": 39323,
+    "construction": 45,
+    "index-read": 50465,
+    "index-lowbit": 7921,
+    "dispatch": 0,
+    "index-sub": 6291,
+    "event": 2776,
+    "estimator-sub": 1810,
+    "estimator-add": 2427
+  },
+  "phases": {
+    "preflight": {
+      "units": 295,
+      "width": 3242
+    },
+    "policy-cold": {
+      "units": 172,
+      "width": 1034
+    },
+    "policy-verify": {
+      "units": 340,
+      "width": 1786
+    },
+    "estimator-build": {
+      "units": 706,
+      "width": 10034
+    },
+    "estimator-validation": {
+      "units": 2464,
+      "width": 35315
+    },
+    "event-generation": {
+      "units": 256,
+      "width": 2776
+    },
+    "policy-service": {
+      "units": 8766,
+      "width": 205311
+    },
+    "estimator-service": {
+      "units": 2990,
+      "width": 66086
+    },
+    "estimator-accumulate": {
+      "units": 192,
+      "width": 4237
+    },
+    "policy-oracle": {
+      "units": 26736,
+      "width": 369348
+    },
+    "policy-boundary-verify": {
+      "units": 5320,
+      "width": 71789
+    },
+    "estimator-quote": {
+      "units": 1314,
+      "width": 16401
+    },
+    "estimator-bound": {
+      "units": 276,
+      "width": 2508
+    },
+    "estimator-decision": {
+      "units": 9,
+      "width": 117
+    },
+    "policy-conversion": {
+      "units": 876,
+      "width": 10973
+    }
+  },
+  "total": 50712,
+  "totalWidth": 800957,
+  "maxBits": 28,
+  "result": [
+    {
+      "tariff": "units",
+      "history": [
+        {
+          "phase": 0,
+          "kind": "direct",
+          "excessBefore": 0,
+          "quote": null,
+          "switch": false,
+          "service": {
+            "units": 1248,
+            "width": 32062
+          },
+          "verification": {
+            "units": 3472,
+            "width": 47876
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 1570,
+            "width": 30481
+          },
+          "results": [
+            {
+              "t": 1,
+              "value": [
+                "3397861",
+                "60060"
+              ]
+            },
+            {
+              "t": 3,
+              "value": [
+                "1008117",
+                "14560"
+              ]
+            },
+            {
+              "t": 5,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 7,
+              "value": [
+                "121",
+                "12"
+              ]
+            },
+            {
+              "t": 9,
+              "value": [
+                "469",
+                "24"
+              ]
+            },
+            {
+              "t": 11,
+              "value": [
+                "1559",
+                "56"
+              ]
+            },
+            {
+              "t": 13,
+              "value": [
+                "11819",
+                "336"
+              ]
+            },
+            {
+              "t": 15,
+              "value": [
+                "430741",
+                "18480"
+              ]
+            },
+            {
+              "t": 17,
+              "value": [
+                "2214629",
+                "80080"
+              ]
+            },
+            {
+              "t": 19,
+              "value": [
+                "2996297",
+                "80080"
+              ]
+            },
+            {
+              "t": 21,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 23,
+              "value": [
+                "19",
+                "4"
+              ]
+            },
+            {
+              "t": 25,
+              "value": [
+                "81",
+                "8"
+              ]
+            },
+            {
+              "t": 27,
+              "value": [
+                "359",
+                "24"
+              ]
+            },
+            {
+              "t": 29,
+              "value": [
+                "6635",
+                "336"
+              ]
+            },
+            {
+              "t": 31,
+              "value": [
+                "851",
+                "80"
+              ]
+            }
+          ],
+          "excessAfter": 254,
+          "bytes": 121
+        },
+        {
+          "phase": 1,
+          "kind": "direct",
+          "excessBefore": 254,
+          "quote": {
+            "cost": {
+              "units": 438,
+              "width": 5428
+            },
+            "structuralUnits": "438",
+            "pastExcess": 254
+          },
+          "switch": false,
+          "service": {
+            "units": 1268,
+            "width": 31675
+          },
+          "verification": {
+            "units": 3582,
+            "width": 46174
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 2111,
+            "width": 36438
+          },
+          "results": [
+            {
+              "t": 33,
+              "value": [
+                "43355",
+                "3696"
+              ]
+            },
+            {
+              "t": 35,
+              "value": [
+                "4619767",
+                "240240"
+              ]
+            },
+            {
+              "t": 37,
+              "value": [
+                "329101",
+                "14560"
+              ]
+            },
+            {
+              "t": 39,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 41,
+              "value": [
+                "29",
+                "6"
+              ]
+            },
+            {
+              "t": 43,
+              "value": [
+                "23",
+                "3"
+              ]
+            },
+            {
+              "t": 45,
+              "value": [
+                "157",
+                "14"
+              ]
+            },
+            {
+              "t": 47,
+              "value": [
+                "177",
+                "28"
+              ]
+            },
+            {
+              "t": 49,
+              "value": [
+                "10761",
+                "1540"
+              ]
+            },
+            {
+              "t": 51,
+              "value": [
+                "62917",
+                "20020"
+              ]
+            },
+            {
+              "t": 53,
+              "value": [
+                "193993",
+                "60060"
+              ]
+            },
+            {
+              "t": 55,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 57,
+              "value": [
+                "7",
+                "2"
+              ]
+            },
+            {
+              "t": 59,
+              "value": [
+                "17",
+                "4"
+              ]
+            },
+            {
+              "t": 61,
+              "value": [
+                "67",
+                "12"
+              ]
+            },
+            {
+              "t": 63,
+              "value": [
+                "299",
+                "84"
+              ]
+            }
+          ],
+          "excessAfter": 520,
+          "bytes": 119
+        },
+        {
+          "phase": 2,
+          "kind": "fenwick",
+          "excessBefore": 520,
+          "quote": {
+            "cost": {
+              "units": 438,
+              "width": 5545
+            },
+            "structuralUnits": "438",
+            "pastExcess": 520
+          },
+          "switch": true,
+          "service": {
+            "units": 1010,
+            "width": 22181
+          },
+          "verification": {
+            "units": 4240,
+            "width": 57766
+          },
+          "conversion": {
+            "units": 438,
+            "width": 5545
+          },
+          "estimator": {
+            "units": 533,
+            "width": 6418
+          },
+          "results": [
+            {
+              "t": 65,
+              "value": [
+                "27",
+                "10"
+              ]
+            },
+            {
+              "t": 67,
+              "value": [
+                "-32",
+                "77"
+              ]
+            },
+            {
+              "t": 69,
+              "value": [
+                "-22629",
+                "20020"
+              ]
+            },
+            {
+              "t": 71,
+              "value": [
+                "15567",
+                "14560"
+              ]
+            },
+            {
+              "t": 73,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 75,
+              "value": [
+                "31",
+                "12"
+              ]
+            },
+            {
+              "t": 77,
+              "value": [
+                "103",
+                "24"
+              ]
+            },
+            {
+              "t": 79,
+              "value": [
+                "313",
+                "56"
+              ]
+            },
+            {
+              "t": 81,
+              "value": [
+                "1865",
+                "336"
+              ]
+            },
+            {
+              "t": 83,
+              "value": [
+                "29877",
+                "6160"
+              ]
+            },
+            {
+              "t": 85,
+              "value": [
+                "462879",
+                "80080"
+              ]
+            },
+            {
+              "t": 87,
+              "value": [
+                "1194533",
+                "240240"
+              ]
+            },
+            {
+              "t": 89,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 91,
+              "value": [
+                "13",
+                "4"
+              ]
+            },
+            {
+              "t": 93,
+              "value": [
+                "31",
+                "8"
+              ]
+            },
+            {
+              "t": 95,
+              "value": [
+                "229",
+                "24"
+              ]
+            }
+          ],
+          "excessAfter": 520,
+          "bytes": 279
+        },
+        {
+          "phase": 3,
+          "kind": "fenwick",
+          "excessBefore": 520,
+          "quote": null,
+          "switch": false,
+          "service": {
+            "units": 990,
+            "width": 21727
+          },
+          "verification": {
+            "units": 4312,
+            "width": 61389
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 0,
+            "width": 0
+          },
+          "results": [
+            {
+              "t": 97,
+              "value": [
+                "4297",
+                "336"
+              ]
+            },
+            {
+              "t": 99,
+              "value": [
+                "1181",
+                "80"
+              ]
+            },
+            {
+              "t": 101,
+              "value": [
+                "66917",
+                "3696"
+              ]
+            },
+            {
+              "t": 103,
+              "value": [
+                "696779",
+                "34320"
+              ]
+            },
+            {
+              "t": 105,
+              "value": [
+                "11901",
+                "1040"
+              ]
+            },
+            {
+              "t": 107,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 109,
+              "value": [
+                "10",
+                "3"
+              ]
+            },
+            {
+              "t": 111,
+              "value": [
+                "229",
+                "24"
+              ]
+            },
+            {
+              "t": 113,
+              "value": [
+                "733",
+                "56"
+              ]
+            },
+            {
+              "t": 115,
+              "value": [
+                "1343",
+                "84"
+              ]
+            },
+            {
+              "t": 117,
+              "value": [
+                "89263",
+                "4620"
+              ]
+            },
+            {
+              "t": 119,
+              "value": [
+                "222149",
+                "10010"
+              ]
+            },
+            {
+              "t": 121,
+              "value": [
+                "720443",
+                "40040"
+              ]
+            },
+            {
+              "t": 123,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 125,
+              "value": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": 127,
+              "value": [
+                "21",
+                "2"
+              ]
+            }
+          ],
+          "excessAfter": 520,
+          "bytes": 277
+        }
+      ],
+      "totals": {
+        "cold": {
+          "units": 86,
+          "width": 517
+        },
+        "service": {
+          "units": 4516,
+          "width": 107645
+        },
+        "conversion": {
+          "units": 438,
+          "width": 5545
+        },
+        "verify": {
+          "units": 15776,
+          "width": 214098
+        },
+        "estimator": {
+          "units": 5031,
+          "width": 85185
+        }
+      },
+      "all": {
+        "units": 25847,
+        "width": 412990
+      },
+      "queries": 64,
+      "coeffChecks": 128,
+      "peakModeledBytes": 815,
+      "finalTruth": [
+        "0",
+        "4",
+        "-5",
+        "5",
+        "2",
+        "-5",
+        "0",
+        "-4",
+        "6",
+        "-3",
+        "4",
+        "-2",
+        "2",
+        "-1",
+        "8",
+        "0",
+        "-5"
+      ],
+      "actualPolicyLedger": {
+        "units": 26111,
+        "width": 416217
+      }
+    },
+    {
+      "tariff": "width",
+      "history": [
+        {
+          "phase": 0,
+          "kind": "direct",
+          "excessBefore": 0,
+          "quote": null,
+          "switch": false,
+          "service": {
+            "units": 1248,
+            "width": 32062
+          },
+          "verification": {
+            "units": 3472,
+            "width": 47876
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 1570,
+            "width": 31356
+          },
+          "results": [
+            {
+              "t": 1,
+              "value": [
+                "3397861",
+                "60060"
+              ]
+            },
+            {
+              "t": 3,
+              "value": [
+                "1008117",
+                "14560"
+              ]
+            },
+            {
+              "t": 5,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 7,
+              "value": [
+                "121",
+                "12"
+              ]
+            },
+            {
+              "t": 9,
+              "value": [
+                "469",
+                "24"
+              ]
+            },
+            {
+              "t": 11,
+              "value": [
+                "1559",
+                "56"
+              ]
+            },
+            {
+              "t": 13,
+              "value": [
+                "11819",
+                "336"
+              ]
+            },
+            {
+              "t": 15,
+              "value": [
+                "430741",
+                "18480"
+              ]
+            },
+            {
+              "t": 17,
+              "value": [
+                "2214629",
+                "80080"
+              ]
+            },
+            {
+              "t": 19,
+              "value": [
+                "2996297",
+                "80080"
+              ]
+            },
+            {
+              "t": 21,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 23,
+              "value": [
+                "19",
+                "4"
+              ]
+            },
+            {
+              "t": 25,
+              "value": [
+                "81",
+                "8"
+              ]
+            },
+            {
+              "t": 27,
+              "value": [
+                "359",
+                "24"
+              ]
+            },
+            {
+              "t": 29,
+              "value": [
+                "6635",
+                "336"
+              ]
+            },
+            {
+              "t": 31,
+              "value": [
+                "851",
+                "80"
+              ]
+            }
+          ],
+          "excessAfter": 9867,
+          "bytes": 121
+        },
+        {
+          "phase": 1,
+          "kind": "fenwick",
+          "excessBefore": 9867,
+          "quote": {
+            "cost": {
+              "units": 438,
+              "width": 5428
+            },
+            "structuralUnits": "438",
+            "pastExcess": 9867
+          },
+          "switch": true,
+          "service": {
+            "units": 1002,
+            "width": 21696
+          },
+          "verification": {
+            "units": 4170,
+            "width": 57551
+          },
+          "conversion": {
+            "units": 438,
+            "width": 5428
+          },
+          "estimator": {
+            "units": 533,
+            "width": 6309
+          },
+          "results": [
+            {
+              "t": 33,
+              "value": [
+                "43355",
+                "3696"
+              ]
+            },
+            {
+              "t": 35,
+              "value": [
+                "4619767",
+                "240240"
+              ]
+            },
+            {
+              "t": 37,
+              "value": [
+                "329101",
+                "14560"
+              ]
+            },
+            {
+              "t": 39,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 41,
+              "value": [
+                "29",
+                "6"
+              ]
+            },
+            {
+              "t": 43,
+              "value": [
+                "23",
+                "3"
+              ]
+            },
+            {
+              "t": 45,
+              "value": [
+                "157",
+                "14"
+              ]
+            },
+            {
+              "t": 47,
+              "value": [
+                "177",
+                "28"
+              ]
+            },
+            {
+              "t": 49,
+              "value": [
+                "10761",
+                "1540"
+              ]
+            },
+            {
+              "t": 51,
+              "value": [
+                "62917",
+                "20020"
+              ]
+            },
+            {
+              "t": 53,
+              "value": [
+                "193993",
+                "60060"
+              ]
+            },
+            {
+              "t": 55,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 57,
+              "value": [
+                "7",
+                "2"
+              ]
+            },
+            {
+              "t": 59,
+              "value": [
+                "17",
+                "4"
+              ]
+            },
+            {
+              "t": 61,
+              "value": [
+                "67",
+                "12"
+              ]
+            },
+            {
+              "t": 63,
+              "value": [
+                "299",
+                "84"
+              ]
+            }
+          ],
+          "excessAfter": 9867,
+          "bytes": 271
+        },
+        {
+          "phase": 2,
+          "kind": "fenwick",
+          "excessBefore": 9867,
+          "quote": null,
+          "switch": false,
+          "service": {
+            "units": 1010,
+            "width": 22181
+          },
+          "verification": {
+            "units": 4240,
+            "width": 57766
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 0,
+            "width": 0
+          },
+          "results": [
+            {
+              "t": 65,
+              "value": [
+                "27",
+                "10"
+              ]
+            },
+            {
+              "t": 67,
+              "value": [
+                "-32",
+                "77"
+              ]
+            },
+            {
+              "t": 69,
+              "value": [
+                "-22629",
+                "20020"
+              ]
+            },
+            {
+              "t": 71,
+              "value": [
+                "15567",
+                "14560"
+              ]
+            },
+            {
+              "t": 73,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 75,
+              "value": [
+                "31",
+                "12"
+              ]
+            },
+            {
+              "t": 77,
+              "value": [
+                "103",
+                "24"
+              ]
+            },
+            {
+              "t": 79,
+              "value": [
+                "313",
+                "56"
+              ]
+            },
+            {
+              "t": 81,
+              "value": [
+                "1865",
+                "336"
+              ]
+            },
+            {
+              "t": 83,
+              "value": [
+                "29877",
+                "6160"
+              ]
+            },
+            {
+              "t": 85,
+              "value": [
+                "462879",
+                "80080"
+              ]
+            },
+            {
+              "t": 87,
+              "value": [
+                "1194533",
+                "240240"
+              ]
+            },
+            {
+              "t": 89,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 91,
+              "value": [
+                "13",
+                "4"
+              ]
+            },
+            {
+              "t": 93,
+              "value": [
+                "31",
+                "8"
+              ]
+            },
+            {
+              "t": 95,
+              "value": [
+                "229",
+                "24"
+              ]
+            }
+          ],
+          "excessAfter": 9867,
+          "bytes": 279
+        },
+        {
+          "phase": 3,
+          "kind": "fenwick",
+          "excessBefore": 9867,
+          "quote": null,
+          "switch": false,
+          "service": {
+            "units": 990,
+            "width": 21727
+          },
+          "verification": {
+            "units": 4312,
+            "width": 61389
+          },
+          "conversion": {
+            "units": 0,
+            "width": 0
+          },
+          "estimator": {
+            "units": 0,
+            "width": 0
+          },
+          "results": [
+            {
+              "t": 97,
+              "value": [
+                "4297",
+                "336"
+              ]
+            },
+            {
+              "t": 99,
+              "value": [
+                "1181",
+                "80"
+              ]
+            },
+            {
+              "t": 101,
+              "value": [
+                "66917",
+                "3696"
+              ]
+            },
+            {
+              "t": 103,
+              "value": [
+                "696779",
+                "34320"
+              ]
+            },
+            {
+              "t": 105,
+              "value": [
+                "11901",
+                "1040"
+              ]
+            },
+            {
+              "t": 107,
+              "value": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": 109,
+              "value": [
+                "10",
+                "3"
+              ]
+            },
+            {
+              "t": 111,
+              "value": [
+                "229",
+                "24"
+              ]
+            },
+            {
+              "t": 113,
+              "value": [
+                "733",
+                "56"
+              ]
+            },
+            {
+              "t": 115,
+              "value": [
+                "1343",
+                "84"
+              ]
+            },
+            {
+              "t": 117,
+              "value": [
+                "89263",
+                "4620"
+              ]
+            },
+            {
+              "t": 119,
+              "value": [
+                "222149",
+                "10010"
+              ]
+            },
+            {
+              "t": 121,
+              "value": [
+                "720443",
+                "40040"
+              ]
+            },
+            {
+              "t": 123,
+              "value": [
+                "0",
+                "1"
+              ]
+            },
+            {
+              "t": 125,
+              "value": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": 127,
+              "value": [
+                "21",
+                "2"
+              ]
+            }
+          ],
+          "excessAfter": 9867,
+          "bytes": 277
+        }
+      ],
+      "totals": {
+        "cold": {
+          "units": 86,
+          "width": 517
+        },
+        "service": {
+          "units": 4250,
+          "width": 97666
+        },
+        "conversion": {
+          "units": 438,
+          "width": 5428
+        },
+        "verify": {
+          "units": 16364,
+          "width": 225475
+        },
+        "estimator": {
+          "units": 2920,
+          "width": 49513
+        }
+      },
+      "all": {
+        "units": 24058,
+        "width": 378599
+      },
+      "queries": 64,
+      "coeffChecks": 128,
+      "peakModeledBytes": 807,
+      "finalTruth": [
+        "0",
+        "4",
+        "-5",
+        "5",
+        "2",
+        "-5",
+        "0",
+        "-4",
+        "6",
+        "-3",
+        "4",
+        "-2",
+        "2",
+        "-1",
+        "8",
+        "0",
+        "-5"
+      ],
+      "actualPolicyLedger": {
+        "units": 24322,
+        "width": 381826
+      }
+    }
+  ],
+  "limitations": "Two separately run tariff policies. Quote is an exact priced dry-run structural count plus measured width, not universal bound. All shadow startup, service, decision and explicit validation are priced. Event generation, scale and common setup in experimental meter but excluded from route totals; native loops, allocation, serialization and instrumentation not comprehensively priced. Peak modeled overlap, not actual heap."
+}
