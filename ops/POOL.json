@@ -12121,6 +12121,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T03:21:28.412470Z",
+      "id": "E2-claim-WEAVE-coordinate-r560-20261219",
+      "revision": 561,
+      "source_commit": "e25700c9cff3e96f0379a8a8084d97e142512f0d",
+      "source_path": "ops/commands/E2-claim-WEAVE-coordinate-r560-20261219.json",
+      "task_id": "WEAVE-coordinate-contract-reconciliation",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -18553,6 +18563,29 @@
       "revision": 171,
       "schema": "engineering-receipt-v1",
       "source_commit": "df60e371b4f0344ed9200fdc7c9c17547bd32876",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-WEAVE-coordinate-r560-20261219": {
+      "command_blob": "8a963e6cc27d6341bb558cc62e019286dcfcd1dc",
+      "fingerprint": "895b1235b33964741665c254dfdf12d8ffee2136505c9f97a2d8d36bfd45c016",
+      "id": "E2-claim-WEAVE-coordinate-r560-20261219",
+      "recorded_at": "2026-12-19T03:21:28.412470Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+          "claimed_at": "2026-12-19T03:21:28.412470Z",
+          "expires_at": "2026-12-19T04:51:28.412470Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T03:21:28.412470Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "WEAVE-coordinate-contract-reconciliation"
+      },
+      "revision": 561,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e25700c9cff3e96f0379a8a8084d97e142512f0d",
       "status": "accepted",
       "worker": "E2"
     },
@@ -26014,7 +26047,7 @@
       "worker": "V3"
     }
   },
-  "revision": 560,
+  "revision": 561,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -44668,15 +44701,22 @@
         "W3"
       ],
       "created_at": "2026-12-19T02:49:01.192763Z",
-      "generation": 0,
+      "generation": 1,
       "id": "WEAVE-coordinate-contract-reconciliation",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-WEAVE-coordinate-r560-20261219",
+        "claimed_at": "2026-12-19T03:21:28.412470Z",
+        "expires_at": "2026-12-19T04:51:28.412470Z",
+        "generation": 1,
+        "progress_at": "2026-12-19T03:21:28.412470Z",
+        "worker": "E2"
+      },
       "program": "weave",
       "recovery": [],
       "result": null,
       "scope": "Use pinned synthesis and its ten exact author source/ledger pairs, review compare-ledgers.cjs and disaggregated evidence. Freeze explicit per-row n, vertex-index-to-bit convention, literal edge list and orientation, and source/ledger hash binding. Compare author MSB, equivalent LSB with explicit bit reversal (or relabeled edges), and intentionally mismatched LSB as negative. Reproduce two decisive n6 cycle and n12 mixed counterexamples, byte-exact original code replay where safe under existing local resource bound (or bounded exact phase with explicit differences). Separate independent vertex-array full-energy oracle from compiler. Verify all 352 existing ledger rows (346 population + six supplemental; correct n4 widths), 51,951 masks and 61 stored samples under both equivalent representations, including K,Z,N, geometry, membership, energy, reverse-count field and XOR. Check rejection of inconsistent width/convention and asymmetrically weighted reflection negative; no silent adaptation. Report remaining evidence gap and cost model separately, do not promote prior broad price ranking, execute new population, or claim mixing. V1 only listed possible reviewer; actual overlap and availability must be screened. V2/V3 inherited, excluded. Preserve prior verdict and immutable ledgers. No paid compute.",
-      "status": "ready",
+      "status": "running",
       "stop": "First unexplained mismatch, original replay unavailable or conservative local resource guard; record precise obstacle and next test. No additional original population rows.",
       "success": "Exact semantic transport and replayable paired comparison, or pinpoint any remaining discrepancy; preserve mismatched control and independent-review boundary.",
       "target_commit": "5efda384939c025c811a16fddbedaab64dddb55c",
@@ -44686,5 +44726,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T03:10:50.781157Z"
+  "updated_at": "2026-12-19T03:21:28.412470Z"
 }
