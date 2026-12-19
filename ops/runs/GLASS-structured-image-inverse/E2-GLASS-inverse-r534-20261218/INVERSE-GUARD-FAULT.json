@@ -1,0 +1,711 @@
+{
+  "schema": "GLASS-guard-fault-v1",
+  "start": 4624144,
+  "consumed": 4726658,
+  "newOps": 102514,
+  "stop": null,
+  "fixtures": [
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "quadratic",
+          "D": 10,
+          "identification": "F11[t]/(t^2-D)"
+        },
+        "coordinates": [
+          10,
+          5,
+          8,
+          1,
+          8,
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "expectedRank": 36
+    },
+    {
+      "label": "CHART-PREFIX:1",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          6,
+          0,
+          5,
+          8,
+          4,
+          8
+        ]
+      },
+      "expectedRank": 34
+    },
+    {
+      "label": "MIXED-MIDDLE-RESULTS:3",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "base",
+          "identification": "F11"
+        },
+        "coordinates": [
+          5,
+          0,
+          6,
+          2,
+          7,
+          5
+        ]
+      },
+      "expectedRank": 35
+    },
+    {
+      "label": "NONSPLIT-PREFIX-RESULTS:2",
+      "input": {
+        "field": 11,
+        "cover": {
+          "kind": "quadratic",
+          "D": 7,
+          "identification": "F11[t]/(t^2-D)"
+        },
+        "coordinates": [
+          9,
+          8,
+          0,
+          0,
+          0,
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      "expectedRank": 33
+    }
+  ],
+  "log": [
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0:guard",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-only",
+        "rank": 36,
+        "gcdDegree": 0,
+        "unique": true,
+        "gcd": [
+          7
+        ],
+        "retainedSlots": 21
+      },
+      "cost": {
+        "add": 131,
+        "mul": 119,
+        "inverse": 7,
+        "inverseMul": 35,
+        "reduction": 49,
+        "visit": 190
+      },
+      "total": 531,
+      "consumed": 4624676
+    },
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0:dense",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "linear-solved",
+        "rank": 36,
+        "gcdDegree": null,
+        "certificate": null,
+        "B": [
+          [
+            7,
+            2,
+            3,
+            6,
+            3,
+            5
+          ],
+          [
+            10,
+            8,
+            5,
+            9,
+            8,
+            6
+          ],
+          [
+            10,
+            2,
+            5,
+            5,
+            0,
+            8
+          ],
+          [
+            5,
+            5,
+            8,
+            8,
+            8,
+            3
+          ],
+          [
+            1,
+            4,
+            1,
+            7,
+            1,
+            7
+          ],
+          [
+            2,
+            10,
+            5,
+            7,
+            0,
+            1
+          ]
+        ],
+        "f": [
+          2,
+          4,
+          7,
+          7,
+          6,
+          3,
+          1
+        ],
+        "residualZero": true,
+        "payload": {
+          "linearRepresentationSlots": 1332,
+          "peakSolveSlotsLowerBound": 2664
+        }
+      },
+      "cost": {
+        "add": 7658,
+        "mul": 7757,
+        "inverse": 42,
+        "inverseMul": 210,
+        "reduction": 30,
+        "visit": 9374
+      },
+      "total": 25071,
+      "consumed": 4649748
+    },
+    {
+      "label": "NONSPLIT-FOURTH-RESULTS:0:structured",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "linear-solved",
+        "rank": 36,
+        "gcdDegree": 0,
+        "certificate": [
+          1
+        ],
+        "B": [
+          [
+            7,
+            2,
+            3,
+            6,
+            3,
+            5
+          ],
+          [
+            10,
+            8,
+            5,
+            9,
+            8,
+            6
+          ],
+          [
+            10,
+            2,
+            5,
+            5,
+            0,
+            8
+          ],
+          [
+            5,
+            5,
+            8,
+            8,
+            8,
+            3
+          ],
+          [
+            1,
+            4,
+            1,
+            7,
+            1,
+            7
+          ],
+          [
+            2,
+            10,
+            5,
+            7,
+            0,
+            1
+          ]
+        ],
+        "f": [
+          2,
+          4,
+          7,
+          7,
+          6,
+          3,
+          1
+        ],
+        "residualZero": true,
+        "payload": {
+          "linearRepresentationSlots": 20,
+          "euclidIterations": 6,
+          "inversePolynomialSlots": 6,
+          "closureVectorSlots": 42,
+          "outputSlots": 36
+        }
+      },
+      "cost": {
+        "add": 2784,
+        "mul": 2587,
+        "inverse": 17,
+        "inverseMul": 85,
+        "reduction": 149,
+        "visit": 2929
+      },
+      "total": 8551,
+      "consumed": 4658300
+    },
+    {
+      "label": "CHART-PREFIX:1:guard",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-only",
+        "rank": 34,
+        "gcdDegree": 2,
+        "unique": false,
+        "gcd": [
+          0,
+          5,
+          6
+        ],
+        "retainedSlots": 23
+      },
+      "cost": {
+        "add": 125,
+        "mul": 109,
+        "inverse": 5,
+        "inverseMul": 25,
+        "reduction": 43,
+        "visit": 172
+      },
+      "total": 479,
+      "consumed": 4658780
+    },
+    {
+      "label": "CHART-PREFIX:1:dense",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 34,
+        "payload": {
+          "linearRepresentationSlots": 1332,
+          "peakSolveSlotsLowerBound": 2664
+        },
+        "g": [
+          0,
+          0,
+          6,
+          0,
+          4,
+          0,
+          1
+        ],
+        "orientationCollapsed": false
+      },
+      "cost": {
+        "add": 7939,
+        "mul": 8167,
+        "inverse": 34,
+        "inverseMul": 170,
+        "reduction": 30,
+        "visit": 9647
+      },
+      "total": 25987,
+      "consumed": 4684768
+    },
+    {
+      "label": "CHART-PREFIX:1:structured",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 34,
+        "gcdDegree": 2,
+        "payload": {
+          "linearRepresentationSlots": 20,
+          "euclidIterations": 4
+        },
+        "g": [
+          0,
+          0,
+          6,
+          0,
+          4,
+          0,
+          1
+        ],
+        "orientationCollapsed": false
+      },
+      "cost": {
+        "add": 225,
+        "mul": 159,
+        "inverse": 5,
+        "inverseMul": 25,
+        "reduction": 73,
+        "visit": 228
+      },
+      "total": 715,
+      "consumed": 4685484
+    },
+    {
+      "label": "MIXED-MIDDLE-RESULTS:3:guard",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-only",
+        "rank": 35,
+        "gcdDegree": 1,
+        "unique": false,
+        "gcd": [
+          4,
+          3
+        ],
+        "retainedSlots": 22
+      },
+      "cost": {
+        "add": 117,
+        "mul": 100,
+        "inverse": 4,
+        "inverseMul": 20,
+        "reduction": 35,
+        "visit": 161
+      },
+      "total": 437,
+      "consumed": 4685922
+    },
+    {
+      "label": "MIXED-MIDDLE-RESULTS:3:dense",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 35,
+        "payload": {
+          "linearRepresentationSlots": 1332,
+          "peakSolveSlotsLowerBound": 2664
+        },
+        "g": [
+          0,
+          0,
+          5,
+          0,
+          10,
+          0,
+          1
+        ],
+        "orientationCollapsed": true
+      },
+      "cost": {
+        "add": 5026,
+        "mul": 5261,
+        "inverse": 35,
+        "inverseMul": 175,
+        "reduction": 30,
+        "visit": 6741
+      },
+      "total": 17268,
+      "consumed": 4703191
+    },
+    {
+      "label": "MIXED-MIDDLE-RESULTS:3:structured",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 35,
+        "gcdDegree": 1,
+        "payload": {
+          "linearRepresentationSlots": 20,
+          "euclidIterations": 3
+        },
+        "g": [
+          0,
+          0,
+          5,
+          0,
+          10,
+          0,
+          1
+        ],
+        "orientationCollapsed": true
+      },
+      "cost": {
+        "add": 212,
+        "mul": 148,
+        "inverse": 4,
+        "inverseMul": 20,
+        "reduction": 65,
+        "visit": 207
+      },
+      "total": 656,
+      "consumed": 4703848
+    },
+    {
+      "label": "NONSPLIT-PREFIX-RESULTS:2:guard",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-only",
+        "rank": 33,
+        "gcdDegree": 3,
+        "unique": false,
+        "gcd": [
+          10,
+          3,
+          8,
+          2
+        ],
+        "retainedSlots": 24
+      },
+      "cost": {
+        "add": 119,
+        "mul": 101,
+        "inverse": 4,
+        "inverseMul": 20,
+        "reduction": 37,
+        "visit": 160
+      },
+      "total": 441,
+      "consumed": 4704290
+    },
+    {
+      "label": "NONSPLIT-PREFIX-RESULTS:2:dense",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 33,
+        "payload": {
+          "linearRepresentationSlots": 1332,
+          "peakSolveSlotsLowerBound": 2664
+        },
+        "g": [
+          8,
+          0,
+          9,
+          0,
+          9,
+          0,
+          1
+        ],
+        "orientationCollapsed": true
+      },
+      "cost": {
+        "add": 5502,
+        "mul": 5730,
+        "inverse": 33,
+        "inverseMul": 165,
+        "reduction": 30,
+        "visit": 7146
+      },
+      "total": 18606,
+      "consumed": 4722897
+    },
+    {
+      "label": "NONSPLIT-PREFIX-RESULTS:2:structured",
+      "limit": 260000,
+      "ok": true,
+      "result": {
+        "status": "guard-refusal",
+        "rank": 33,
+        "gcdDegree": 3,
+        "payload": {
+          "linearRepresentationSlots": 20,
+          "euclidIterations": 3
+        },
+        "g": [
+          8,
+          0,
+          9,
+          0,
+          9,
+          0,
+          1
+        ],
+        "orientationCollapsed": true
+      },
+      "cost": {
+        "add": 206,
+        "mul": 143,
+        "inverse": 4,
+        "inverseMul": 20,
+        "reduction": 67,
+        "visit": 196
+      },
+      "total": 636,
+      "consumed": 4723534
+    },
+    {
+      "label": "fault:guard:1",
+      "limit": 1,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "phase guard"
+      },
+      "cost": {
+        "add": 0,
+        "mul": 0,
+        "inverse": 0,
+        "inverseMul": 0,
+        "reduction": 0,
+        "visit": 1
+      },
+      "total": 1,
+      "consumed": 4723536
+    },
+    {
+      "label": "fault:guard:100",
+      "limit": 100,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "phase guard"
+      },
+      "cost": {
+        "add": 33,
+        "mul": 27,
+        "inverse": 0,
+        "inverseMul": 0,
+        "reduction": 0,
+        "visit": 40
+      },
+      "total": 100,
+      "consumed": 4723637
+    },
+    {
+      "label": "fault:dense:1000",
+      "limit": 1000,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "phase guard"
+      },
+      "cost": {
+        "add": 531,
+        "mul": 104,
+        "inverse": 1,
+        "inverseMul": 5,
+        "reduction": 30,
+        "visit": 329
+      },
+      "total": 1000,
+      "consumed": 4724638
+    },
+    {
+      "label": "fault:structured:1000",
+      "limit": 1000,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "phase guard"
+      },
+      "cost": {
+        "add": 298,
+        "mul": 230,
+        "inverse": 9,
+        "inverseMul": 45,
+        "reduction": 79,
+        "visit": 339
+      },
+      "total": 1000,
+      "consumed": 4725639
+    },
+    {
+      "label": "fault:validation:1000",
+      "limit": 1000,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "phase guard"
+      },
+      "cost": {
+        "add": 280,
+        "mul": 333,
+        "inverse": 7,
+        "inverseMul": 35,
+        "reduction": 90,
+        "visit": 255
+      },
+      "total": 1000,
+      "consumed": 4726640
+    },
+    {
+      "label": "fault:explicit-exception",
+      "limit": 100,
+      "ok": true,
+      "result": {
+        "status": "phase-error",
+        "reason": "injected failure"
+      },
+      "cost": {
+        "add": 0,
+        "mul": 0,
+        "inverse": 0,
+        "inverseMul": 0,
+        "reduction": 0,
+        "visit": 17
+      },
+      "total": 17,
+      "consumed": 4726658
+    }
+  ],
+  "payload": {
+    "denseElimination": {
+      "namedCoexistingSlotsLowerBound": 2664,
+      "objects": [
+        "K 1296",
+        "rhs 36",
+        "augmented R 1332"
+      ],
+      "boundary": "inside eliminate after R allocated, before elimination returns"
+    },
+    "structuredClosure": {
+      "namedCoexistingSlotsLowerBound": 49,
+      "objects": [
+        "g 7",
+        "h 42"
+      ],
+      "boundary": "after h assembled, before closure rhs"
+    },
+    "note": "Named simultaneously live subsets only, not matched peak memory or heap; excludes temporaries and additional live objects."
+  }
+}
