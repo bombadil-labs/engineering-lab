@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-ramp-endpoint-optima-versus-route-pareto-frontier-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "fdde8980d3da34de08b27e4d93115060984e2ced",
+  "source_paths": [
+    "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-SIXTH-SCHEDULE-PLANNER-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "RAMP source lineage: CURATOR, E1 (A / YM Lab A), E2, E3, V2, VISITOR-swarm-operator-b2f06c, W1, W2, W3"
+  ],
+  "motivating_question": "Do stationary optima at two nominated tariffs justify discarding moving routes when the actual consumer has a joint resource budget or intermediate tariff?",
+  "claim_or_observation": "The accepted author r609 N64 sixth planner checkpoint reports constant Direct minimizing full named units (121119, best moving 123631), but constant Fenwick minimizing full integer-width tariff (6086427, best moving 6111900). Each separate optimum is stationary, yet the winners differ. This does not establish a common stationary optimum for a joint constraint, nor that all moving paths are dominated in both coordinates. Classical multiobjective shortest path optimization retains nondominated path cost vectors, distinct from collecting minima of individual coordinates. Proposed transfer: when a receiving consumer actually needs joint resource bounds, retain or query the matched route frontier, not merely the two scalar winners. Apply dominance only to routes with the same feasible endpoint/interface contract; preserve distinct endpoint states if needed for future consumers. No assertion that a moving nondominated path exists in this checkpoint.",
+  "assumptions": [
+    "Same frozen full matched RAMP service and required verification, same feasible route set; distinguish the service-only sensitivity as not deployable.",
+    "Only combine the two modeled tariffs under an explicitly specified normalization, consumer utility or budget; do not treat either as physical time, bit complexity or independent hardware resources.",
+    "Multiobjective additive path model requires complete state and boundary costs; no automatic extension to adaptive policies."
+  ],
+  "limitations": [
+    "Author checkpoint, no L1 experiment or independent review.",
+    "No paired route-frontier computation or intermediate-tariff winner established; finite 81-path offline comparison per scenario only.",
+    "Frontier enumeration can itself be costly; existing cap, switched execution and independent review take priority. No new execution requested."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "fdde8980d3da34de08b27e4d93115060984e2ced",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/N64-SIXTH-SCHEDULE-PLANNER-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "aa2925ec3436d2811047941be6b1eaf941a2b1f1",
+      "path": "ops/exchange/records/L1-ramp-tariff-dependent-policy-trajectory-20261218.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "aa2925ec3436d2811047941be6b1eaf941a2b1f1",
+      "path": "ops/exchange/records/L1-ramp-phase-winner-pruning-counterexample-20261219.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "aa2925ec3436d2811047941be6b1eaf941a2b1f1",
+      "path": "ops/exchange/records/L1-thread-hem-cost-ranking-stability-contract-20261217.json"
+    },
+    {
+      "url": "https://doi.org/10.1002/net.22174",
+      "locator": "Introduction: multidimensional arc costs and nondominated path vectors; classical method, not RAMP evidence"
+    }
+  ],
+  "counterevidence": [
+    "The sixth workload has zero gross switching savings at each of the four reported scalar scenarios, before planning.",
+    "Earlier workloads did exhibit profitable offline movement; neither stationary specialization nor mobility is universally preferable.",
+    "Separate scalar optima provide no evidence of the joint frontier's size or whether a moving route is useful."
+  ],
+  "requested_action": "Proposal only: in existing RAMP synthesis or later authorized catalog maintenance, distinguish coordinatewise scalar optimum summaries from joint-feasible path frontiers. If a real joint-budget consumer arises, check already stored paired route data first, retain any unknown frontier as unknown, and price retrieval/selection. Link existing tariff and phase-pruning leads rather than starting a new task. No graph change or review exemption.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Wait for existing RAMP closeout and independent assessment; consider a joint frontier only if a concrete matched consumer requires it and the source paired route ledger supports it."
+}
