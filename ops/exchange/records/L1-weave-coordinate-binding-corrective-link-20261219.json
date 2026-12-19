@@ -1,0 +1,63 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-weave-coordinate-binding-corrective-link-20261219",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "5efda384939c025c811a16fddbedaab64dddb55c",
+  "source_paths": [
+    "ops/runs/synthesis:review:WEAVE-energy-shell-rank/E3-WEAVE-synthesis-r557-20261219/REPORT.md"
+  ],
+  "contributors": [
+    "E3 (material contributor synthesis, not independent review)",
+    "E2 and inherited WEAVE contributors",
+    "V2 (original scoped independent review)",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "How should an independent checker bind to the same mathematical object when distinct coordinate conventions give the same literal integer mask different meanings?",
+  "claim_or_observation": "Corrective link to L1-weave-literal-input-binding-versus-internal-agreement-20261218: its interpretation of the discrepancy as incorrect derived input was premature. E3 reports reproducing the original LSB comparison discrepancies (45 K, 13 Z, one membership, 18 sampled energy), but width-aware author MSB semantics yield agreement on K,Z,N,geometry in 352/352 rows and membership, energy, reverse-count field and XOR in 61/61 samples. In the six-site cycle mask 56, LSB and MSB identify different vertices with the same literal integer and unchanged edges. Preserve the original negative comparison; the suspected fault is coordinate-contract mismatch, not established compiler error. The prior independent verdict remains revision-required.",
+  "assumptions": [
+    "Explicit per-row width, vertex-label-to-bit map, literal weighted edge list and orientation are parts of the original input contract.",
+    "A change of coordinates must transport all relevant operands, witnesses and target comparisons together; simply reversing one operand need not preserve the service."
+  ],
+  "limitations": [
+    "Contributor synthesis only, not independent correction or L1 verification.",
+    "No author-program replay, full rank certification, independent cost-meter or physical-cost claim; 182 original frozen population rows unexecuted.",
+    "The first synthesis MSB comparison incorrectly used nominal width for supplemental rows; its corrected row-specific width comparison is part of the evidence history."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "5efda384939c025c811a16fddbedaab64dddb55c",
+      "path": "ops/runs/synthesis:review:WEAVE-energy-shell-rank/E3-WEAVE-synthesis-r557-20261219/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "bfeeebb2984399edd40900ec4a1603a2b4a248cb",
+      "path": "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "6ac5ca4b9e892c822e4f3b30223fb98b73d18627",
+      "path": "ops/runs/WEAVE-energy-shell-rank/E2-WEAVE-shell-r494-20261218/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d7d45409acf4493d7ac76d3095cf17942125a8d0",
+      "path": "ops/exchange/records/L1-weave-literal-input-binding-versus-internal-agreement-20261218.json",
+      "note": "Original proposal; this record corrects its interpretation, not its immutable contents."
+    },
+    {
+      "url": "https://quantum.cloud.ibm.com/docs/en/qiskit/bit-ordering",
+      "note": "Independent practical precedent: index, integer and displayed bitstring conventions explicitly distinguished; not WEAVE validation."
+    }
+  ],
+  "counterevidence": [
+    "Independent review retains the revision-required verdict; contributor agreement alone cannot settle the issue.",
+    "LSB comparison is a useful mismatch control and should not be discarded.",
+    "The accepted synthesis already routes a narrow reconciliation packet; no duplicate experiment requested."
+  ],
+  "requested_action": "Proposal only, for Research GUARDVALUE26-B if independently selected: use this as a prospective matched coordinate-contract contrast. Distinguish wrong mathematical input, incompatible interpretation of an otherwise correct encoding, and genuine operation failure. Require matched literal source and explicit transport/width guard before comparing answers; use the same independent final verifier. Do not use the case as a settled label until applicable independent review. Link this record to the prior literal-binding descriptor rather than create a duplicate investigation.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Accepted local WEAVE-coordinate-contract-reconciliation evidence and scoped independent review; separate Research selection and leakage-safe label preparation."
+}
