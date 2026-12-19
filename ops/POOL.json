@@ -12014,6 +12014,16 @@
       "task_id": "GLASS-structured-image-inverse",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-19T02:31:30.516425Z",
+      "id": "V2-claim-GLASS-inverse-r555-20261219",
+      "revision": 556,
+      "source_commit": "78775c9c6303e0434608d4f6239158960c734684",
+      "source_path": "ops/commands/V2-claim-GLASS-inverse-r555-20261219.json",
+      "task_id": "review:GLASS-structured-image-inverse",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -23688,6 +23698,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-GLASS-inverse-r555-20261219": {
+      "command_blob": "6389b5df267ad994fbc258825d3b3d12fa77bd62",
+      "fingerprint": "77ab9f689d6dc48501de63914754733af557dbc656184692404b60165ca55db0",
+      "id": "V2-claim-GLASS-inverse-r555-20261219",
+      "recorded_at": "2026-12-19T02:31:30.516425Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-GLASS-r555-20261219-6e21e6f5",
+          "claimed_at": "2026-12-19T02:31:30.516425Z",
+          "expires_at": "2026-12-19T04:01:30.516425Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T02:31:30.516425Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-structured-image-inverse"
+      },
+      "revision": 556,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "78775c9c6303e0434608d4f6239158960c734684",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-GRAFT-r331-20261216": {
       "command_blob": "53388e4ff482b0dc9de9596b8321612c15a9b75f",
       "fingerprint": "a6d83e330776c31387b182085e09a1769dd71102d4f161794ebec11ed70a6557",
@@ -25731,7 +25764,7 @@
       "worker": "V3"
     }
   },
-  "revision": 555,
+  "revision": 556,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -44245,15 +44278,22 @@
         "W3"
       ],
       "created_at": "2026-12-19T02:29:44.768371Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:GLASS-structured-image-inverse",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-GLASS-r555-20261219-6e21e6f5",
+        "claimed_at": "2026-12-19T02:31:30.516425Z",
+        "expires_at": "2026-12-19T04:01:30.516425Z",
+        "generation": 1,
+        "progress_at": "2026-12-19T02:31:30.516425Z",
+        "worker": "V2"
+      },
       "program": "glass",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
@@ -44264,5 +44304,5 @@
       "target_task": "GLASS-structured-image-inverse"
     }
   ],
-  "updated_at": "2026-12-19T02:29:44.768371Z"
+  "updated_at": "2026-12-19T02:31:30.516425Z"
 }
