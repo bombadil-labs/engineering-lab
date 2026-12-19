@@ -6586,6 +6586,64 @@
       "source_commit": "fbb2343d615aea136572965eb4e59f125c0a086d",
       "source_task": "WEAVE-coordinate-contract-reconciliation",
       "substrate": "Frozen finite binary pairwise weighted paths and cycles"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/REPORT.md"
+      ],
+      "dependencies": [
+        "Source shifted spectral guard",
+        "Separability",
+        "Cyclic basis identification",
+        "Exact moment and orientation contracts",
+        "Independent review"
+      ],
+      "desired_capability": "Certify a recovered orientation-sensitive algebraic chart without reconstructing every forward intermediate",
+      "evidence_status": "review-linked",
+      "failure_modes": [
+        "Residual alone leaves diagonal freedom",
+        "Nonseparable f",
+        "Noncyclic e",
+        "Wrong orientation basis or cover identification",
+        "Cost of basis transport may dominate"
+      ],
+      "id": "GLASS-structural-image-certificate",
+      "limitations": "Conditional synthesis hypothesis only, not verified improved certificate.",
+      "observation_control": "Proposed matched A/B comparison with synthetic commuting perturbation and full-rank nonseparable, singular, typing and transport controls",
+      "obstacles": [
+        "No implementation or matched cost yet",
+        "Independent reviewer availability and material contribution check"
+      ],
+      "operations": [
+        "Exact Sylvester residual",
+        "Squarefree gcd",
+        "Trace-diagonal separation",
+        "Moment comparison",
+        "Ordered Pfaffian orientation transport"
+      ],
+      "performance": "Untested candidate; prior author ledger shows shared validation 715678/987998 structured named ops, independently reconciled not metered",
+      "precision_resources": "Exact F11 arithmetic; proposed 5M named ops and 128 MiB serialized local bound",
+      "representations": [
+        "Recovered B,T,e,phi",
+        "Ordered coefficient basis via cyclic P",
+        "Coefficient-native forward validator"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Exact source shifted spectral guard and orientation chart; test candidate residual and trace-diagonal certificate without weakening image or orientation contract.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+        }
+      ],
+      "retry_conditions": [
+        "Exact matched prefix and eligible independent scoped review"
+      ],
+      "review_verdict": null,
+      "source_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
+      "source_task": "synthesis:review:GLASS-structured-image-inverse",
+      "substrate": "F11 separable sextic chart and identified quadratic cover"
     }
   ],
   "events": [
@@ -12337,6 +12395,16 @@
       "source_path": "ops/commands/E3-claim-GLASS-inverse-synthesis-r574-20261219.json",
       "task_id": "synthesis:review:GLASS-structured-image-inverse",
       "type": "claim",
+      "worker": "E3"
+    },
+    {
+      "at": "2026-12-19T08:48:58.723685Z",
+      "id": "E3-complete-GLASS-inverse-synthesis-r575-20261219",
+      "revision": 576,
+      "source_commit": "abbd8858390f238314bd72c0550268f2ff23472b",
+      "source_path": "ops/commands/E3-complete-GLASS-inverse-synthesis-r575-20261219.json",
+      "task_id": "synthesis:review:GLASS-structured-image-inverse",
+      "type": "complete",
       "worker": "E3"
     }
   ],
@@ -22089,6 +22157,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-GLASS-inverse-synthesis-r575-20261219": {
+      "command_blob": "964417a964c6cb16caf95d06df15af08e6fa278a",
+      "fingerprint": "0994fd3208b3a2c694eb92f744418c65223d153936e780477a6b7cd135a835de",
+      "id": "E3-complete-GLASS-inverse-synthesis-r575-20261219",
+      "recorded_at": "2026-12-19T08:48:58.723685Z",
+      "response": {
+        "result_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
+        "status": "completed",
+        "task_id": "synthesis:review:GLASS-structured-image-inverse"
+      },
+      "revision": 576,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "abbd8858390f238314bd72c0550268f2ff23472b",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-GLASS-synthesis-r516-20261218": {
       "command_blob": "6ad17a26e0bb496dce033913c7a0244deb709948",
       "fingerprint": "cefee877b1e72c9f9a10127997b30f17dea18ca97e4988f91083dd49411df423",
@@ -27012,7 +27096,7 @@
       "worker": "V3"
     }
   },
-  "revision": 575,
+  "revision": 576,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -45859,8 +45943,20 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-GLASS-inverse-synthesis-r574-20261219",
+          "claimed_at": "2026-12-19T08:44:24.142573Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-19T08:48:58.723685Z",
+          "expires_at": "2026-12-19T10:14:24.142573Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T08:44:24.142573Z",
+          "worker": "E3"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-19T08:48:58.723685Z",
       "contributors": [
         "E1",
         "E2",
@@ -45875,19 +45971,91 @@
       "generation": 1,
       "id": "synthesis:review:GLASS-structured-image-inverse",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-GLASS-inverse-synthesis-r574-20261219",
-        "claimed_at": "2026-12-19T08:44:24.142573Z",
-        "expires_at": "2026-12-19T10:14:24.142573Z",
-        "generation": 1,
-        "progress_at": "2026-12-19T08:44:24.142573Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-19T08:48:58.723685Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/REPORT.md"
+            ],
+            "dependencies": [
+              "Source shifted spectral guard",
+              "Separability",
+              "Cyclic basis identification",
+              "Exact moment and orientation contracts",
+              "Independent review"
+            ],
+            "desired_capability": "Certify a recovered orientation-sensitive algebraic chart without reconstructing every forward intermediate",
+            "failure_modes": [
+              "Residual alone leaves diagonal freedom",
+              "Nonseparable f",
+              "Noncyclic e",
+              "Wrong orientation basis or cover identification",
+              "Cost of basis transport may dominate"
+            ],
+            "id": "GLASS-structural-image-certificate",
+            "limitations": "Conditional synthesis hypothesis only, not verified improved certificate.",
+            "observation_control": "Proposed matched A/B comparison with synthetic commuting perturbation and full-rank nonseparable, singular, typing and transport controls",
+            "obstacles": [
+              "No implementation or matched cost yet",
+              "Independent reviewer availability and material contribution check"
+            ],
+            "operations": [
+              "Exact Sylvester residual",
+              "Squarefree gcd",
+              "Trace-diagonal separation",
+              "Moment comparison",
+              "Ordered Pfaffian orientation transport"
+            ],
+            "performance": "Untested candidate; prior author ledger shows shared validation 715678/987998 structured named ops, independently reconciled not metered",
+            "precision_resources": "Exact F11 arithmetic; proposed 5M named ops and 128 MiB serialized local bound",
+            "representations": [
+              "Recovered B,T,e,phi",
+              "Ordered coefficient basis via cyclic P",
+              "Coefficient-native forward validator"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Exact source shifted spectral guard and orientation chart; test candidate residual and trace-diagonal certificate without weakening image or orientation contract.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+              }
+            ],
+            "retry_conditions": [
+              "Exact matched prefix and eligible independent scoped review"
+            ],
+            "substrate": "F11 separable sextic chart and identified quadratic cover"
+          }
+        ],
+        "category": "continuation",
+        "commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision": "continue",
+        "decision_changed": "Shift effort from inversion to exact matched image certification. 715678/987998 reported structured positive cost is shared validator; residual leaves diagonal degrees of freedom. The candidate could lose to already optimized coefficient-native validator. Preserve narrowed verdict and provenance; V1 remains a potential independent reviewer.",
+        "limitations": "Contributor synthesis, not independent review or new experiment. Candidate derivation conditional and untested; no proof of lower cost or equivalence to all existing validator paths. No singular nonlinear existence, omitted parent cases, physical timing/heap, acquisition, codec optimality or general field claim. V1 potential reviewer only; actual provenance required.",
+        "outcome": "reviewed-inverse-synthesized-bounded-certificate-comparison",
+        "report_path": "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/RESULT.json",
+        "retry_condition": "",
+        "summary": "Narrowed reviewed inverse evidence supports exact finite rank/compatibility and selected orientation reconstruction; ledger costs suggest certification is 72.44% of structured positive service, not independent metering. Conditional root-free structural certificate candidate: Sylvester residual plus separability, cyclic basis and six trace-diagonal constraints recover source LD without reconstructing L, with independent moment and signed orientation checks retained. Freeze matched comparison.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "c411eddf8a3bbbd9c5e1354a564b8978a8aae226",
@@ -45929,7 +46097,39 @@
         "ops/runs/WEAVE-coordinate-contract-reconciliation/E2-WEAVE-coordinate-r560-20261219/RESULT.json"
       ],
       "target_task": "WEAVE-coordinate-contract-reconciliation"
+    },
+    {
+      "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-19T08:48:58.723685Z",
+      "generation": 0,
+      "id": "GLASS-structural-image-certificate",
+      "kind": "investigation",
+      "owner": null,
+      "program": "glass",
+      "recovery": [],
+      "result": null,
+      "scope": "Use exact pinned synthesis, E2 author e887f7d10bb6a7369ceade9584e50ce7291301d8 and V2 narrowed review c411eddf8a3bbbd9c5e1354a564b8978a8aae226. Freeze same five ledgers, 53 chart/sign cases, 19 mutation/typing and 13 identified transport controls. First a discriminating prefix: split, mixed, triple quadratic, nonseparable full-rank, conjugate transport, singular and noncyclic candidate, deliberately bad residual and commuting diagonal perturbation in synthetic separable basis. Compare A existing coefficient-native derivative makeL and full forward certificate vs B exact Sylvester residual, separable f, ordered P=[e,Be,...,B^5e], trace(B^k T)=0 k=0..5, trace(B T^(2j))=b_j, chart g and parity, coefficient-basis transported M and Gram/Pfaffian/discriminant, signed identified cover and exact p roundtrip. Verify candidate equivalence or identify precise obstacle before expanding. Charge same candidate construction, f recovery, residual, basis, certification and transport boundary via fresh common meter; distinguish named operation categories and logical liveness. No root oracle input, hidden witness, omitted parent cases or weaker validator. Root oracle only comparator. V1 sole potential independent reviewer; actual overlap and aliases must be checked; V2/V3 inherited exclusions. No paid compute.",
+      "status": "ready",
+      "stop": "First unexplained mismatch, failure of equivalence proof, cap 5,000,000 named operations or 128 MiB serialized local bound; retain precise partial charges and next test. No arbitrary-image completeness, singular nonlinear reconstruction, new parent population, external compute or paid services.",
+      "success": "Replayable matched exact predicate and output comparison on frozen prefix then remaining cases if consistent within bounds, with charge categories and countercontrols; cheaper, equal or costlier certificate all informative. Preserve exact discrepancy or obstruction if any.",
+      "target_commit": "7ab48fa51572f39522ab9dfa89e3a9e0a5c71e79",
+      "target_paths": [
+        "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/REPORT.md",
+        "ops/runs/synthesis:review:GLASS-structured-image-inverse/E3-GLASS-inverse-synthesis-r574-20261219/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-19T08:44:24.142573Z"
+  "updated_at": "2026-12-19T08:48:58.723685Z"
 }
