@@ -6386,6 +6386,82 @@
       "source_commit": "1da1a9687b9e3b9a91ada1c800f3599cd5a2032d",
       "source_task": "synthesis:review:REED-magnitude-width-frontier",
       "substrate": "Full binary shift; reciprocal nearest-neighbor, no bias/self/hidden state, unit margin"
+    },
+    {
+      "demonstrations": [
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-SPLIT-SUFFIX-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MIXED-SUFFIX-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-TRIPLE-FOURTH-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-GUARD-FAULT-CHECKPOINT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-STORAGE-LIVENESS-CHECKPOINT.md"
+      ],
+      "dependencies": [
+        "Identified field/cover",
+        "Base descent",
+        "Coprime shift for unique inverse",
+        "Monic separable f",
+        "Exact forward image check",
+        "Nonzero orientation denominator"
+      ],
+      "desired_capability": "Construct a certified root-free inverse of identified orientation-sensitive chart, with cheap exact applicability and explicit transport",
+      "evidence_status": "reported",
+      "failure_modes": [
+        "Singularity with orientation retained",
+        "Full-rank nonseparable reconstructed f",
+        "Invalid or unidentified cover",
+        "Ambiguous abstract isomorphism without orientation selector",
+        "Common validator and arithmetic errors",
+        "Compactness without byte savings"
+      ],
+      "id": "GLASS-structured-image-inverse",
+      "limitations": "Author-run finite comparison, shared validator, varying external oracle depth and sampled liveness; no novelty or universal cost claim.",
+      "observation_control": "28 frozen source polynomials, 53 distinct chart/sign tests; 19 mutation/typing checks and 13 transport checks; matched residual and shared validation; external frozen comparisons as recorded; fault and codec controls",
+      "obstacles": [
+        "Independent scoped review",
+        "Full allocation trace",
+        "Acquisition economics",
+        "Parent omitted fields and source types",
+        "Process-level interruption persistence"
+      ],
+      "operations": [
+        "Type and descent",
+        "Polynomial GCD rank certificate",
+        "Bezout inversion",
+        "Recurrence reconstruction",
+        "Residual and forward image certification",
+        "Signed cover transport",
+        "Typed encoding"
+      ],
+      "performance": "Successful equal-validation service 1448464 vs 987998 named operations; singular refusal 508746 vs 13701. On 3 selected singular controls guard-only 1357 vs dense 61861 vs structured 2007. Fixed-schema 4/5 bytes equal; sampled live arrays 2760 vs 250, not true peak.",
+      "precision_resources": "Exact finite-field algebra; 4,929,691/10M named operations; bounded serialized payload; no timing, complete bit cost or heap measure.",
+      "representations": [
+        "Dense 36x36 Sylvester linear operator",
+        "Companion quotient polynomial and recurrence",
+        "GCD-only applicability certificate",
+        "Identified quadratic cover and signed transport",
+        "Direct coefficient+orientation storage (separate service)"
+      ],
+      "research_method_refs": [
+        {
+          "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+          "path": "lab/factory/knowledge/METHODS.json",
+          "relationship": "Implementation comparison for structured image inversion and identified orientation transport; price applicability, construction and certification separately.",
+          "repository": "bombadil-labs/research-lab",
+          "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+        }
+      ],
+      "retry_conditions": [
+        "Independent review first; if upheld, separately admit a matched certificate optimization or independently reconstruct disputed claims; no automatic continuation"
+      ],
+      "review_verdict": null,
+      "source_commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
+      "source_task": "GLASS-structured-image-inverse",
+      "substrate": "F11 sextic chart with identified base or quadratic cover"
     }
   ],
   "events": [
@@ -11928,6 +12004,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T02:29:44.768371Z",
+      "id": "E2-complete-GLASS-inverse-r554-20261219",
+      "revision": 555,
+      "source_commit": "347405533f456db478a536978cabaf87a24b6270",
+      "source_path": "ops/commands/E2-complete-GLASS-inverse-r554-20261219.json",
+      "task_id": "GLASS-structured-image-inverse",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -18410,6 +18496,22 @@
       "revision": 258,
       "schema": "engineering-receipt-v1",
       "source_commit": "106b0dfd1319a200981ed6dbb68c4a27ab163ce3",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-complete-GLASS-inverse-r554-20261219": {
+      "command_blob": "b398405397ee4bf767b6a108d9562c29c32a477e",
+      "fingerprint": "a38dcac133c6c75903ce3e9c1a1d535ae7bc5bca413e99054d079813be03fc93",
+      "id": "E2-complete-GLASS-inverse-r554-20261219",
+      "recorded_at": "2026-12-19T02:29:44.768371Z",
+      "response": {
+        "result_commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
+        "status": "completed",
+        "task_id": "GLASS-structured-image-inverse"
+      },
+      "revision": 555,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "347405533f456db478a536978cabaf87a24b6270",
       "status": "accepted",
       "worker": "E2"
     },
@@ -25629,7 +25731,7 @@
       "worker": "V3"
     }
   },
-  "revision": 554,
+  "revision": 555,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -43727,8 +43829,58 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-GLASS-inverse-r534-20261218",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
+              "commit": "ef7153cde9333da16f6351263b38f66e878742be"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
+              "commit": "f57abf4827ac697b1a3f5904b095550be7a1dcaf"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
+              "commit": "a65bf620761068fb2c8a5fd74f4a360af6353472"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+              "commit": "e8697cbe89997e29b4e3dfadf7553bdffae92a59"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-SPLIT-SUFFIX-CHECKPOINT.md",
+              "commit": "d1ab22ea95ac7587cbd09996a82a82766741d3f2"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MIXED-SUFFIX-CHECKPOINT.md",
+              "commit": "0e83d628b853e1c81dbd5075264122349ba02353"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-TRIPLE-FOURTH-CHECKPOINT.md",
+              "commit": "7cf6da7cc10bc59836f5f6221469f027339a30b2"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-GUARD-FAULT-CHECKPOINT.md",
+              "commit": "e2db217858e641a6454e06cedf452c840417f736"
+            },
+            {
+              "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-STORAGE-LIVENESS-CHECKPOINT.md",
+              "commit": "4cbc82fe6ba139af78b294b6aa28a278dff54066"
+            }
+          ],
+          "claimed_at": "2026-12-18T17:28:31.680283Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-19T02:29:44.768371Z",
+          "expires_at": "2026-12-19T03:03:06.087557Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T01:33:06.087557Z",
+          "worker": "E2"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-19T02:29:44.768371Z",
       "contributors": [
         "E1",
         "E3",
@@ -43741,57 +43893,107 @@
       "generation": 1,
       "id": "GLASS-structured-image-inverse",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-GLASS-inverse-r534-20261218",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
-            "commit": "ef7153cde9333da16f6351263b38f66e878742be"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
-            "commit": "f57abf4827ac697b1a3f5904b095550be7a1dcaf"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
-            "commit": "a65bf620761068fb2c8a5fd74f4a360af6353472"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
-            "commit": "e8697cbe89997e29b4e3dfadf7553bdffae92a59"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-SPLIT-SUFFIX-CHECKPOINT.md",
-            "commit": "d1ab22ea95ac7587cbd09996a82a82766741d3f2"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MIXED-SUFFIX-CHECKPOINT.md",
-            "commit": "0e83d628b853e1c81dbd5075264122349ba02353"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-TRIPLE-FOURTH-CHECKPOINT.md",
-            "commit": "7cf6da7cc10bc59836f5f6221469f027339a30b2"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-GUARD-FAULT-CHECKPOINT.md",
-            "commit": "e2db217858e641a6454e06cedf452c840417f736"
-          },
-          {
-            "checkpoint_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-STORAGE-LIVENESS-CHECKPOINT.md",
-            "commit": "4cbc82fe6ba139af78b294b6aa28a278dff54066"
-          }
-        ],
-        "claimed_at": "2026-12-18T17:28:31.680283Z",
-        "expires_at": "2026-12-19T03:03:06.087557Z",
-        "generation": 1,
-        "progress_at": "2026-12-19T01:33:06.087557Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-19T02:29:44.768371Z",
+        "capability_updates": [
+          {
+            "demonstrations": [
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-PREFIX-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-NEGATIVE-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MUTATIONS-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-COVER-TRANSPORT-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-SPLIT-SUFFIX-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-MIXED-SUFFIX-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-TRIPLE-FOURTH-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-GUARD-FAULT-CHECKPOINT.md",
+              "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/INVERSE-STORAGE-LIVENESS-CHECKPOINT.md"
+            ],
+            "dependencies": [
+              "Identified field/cover",
+              "Base descent",
+              "Coprime shift for unique inverse",
+              "Monic separable f",
+              "Exact forward image check",
+              "Nonzero orientation denominator"
+            ],
+            "desired_capability": "Construct a certified root-free inverse of identified orientation-sensitive chart, with cheap exact applicability and explicit transport",
+            "failure_modes": [
+              "Singularity with orientation retained",
+              "Full-rank nonseparable reconstructed f",
+              "Invalid or unidentified cover",
+              "Ambiguous abstract isomorphism without orientation selector",
+              "Common validator and arithmetic errors",
+              "Compactness without byte savings"
+            ],
+            "id": "GLASS-structured-image-inverse",
+            "limitations": "Author-run finite comparison, shared validator, varying external oracle depth and sampled liveness; no novelty or universal cost claim.",
+            "observation_control": "28 frozen source polynomials, 53 distinct chart/sign tests; 19 mutation/typing checks and 13 transport checks; matched residual and shared validation; external frozen comparisons as recorded; fault and codec controls",
+            "obstacles": [
+              "Independent scoped review",
+              "Full allocation trace",
+              "Acquisition economics",
+              "Parent omitted fields and source types",
+              "Process-level interruption persistence"
+            ],
+            "operations": [
+              "Type and descent",
+              "Polynomial GCD rank certificate",
+              "Bezout inversion",
+              "Recurrence reconstruction",
+              "Residual and forward image certification",
+              "Signed cover transport",
+              "Typed encoding"
+            ],
+            "performance": "Successful equal-validation service 1448464 vs 987998 named operations; singular refusal 508746 vs 13701. On 3 selected singular controls guard-only 1357 vs dense 61861 vs structured 2007. Fixed-schema 4/5 bytes equal; sampled live arrays 2760 vs 250, not true peak.",
+            "precision_resources": "Exact finite-field algebra; 4,929,691/10M named operations; bounded serialized payload; no timing, complete bit cost or heap measure.",
+            "representations": [
+              "Dense 36x36 Sylvester linear operator",
+              "Companion quotient polynomial and recurrence",
+              "GCD-only applicability certificate",
+              "Identified quadratic cover and signed transport",
+              "Direct coefficient+orientation storage (separate service)"
+            ],
+            "research_method_refs": [
+              {
+                "commit": "e6ac0f56febcddb143805ed4ab511dfbd7abb486",
+                "path": "lab/factory/knowledge/METHODS.json",
+                "relationship": "Implementation comparison for structured image inversion and identified orientation transport; price applicability, construction and certification separately.",
+                "repository": "bombadil-labs/research-lab",
+                "revision": "method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4"
+              }
+            ],
+            "retry_conditions": [
+              "Independent review first; if upheld, separately admit a matched certificate optimization or independently reconstruct disputed claims; no automatic continuation"
+            ],
+            "substrate": "F11 sextic chart with identified base or quadratic cover"
+          }
+        ],
+        "category": "continuation",
+        "commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "F11 frozen sextic contract only; shared primitive arithmetic and validator; varying external oracle depth; no new independent contributor review. Mutation classifications partly not preregistered; no full allocation or bit cost, physical timing, arbitrary-byte decoding, optimal compression, acquisition, process termination persistence, omitted parent triple 5/6, characteristic-five or repeated-root claims. Consolidation of accepted reports not new execution or full independent audit.",
+        "outcome": "bounded-author-comparison-complete",
+        "report_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md",
+        "result_path": "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/RESULT.json",
+        "retry_condition": "",
+        "summary": "Finite author comparison: 28/28 original distinct source sextics, 32 successful orientation-specific conversions and 21 distinct singular chart refusals. Dense vs structured 1,448,464 vs 987,998 named ops for successful equal-validation service; 508,746 vs 13,701 for refusal. No unexplained discrepancies reported in accepted author checkpoints. Explicit cover transport resolves four provisional refusals; full-rank nonseparable controls distinguish linear invertibility from image membership. Guard-only, typed storage and liveness comparisons remain distinct services.",
+        "worker": "E2"
+      },
       "scope": "Exact parent 5f0aa622bd9abc6223c1952d113b1e73a263dca5 and scoped independent review 54f5fdde7056fcbccfe78bf01ba4ddebfb1627cf, inherited Research method method:8edac089b24574c812b9d4a97dbbc30c3e744e12f8f920396ef6a7fcd5eb89f4. Test structured inverse and arbitrary-image validation instead of another tensor-forward sweep. Input is the six chart coordinates (c2,c3,b0,b1,b2,p) in identified compatible base or quadratic algebra, base field F11. Reconstruct c1=p^2+p-4c2-16c3; demand base descent, monic even g=z^6+c1*z^4+c2*z^2+c3, exact type/field/cover checks. No g, f, d, roots or hidden source witnesses passed into decoder. T=mult z in A=Fp[z]/g, U=T-I, e=1, phi(z^j)=b_(j/2) for j even, zero otherwise. Compare dense 36x36 Sylvester linear solve (reference), against recurrence B(z^j)=U^j*v+h_j, h_0=0, h_(j+1)=U*h_j+e*phi_j for j=0..5. For g=sum_{j=0}^6 g_j z^j, g_6=1, constraint sum g_j B(z^j)=0 implies g(U)*v=-sum g_j h_j. In the quotient g(U)=multiplication by g(z-1), so if gcd(g(z),g(z-1))=1 find v via polynomial extended Euclid and modular multiply, then assemble B columns. This is a proposed algebraic derivation; verify signs, recurrence, full linear residual on every admitted solution, rank/gcd agreement and B equality. On guard failure refuse unique-source-chart service in both arms; report exact rank via dense oracle when affordable, no universal no-inverse claim. Compute f via characteristic polynomial of B, check monic separability, forward recomputation of all chart coordinates using coefficient-native parent formula with reduction before differentiation, verify Pfaffian and compatible identified orientation algebra and d=Pf(Q)/(1+2p), d²=disc(f), branch equation and full input equality. Never assume squarefree, orientation separation or arbitrary chart validity. Compatible orientation is an explicitly typed base/degree-two etale object; malformed/missing identification, non-base symmetric coordinates and zero denominators must be rejected without coercion. For nonsplit candidates check reconstructed discriminant/cover compatibility by explicit identified algebra isomorphism or reject with exact contract; no supplied d or hidden f in decoder. A/B share forward validation, tariff, input; record optional guard-only C (gcd refusal, no decode) and direct coefficient+orientation storage as distinct services, not equal-input winners. Frozen population: use exact 28 immutable parent ledger rows in reviewer-listed order (FORWARD-PREFIX, CHART-PREFIX, DECODE-FIRST-PREFIX, SPLIT-SUFFIX-RESULTS, MIXED-PREFIX-RESULTS, MIXED-MIDDLE-RESULTS, MIXED-SUFFIX-RESULTS, NONSPLIT-PREFIX-RESULTS, NONSPLIT-FOURTH-RESULTS; reconcile overlapping partial phases by original family/row index and check exact input correspondence). Start first genuine full-rank split, mixed, and triple rows (both orientation signs), first separated singular split and collapsed mixed and triple rows, then remaining original 28 distinct rows in frozen family/index order as budget permits. Compare original f,d only in external oracle after decode; never pass them to arms. For first successful split and first successful nonsplit row generate one-at-a-time +1 mod 11 mutations of c2,c3,b0,b1,b2,p, recompute c1 from candidate p and c2,c3, no original g or d; include missing orientation algebra, malformed/non-base symmetric coordinate, p=-1/2 collapse, and wrong cover identification controls. Mutants that truly decode and forward-roundtrip are valid different images; do not demand rejection of every changed input. Use the reviewed mixed row 8 and triple rows 2,3 as hard negative orientation controls, preserve nine separated singular cases. Predeclare implementation and named operation counts per phase (gcd/inverse internals, coefficient shifts/reductions, all matrix visits, residual checks, characteristic polynomial, reconstruction and validation, input/cover handling; integer/field payload and peak simultaneous representations); conservative per-phase preflight derived from bounded loops and degree/field size, charge failed arms and all validation, no silent relaxation; no runtime or complete bit-cost claim. Independently validate dense reference on exact residual and external genuine row oracle. Distinguish unique linear solution from image membership. Stop at first unexplained mismatch, preserve exact row/branch/cursor, all parent omitted triple 5/6, characteristic-five, repeated-root, acquisition and storage debts remain separate; no factor/root oracle, char2, atlas, expanded field or paid compute. V1/V2 preliminary review candidates, V3 excluded as inherited material review contribution; actual overlap/aliases and exact adjudication screening required.",
-      "status": "running",
+      "status": "completed",
       "stop": "10,000,000 new precharged named logical operations, including failed arms, preflight, guard, oracle and validation; conservative 128 MiB serialized payload guard; stop on first unexplained discrepancy or unsafe next phase. No paid compute, new fields, relaxed old cap or physical timing claim.",
       "success": "Exact agreement of dense and structured inverse on admitted positive rows (including chart-only input, both signs and external f,d oracle), matching guard refusals and explicit arbitrary-image roundtrip or rejection reasons. Compare named costs and payload for equal validation service; preserve first mismatch, unsupported contracts and stopped cursor. No general novelty or field-wide claim.",
       "target_commit": "41c8245700e1c66d413d41f4ee35e656ae0d4010",
@@ -44028,7 +44230,39 @@
         "ops/runs/review:WEAVE-energy-shell-rank/V2-WEAVE-shell-r529-20261218/RESULT.json"
       ],
       "target_task": "review:WEAVE-energy-shell-rank"
+    },
+    {
+      "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V3",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-19T02:29:44.768371Z",
+      "generation": 0,
+      "id": "review:GLASS-structured-image-inverse",
+      "kind": "review",
+      "owner": null,
+      "program": "glass",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "e887f7d10bb6a7369ceade9584e50ce7291301d8",
+      "target_paths": [
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md",
+        "ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/RESULT.json"
+      ],
+      "target_task": "GLASS-structured-image-inverse"
     }
   ],
-  "updated_at": "2026-12-19T02:11:56.389591Z"
+  "updated_at": "2026-12-19T02:29:44.768371Z"
 }
