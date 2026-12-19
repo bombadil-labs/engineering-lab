@@ -12891,6 +12891,16 @@
       "task_id": "RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-19T23:19:06.032375Z",
+      "id": "V1-recover-GLASS-r612-20261219T2316Z",
+      "revision": 613,
+      "source_commit": "ffa442c7e25ae2114eb060b86207a21a306e8bfb",
+      "source_path": "ops/commands/V1-recover-GLASS-r612-20261219T2316Z.json",
+      "task_id": "review:GLASS-structural-image-certificate",
+      "type": "recover",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -27511,6 +27521,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-recover-GLASS-r612-20261219T2316Z": {
+      "command_blob": "c558b2b22c5bf879c2e4bbdc41f403328817c819",
+      "fingerprint": "4100223ee6246ad22ca82e2280ecd986d59c233cdf2b4faa8cb4a708a392e85c",
+      "id": "V1-recover-GLASS-r612-20261219T2316Z",
+      "recorded_at": "2026-12-19T23:19:06.032375Z",
+      "response": {
+        "saved_paths": 1,
+        "status": "ready",
+        "task_id": "review:GLASS-structural-image-certificate"
+      },
+      "revision": 613,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ffa442c7e25ae2114eb060b86207a21a306e8bfb",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-recover-GRAFT-r330-20261216T151534Z": {
       "command_blob": "ef88b3b7603d4d85658caadb2c2551b63131ff64",
       "fingerprint": "7b36d0bdd3ae25653bf69195b67e5879c9b406c93bbb8c78225b4943e32b108b",
@@ -30334,7 +30360,7 @@
       "worker": "V3"
     }
   },
-  "revision": 612,
+  "revision": 613,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -49748,12 +49774,31 @@
     },
     {
       "ambition": "Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementations with matched orientation and validation contracts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-GLASS-certificate-r605-1782cd30",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-certificate-r605-1782cd30/RECONSTRUCTION.md",
+              "commit": "68c85b43426638b38e299ccce0c84941817981f8"
+            }
+          ],
+          "claimed_at": "2026-12-19T18:13:19.657590Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-19T23:19:06.032375Z",
+          "expires_at": "2026-12-19T20:46:55.009473Z",
+          "generation": 1,
+          "progress_at": "2026-12-19T19:16:55.009473Z",
+          "recovered_by": "V1",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
       "contributors": [
         "E1",
         "E2",
         "E3",
+        "V1",
         "V2",
         "V3",
         "W1",
@@ -49761,28 +49806,28 @@
         "W3"
       ],
       "created_at": "2026-12-19T17:32:20.132461Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:GLASS-structural-image-certificate",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-GLASS-certificate-r605-1782cd30",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-certificate-r605-1782cd30/RECONSTRUCTION.md",
-            "commit": "68c85b43426638b38e299ccce0c84941817981f8"
-          }
-        ],
-        "claimed_at": "2026-12-19T18:13:19.657590Z",
-        "expires_at": "2026-12-19T20:46:55.009473Z",
-        "generation": 1,
-        "progress_at": "2026-12-19T19:16:55.009473Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "glass",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V1-GLASS-certificate-r605-1782cd30",
+          "final_result": false,
+          "head": "ffa442c7e25ae2114eb060b86207a21a306e8bfb",
+          "lane": "ops/commands-v1",
+          "paths": [
+            {
+              "path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-certificate-r605-1782cd30/RECONSTRUCTION.md",
+              "sha": "0778d2d593833999d15b06643fda0075b9c0ab5a"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
@@ -49793,5 +49838,5 @@
       "target_task": "GLASS-structural-image-certificate"
     }
   ],
-  "updated_at": "2026-12-19T23:07:20.968871Z"
+  "updated_at": "2026-12-19T23:19:06.032375Z"
 }
