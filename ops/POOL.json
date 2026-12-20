@@ -13438,6 +13438,16 @@
       "task_id": "TESSERA-ordered-block-entropy",
       "type": "propose",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T18:14:59.297118Z",
+      "id": "V1-claim-QUILT-packed-r655-62202cbc",
+      "revision": 656,
+      "source_commit": "d397902282717068fb9139f36e0f6d1ba3f775d3",
+      "source_path": "ops/commands/V1-claim-QUILT-packed-r655-62202cbc.json",
+      "task_id": "review:QUILT-packed-projection-audit",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -28800,6 +28810,29 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-QUILT-packed-r655-62202cbc": {
+      "command_blob": "40693007e7d89f7a943a9f3453abd567ade1c2f5",
+      "fingerprint": "c3567efdb95feb5ea47475d876983cd21f16e558eee601a5599f7268a0a70fc6",
+      "id": "V1-claim-QUILT-packed-r655-62202cbc",
+      "recorded_at": "2026-12-20T18:14:59.297118Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+          "claimed_at": "2026-12-20T18:14:59.297118Z",
+          "expires_at": "2026-12-20T19:44:59.297118Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T18:14:59.297118Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:QUILT-packed-projection-audit"
+      },
+      "revision": 656,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d397902282717068fb9139f36e0f6d1ba3f775d3",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-RAMP-switching-r616-3cf50167": {
       "command_blob": "3ad15b9753b805652de8ca8d2e891d0e98ca48d0",
       "fingerprint": "143339ee198c276f0c5fe3c3307424bc5d34e09ba51f30611787b5d8efcc8c55",
@@ -32276,7 +32309,7 @@
       "worker": "V3"
     }
   },
-  "revision": 655,
+  "revision": 656,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52623,15 +52656,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T17:29:48.889743Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:QUILT-packed-projection-audit",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+        "claimed_at": "2026-12-20T18:14:59.297118Z",
+        "expires_at": "2026-12-20T19:44:59.297118Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T18:14:59.297118Z",
+        "worker": "V1"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "60099de62b98d7287c09959901b32d77757e1816",
@@ -52700,5 +52740,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T18:07:12.449911Z"
+  "updated_at": "2026-12-20T18:14:59.297118Z"
 }
