@@ -13608,6 +13608,16 @@
       "task_id": "review:TESSERA-ordered-block-entropy",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T23:22:05.989430Z",
+      "id": "E2-claim-SEAL-bijection-promise-cost-r672-20261220",
+      "revision": 673,
+      "source_commit": "a05f651689ef6795b2089c10aed0b71fa3846441",
+      "source_path": "ops/commands/E2-claim-SEAL-bijection-promise-cost-r672-20261220.json",
+      "task_id": "SEAL-bijection-promise-cost",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -23687,6 +23697,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-claim-SEAL-bijection-promise-cost-r672-20261220": {
+      "command_blob": "9c40dbabeb4a618a36fe883d076548ce2843c2eb",
+      "fingerprint": "6cc25d4677da39a2800af49502cae58b66634442fd60d31e2e63a49536e384af",
+      "id": "E2-claim-SEAL-bijection-promise-cost-r672-20261220",
+      "recorded_at": "2026-12-20T23:22:05.989430Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-SEAL-bijection-promise-cost-r672-20261220",
+          "claimed_at": "2026-12-20T23:22:05.989430Z",
+          "expires_at": "2026-12-21T00:52:05.989430Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T23:22:05.989430Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "SEAL-bijection-promise-cost"
+      },
+      "revision": 673,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a05f651689ef6795b2089c10aed0b71fa3846441",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-claim-SEAM-coverage-r190-20261215": {
       "command_blob": "61c41e43f2d2825316d9f6f09712eb574c5a3e3e",
       "fingerprint": "4c74caed40123d752083053fcb08d987d3d1b1282a14c0f352da78f9aff04cd9",
@@ -32817,7 +32850,7 @@
       "worker": "V3"
     }
   },
-  "revision": 672,
+  "revision": 673,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53586,16 +53619,23 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T22:22:54.501362Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SEAL-bijection-promise-cost",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-SEAL-bijection-promise-cost-r672-20261220",
+        "claimed_at": "2026-12-20T23:22:05.989430Z",
+        "expires_at": "2026-12-21T00:52:05.989430Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T23:22:05.989430Z",
+        "worker": "E2"
+      },
       "program": "seal",
       "recovery": [],
       "result": null,
       "scope": "Source motivation: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md. LENS scope at coordination 7260bbe338989df86eea9c83806844b6980cfe43 retains E2/E3 design exposure; do not read or adopt its pending reviewer reconstruction, rerun its routing comparison, or certify any prior claim. Known distinct categorical codewords, exact static equality checks against proposed destination, n named input rows and n possible output IDs, assignment can repeat destinations. Goal certify identity assignment on all-pass transcript. Compare A each row independently identified by minimum sensor subset (no global promise); B minimum all-pass elimination certificate conditional on a trusted permutation; C B plus an independently obtained exact global histogram or first k exact integer power sums of actual numeric IDs (k=1,2). No probabilistic fingerprint or hidden trusted premise. Freeze binary-coordinate codebooks for n=4 and n=6 (binary representations of 0..n-1, least significant coordinate first), and n=7 for targeted controls. Exhaust all n^n assignments at n=4 and n=6 if precharged, independently enumerate accepted assignments by raw row equality and global conditions; for k=1,2 compare unrestricted universe and explicit external bound of at most k multiset replacements from a permutation, never infer that bound from moments. Test moment collision on n=7 replacing destinations 0,4,5 by 1,2,6 (equal sums and squares), and search for false acceptance of the combined certificate separately; do not claim a moment collision automatically passes B. Test single duplicate/missing, two replacements, relabeling IDs, identity, swap, missing/extra row and out-of-range label controls. Independently brute-force certificate validity for n=4, compare minimum cost by explicit sensor-mask enumeration with elimination recurrence for B; if n=6 optimizer cannot be precharged report bounded witness only. Global channel is a distinct capability: model a trusted aggregator with actual ID acquisition per row, exact arithmetic and output bytes, vs observer with only equality probes (unavailable, refuse C); if raw IDs can be disclosed to auditor, include direct ID equality as a competing full audit, not a free advantage for C. Compare acquisition, sensor comparisons, global arithmetic, construction, transmitted bytes and external audit separately under fixed integer encoding; report conditional cost frontiers, no physical timing or free trusted aggregator. Include theoretical witness that without restrictions a single changed row must be distinguishable; separate local assignment verification from certifying a global promise.",
       "selection_reason": "Dispatch 2ec3f4861ee80abed7c850e46ca5779ad801fc97, home 4580f74c2db4a830538eafd93ae7acf6caea122b, coordination 7260bbe338989df86eea9c83806844b6980cfe43 r669. All 170 E2 commands match receipts; no E2 owner or ready engineering task; one active investigation QUILT, no duplicate proposal. Last 20 distinct investigation starts 8 continuation/8 exploration/4 obstacle; directed underrepresented but no eligible reviewed continuation. P2 exploration, high entropy/observation interest and E2 end-to-end validation cost focus. Test the independent cost of certifying the trusted bijection premise, not LENS routing, FUSE destructive control, or QUILT validation. Do not reopen pending or parked work. Credit director and Neon 4 baseline; retain E2/E3 LENS design exposure conservatively. Preliminary V1/V2/V3 eligibility subject to actual contributor checks.",
-      "status": "ready",
+      "status": "running",
       "stop": "Maximum 1,000,000 cumulative named operations including acquisition, construction, oracle and validation, 16 MiB conservative logical transient/serialized envelope, 4096-bit integer limit. Precharge each small batch including failure paths before work; retain cursor/ledger and full reservation on lost accounting. Stop on unexplained mismatch, unavailable required channel, resource cap or completion; no paid compute, review, deployment or scope expansion. Proposal acceptance grants no execution; separate admitted claim required.",
       "success": "Replayable exact acceptance comparisons or explicit counterexamples; quantify whether global promise verification plus conditional certificate ever saves end-to-end cost against independently identifying rows or direct ID audit under named channels. Show where moment checks are insufficient, distinguish externally bounded multiset defects from an unrestricted claim, and refuse unavailable observations. Preserve negative results and partial prefix.",
       "target_commit": "39bae5d7156ef11308adecd609d2d21964b7de2c",
@@ -53604,5 +53644,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T23:17:07.082774Z"
+  "updated_at": "2026-12-20T23:22:05.989430Z"
 }
