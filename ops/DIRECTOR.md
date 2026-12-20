@@ -1,18 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T18:15:06.717631Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 656
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/75523c791c32165c2f0ed5fd55ef4146b9a7e93b/ops/POOL.json)
+Observed: 2026-12-20T18:26:53.605928Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 657
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/e0e1dd00356e2214be3d4939622fe0199b3c02ea/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 147h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 148h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 92h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 24h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAMP-fault-safe-prefix-edit | ready / 3h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:QUILT-packed-projection-audit | running / 0h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LENS-sensor-routing-cost | ready / 0h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| TESSERA-ordered-block-entropy | ready / 0h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md and QUILT original proposal b54c963a9a224800586a37095fd7bfccd9b06c74, author 0a9541b3accc3cccb2606fe71298299b178840a4 and na |
+| TESSERA-ordered-block-entropy | running / 0h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md and QUILT original proposal b54c963a9a224800586a37095fd7bfccd9b06c74, author 0a9541b3accc3cccb2606fe71298299b178840a4 and na |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -44,7 +44,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 6; late evidence: 0.
-Accepted command counts: {'claim': 204, 'complete': 189, 'propose': 29, 'recover': 13, 'checkpoint': 220, 'recover_complete': 1}.
+Accepted command counts: {'claim': 205, 'complete': 189, 'propose': 29, 'recover': 13, 'checkpoint': 220, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 22, 'obstacle': 14} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
