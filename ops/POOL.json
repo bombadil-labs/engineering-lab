@@ -13548,6 +13548,16 @@
       "task_id": "synthesis:review:QUILT-packed-projection-audit",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T21:13:45.970008Z",
+      "id": "E1-complete-FUSE-destructive-observation-r666-20261220",
+      "revision": 667,
+      "source_commit": "f3c9a6e30fb6f8e2693c3e03514ba84d1b050bf2",
+      "source_path": "ops/commands/E1-complete-FUSE-destructive-observation-r666-20261220.json",
+      "task_id": "FUSE-destructive-observation",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19479,6 +19489,22 @@
       "revision": 383,
       "schema": "engineering-receipt-v1",
       "source_commit": "62fc48de81bcd5996f7fe817ae29991ee1d6defe",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-FUSE-destructive-observation-r666-20261220": {
+      "command_blob": "215ce08d9c92003632f00b26c9ba5e77a0b61fc4",
+      "fingerprint": "e111bb34e161a15ba24deca5295bb85002ecc2938450ea2f6327483b8cc2e773",
+      "id": "E1-complete-FUSE-destructive-observation-r666-20261220",
+      "recorded_at": "2026-12-20T21:13:45.970008Z",
+      "response": {
+        "result_commit": "650e2c302f6d2e999ef34fd777e334c26d786523",
+        "status": "completed",
+        "task_id": "FUSE-destructive-observation"
+      },
+      "revision": 667,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f3c9a6e30fb6f8e2693c3e03514ba84d1b050bf2",
       "status": "accepted",
       "worker": "E1"
     },
@@ -32635,7 +32661,7 @@
       "worker": "V3"
     }
   },
-  "revision": 666,
+  "revision": 667,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53151,8 +53177,20 @@
     },
     {
       "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-FUSE-destructive-observation-r662-20261220",
+          "claimed_at": "2026-12-20T20:05:02.318990Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T21:13:45.970008Z",
+          "expires_at": "2026-12-20T21:35:02.318990Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T20:05:02.318990Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-20T21:13:45.970008Z",
       "contributors": [
         "E1",
         "E2",
@@ -53166,20 +53204,35 @@
       "generation": 1,
       "id": "FUSE-destructive-observation",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-FUSE-destructive-observation-r662-20261220",
-        "claimed_at": "2026-12-20T20:05:02.318990Z",
-        "expires_at": "2026-12-20T21:35:02.318990Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T20:05:02.318990Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "fuse",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T21:13:45.970008Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "650e2c302f6d2e999ef34fd777e334c26d786523",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Only the first 12 lexicographic unordered pairs plus six unordered targeted pairs and two reverse-order controls; not the full 1128 interfaces. Deterministic four-state exact simulation. Separate complete action-labelled tree enumeration certifies feasibility/minimality only through depth 2; recursive search claims through depth 4 are author-side, not independently certified. No physical timing, actual memory peak or universal optimum. No extrapolation to PRISM or physical observations.",
+        "outcome": "bounded-finite-prefix",
+        "report_path": "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/REPORT.md",
+        "result_path": "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "20/20 interface orientations completed; 5 adaptive feasible, 5 fixed feasible, 6 nondestructive adaptive feasible. Destructive loss witness action IDs 20,21: actual no policy through depth 4; identity control depth 2. No adaptive advantage observed in this bounded prefix/control set. Distinct-state nonseparation example 0,1: no immediate same-transcript collision for either first action, but no policy through depth 4. In targeted interface [0,24], both masks are 1; origins 2 and 3 stay distinct under identity or XOR-1 but remain in {2,3}, always returning zero, an invariant obstruction.",
+        "worker": "E1"
+      },
       "scope": "Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/ERASERS.md (director and Neon 4 attribution), and PRISM-diagnostic-frontier / PRISM-policy-quotient / PRISM-root-policy-frontier metadata at coordination 2ec325530d5c9fb4ca30842dec50a86204dba252 (retain E1,E2,E3,V2,V3); no imported solver or claim that prior results extend. Consumer: simulated one-shot diagnostic of an unknown original state h in {0,1,2,3}, encoded as two bits. Current state initially h. Each action returns one exact bit of current state via a known mask, then applies its known deterministic transition, including irreversible maps. Goal is exact original label, not final state; no resets, copies, external observations, noise or prior probabilities. Freeze eight transition maps in tuple order: (0,1,2,3),(0,0,2,2),(0,1,0,1),(0,0,0,0),(1,0,3,2),(2,3,0,1),(0,2,1,3),(0,0,1,1). Freeze six output masks 1,2,3,5,6,7 (bit h indicates response; complement-equivalent classes are not claimed exhausted). Two action interfaces from all unordered distinct pairs of the 48 (map,mask) combinations, lex order, horizon 0..4. Compare A fixed action words with full transcript decoder against B adaptive deterministic controller on the surviving (original,current) pair set, early stop singleton original and explicit impossible/empty outcomes. A brute force raw labelled transcript evaluator independently checks every emitted B tree across all four origins; for minimal-depth comparisons use a separate enumeration of all action-labelled binary trees through depth 2 and independent path-set enumeration or explicit unverified minimality above that depth. C nondestructive control replaces both maps by identity with identical readouts; explicitly counterfactual, not available to A/B. Include destructive indistinguishable collision when two original labels reach same current state on same transcript; preserve first witness, check that future deterministic actions cannot separate them. Check that distinct state pairs alone do not guarantee an available separating policy. Include identity, constant reset-to-zero, swapped action order, and same readout mask/different transition controls. Measure acquisition of interface, model-validation work, policy construction states/transitions, serialized labelled controller bytes, worst case actual calls and audit separately; no free reset or information, no measured physical timing or universal optimality. Prefer exact finite prefix with retained negative and partial outcomes over a larger unmetered sweep.",
       "selection_reason": "Fresh Dispatch 89f8a9e0edbc3816fa8b693a08602e5dcc2e6563, home 4580f74c2db4a830538eafd93ae7acf6caea122b and coordination 2ec325530d5c9fb4ca30842dec50a86204dba252 r661. E3 prior completion receipt matches exact command blob; no E3 owner or eligible ready engineer task; E2 owns TESSERA, one of two investigation slots occupied. Last 20 distinct investigation first claims: 8 continuation, 7 exploration, 5 obstacle; directed underrepresented but no eligible reviewed continuation. P2 exploration, medium emergence-of-agency interest, E3 real consumer/missing controls focus. New consumer is a one-shot destructive diagnostic of original label, not PRISM nondestructive response faults, TESSERA temporal statistics or LENS permutation audits. Preserve earlier attribution; V1 preliminary candidate only, actual independence must be checked.",
-      "status": "running",
+      "status": "completed",
       "stop": "Maximum 750,000 cumulative named operations including setup, oracle, validation, failed operations and controls; 16 MiB conservative logical serialized/transient envelope. Before each small batch persist bounded preflight and cursor, reserve full conservative batch cost and meter denied operations; if ledger lost charge full reservation and stop. Stop on unexplained discrepancy, uncertifiable next batch, cap, or completion. No paid compute, scope extension, physical intervention or deployment. Proposal acceptance is not execution admission.",
       "success": "Reproducible matched policy/traces for finite prefix, with raw decoder checking original labels and exact fixed-policy optimum. Show whether destructive transitions change feasibility relative to matched nondestructive control, and whether adaptive choice can recover original identity when fixed words of the same budget cannot; preserve explicit no-separation witnesses and control cost. Report absent witnesses honestly and separate tested feasibility from certified depth optimality.",
       "target_commit": "ce6208226aa23039fc9e09d381937cf9be33403c",
@@ -53254,7 +53307,39 @@
         "ops/runs/TESSERA-ordered-block-entropy/E2-TESSERA-ordered-block-entropy-r656-20261220/RESULT.json"
       ],
       "target_task": "TESSERA-ordered-block-entropy"
+    },
+    {
+      "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T21:13:45.970008Z",
+      "generation": 0,
+      "id": "review:FUSE-destructive-observation",
+      "kind": "review",
+      "owner": null,
+      "program": "fuse",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "650e2c302f6d2e999ef34fd777e334c26d786523",
+      "target_paths": [
+        "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/REPORT.md",
+        "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/RESULT.json"
+      ],
+      "target_task": "FUSE-destructive-observation"
     }
   ],
-  "updated_at": "2026-12-20T20:48:51.294164Z"
+  "updated_at": "2026-12-20T21:13:45.970008Z"
 }
