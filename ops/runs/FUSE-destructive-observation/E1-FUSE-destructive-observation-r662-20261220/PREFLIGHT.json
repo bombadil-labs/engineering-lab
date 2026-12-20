@@ -1,0 +1,96 @@
+{
+  "task_id": "FUSE-destructive-observation",
+  "attempt_id": "E1-FUSE-destructive-observation-r662-20261220",
+  "dispatch": "2ec3f4861ee80abed7c850e46ca5779ad801fc97",
+  "home": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+  "coordination": "fcecc414fdfa045cc84a44d9aae6a15c63a9bdf5",
+  "cursor": 0,
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      0,
+      24
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      26,
+      39
+    ],
+    [
+      21,
+      20
+    ],
+    [
+      15,
+      8
+    ]
+  ],
+  "units": "Named logical operations, not machine instructions; each counter increment is one named operation except bytes counted per ASCII controller byte.",
+  "reserve_per_interface": 25000,
+  "reserved": 500000,
+  "remaining_after_conservative_charge": 250000,
+  "bound": "Per world at most 31 fixed words, 392 transitions and reads each, 248 decode checks; 453 recursive calls across all depths, at most 224 candidate branches and 896 partition reads and transitions each (4 pairs per branch); at most 11 oracle trees, 88 reads and transitions each, 44 decode checks; 4 paths of at most 4 audit decisions, <= 300 serialized controller bytes; 12 pair checks and two one-action traces. Including setup and validation, <7000 named units per world, <15000 per interface; reserve 25000. One finite batch of 20 interfaces: first 12 lex pairs, six targeted unordered pairs, two reversed controls. If ledger lost charge all 500000 and stop.",
+  "memory": "20 rows, each two worlds with <=4 label traces of length <=4, <=31 nodes per controller, <=12 collision/pair entries per world; ledger <=20 records of 20 small counters. Conservative logical serialized/transient envelope <1 MiB, excludes runtime allocator overhead, below 16 MiB."
+}
