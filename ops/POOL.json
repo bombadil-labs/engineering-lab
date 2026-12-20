@@ -13186,6 +13186,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T10:16:15.949199Z",
+      "id": "V1-checkpoint-GLASS-cyclicity-f2a59897",
+      "revision": 636,
+      "source_commit": "865186f8731410a9b578fa4927ae3aa2818e733b",
+      "source_path": "ops/commands/V1-checkpoint-GLASS-cyclicity-f2a59897.json",
+      "task_id": "review:GLASS-structural-image-certificate",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -26871,6 +26881,53 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-checkpoint-GLASS-cyclicity-f2a59897": {
+      "command_blob": "6e244965a42e02427b8cdddaaeadb188b41aff58",
+      "fingerprint": "fa26ed31325007d1cce52691b1d23b5eb696b7dbc0f3ac4434d4e6c720222868",
+      "id": "V1-checkpoint-GLASS-cyclicity-f2a59897",
+      "recorded_at": "2026-12-20T10:16:15.949199Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-GLASS-resumption-r629-10000767",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/RECONSTRUCTION.md",
+              "commit": "eed5b3a278d44f467ba7053ded5c83e36cf71405"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/CYCLICITY-GUARD-COMPARISON.md",
+              "commit": "45e2e2c3b1c2664dde7ce1a799a639dbb7030994"
+            }
+          ],
+          "claimed_at": "2026-12-20T08:19:45.385080Z",
+          "expires_at": "2026-12-20T11:46:15.949199Z",
+          "generation": 3,
+          "progress_at": "2026-12-20T10:16:15.949199Z",
+          "review_adjudication": {
+            "id": "GLASS-certificate-review-resumption-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
+                "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target.",
+                "relationship": "fenced-comparison"
+              }
+            ],
+            "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
+            "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1"
+          },
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-structural-image-certificate"
+      },
+      "revision": 636,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "865186f8731410a9b578fa4927ae3aa2818e733b",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-checkpoint-GLASS-reconstruction-4c441ab1": {
       "command_blob": "e2368048afc74d3100c0d620e70e0e250270d99e",
       "fingerprint": "4c8da2de0bccea8b3138b19ebff0d552c8616bba12ea6a5e40a0d7da323605f6",
@@ -31577,7 +31634,7 @@
       "worker": "V3"
     }
   },
-  "revision": 635,
+  "revision": 636,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51130,12 +51187,16 @@
           {
             "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/RECONSTRUCTION.md",
             "commit": "eed5b3a278d44f467ba7053ded5c83e36cf71405"
+          },
+          {
+            "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/CYCLICITY-GUARD-COMPARISON.md",
+            "commit": "45e2e2c3b1c2664dde7ce1a799a639dbb7030994"
           }
         ],
         "claimed_at": "2026-12-20T08:19:45.385080Z",
-        "expires_at": "2026-12-20T10:45:23.896376Z",
+        "expires_at": "2026-12-20T11:46:15.949199Z",
         "generation": 3,
-        "progress_at": "2026-12-20T09:15:23.896376Z",
+        "progress_at": "2026-12-20T10:16:15.949199Z",
         "review_adjudication": {
           "id": "GLASS-certificate-review-resumption-v1",
           "relationships": [
@@ -51405,5 +51466,5 @@
       "target_task": "review:RAMP-capability-switching"
     }
   ],
-  "updated_at": "2026-12-20T09:47:47.675874Z"
+  "updated_at": "2026-12-20T10:16:15.949199Z"
 }
