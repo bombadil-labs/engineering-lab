@@ -1,0 +1,38 @@
+{
+  "task_id": "review:QUILT-packed-projection-audit",
+  "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+  "worker": "V1",
+  "generation": 1,
+  "target_commit": "60099de62b98d7287c09959901b32d77757e1816",
+  "reviewed_target_commit": "60099de62b98d7287c09959901b32d77757e1816",
+  "contributors": [
+    "E1",
+    "E2",
+    "V1",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "Independent direct-row analytical re-accounting matches all 18 arm/meter fields, peaks and hit/miss counts. Independent wire model matches 402 normal snapshots and 300 rational queries; 26 corruption controls rejected. Packed C dominates dense C on named counters but loses to dense A by 756 at equal weights; direct d6 rebuild alone exceeds 1.5M remaining reservation. Corrected prior missing boundary-query snapshot.",
+  "limitations": "Exact finite stationary d4 only; independent wire model does not replay author's incremental cache or invalid-input implementation; shared oracle query counter not independently metered. d6 bound limited to direct rebuild; no d6/alternating execution, physical timing, heap, universal ranking or fresh context. Actual execution effort and physical invocation unknown.",
+  "outcome": "finite-packed-audit-comparison-supported-with-scope",
+  "evidence_class": "Independent representation reconstruction; post-exposure analytic cost reproduction and synthetic wire countercontrols; author-source inspection, not supplied-code replay.",
+  "commands_executed": [
+    "Local JS direct-row analytic accounting for six arms (REPORT.md)",
+    "Local JS independent expected-wire model, exact products and 26 corruption controls (REPORT.md)",
+    "Arithmetic d6 resource bound; source and exact receipt inspection"
+  ],
+  "replay_paths": [
+    "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/REPORT.md",
+    "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RECONSTRUCTION.md"
+  ],
+  "resource_cost": "Two bounded local JS computations; no external paid compute, no new author resource reservation. Runtime/physical memory not measured.",
+  "counterevidence": [
+    "Dense A cheaper than packed C by 756 at equal weights.",
+    "Equal entropy does not establish labeled histogram equality.",
+    "Direct d6 reference work exceeds remaining budget but does not disprove cheaper exact validation."
+  ],
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "changed_belief": "Packing reduces retained projection costs but validation architecture is decisive; dense on-demand remains best at equal weights in tested stationary workload."
+}
