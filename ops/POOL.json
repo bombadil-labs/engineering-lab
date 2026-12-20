@@ -13618,6 +13618,16 @@
       "task_id": "SEAL-bijection-promise-cost",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T23:31:25.330767Z",
+      "id": "V2-recover-LENS-sensor-routing-r673-g1",
+      "revision": 674,
+      "source_commit": "6142f671150023b175a903f423ce6a33a932427a",
+      "source_path": "ops/commands/V2-recover-LENS-sensor-routing-r673-g1.json",
+      "task_id": "review:LENS-sensor-routing-cost",
+      "type": "recover",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -31468,6 +31478,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-recover-LENS-sensor-routing-r673-g1": {
+      "command_blob": "3de0595a7957db1390fa10fe6b27cd027a0df55d",
+      "fingerprint": "7558eae94dde411e2dbcf33d05e28c7da60b3225087a99659da7814f7512d72b",
+      "id": "V2-recover-LENS-sensor-routing-r673-g1",
+      "recorded_at": "2026-12-20T23:31:25.330767Z",
+      "response": {
+        "saved_paths": 1,
+        "status": "ready",
+        "task_id": "review:LENS-sensor-routing-cost"
+      },
+      "revision": 674,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6142f671150023b175a903f423ce6a33a932427a",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-recover-MIRROR-locality-r384-20261216": {
       "command_blob": "2f98a3702f34b1a98cf9a4b763a0645257bf99d8",
       "fingerprint": "a534b43be1544de36b1821393de1c567de5d5572f8871b4357b25ad5890991a2",
@@ -32850,7 +32876,7 @@
       "worker": "V3"
     }
   },
-  "revision": 673,
+  "revision": 674,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53257,37 +53283,56 @@
     },
     {
       "ambition": "Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-LENS-sensor-routing-r659-8d474ca6",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LENS-sensor-routing-cost/V2-LENS-sensor-routing-r659-8d474ca6/RECONSTRUCTION.md",
+              "commit": "8d587f4923c6e03ea9694cb49868cc08a4abc809"
+            }
+          ],
+          "claimed_at": "2026-12-20T19:37:22.075020Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-20T23:31:25.330767Z",
+          "expires_at": "2026-12-20T21:09:59.318158Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T19:39:59.318158Z",
+          "recovered_by": "V2",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
       "contributors": [
         "E2",
         "E3",
+        "V2",
         "external:Neon-4",
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T17:47:34.604152Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:LENS-sensor-routing-cost",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-LENS-sensor-routing-r659-8d474ca6",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LENS-sensor-routing-cost/V2-LENS-sensor-routing-r659-8d474ca6/RECONSTRUCTION.md",
-            "commit": "8d587f4923c6e03ea9694cb49868cc08a4abc809"
-          }
-        ],
-        "claimed_at": "2026-12-20T19:37:22.075020Z",
-        "expires_at": "2026-12-20T21:09:59.318158Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T19:39:59.318158Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "lens",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V2-LENS-sensor-routing-r659-8d474ca6",
+          "final_result": false,
+          "head": "6142f671150023b175a903f423ce6a33a932427a",
+          "lane": "ops/commands-v2",
+          "paths": [
+            {
+              "path": "ops/runs/review:LENS-sensor-routing-cost/V2-LENS-sensor-routing-r659-8d474ca6/RECONSTRUCTION.md",
+              "sha": "0133b01b83e23001d2ad0e915fa2b190185466b1"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "72fe5d3988d53ca9d5e4f03bf4e428f645fcfa4a",
@@ -53644,5 +53689,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T23:22:05.989430Z"
+  "updated_at": "2026-12-20T23:31:25.330767Z"
 }
