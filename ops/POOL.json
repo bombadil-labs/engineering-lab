@@ -13176,6 +13176,16 @@
       "task_id": "QUILT-projection-entropy",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T09:47:47.675874Z",
+      "id": "E3-checkpoint-LENS-r2-bounded-r634-20261220",
+      "revision": 635,
+      "source_commit": "d4f9862ba5b4dc94f750d50a17e646733e4d7809",
+      "source_path": "ops/commands/E3-checkpoint-LENS-r2-bounded-r634-20261220.json",
+      "task_id": "LENS-sensor-routing-cost",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -24357,6 +24367,47 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-checkpoint-LENS-r2-bounded-r634-20261220": {
+      "command_blob": "a1075904abae9d00378c5f514b85d4f96780c67b",
+      "fingerprint": "aa87e99ff13b70b7dac12f5b665bb7464ef519caee5254680bfebe81d1678300",
+      "id": "E3-checkpoint-LENS-r2-bounded-r634-20261220",
+      "recorded_at": "2026-12-20T09:47:47.675874Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/FIRST-PAIR-CHECKPOINT.md",
+              "commit": "94aaabb5257ed28e7beeab563d709b8eeff9ffd4"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/PAIR-CONTROLS-CHECKPOINT.md",
+              "commit": "a099000f1929a43787264320def4e48f8da2691e"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/REPLICATED-AUDIT-BUDGET-STOP.md",
+              "commit": "89d550742f8749d888f0a70a28c975031bbb7ed6"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R2-BOUNDED-AUDIT-CHECKPOINT.md",
+              "commit": "92e9fbe013f394e4a99263ee770bfd7156c9e686"
+            }
+          ],
+          "claimed_at": "2026-12-20T05:47:23.424862Z",
+          "expires_at": "2026-12-20T11:17:47.675874Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T09:47:47.675874Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "LENS-sensor-routing-cost"
+      },
+      "revision": 635,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d4f9862ba5b4dc94f750d50a17e646733e4d7809",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-checkpoint-MIRROR-conjugates-r333-20261216": {
       "command_blob": "40f33097feeb5e9402443bcc4bb89da2ecbe3f48",
       "fingerprint": "e902ad602a0a53187663299439d6dd2c3d3008dc5a21c2bb340e532c728bafc5",
@@ -31526,7 +31577,7 @@
       "worker": "V3"
     }
   },
-  "revision": 634,
+  "revision": 635,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51245,12 +51296,16 @@
           {
             "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/REPLICATED-AUDIT-BUDGET-STOP.md",
             "commit": "89d550742f8749d888f0a70a28c975031bbb7ed6"
+          },
+          {
+            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R2-BOUNDED-AUDIT-CHECKPOINT.md",
+            "commit": "92e9fbe013f394e4a99263ee770bfd7156c9e686"
           }
         ],
         "claimed_at": "2026-12-20T05:47:23.424862Z",
-        "expires_at": "2026-12-20T10:17:50.306626Z",
+        "expires_at": "2026-12-20T11:17:47.675874Z",
         "generation": 1,
-        "progress_at": "2026-12-20T08:47:50.306626Z",
+        "progress_at": "2026-12-20T09:47:47.675874Z",
         "worker": "E3"
       },
       "program": "lens",
@@ -51350,5 +51405,5 @@
       "target_task": "review:RAMP-capability-switching"
     }
   ],
-  "updated_at": "2026-12-20T09:29:05.950878Z"
+  "updated_at": "2026-12-20T09:47:47.675874Z"
 }
