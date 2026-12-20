@@ -13046,6 +13046,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T05:47:23.424862Z",
+      "id": "E3-claim-LENS-sensor-routing-r621-20261220",
+      "revision": 622,
+      "source_commit": "beefe0d7045e2f3bd777887c8c73bedb252b8f40",
+      "source_path": "ops/commands/E3-claim-LENS-sensor-routing-r621-20261220.json",
+      "task_id": "LENS-sensor-routing-cost",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -24866,6 +24876,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-LENS-sensor-routing-r621-20261220": {
+      "command_blob": "af4a69c5a85c790a0fde996d7a4bcbeec787f926",
+      "fingerprint": "1ae2e588a76407e494f61aaeecd3d2c099fcaa46e340d5e6d40f865eab057199",
+      "id": "E3-claim-LENS-sensor-routing-r621-20261220",
+      "recorded_at": "2026-12-20T05:47:23.424862Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
+          "claimed_at": "2026-12-20T05:47:23.424862Z",
+          "expires_at": "2026-12-20T07:17:23.424862Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T05:47:23.424862Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "LENS-sensor-routing-cost"
+      },
+      "revision": 622,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "beefe0d7045e2f3bd777887c8c73bedb252b8f40",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-LOOM-causal-r116-20261215": {
       "command_blob": "3d5362d679dec543840f7704898b5c66d33033df",
       "fingerprint": "9e394296697a57ff134ff89c3a9c13263e00eb63e0fd8e45e10a9b16072500df",
@@ -31000,7 +31033,7 @@
       "worker": "V3"
     }
   },
-  "revision": 621,
+  "revision": 622,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -50640,16 +50673,23 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T05:24:06.553205Z",
-      "generation": 0,
+      "generation": 1,
       "id": "LENS-sensor-routing-cost",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
+        "claimed_at": "2026-12-20T05:47:23.424862Z",
+        "expires_at": "2026-12-20T07:17:23.424862Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T05:47:23.424862Z",
+        "worker": "E3"
+      },
       "program": "lens",
       "recovery": [],
       "result": null,
       "scope": "Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666. These establish anonymous agreement-order bounds and exact cost but not physical routing or end-to-end representation economics; do not re-review them. Assume known output IDs, known sensor IDs, exact noiseless single-sensor equality probes, distinct output tuples, trusted bijection, all-pass certificate only. Compare (A) full categorical table, (B) sparse per-sensor non-singleton reading classes with explicit singleton complements, (C) pooled indexed pair counts plus anonymous common-reading triples for overlap cap 1 (cost-only, explicitly refuse physical routing absent labels). B must reconstruct only equality classes, not literal categorical values. Physical query is equality to the proposed output on named sensor, with target reference acquisition charged; if consumer cannot perform that equality operation, reject rather than silently use full codebook. From A and B produce minimum-cost named probe schedule using same exact subset elimination recurrence, independently verify the resulting directed compatibility graph acyclic and replay each named probe against A. Freeze both 12-output SENSORS twins and disjoint replicated copies r=1,2,4 for acquisition/storage/verification measurements; exact optimizer limited to n<=12, larger copies only known constructive certificate and explicitly no new optimization claim. Include sensor-label permutations (same anonymous counts, potentially different named schedules), duplicate-class/missing-class-member/overlapping-class and unknown-sensor controls; detect malformed B and distinguish internal partition consistency from external source fidelity. Compare B built from direct table scan vs enumerating labeled pair equality comparisons; charge acquisition even if compressed representation is small, and report pre-existing B separately from cold build. For each arm record sensor reads, pair comparisons, class membership/index operations, exact optimizer operations, certificate validation edge checks, reference acquisition, encoded payload bytes under fixed documented integer format and transient state. Compare cold and repeated audit workloads (1, 4, 16 identical queries with proposed permutation relabeled), no free cache, no wall-time claims. Test whether A and B have equal exact costs and valid physically executable plans on matched cases; if C cannot route, demonstrate a named-sensor permutation ambiguity or explicitly delimit what C can recover. Named-sensor routing is a new engineering contract, not a novelty claim about partitions or prior mathematical results.",
       "selection_reason": "Dispatch ae6be271276fce8bf1af9215080ff01415d05a79 and home 4580f74c2db4a830538eafd93ae7acf6caea122b explicitly permit one bounded idle proposal. Canonical r620 has zero engineering owners/ready tasks, four review obligations, no active investigations. Latest 20 investigation admissions by creation category 10 continuation/7 exploration/3 obstacle; 60/25/15 guidance is not a quota. No eligible directed continuation or matching prior task; do not extend parked lines or preempt P1 GLASS review. New P2 exploration, focused on validation and representation conversion cost, with entropy/observation interest high. Source attribution includes director and Neon 4; no standing reviewer identified as a source contributor, actual overlap still must be checked.",
-      "status": "ready",
+      "status": "running",
       "stop": "Hard cumulative cap 5,000,000 named logical operations with precharge, 64 MiB conservative payload/transient cap, n<=12 exact DP and n<=48 for construction/verification only. Stop on unexplained exact mismatch, invalid premise, cap or frozen workload completion; retain partial cursor and named costs. No paid compute, deployment, scope expansion, review or additional admission in proposal wake.",
       "success": "Replayable named schedules with same optimum on frozen n<=12 cases or an exact counterexample; matched acceptance/refusal behavior and quantified build/validate/store/query tradeoff with an explicit break-even or no savings. Preserve separate trusted-input and source-validation costs; report if no gain or no genuine route without extra reference acquisition. No positive result required.",
       "target_commit": "7e9f80488bc2226c88f09b62f94bc4027d019af1",
@@ -50658,5 +50698,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T05:24:06.553205Z"
+  "updated_at": "2026-12-20T05:47:23.424862Z"
 }
