@@ -1,0 +1,31 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E3-propose-FUSE-destructive-observation-r661-20261220",
+  "type": "propose",
+  "expected_revision": 661,
+  "task_id": "FUSE-destructive-observation",
+  "attempt_id": "E3-FUSE-proposal-r661-20261220",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Fresh Dispatch 89f8a9e0edbc3816fa8b693a08602e5dcc2e6563, home 4580f74c2db4a830538eafd93ae7acf6caea122b and coordination 2ec325530d5c9fb4ca30842dec50a86204dba252 r661. E3 prior completion receipt matches exact command blob; no E3 owner or eligible ready engineer task; E2 owns TESSERA, one of two investigation slots occupied. Last 20 distinct investigation first claims: 8 continuation, 7 exploration, 5 obstacle; directed underrepresented but no eligible reviewed continuation. P2 exploration, medium emergence-of-agency interest, E3 real consumer/missing controls focus. New consumer is a one-shot destructive diagnostic of original label, not PRISM nondestructive response faults, TESSERA temporal statistics or LENS permutation audits. Preserve earlier attribution; V1 preliminary candidate only, actual independence must be checked.",
+    "task": {
+      "id": "FUSE-destructive-observation",
+      "kind": "investigation",
+      "program": "fuse",
+      "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "external:engineering-director",
+        "external:Neon-4"
+      ],
+      "scope": "Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/ERASERS.md (director and Neon 4 attribution), and PRISM-diagnostic-frontier / PRISM-policy-quotient / PRISM-root-policy-frontier metadata at coordination 2ec325530d5c9fb4ca30842dec50a86204dba252 (retain E1,E2,E3,V2,V3); no imported solver or claim that prior results extend. Consumer: simulated one-shot diagnostic of an unknown original state h in {0,1,2,3}, encoded as two bits. Current state initially h. Each action returns one exact bit of current state via a known mask, then applies its known deterministic transition, including irreversible maps. Goal is exact original label, not final state; no resets, copies, external observations, noise or prior probabilities. Freeze eight transition maps in tuple order: (0,1,2,3),(0,0,2,2),(0,1,0,1),(0,0,0,0),(1,0,3,2),(2,3,0,1),(0,2,1,3),(0,0,1,1). Freeze six output masks 1,2,3,5,6,7 (bit h indicates response; complement-equivalent classes are not claimed exhausted). Two action interfaces from all unordered distinct pairs of the 48 (map,mask) combinations, lex order, horizon 0..4. Compare A fixed action words with full transcript decoder against B adaptive deterministic controller on the surviving (original,current) pair set, early stop singleton original and explicit impossible/empty outcomes. A brute force raw labelled transcript evaluator independently checks every emitted B tree across all four origins; for minimal-depth comparisons use a separate enumeration of all action-labelled binary trees through depth 2 and independent path-set enumeration or explicit unverified minimality above that depth. C nondestructive control replaces both maps by identity with identical readouts; explicitly counterfactual, not available to A/B. Include destructive indistinguishable collision when two original labels reach same current state on same transcript; preserve first witness, check that future deterministic actions cannot separate them. Check that distinct state pairs alone do not guarantee an available separating policy. Include identity, constant reset-to-zero, swapped action order, and same readout mask/different transition controls. Measure acquisition of interface, model-validation work, policy construction states/transitions, serialized labelled controller bytes, worst case actual calls and audit separately; no free reset or information, no measured physical timing or universal optimality. Prefer exact finite prefix with retained negative and partial outcomes over a larger unmetered sweep.",
+      "success": "Reproducible matched policy/traces for finite prefix, with raw decoder checking original labels and exact fixed-policy optimum. Show whether destructive transitions change feasibility relative to matched nondestructive control, and whether adaptive choice can recover original identity when fixed words of the same budget cannot; preserve explicit no-separation witnesses and control cost. Report absent witnesses honestly and separate tested feasibility from certified depth optimality.",
+      "stop": "Maximum 750,000 cumulative named operations including setup, oracle, validation, failed operations and controls; 16 MiB conservative logical serialized/transient envelope. Before each small batch persist bounded preflight and cursor, reserve full conservative batch cost and meter denied operations; if ledger lost charge full reservation and stop. Stop on unexplained discrepancy, uncertifiable next batch, cap, or completion. No paid compute, scope extension, physical intervention or deployment. Proposal acceptance is not execution admission."
+    }
+  }
+}
