@@ -13276,6 +13276,16 @@
       "task_id": "synthesis:review:QUILT-projection-entropy",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T13:25:25.965658Z",
+      "id": "E2-complete-QUILT-synthesis-r644-20261220",
+      "revision": 645,
+      "source_commit": "6a3ab73c1bc1b1919d1f162c1b2abceea2728077",
+      "source_path": "ops/commands/E2-complete-QUILT-synthesis-r644-20261220.json",
+      "task_id": "synthesis:review:QUILT-projection-entropy",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -23854,6 +23864,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-QUILT-synthesis-r644-20261220": {
+      "command_blob": "fc30e21fab7f4f4bde823735866e71aa99cf1a5a",
+      "fingerprint": "d047a3840e60e9c1342311d60d67b1672e63f55e507597dda0746864a6f76270",
+      "id": "E2-complete-QUILT-synthesis-r644-20261220",
+      "recorded_at": "2026-12-20T13:25:25.965658Z",
+      "response": {
+        "result_commit": "8861001ed56631a670845096bea08f1e9ea463c4",
+        "status": "completed",
+        "task_id": "synthesis:review:QUILT-projection-entropy"
+      },
+      "revision": 645,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6a3ab73c1bc1b1919d1f162c1b2abceea2728077",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-RAMP-r488-20261218": {
       "command_blob": "fac14bb9417fffc684b29986f21e44414a8cceab",
       "fingerprint": "62135b6f50afb0a1d987cbcd7579317539c5788f5e860d366edc8ab8119c8a05",
@@ -31905,7 +31931,7 @@
       "worker": "V3"
     }
   },
-  "revision": 644,
+  "revision": 645,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51872,8 +51898,20 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-QUILT-synthesis-r643-20261220",
+          "claimed_at": "2026-12-20T12:21:06.467053Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T13:25:25.965658Z",
+          "expires_at": "2026-12-20T13:51:06.467053Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T12:21:06.467053Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-20T13:25:25.965658Z",
       "contributors": [
         "E1",
         "E2",
@@ -51885,19 +51923,33 @@
       "generation": 1,
       "id": "synthesis:review:QUILT-projection-entropy",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-QUILT-synthesis-r643-20261220",
-        "claimed_at": "2026-12-20T12:21:06.467053Z",
-        "expires_at": "2026-12-20T13:51:06.467053Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T12:21:06.467053Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T13:25:25.965658Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "8861001ed56631a670845096bea08f1e9ea463c4",
+        "contributors": [
+          "E1",
+          "E2",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "continue",
+        "decision_changed": "Do not treat a cache as a uniform optimization. The reviewed cost reversal is sensitive to audit representation and tariff; compare compact exact projection audits before any broader scaling or adaptive policy work.",
+        "limitations": "Contributor synthesis only; no new numerical experiment or independent verdict. d6 author arms remain unexecuted; V2 d6 reconstruction not author evidence. Thresholds use frozen named service/verification and sampled ASCII counts only, not physical cost. Compact bin count is a layout bound, not measured savings; headers, mapping, decoding, validation and transient costs untested. V1/V3 preliminary candidate screen only.",
+        "outcome": "narrowed-projection-economics-packed-audit-continuation",
+        "report_path": "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "V2 narrowed review reproduces all 402 d4 exact answers and nine accounting comparisons. Cache savings are tariff-dependent; alternating C is dominated by A for nonnegative byte weight. Select a separate packed-coordinate exact audit test to address the concrete d6 dense serialization obstacle, not a general scaling claim.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2a12d67612db101f1d2f36152d140150f038f301",
@@ -51940,7 +51992,36 @@
         "ops/runs/synthesis:review:RAMP-capability-switching/E1-RAMP-synthesis-r640-20261220/REPORT.md",
         "ops/runs/synthesis:review:RAMP-capability-switching/E1-RAMP-synthesis-r640-20261220/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T13:25:25.965658Z",
+      "generation": 0,
+      "id": "QUILT-packed-projection-audit",
+      "kind": "investigation",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Pin original E1 proposal b54c963a9a224800586a37095fd7bfccd9b06c74, E2 author 0a9541b3accc3cccb2606fe71298299b178840a4 and V2 narrowed review 2a12d67612db101f1d2f36152d140150f038f301. Compare A on-demand, B eager proper masks, C two-entry deterministic LRU, each with dense original versus compact mask-coordinate bins (2^popcount(m), explicit bit packing/unpacking) and deterministic fixed-width unsigned 16-bit count payload, sufficient for N<=256. Include mask identifiers, cache order, shape/version metadata, joint histogram and explicit serialization/decoding; no hidden raw row sidecar except independent oracle. Separate logical service and verification units, encoded bytes, byte-processing work, cold setup, transient overlap, and exact validation cost; do not compare mixed tariffs as physical time. Use original frozen N64/d4 stationary schedule first and paired dense baseline. If safe, test original N256/d6 stationary schedule in all three compact arms, and alternating only if all paired arms can be prepaid; no unmatched performance claim. Same exact prime-exponent entropy contract and raw-row rational BigInt oracle. Explicit full/empty alias and malformed/absent old/mask guards; verify unchanged payload and cache order upon rejection. Independently decode audit snapshots and compare each histogram to raw-row projection at frozen checkpoints (initial, after each event, final and rejection controls); charge actual validation, not just byte count. Inject one incorrect count and one incorrect mask/order header to test refusal; no probabilistic hash as exact certificate. Compare with dense d4 evidence without reinterpreting original ASCII ledger; report weighted cost thresholds as functions of nonnegative tariffs, not universal rankings. V1 and V3 are preliminary standing review candidates only; actual independence and adopted design require later checks. No new review authority.",
+      "status": "ready",
+      "stop": "Separate new admission and cap of 3,000,000 named charged units including oracle, decoding, validation, failed tests and byte processing; 32 MiB conservative serialized/transient cap, 8192-bit integer cap. Precharge each matched group using conservative bound; stop on unexplained mismatch, unsafe bound, cap or completion. No reset or reclamation of parent ledger, no paid compute, no broader workloads or d>6.",
+      "success": "Exact agreement and rejection controls for all admitted arms, or minimal counterexample; report separate cost ledgers and whether compact layout plus exact decoding removes the d6 audit obstacle under the new cap. Preserve negative or dominated cases and exact omitted cursor.",
+      "target_commit": "8861001ed56631a670845096bea08f1e9ea463c4",
+      "target_paths": [
+        "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/REPORT.md",
+        "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-20T12:21:06.467053Z"
+  "updated_at": "2026-12-20T13:25:25.965658Z"
 }
