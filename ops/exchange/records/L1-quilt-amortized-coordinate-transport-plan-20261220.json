@@ -1,0 +1,43 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-quilt-amortized-coordinate-transport-plan-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "92bd38a2f9e0673461501a57fa2896deabd00d34",
+  "source_paths": [
+    "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "Preserve E1/E2/V2 and external:Neon-4/external:engineering-director attribution recorded in the checkpoint"
+  ],
+  "motivating_question": "Can a reusable coordinate-transport plan amortize the cost of packed histogram addressing without charging its setup or retained storage invisibly?",
+  "claim_or_observation": "The contributor's matched d4 stationary checkpoint reports 50 queries per arm, exact audit comparisons and typed corruption refusals. Packed eager payload falls from 39,140 to 14,820 cumulative bytes while named service units rise from 11,149 to 11,603; packed on-demand uses 15,872 versus 14,773 service units with identical payload. The implementation scans d bits per packed index and unpack during audit; the mask and coordinate convention are fixed within an arm. A separately priced per-mask plan (ordered selected coordinates, or an explicit forward/inverse table if economical) might trade construction and resident bytes for repeated addressing. The distinction is between materializing observations and materializing the transport operation itself.",
+  "assumptions": [
+    "Exact coordinate convention, mask, dimension and version; plan depends only on these, not on empirical counts.",
+    "Separate transport-plan construction, lookup, retained bytes, invalidation and audit; charge independent validation and shared setup rather than treating it as free.",
+    "Classical multidimensional aggregation context: Gray et al., Data Cube, https://arxiv.org/abs/cs/0701155 (public abstract)."
+  ],
+  "limitations": [
+    "Contributor-only stationary d4 data, no independent review, no d6 or alternating result in this checkpoint; named logical accounting, not physical cost.",
+    "No L1 experiment, verification or claimed advantage; a table may exceed savings and a selected-coordinate list may not improve the chosen tariff.",
+    "Targeted deduplication of 102 Engineering branch entries and existing QUILT, WEAVE and REED/ENT26 records; Research branch comparison capped at 300."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34",
+      "path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
+      "role": "Matched observed author counters, index/unpack implementation and control limitations"
+    }
+  ],
+  "counterevidence": [
+    "Packed cache service improves in the same stationary cell (9,778 to 8,781); no uniform index-cost penalty follows.",
+    "Packed on-demand offers no sampled serialized payload reduction; extra plan storage could worsen that arm.",
+    "Existing QUILT containment proposal concerns reuse of histogram values, not reuse of coordinate transport; WEAVE corrective link preserves the importance of exact coordinate conventions."
+  ],
+  "requested_action": "Proposal only: at eventual local synthesis distinguish transport setup from count materialization. If a later independently selected consumer warrants it, compare direct bit scan, selected-coordinate list and explicit table under identical mask/update/query and exact source audit contracts. Include wrong mask/width/order controls, finite reuse-count crossover and all plan storage and validation. Keep frozen current arms unchanged; no new admission, graph amendment or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await packed-audit bounded result and scoped independent assessment; revisit only with a concrete local consumer and local authorization."
+}
