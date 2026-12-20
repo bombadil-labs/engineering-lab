@@ -13568,6 +13568,16 @@
       "task_id": "synthesis:review:QUILT-packed-projection-audit",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T22:08:59.134261Z",
+      "id": "E1-claim-QUILT-independent-audit-transform-r668-20261220",
+      "revision": 669,
+      "source_commit": "7f18c9d00b6822d143840d57409bbdb3d0b31f0d",
+      "source_path": "ops/commands/E1-claim-QUILT-independent-audit-transform-r668-20261220.json",
+      "task_id": "QUILT-independent-audit-transform",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19120,6 +19130,29 @@
       "revision": 361,
       "schema": "engineering-receipt-v1",
       "source_commit": "76be62914dde80f7d61e91c68ecd168fb55323a4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-QUILT-independent-audit-transform-r668-20261220": {
+      "command_blob": "683c8c89a9b86c78645705ea17ea0ab5f579d757",
+      "fingerprint": "5979d42fc58c83b2281dfb4c3355f090af7cd978c34ffdb7c1c0e72c9c90b201",
+      "id": "E1-claim-QUILT-independent-audit-transform-r668-20261220",
+      "recorded_at": "2026-12-20T22:08:59.134261Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-QUILT-independent-audit-transform-r668-20261220",
+          "claimed_at": "2026-12-20T22:08:59.134261Z",
+          "expires_at": "2026-12-20T23:38:59.134261Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T22:08:59.134261Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "QUILT-independent-audit-transform"
+      },
+      "revision": 669,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7f18c9d00b6822d143840d57409bbdb3d0b31f0d",
       "status": "accepted",
       "worker": "E1"
     },
@@ -32687,7 +32720,7 @@
       "worker": "V3"
     }
   },
-  "revision": 668,
+  "revision": 669,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53408,15 +53441,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T21:47:25.951788Z",
-      "generation": 0,
+      "generation": 1,
       "id": "QUILT-independent-audit-transform",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-QUILT-independent-audit-transform-r668-20261220",
+        "claimed_at": "2026-12-20T22:08:59.134261Z",
+        "expires_at": "2026-12-20T23:38:59.134261Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T22:08:59.134261Z",
+        "worker": "E1"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Pin author 60099de62b98d7287c09959901b32d77757e1816 and narrowed review 04dcff39e0807b3d713284091bed53eaadd75a50. Independent auditor has its own known initial raw rows and ordered valid edit stream; no use of producer joint histogram as trusted source. Same frozen stationary d4/N64 schedule and, only after full precharge, d6/N256 from original proposal b54c963a9a224800586a37095fd7bfccd9b06c74. Compare three exact reference construction arms: direct raw-row per-mask scans; independently build raw joint then recursively eliminate fixed coordinates by summing pairs of child bins to all compact labeled marginals at every snapshot; same transform rebuilt after each accepted edit and reused on query-only events. Include empty/full masks, compare all labeled bins (including absent dense positions as zero) against direct raw oracle at every snapshot; separate experimental oracle charges. Compare cold setup, raw acquisition, edit validation/invalidation, arithmetic, label mapping, residency and total byte/verification costs; no free input log or reuse. Decode producer snapshots separately every time, even when reference reused; compare all labeled counts, expected cache order, mask/shape metadata and length. Include stale reference after genuine edit, changed count with equal entropy via permutation, same epoch/different content, swapped cache order, malformed edit with no state mutation, missing independent source and corrupted input sequence; require refusal rather than claim source fidelity. Epoch label alone not certificate. First stage reference-only comparison; only if complete matched group conservatively prepaid may run paired dense A and packed C full consumer audits, both using identical audit policy and separately metered validation. No unpaired performance conclusion. d4 first, d6 only if safe. No physical timing, wider workload, novelty or independent-review claim. V3 is preliminary remaining candidate by labels only; preserve actual contributor checks.",
-      "status": "ready",
+      "status": "running",
       "stop": "New separate cap 3,000,000 cumulative named operations including all oracle, byte, validation, failed controls and preflight charges; 32 MiB conservative logical storage/transient envelope and 8192-bit cap. Persist conservative precharge/cursor for each matched group; no reclamation from prior ledger. Stop at unexplained discrepancy, unsafe next-group bound, cap or frozen completion. No external spend or scope expansion. Separate accepted execution admission required.",
       "success": "Exact agreement of all admitted reference arms and labeled audits or minimal counterexample; demonstrate stale/invalid source refusal and quantify whether transform and reuse independently reduce named cost with overhead. If matched consumer comparison not safe, report exact cursor, bound and remaining uncertainty, no implied ranking.",
       "target_commit": "055988132dc654a7b8398d63b0ce6cba93cfa05b",
@@ -53426,5 +53466,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T21:47:25.951788Z"
+  "updated_at": "2026-12-20T22:08:59.134261Z"
 }
