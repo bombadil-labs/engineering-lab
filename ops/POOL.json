@@ -13428,6 +13428,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T18:07:12.449911Z",
+      "id": "E1-propose-TESSERA-ordered-block-entropy-r654-20261220",
+      "revision": 655,
+      "source_commit": "dbda096663616481fe6030b44e91d983008a6bb0",
+      "source_path": "ops/commands/E1-propose-TESSERA-ordered-block-entropy-r654-20261220.json",
+      "task_id": "TESSERA-ordered-block-entropy",
+      "type": "propose",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20051,6 +20061,21 @@
       "revision": 623,
       "schema": "engineering-receipt-v1",
       "source_commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-propose-TESSERA-ordered-block-entropy-r654-20261220": {
+      "command_blob": "ec21c4ee1cd4e6973433ec01394cd364086df973",
+      "fingerprint": "12e68903d9e177d57dbaf0ab8321f91d86310e08e80dc30d452d1c608919c603",
+      "id": "E1-propose-TESSERA-ordered-block-entropy-r654-20261220",
+      "recorded_at": "2026-12-20T18:07:12.449911Z",
+      "response": {
+        "status": "ready",
+        "task_id": "TESSERA-ordered-block-entropy"
+      },
+      "revision": 655,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dbda096663616481fe6030b44e91d983008a6bb0",
       "status": "accepted",
       "worker": "E1"
     },
@@ -32251,7 +32276,7 @@
       "worker": "V3"
     }
   },
-  "revision": 654,
+  "revision": 655,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52644,7 +52669,36 @@
         "ops/runs/LENS-sensor-routing-cost/E3-LENS-closeout-r651-20261220/RESULT.json"
       ],
       "target_task": "LENS-sensor-routing-cost"
+    },
+    {
+      "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T18:07:12.449911Z",
+      "generation": 0,
+      "id": "TESSERA-ordered-block-entropy",
+      "kind": "investigation",
+      "owner": null,
+      "program": "tessera",
+      "recovery": [],
+      "result": null,
+      "scope": "Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md and QUILT original proposal b54c963a9a224800586a37095fd7bfccd9b06c74, author 0a9541b3accc3cccb2606fe71298299b178840a4 and narrowed assessment 2a12d67612db101f1d2f36152d140150f038f301. No imported solver or QUILT retry; preserve attribution, do not assess those results. Consumer: known ordered sequence of binary symbols, append whole immutable chunks, with requested lag l=1 or 2. Empirical conditional entropy H(X_(i+l)|X_i) uniform over all n-l valid pairs; empty pair set explicitly undefined. Exact output normalized pair-count table plus exact entropy as rational product inside logarithm divided by n-l, not floating equality. Compare A raw concatenated words with on-demand scan, B composable lag1 count matrix with length and first/last one symbol, C composable two lag count matrices with length and first/last min(2,n) symbols; exact concatenation includes every cross-boundary pair, including when either block length is one or zero. B must refuse lag2 rather than guess; separate upgrade by explicitly reacquiring original chunks and charging all reads, impossible if unavailable. No raw sidecar for B/C; raw oracle separate. Freeze exhaustive all binary words length 0..5, all ordered pairs of such words, and all triples with each length <=2 to compare raw and summary concatenation and both parenthesizations; independent oracle enumerate pairs by positions in concatenated raw sequence. Search lexicographically for same length, endpoints and lag1 counts but different lag2 answer among words length <=8; preserve first count collision and first unequal exact entropy collision separately or report none. Include same symbol multiset but different transition answers, empty and singleton chunks, malformed headers/length/boundary/count negative controls; do not claim internal summary checks certify external fidelity. Then matched append workloads total n<=128, chunk sizes 1,4,16, stationary and alternating lag request after each chunk, plus explicit B upgrade at first lag2. Freeze streams all zero, alternating, repeated 0011, and deterministic bit ((17*i+3) XOR floor(i/3)) mod 2 at i=0..127; no adaptive tuning. Measure full acquisition, merge, cross-boundary updates, query arithmetic, audit, canonical serialized bytes, and upgrade/reacquisition costs separately; no free reconstruction, no physical time or universal lower bound. Use source-independent straightforward integer products for exact oracle, width bound before work, count table equality separately from entropy. Prove or refute sufficiency of boundary summaries only within specified lag/concatenation contract. All malformed controls, partial cursor and discrepancies retained. No edits, arbitrary lags, Markov process inference, entropy rate, hardware or external deployment claim.",
+      "selection_reason": "Fresh Dispatch 89f8a9e0edbc3816fa8b693a08602e5dcc2e6563, home 4580f74c2db4a830538eafd93ae7acf6caea122b and coordination f78fd98adb59e5a46aa6e1a70dd49e2d51bc7fb0 r654: no E1 outstanding receipt or ownership, no active or ready engineering task, both slots free. Last 20 distinct investigation first claims: 8 continuation, 7 exploration, 5 obstacle; directed underrepresented but no eligible reviewed continuation, avoid reopening parked/pending lines. P2 exploration, high entropy/observation interest and E1 switching/adversarial-workload focus. Distinct ordered concatenation and lag-query consumer, not QUILT tuple replacement/projection caching, LENS named audits, or BRAID buffer interleaving. Conservative intellectual provenance retained; V1/V3 preliminary candidates only subject to actual independent checks.",
+      "status": "ready",
+      "stop": "Maximum 1,000,000 cumulative named operations, including oracle, verification, failed operations and controls; 16 MiB conservative logical serialized/transient envelope and 4096-bit integer cap. Before each small batch persist a bounded preflight and cursor; meter denied operations and reserve full batch before work, preserve failure ledger even on exception; if ledger lost conservatively charge full reservation and stop. Stop on first unexplained discrepancy, uncertifiable next batch, cap, or completion. No paid compute or scope extension. Proposal acceptance alone grants no execution; separate accepted claim required.",
+      "success": "Reproducible matched raw vs composable count and exact entropy agreement, or explicit counterexample; distinguish loss of temporal information from failure of concatenation closure. Demonstrate actual unsupported-query refusal and priced upgrade; show whether fixed dual-lag retention saves work or storage relative to raw and one-lag under frozen schedules, including unfavorable cases. Separate empirical conditional entropy from process entropy rate.",
+      "target_commit": "dbda096663616481fe6030b44e91d983008a6bb0",
+      "target_paths": [
+        "ops/commands/E1-propose-TESSERA-ordered-block-entropy-r654-20261220.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-20T17:47:34.604152Z"
+  "updated_at": "2026-12-20T18:07:12.449911Z"
 }
