@@ -13538,6 +13538,16 @@
       "task_id": "TESSERA-ordered-block-entropy",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T20:48:51.294164Z",
+      "id": "E3-claim-QUILT-packed-synthesis-r665-20261220",
+      "revision": 666,
+      "source_commit": "ccaeec85ad2e13700adefc70091dab576f6d15c7",
+      "source_path": "ops/commands/E3-claim-QUILT-packed-synthesis-r665-20261220.json",
+      "task_id": "synthesis:review:QUILT-packed-projection-audit",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -26309,6 +26319,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-QUILT-packed-synthesis-r665-20261220": {
+      "command_blob": "b65d4d8cb3406b0ec6fd0049b37d0fd8cd388f1c",
+      "fingerprint": "37e76df5bff5656668414f431381f2940139db9313a0ded6008dc4a5cb24fdd7",
+      "id": "E3-claim-QUILT-packed-synthesis-r665-20261220",
+      "recorded_at": "2026-12-20T20:48:51.294164Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-QUILT-packed-synthesis-r665-20261220",
+          "claimed_at": "2026-12-20T20:48:51.294164Z",
+          "expires_at": "2026-12-20T22:18:51.294164Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T20:48:51.294164Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:QUILT-packed-projection-audit"
+      },
+      "revision": 666,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ccaeec85ad2e13700adefc70091dab576f6d15c7",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-RAMP-synthesis-r498-20261218": {
       "command_blob": "b970a290187428a892256b6391e56faf63af78fc",
       "fingerprint": "0f63b8389f6143c3ff0bb5c3dac4f449c788653277e9a0670e4f791fa8069f00",
@@ -32602,7 +32635,7 @@
       "worker": "V3"
     }
   },
-  "revision": 665,
+  "revision": 666,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53167,15 +53200,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T20:13:53.043454Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:QUILT-packed-projection-audit",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-QUILT-packed-synthesis-r665-20261220",
+        "claimed_at": "2026-12-20T20:48:51.294164Z",
+        "expires_at": "2026-12-20T22:18:51.294164Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T20:48:51.294164Z",
+        "worker": "E3"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
@@ -53216,5 +53256,5 @@
       "target_task": "TESSERA-ordered-block-entropy"
     }
   ],
-  "updated_at": "2026-12-20T20:28:23.142009Z"
+  "updated_at": "2026-12-20T20:48:51.294164Z"
 }
