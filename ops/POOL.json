@@ -13246,6 +13246,16 @@
       "task_id": "synthesis:review:RAMP-capability-switching",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T11:32:49.520273Z",
+      "id": "V2-complete-QUILT-projection-entropy-r641-f1e722d6",
+      "revision": 642,
+      "source_commit": "39c028b21849caf09262c7c6093f680bd8e2de25",
+      "source_path": "ops/commands/V2-complete-QUILT-projection-entropy-r641-f1e722d6.json",
+      "task_id": "review:QUILT-projection-entropy",
+      "type": "complete",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -30362,6 +30372,22 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-complete-QUILT-projection-entropy-r641-f1e722d6": {
+      "command_blob": "73a4eee9c444b5f5cef1c7f5bf54f3aedc185095",
+      "fingerprint": "2bed1e836f3226f8b1b637c31173607aab08f8e2a6b6070ec1615c0ad932013e",
+      "id": "V2-complete-QUILT-projection-entropy-r641-f1e722d6",
+      "recorded_at": "2026-12-20T11:32:49.520273Z",
+      "response": {
+        "result_commit": "2a12d67612db101f1d2f36152d140150f038f301",
+        "status": "completed",
+        "task_id": "review:QUILT-projection-entropy"
+      },
+      "revision": 642,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "39c028b21849caf09262c7c6093f680bd8e2de25",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-complete-RAMP-r496-20261218": {
       "command_blob": "99bd5227cedc1dc41239323812f3e012fc465222",
       "fingerprint": "3938b1a0d94a9b13e4ef85f3612dfe7d53c34eb222af7e8dbf2c6b0b86bbf753",
@@ -31820,7 +31846,7 @@
       "worker": "V3"
     }
   },
-  "revision": 641,
+  "revision": 642,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51688,8 +51714,26 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V2-QUILT-projection-entropy-r637-3a0cbd9b",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/RECONSTRUCTION.md",
+              "commit": "031cae6abcdc1539f4ad288c3648580c234cb91d"
+            }
+          ],
+          "claimed_at": "2026-12-20T10:34:55.666127Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T11:32:49.520273Z",
+          "expires_at": "2026-12-20T12:07:50.636963Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T10:37:50.636963Z",
+          "worker": "V2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-20T11:32:49.520273Z",
       "contributors": [
         "E1",
         "E2",
@@ -51700,25 +51744,33 @@
       "generation": 1,
       "id": "review:QUILT-projection-entropy",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V2-QUILT-projection-entropy-r637-3a0cbd9b",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/RECONSTRUCTION.md",
-            "commit": "031cae6abcdc1539f4ad288c3648580c234cb91d"
-          }
-        ],
-        "claimed_at": "2026-12-20T10:34:55.666127Z",
-        "expires_at": "2026-12-20T12:07:50.636963Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T10:37:50.636963Z",
-        "worker": "V2"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T11:32:49.520273Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "2a12d67612db101f1d2f36152d140150f038f301",
+        "contributors": [
+          "E1",
+          "E2",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Not supplied JS replay; no independent full oracle sort/control meter, actual heap, native cost, or general crossover certification. Prior 804-check reconstruction includes reviewer-only d6, never author d6. Full-mask alias changes edit-heavy hit count relative to original reconstruction. Singleton stub only a refusal control. Persistent context, physical invocation and effort unknown.",
+        "outcome": "finite-cost-comparison-confirmed-with-scope",
+        "report_path": "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/REPORT.md",
+        "result_path": "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/RESULT.json",
+        "retry_condition": "",
+        "summary": "402 matched d4 arm/oracle exact rational checks independently reproduced, all nine service, verification, serialization and peak totals agree. C service advantage stationary/edit-heavy, negative alternating zero hits; A wins illustrative aggregate in all three. Dense d6 precharge stop justified under declared reservation, no author d6 result. Rejection controls independently reproduced and author guard order inspected. Scope narrowed to declared finite comparisons and cost tariff.",
+        "verdict": "narrowed",
+        "worker": "V2"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "0a9541b3accc3cccb2606fe71298299b178840a4",
@@ -51727,7 +51779,37 @@
         "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/RESULT.json"
       ],
       "target_task": "QUILT-projection-entropy"
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T11:32:49.520273Z",
+      "generation": 0,
+      "id": "synthesis:review:QUILT-projection-entropy",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "2a12d67612db101f1d2f36152d140150f038f301",
+      "target_paths": [
+        "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/REPORT.md",
+        "ops/runs/review:QUILT-projection-entropy/V2-QUILT-projection-entropy-r637-3a0cbd9b/RESULT.json"
+      ],
+      "target_task": "review:QUILT-projection-entropy"
     }
   ],
-  "updated_at": "2026-12-20T11:11:57.462285Z"
+  "updated_at": "2026-12-20T11:32:49.520273Z"
 }
