@@ -13316,6 +13316,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "recover",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T15:11:37.935417Z",
+      "id": "E1-complete-RAMP-fault-safe-blocked-r648-20261220",
+      "revision": 649,
+      "source_commit": "32712a84e09628fb15d5428ec36f8e686d2b17da",
+      "source_path": "ops/commands/E1-complete-RAMP-fault-safe-blocked-r648-20261220.json",
+      "task_id": "RAMP-fault-safe-prefix-edit",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19672,6 +19682,22 @@
       "revision": 362,
       "schema": "engineering-receipt-v1",
       "source_commit": "b6f4b000bd1c885992e7aed2431c2546cb4c5412",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-RAMP-fault-safe-blocked-r648-20261220": {
+      "command_blob": "e94ac7c4f27ec6aab0e4c0421993daab0d778ea3",
+      "fingerprint": "3a852609432a2a54c7285057e5b45efc24d2dfc21d1d9895d9f8960aebdc5429",
+      "id": "E1-complete-RAMP-fault-safe-blocked-r648-20261220",
+      "recorded_at": "2026-12-20T15:11:37.935417Z",
+      "response": {
+        "result_commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+        "status": "completed",
+        "task_id": "RAMP-fault-safe-prefix-edit"
+      },
+      "revision": 649,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "32712a84e09628fb15d5428ec36f8e686d2b17da",
       "status": "accepted",
       "worker": "E1"
     },
@@ -32016,7 +32042,7 @@
       "worker": "V3"
     }
   },
-  "revision": 648,
+  "revision": 649,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52101,8 +52127,20 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-RAMP-fault-safe-r645-20261220",
+          "claimed_at": "2026-12-20T14:08:21.980266Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T15:11:37.935417Z",
+          "expires_at": "2026-12-20T15:38:21.980266Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T14:08:21.980266Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-20T15:11:37.935417Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -52119,19 +52157,37 @@
       "generation": 1,
       "id": "RAMP-fault-safe-prefix-edit",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-RAMP-fault-safe-r645-20261220",
-        "claimed_at": "2026-12-20T14:08:21.980266Z",
-        "expires_at": "2026-12-20T15:38:21.980266Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T14:08:21.980266Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "ramp",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T15:11:37.935417Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "VISITOR-swarm-operator-b2f06c",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "Failed harness only. No per-arm outcomes, measured cumulative cost, exact cursor, width/payload verification, independently verified replay, or general atomicity claim. Global cap limits accepted ticks only; denied tick accounting and preflight bound inadequate. N16 matrix and N64 separate witness execution unverified.",
+        "outcome": "blocked-resource-ledger-loss",
+        "report_path": "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/REPORT.md",
+        "result_path": "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/RESULT.json",
+        "retry_condition": "Director adjudication of retired budget and separately authorized attempt; persist per-case costs and exact cursor on exception, charge denied ticks, certify small preflight including validation/recovery before first execution.",
+        "summary": "One N16 first-position fault-matrix harness invocation returned Error: guard without a ledger or cursor. Stop under unverified remaining budget; no comparison result or witness reproduction claimed.",
+        "worker": "E1"
+      },
       "scope": "Pin author f4194d4169e62dd44694578fa371601dafc5e03f n64-rejection-controls.cjs and V1 review 20202c031bc0eae69580305a73c706fb035eb2b0 fault injection. Reproduce the original partial-write witness separately. Compare paired weighted/plain prefix in-place baseline, conservative preflight with reservation of named edit cost before first write, and staged copy/publish (single logical publication, charge copy and temporary overlap). Exact finite BigInt integers and D=lcm(1..N), N16 then N64 if budget; f(n)=((17*n+3)%11)-5; edits at first, midpoint, last with increments -1,0,+1; deterministic fresh state per fault test. For each arm record normal successful edit, decoded coefficient equality and exact direct rational query at X=0,1,N/2+1/2,N,N+1. For representative first/mid/last nonzero edits inject each reachable named meter boundary before/after paired writes, plus enough budget and insufficient preflight cases. Failure contract: unchanged observable state and paired arrays, no false success; subsequent valid edit/query agrees with untouched oracle; report budget-counter state separately and charge failed tests, preflight, copy, validation, serialization and oracle. For reserved arm do not silently suppress post-reservation non-meter exceptions: scope only named deterministic meter faults, explicitly document assumptions. For staged arm distinguish failed staging from successful commit, count publication as one specified logical event, no unmodeled native concurrency guarantee. Record first mismatch, exact cursor, per-arm logical operations, summed integer-width proxy and retained/peak serialized payload; distinguish guards that require extra resources from claims of universally cheaper edits. Do not execute other representations, adaptive policies or larger N. Preserve V1 fault attribution; V3 sole preliminary standing reviewer subject to actual provenance and alias checks. No new review authority.",
-      "status": "running",
+      "status": "completed",
       "stop": "1000000 newly charged named operations including failed arms, oracle, preflight, copying and validation; 32 MiB conservative serialized payload and 8192-bit integer cap; preflight each bounded batch, stop before unsafe execution or first unexplained mismatch with exact cursor. N16 first; N64 only when bounded remaining resources suffice. No paid compute or scope expansion.",
       "success": "Reproduce baseline witness and either demonstrate finite fault-safe alternatives with unchanged state and correct successful controls under frozen meter boundaries, or locate precise counterexamples/resource obstacle. Price the guard, staging, validation and failure costs separately; no universal atomicity claim.",
       "target_commit": "139ef11a2588843b6c682e25b0c8b93ebadb7717",
@@ -52168,7 +52224,42 @@
         "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/REPORT.md",
         "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "VISITOR-swarm-operator-b2f06c",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-20T15:11:37.935417Z",
+      "generation": 0,
+      "id": "review:RAMP-fault-safe-prefix-edit",
+      "kind": "review",
+      "owner": null,
+      "program": "ramp",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+      "target_paths": [
+        "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/REPORT.md",
+        "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/RESULT.json"
+      ],
+      "target_task": "RAMP-fault-safe-prefix-edit"
     }
   ],
-  "updated_at": "2026-12-20T14:45:46.097092Z"
+  "updated_at": "2026-12-20T15:11:37.935417Z"
 }
