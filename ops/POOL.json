@@ -13196,6 +13196,16 @@
       "task_id": "review:GLASS-structural-image-certificate",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T10:28:33.204386Z",
+      "id": "E2-complete-QUILT-resource-stop-r636-20261220",
+      "revision": 637,
+      "source_commit": "3307cfe213353be192fc3d63418c6a09b09f23ec",
+      "source_path": "ops/commands/E2-complete-QUILT-resource-stop-r636-20261220.json",
+      "task_id": "QUILT-projection-entropy",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -23696,6 +23706,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-QUILT-resource-stop-r636-20261220": {
+      "command_blob": "e78e5ab75dfbbbc993efe8d2b4b58c9e174a82a9",
+      "fingerprint": "ba95ffdae1f5d29320c4cec4cfb617c98dbedf13f6f1b2484c9a847157fe7c01",
+      "id": "E2-complete-QUILT-resource-stop-r636-20261220",
+      "recorded_at": "2026-12-20T10:28:33.204386Z",
+      "response": {
+        "result_commit": "0a9541b3accc3cccb2606fe71298299b178840a4",
+        "status": "completed",
+        "task_id": "QUILT-projection-entropy"
+      },
+      "revision": 637,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3307cfe213353be192fc3d63418c6a09b09f23ec",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-RAMP-r488-20261218": {
       "command_blob": "fac14bb9417fffc684b29986f21e44414a8cceab",
       "fingerprint": "62135b6f50afb0a1d987cbcd7579317539c5788f5e860d366edc8ab8119c8a05",
@@ -31634,7 +31660,7 @@
       "worker": "V3"
     }
   },
-  "revision": 636,
+  "revision": 637,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51384,8 +51410,34 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-01.md",
+              "commit": "ec8d9cf306b3e6dad0d35d40aab7129bc6f35825"
+            },
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
+              "commit": "138295a20f0b27c6095c41477ae7cb7c921f1c3a"
+            },
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md",
+              "commit": "73ebc8be511a8756b4990e7c1cf3806358e16d3d"
+            }
+          ],
+          "claimed_at": "2026-12-20T06:26:36.339273Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T10:28:33.204386Z",
+          "expires_at": "2026-12-20T10:59:05.950878Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T09:29:05.950878Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-20T10:28:33.204386Z",
       "contributors": [
         "E1",
         "external:Neon-4",
@@ -51395,34 +51447,32 @@
       "generation": 1,
       "id": "QUILT-projection-entropy",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-01.md",
-            "commit": "ec8d9cf306b3e6dad0d35d40aab7129bc6f35825"
-          },
-          {
-            "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
-            "commit": "138295a20f0b27c6095c41477ae7cb7c921f1c3a"
-          },
-          {
-            "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md",
-            "commit": "73ebc8be511a8756b4990e7c1cf3806358e16d3d"
-          }
-        ],
-        "claimed_at": "2026-12-20T06:26:36.339273Z",
-        "expires_at": "2026-12-20T10:59:05.950878Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T09:29:05.950878Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T10:28:33.204386Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "0a9541b3accc3cccb2606fe71298299b178840a4",
+        "contributors": [
+          "E1",
+          "E2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Only frozen d4/N64 schedules, dense arrays, named logical counters, sampled ASCII serialization; no physical memory, wall time, bit complexity, independent review, general crossover or optimal layout. No d6/N256 execution. First stationary arm superseded by matched proper-mask B correction; earlier cost still reserved. Verification and sampled serialization are separate from service counts. No actual allocator or full native overhead accounting. Singleton control is refusal demonstration, not full singleton-only update engine.",
+        "outcome": "resource-bound-partial-comparison",
+        "report_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/REPORT.md",
+        "result_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "Three matched d4/N64 workloads, 402 exact author service answers compared with raw-row BigInt oracle (plus 150 earlier superseded stationary answers). Service A/B/C: stationary 13562/10525/9673; alternating 14092/11055/14379; edit-heavy 8821/9297/7654. B is eager proper-mask histograms; C two-entry LRU. C saves named service operations in stationary and edit-heavy but loses in alternating (98 misses, zero hits). A has smallest sampled serialized state and smallest sum of service+verification+sampled serialization units in all three, under that illustrative mixed-unit experimental accounting only. Singleton-only state cannot distinguish equal singleton marginals with unequal joint entropy and refuses joint/conditional query. Stop at remaining precharge boundary; no d6 arms executed.",
+        "worker": "E2"
+      },
       "scope": "Motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/SENSORS.md distinguishes projection entropy profiles from named geometry; ERASERS.md attributes baseline to director and Neon 4. Do not re-review those results, adopt their solver, or duplicate LENS sensor routing. New consumer: exact empirical joint and conditional Shannon entropy on a multiset of binary tuples of dimension d=4,6, fixed N=64,256, respectively paired in this order. Input is a known initial multiset followed by atomic replacement of one supplied old tuple by one new tuple; reject if old multiplicity zero or malformed tuple/mask, unchanged serialized state. Query H(S) or H(S|T) for masks S,T disjoint (empty allowed), uniform mass per occurrence. Exact answer as signed integer prime-exponent vector for N*H in base 2: log2(N^N/product c^c) or log2(product marginal c_T^c_T/product joint c_(S union T)^c_(S union T)); do not use floating equality or claim entropy determines geometry. Independent oracle enumerates raw rows and sorts projected values, forms exact product numerator/denominator with BigInt, compares to reconstructed answer; cap integer widths before execution. Compare A full joint histogram and on-demand projection scan, B full joint histogram plus eagerly maintained histograms for all nonempty masks, C same joint histogram plus at most two cached nonempty projection histograms with deterministic LRU eviction and rebuild from joint on miss. No hidden full-row sidecar in implementations; independent oracle may retain rows and its costs are separate and charged to experimental cap. Include explicit empty mask and conditional query accounting, cache lookup, miss/rebuild, cold construction and edits to cached counts, validation, integer factoring/exponent operations and canonical payload/transient bytes. Compare fixed named-operation and serialized-byte resource dimensions, not wall time or general competitive guarantees. Freeze initial tuples from integer code ((17*i+3) XOR floor(i/3)) mod 2^d for i=0..N-1; keep oracle row order solely to generate old tuples. For each size and each of stationary, alternating, edit-heavy workloads start from same initial state, 64 events. At t=0..63 replace row (37*t+11) mod N by code (13*t+7) mod 2^d on t mod 4=0 in first two workloads and t mod 2=0 in edit-heavy; otherwise query H(S|T), where stationary S=1,T=2, alternating S=1<<(t mod d),T=1<<((t+1) mod d), edit-heavy S=all bits except lowest,T=1. Also query H(S) at first and final boundaries. Freeze exact masks and event schedule before measurements; all arms same oracle, explicit cache-hit/miss counts. Negative capability control: two uniform two-bit multisets of four occurrences, 00,00,11,11 versus 00,01,10,11, equal singleton marginals but unequal joint entropy; a singleton-only state must refuse unsupported joint/conditional queries, not invent result. Test malformed controls, source-independent oracle equality, no mutation on rejection, and crossover in end-to-end cold and incremental costs; distinguish exact profile equality from equal entropy. No claims of independent review, novelty, general compression, or physical memory.",
       "selection_reason": "Fresh Dispatch ae6be271276fce8bf1af9215080ff01415d05a79, trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b and canonical r622 permit one bounded proposal; E1 has no outstanding receipt or ownership, no ready engineering task, one active investigation LENS, cap five. Latest 20 investigation creations: 10 continuation, 7 exploration, 3 obstacle; directed underrepresented but no eligible directed task; avoid parked lines, RAMP pending review and P1 GLASS review. P2 exploration, high entropy/observation interest, E1 switching economics focus. LENS addresses named permutation audits, not online distributional entropy. Source idea credited to director/Neon 4; no standing reviewer listed in source attribution, actual personal overlap must be checked.",
-      "status": "running",
+      "status": "completed",
       "stop": "Precharged cumulative maximum 3,000,000 named logical operations including oracle, factorization, verification, invalid controls and failed arms; 64 MiB conservative serialized/transient cap, 8192-bit integer cap (N<=256). Stop at first unexplained discrepancy, unbounded next-arm cost, cap or frozen completion. No paid compute, no scope extension, no direct canonical edits. Proposal acceptance grants no execution; separate accepted claim required.",
       "success": "Replayable exact agreement on every admitted arm or precise counterexample; show actual refusal for insufficient marginal-only state and malformed updates; identify whether bounded cache helps on any frozen workload after build, maintenance, eviction and verification, with named costs and counterevidence. Preserve no-savings results, partial cursor and all omitted arms.",
       "target_commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
@@ -51464,7 +51514,36 @@
         "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/RESULT.json"
       ],
       "target_task": "review:RAMP-capability-switching"
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T10:28:33.204386Z",
+      "generation": 0,
+      "id": "review:QUILT-projection-entropy",
+      "kind": "review",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "0a9541b3accc3cccb2606fe71298299b178840a4",
+      "target_paths": [
+        "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/REPORT.md",
+        "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/RESULT.json"
+      ],
+      "target_task": "QUILT-projection-entropy"
     }
   ],
-  "updated_at": "2026-12-20T10:16:15.949199Z"
+  "updated_at": "2026-12-20T10:28:33.204386Z"
 }
