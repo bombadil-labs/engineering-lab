@@ -13076,6 +13076,16 @@
       "task_id": "review:RAMP-capability-switching",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T06:26:36.339273Z",
+      "id": "E2-claim-QUILT-projection-entropy-r624-20261220",
+      "revision": 625,
+      "source_commit": "fef4457c5337ada4b0a962a1082ea5a943c887d6",
+      "source_path": "ops/commands/E2-claim-QUILT-projection-entropy-r624-20261220.json",
+      "task_id": "QUILT-projection-entropy",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -22699,6 +22709,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-claim-QUILT-projection-entropy-r624-20261220": {
+      "command_blob": "1ba3d3d73ada172ad234bbf597a17a3a622ace94",
+      "fingerprint": "85a61c74afd97bbdb5542e92c0f89d55172d204941ef1b921fddb0b800f000bc",
+      "id": "E2-claim-QUILT-projection-entropy-r624-20261220",
+      "recorded_at": "2026-12-20T06:26:36.339273Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
+          "claimed_at": "2026-12-20T06:26:36.339273Z",
+          "expires_at": "2026-12-20T07:56:36.339273Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T06:26:36.339273Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "QUILT-projection-entropy"
+      },
+      "revision": 625,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fef4457c5337ada4b0a962a1082ea5a943c887d6",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-claim-RAMP-r478-20261218": {
       "command_blob": "5aea8d51592ea0241ea9acf3b7e378f0b2d63281",
       "fingerprint": "fa9753bd7f2fc56fa1d6d501b1ac4191236fc038f3b0bb83daedd177afb16c53",
@@ -31109,7 +31142,7 @@
       "worker": "V3"
     }
   },
-  "revision": 624,
+  "revision": 625,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -50787,16 +50820,23 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T06:12:50.922214Z",
-      "generation": 0,
+      "generation": 1,
       "id": "QUILT-projection-entropy",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
+        "claimed_at": "2026-12-20T06:26:36.339273Z",
+        "expires_at": "2026-12-20T07:56:36.339273Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T06:26:36.339273Z",
+        "worker": "E2"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/SENSORS.md distinguishes projection entropy profiles from named geometry; ERASERS.md attributes baseline to director and Neon 4. Do not re-review those results, adopt their solver, or duplicate LENS sensor routing. New consumer: exact empirical joint and conditional Shannon entropy on a multiset of binary tuples of dimension d=4,6, fixed N=64,256, respectively paired in this order. Input is a known initial multiset followed by atomic replacement of one supplied old tuple by one new tuple; reject if old multiplicity zero or malformed tuple/mask, unchanged serialized state. Query H(S) or H(S|T) for masks S,T disjoint (empty allowed), uniform mass per occurrence. Exact answer as signed integer prime-exponent vector for N*H in base 2: log2(N^N/product c^c) or log2(product marginal c_T^c_T/product joint c_(S union T)^c_(S union T)); do not use floating equality or claim entropy determines geometry. Independent oracle enumerates raw rows and sorts projected values, forms exact product numerator/denominator with BigInt, compares to reconstructed answer; cap integer widths before execution. Compare A full joint histogram and on-demand projection scan, B full joint histogram plus eagerly maintained histograms for all nonempty masks, C same joint histogram plus at most two cached nonempty projection histograms with deterministic LRU eviction and rebuild from joint on miss. No hidden full-row sidecar in implementations; independent oracle may retain rows and its costs are separate and charged to experimental cap. Include explicit empty mask and conditional query accounting, cache lookup, miss/rebuild, cold construction and edits to cached counts, validation, integer factoring/exponent operations and canonical payload/transient bytes. Compare fixed named-operation and serialized-byte resource dimensions, not wall time or general competitive guarantees. Freeze initial tuples from integer code ((17*i+3) XOR floor(i/3)) mod 2^d for i=0..N-1; keep oracle row order solely to generate old tuples. For each size and each of stationary, alternating, edit-heavy workloads start from same initial state, 64 events. At t=0..63 replace row (37*t+11) mod N by code (13*t+7) mod 2^d on t mod 4=0 in first two workloads and t mod 2=0 in edit-heavy; otherwise query H(S|T), where stationary S=1,T=2, alternating S=1<<(t mod d),T=1<<((t+1) mod d), edit-heavy S=all bits except lowest,T=1. Also query H(S) at first and final boundaries. Freeze exact masks and event schedule before measurements; all arms same oracle, explicit cache-hit/miss counts. Negative capability control: two uniform two-bit multisets of four occurrences, 00,00,11,11 versus 00,01,10,11, equal singleton marginals but unequal joint entropy; a singleton-only state must refuse unsupported joint/conditional queries, not invent result. Test malformed controls, source-independent oracle equality, no mutation on rejection, and crossover in end-to-end cold and incremental costs; distinguish exact profile equality from equal entropy. No claims of independent review, novelty, general compression, or physical memory.",
       "selection_reason": "Fresh Dispatch ae6be271276fce8bf1af9215080ff01415d05a79, trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b and canonical r622 permit one bounded proposal; E1 has no outstanding receipt or ownership, no ready engineering task, one active investigation LENS, cap five. Latest 20 investigation creations: 10 continuation, 7 exploration, 3 obstacle; directed underrepresented but no eligible directed task; avoid parked lines, RAMP pending review and P1 GLASS review. P2 exploration, high entropy/observation interest, E1 switching economics focus. LENS addresses named permutation audits, not online distributional entropy. Source idea credited to director/Neon 4; no standing reviewer listed in source attribution, actual personal overlap must be checked.",
-      "status": "ready",
+      "status": "running",
       "stop": "Precharged cumulative maximum 3,000,000 named logical operations including oracle, factorization, verification, invalid controls and failed arms; 64 MiB conservative serialized/transient cap, 8192-bit integer cap (N<=256). Stop at first unexplained discrepancy, unbounded next-arm cost, cap or frozen completion. No paid compute, no scope extension, no direct canonical edits. Proposal acceptance grants no execution; separate accepted claim required.",
       "success": "Replayable exact agreement on every admitted arm or precise counterexample; show actual refusal for insufficient marginal-only state and malformed updates; identify whether bounded cache helps on any frozen workload after build, maintenance, eviction and verification, with named costs and counterevidence. Preserve no-savings results, partial cursor and all omitted arms.",
       "target_commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
@@ -50805,5 +50845,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T06:16:47.564617Z"
+  "updated_at": "2026-12-20T06:26:36.339273Z"
 }
