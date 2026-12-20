@@ -344,6 +344,120 @@
             ]
           }
         }
+      },
+      "review:GLASS-structural-image-certificate": {
+        "id": "GLASS-certificate-review-resumption-v1",
+        "target_task": "GLASS-structural-image-certificate",
+        "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
+        "historical_contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
+        "relationships": [
+          {
+            "actor": "E1",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "E2",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "E3",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "V1",
+            "relationship": "fenced-comparison",
+            "disposition": "eligible-for-scoped-review",
+            "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
+            "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target."
+          },
+          {
+            "actor": "V2",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "V3",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "W1",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "W2",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          },
+          {
+            "actor": "W3",
+            "relationship": "retained-source-provenance",
+            "disposition": "retain-exclusion",
+            "evidence": "08d81680fd34303cb5def184abfc7e870632dde1",
+            "rationale": "Retain the full original source exclusion."
+          }
+        ],
+        "review_only": {
+          "worker": "V1",
+          "attempt": {
+            "attempt_id": "V1-GLASS-certificate-r605-1782cd30",
+            "checkpoints": [
+              {
+                "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-certificate-r605-1782cd30/RECONSTRUCTION.md",
+                "commit": "68c85b43426638b38e299ccce0c84941817981f8"
+              }
+            ],
+            "claimed_at": "2026-12-19T18:13:19.657590Z",
+            "disposition": "fenced",
+            "ended_at": "2026-12-19T23:19:06.032375Z",
+            "expires_at": "2026-12-19T20:46:55.009473Z",
+            "generation": 1,
+            "progress_at": "2026-12-19T19:16:55.009473Z",
+            "recovered_by": "V1",
+            "worker": "V1"
+          },
+          "inventory": {
+            "attempt_id": "V1-GLASS-certificate-r605-1782cd30",
+            "final_result": false,
+            "head": "ffa442c7e25ae2114eb060b86207a21a306e8bfb",
+            "lane": "ops/commands-v1",
+            "paths": [
+              {
+                "path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-certificate-r605-1782cd30/RECONSTRUCTION.md",
+                "sha": "0778d2d593833999d15b06643fda0075b9c0ab5a"
+              }
+            ]
+          }
+        }
       }
     }
   }

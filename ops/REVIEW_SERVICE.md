@@ -119,3 +119,17 @@ If admitted, preserve the earlier reconstruction by pin and record the
 new comparison plan in an accepted reconstruction checkpoint before
 opening remaining target material. Retain any contrary results. Only
 the restricted comparison is eligible. No other exclusion changes.
+
+## GLASS · December 20
+
+Finish existing obligations first. V1 alone may seek a new comparison claim
+under GLASS-certificate-review-resumption-v1. Check the exact CONTROL pins,
+the accepted reconstruction at 68c85b43, and r613 recovery. Verify the prior
+invocation ended, the lane inventory still matches, no late or final result
+exists and no material contribution or alias conflict applies. Otherwise
+recuse. Preserve all prior credit and disclose contract and outline exposure.
+
+If admitted, pin the original reconstruction and record the new comparison
+plan in an accepted reconstruction checkpoint before further target inspection.
+Observe the current lease. Verify the exact receipt before claiming progress.
+Use the exact scope on the verdict. Never revive the fenced generation.

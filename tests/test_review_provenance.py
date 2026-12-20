@@ -70,7 +70,13 @@ class ExactClaimProvenance(unittest.TestCase):
   self.assertEqual(final['tasks'][0]['contributors'],self.record['historical_contributors'])
 
  def test_one_review_only_resumption(self):
-  self.tid='review:REED-magnitude-width-frontier'
+  self.check_resumption('review:REED-magnitude-width-frontier','E3')
+
+ def test_glass_review_only_resumption(self):
+  self.check_resumption('review:GLASS-structural-image-certificate','E2')
+
+ def check_resumption(self,tid,author):
+  self.tid=tid
   r=self.record=self.c['claim_provenance']['records'][self.tid]
   proof=r['review_only']
   p=packet(self.tid,'review',r['historical_contributors'])
@@ -78,7 +84,7 @@ class ExactClaimProvenance(unittest.TestCase):
   self.s=bootstrap([p,packet(r['target_task'])],SHA,T,[])
   t,source=self.s['tasks']
   t.update(attempts=[deepcopy(proof['attempt'])],recovery=[deepcopy(proof['inventory'])],generation=1)
-  source.update(status='completed',result={'commit':r['target_commit'],'worker':'E3',
+  source.update(status='completed',result={'commit':r['target_commit'],'worker':author,
     'contributors':[w for w in r['historical_contributors'] if w!='V1']})
   self.assertEqual(self.candidates(),['V1'])
   after,receipt=apply(self.s,self.claim('V1'),'V1',self.c,T,facts('V1'))
