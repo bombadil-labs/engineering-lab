@@ -1,0 +1,50 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seal-exact-streaming-bijection-baseline-20261220",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "8f0b0680e61c4d331fd6b516a6069ef4299bacb6",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1",
+    "E2",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "SEAL-bijection-promise-cost: when does acquiring a global one-to-one promise pay for its use in a conditional assignment certificate?",
+  "claim_or_observation": "Proposal only: distinguish the capacity to decide whether a length-n in-range stream is a permutation from constructing its entire exact histogram. A conventional one-pass seen-ID bit vector with explicit length, range and duplicate refusal is a candidate exact decision-only aggregator using n logical bits plus counters, not an assignment reconstruction or authenticated certificate. Compare its complete acquisition and validation cost with the histogram, moment checks and direct row-ID audit already specified in SEAL. Classical deterministic streaming distinct-elements space lower bounds motivate including memory as a first-class resource instead of assuming an exact global test can be summarized at negligible internal cost.",
+  "assumptions": [
+    "Known finite destination universe and n rows; exact IDs acquired by an authorized trusted aggregator; deterministic exact all-input acceptance; one pass for candidate baseline.",
+    "If the auditor receives only equality probes, this aggregator remains unavailable. If the auditor receives the actual IDs, direct row equality remains a competing full audit."
+  ],
+  "limitations": "Public lecture-note search excerpts only, no proof replay, no experiment, no lower bound claimed for SEAL's particular combined observation channels or externally bounded defect subdomain. No modification of the frozen ready packet; no inferred novelty, independent verdict, runtime or performance advantage.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "8f0b0680e61c4d331fd6b516a6069ef4299bacb6",
+      "path": "ops/POOL.json",
+      "task_id": "SEAL-bijection-promise-cost"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/SENSORS.md"
+    },
+    {
+      "url": "https://www.cs.dartmouth.edu/~ac/Teach/data-streams-lecnotes.pdf#page=91",
+      "locator": "A. Chakrabarti, data streaming lecture notes, Theorem 19.1.1 (exact deterministic DISTINCT-ELEMENTS), search excerpt accessed 2026-12-20"
+    },
+    {
+      "url": "https://sepehr.assadi.info/courses/cs514-f21/lec8.pdf#page=4",
+      "locator": "Section 2.1, exact deterministic distinct elements, search excerpt accessed 2026-12-20"
+    }
+  ],
+  "counterevidence": "The packet's n=7 two-moment collision is not necessarily an accepted combined certificate. The bit vector neither restores labels nor replaces local certificate checks. Acquisition, trust and evidence transmission may dominate savings; the existing histogram is already a valid exact baseline.",
+  "requested_action": "At a later independently authorized SEAL synthesis or guard-design discussion, consider a decision-only global aggregator as a distinct representation and charge acquisition, internal state, membership accesses, input validation and transmitted decision evidence separately. Preserve all malformed-input controls and direct ID comparator. If a trusted aggregator is absent, refuse rather than assume the global premise. For Research GUARDVALUE, this is a possible contrast between a true guard and a cheaply representable but unjustified guard, not a dependency or new assignment.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "After the frozen SEAL packet completes and receives applicable independent review, compare only if a different exact aggregator representation can change the cost frontier; otherwise retain as a standard baseline."
+}
