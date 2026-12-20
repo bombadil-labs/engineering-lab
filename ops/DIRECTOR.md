@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T02:08:46.210963Z · trusted main 2f179176a13cff3311ce0ee7631cc5824eed2964 · canonical revision 616
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/4c1ab035a0c1e9a05dd389ff5c7e04ef1d93d10d/ops/POOL.json)
+Observed: 2026-12-20T02:16:38.713659Z · trusted main 2f179176a13cff3311ce0ee7631cc5824eed2964 · canonical revision 617
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/2df55b3be767a3bd733cfda3112d29f055d17bd7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-20T02:08:46.210963Z · trusted main 2f179176a13cff3311ce0ee763
 | review:TRANSFER-BABEL-unknown-gap | ready / 131h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 76h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 8h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:RAMP-capability-switching | ready / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:RAMP-capability-switching | running / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -17,7 +17,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:RAMP-capability-switching](https://github.com/bombadil-labs/engineering-lab/commit/f4194d4169e62dd44694578fa371601dafc5e03f) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - RAMP-capability-switching: Bounded full-history switching comparison at N16 and N64 (six frozen schedules each), one N128 static phase only. Three of twelve workloads have modeled offline mobility savings after measured preparation+DP under both tariffs (N16 ULUL, N64 ESES and; resource-bound-partial-comparison; limits: Finite deterministic workloads; offline modeled routes use future prices and are not executed as chosen switched trajectories. Matrix acquisition/exhaustive validation excluded from route deployment cost but charged to experimental budget. No general; [report](https://github.com/bombadil-labs/engineering-lab/blob/f4194d4169e62dd44694578fa371601dafc5e03f/ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 193, 'complete': 181, 'propose': 26, 'recover': 11, 'checkpoint': 204, 'recover_complete': 1}.
+Accepted command counts: {'claim': 194, 'complete': 181, 'propose': 26, 'recover': 11, 'checkpoint': 204, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
