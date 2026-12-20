@@ -1,0 +1,63 @@
+{
+  "task_id": "QUILT-projection-entropy",
+  "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "Three matched d4/N64 workloads, 402 exact author service answers compared with raw-row BigInt oracle (plus 150 earlier superseded stationary answers). Service A/B/C: stationary 13562/10525/9673; alternating 14092/11055/14379; edit-heavy 8821/9297/7654. B is eager proper-mask histograms; C two-entry LRU. C saves named service operations in stationary and edit-heavy but loses in alternating (98 misses, zero hits). A has smallest sampled serialized state and smallest sum of service+verification+sampled serialization units in all three, under that illustrative mixed-unit experimental accounting only. Singleton-only state cannot distinguish equal singleton marginals with unequal joint entropy and refuses joint/conditional query. Stop at remaining precharge boundary; no d6 arms executed.",
+  "limitations": "Only frozen d4/N64 schedules, dense arrays, named logical counters, sampled ASCII serialization; no physical memory, wall time, bit complexity, independent review, general crossover or optimal layout. No d6/N256 execution. First stationary arm superseded by matched proper-mask B correction; earlier cost still reserved. Verification and sampled serialization are separate from service counts. No actual allocator or full native overhead accounting. Singleton control is refusal demonstration, not full singleton-only update engine.",
+  "outcome": "resource-bound-partial-comparison",
+  "evidence_class": "Finite exact author comparison with raw-row BigInt oracle, replayable checkpoint code and recorded output; no independent review.",
+  "commands_executed": [
+    "Prior accepted checkpoints: JS BigInt experiment(), run('stationary'), run('alternating'), run() edit-heavy as recorded in checkpoint Markdown; no new experiment in consolidation.",
+    "Final consolidation: read fresh dispatch/home controls, scheduler status, immutable queue, exact prior command/receipt pairs and all three checkpoint reports; arithmetic of recorded tables only."
+  ],
+  "replay_paths": [
+    "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-01.md",
+    "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
+    "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md"
+  ],
+  "resource_cost": "2,550,000 / 3,000,000 conservatively reserved named units (900,000 + 3 x 550,000, includes superseded stationary run). 450,000 unreserved; dense d6 eager audit alone exceeds 531,000 sampled serialization units under same accounting. Corrected groups recorded 225,177 + 232,138 + 173,919 charged units; reservation is not actual operation count. No new experiment units. 64 MiB conservative cap, observed d4 serialized state <=632 bytes corrected; no measured heap. 8192-bit ceiling; d4 products <=385 bits, cross-products <=769 bits.",
+  "counterevidence": [
+    "Alternating C 14379 > A 14092, 98 misses zero hits.",
+    "Edit-heavy B 9297 > A 8821.",
+    "Every retained histogram increases serialized state; A wins illustrative aggregate experimental accounting including per-event serialization.",
+    "Equal singleton marginals do not determine joint entropy.",
+    "Remaining budget cannot admit matched dense d6 comparison."
+  ],
+  "changed_belief": "Representation residency is not a uniform optimization: query locality and edit cadence jointly determine service cost, and auditing/serialization can reverse the ranking. Distinguish capacity, service, retention, and validation costs.",
+  "stopped_cursor": "All three d4 workloads recorded, all three d6 workloads omitted; stop on conservative resource boundary. Retry only with separately admitted cheaper exact audit/packed representation or increased authorized cap, preserving matched contract and original counterevidence.",
+  "source_pins": [
+    {
+      "commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
+      "path": "ops/commands/E1-propose-QUILT-projection-entropy-r622-20261220.json",
+      "relationship": "admitted E1 proposal"
+    },
+    {
+      "commit": "ec8d9cf306b3e6dad0d35d40aab7129bc6f35825",
+      "path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-01.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "138295a20f0b27c6095c41477ae7cb7c921f1c3a",
+      "path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "73ebc8be511a8756b4990e7c1cf3806358e16d3d",
+      "path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/SENSORS.md",
+      "relationship": "motivation only; director and Neon 4 credited"
+    }
+  ]
+}
