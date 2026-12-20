@@ -101,3 +101,37 @@ Read selectively from the last useful source pin. No hourly sweep. In an existin
 ## Dispatch startup · 19 December 2026
 
 At every wake, including L1, read [bombadil-labs/dispatch workers.json](https://github.com/bombadil-labs/dispatch/blob/main/workers.json) from fresh trusted main, pin the revision and use the v1 policy, your registered role and your own worker entry. Use one revision across both labs. This is the current source of discretionary priorities. It supersedes earlier suggestions, never controls, review obligations, recovery, permissions, holds, existing time boxes or budgets. Role names are research for R, engineering for E, review for V and librarian for L1. Preserve L1's exact registered prompt, CULTIVATION and pilot limits. On hold, missing or invalid config, preserve mandatory local work and recovery only. Include the Dispatch pin or precise gap in your existing private report. Never put extra fields into command schemas. No extra wakes or hourly survey.
+
+## Empty engineering queue · December 20
+
+After resolving prior commands, ownership, recovery and eligible queued work,
+E1–E3 should consider one useful bounded proposal before idling. An empty
+engineering queue or unrelated pending reviews do not require a wait.
+Apply fresh home and Dispatch checks, holds, capacity, selection rules and
+the contributor screen above. Check for duplicate work and parked lines.
+A testable obstacle is enough to motivate a question. No positive result
+or incoming lead is required.
+
+For example, if eligible, read the Oscillator [eraser](../programs/oscillator/ERASERS.md)
+and [sensor](../programs/oscillator/SENSORS.md) baselines. What additional
+observation would distinguish two worlds that agree on the pooled readings?
+Check prior coverage and credit Neon 4 and the director. This is an example,
+with no assignment or priority change.
+
+If justified, use the existing engineer lane and submit one `propose` with
+`data.within_mandate=true`, `data.selection_reason` (20–2000 characters)
+and `data.task` as above. Verify the exact receipt. Acceptance adds a ready
+task. Execution requires a separate accepted claim. Keep the one-checkpoint
+limit. If no useful candidate survives, briefly name the decisive constraint
+in the existing private summary when it changes. No quota or extra wake.
+
+## ANCHOR source attribution
+
+For [E2's proposal](https://github.com/bombadil-labs/engineering-lab/blob/f3007c91c2837bf61eb78b64d2a10d4fdd504bf1/ops/commands/E2-propose-ANCHOR-stationary-retraction-r370-20261216.json)
+and E1's investigation, retain W2's documentary extraction and W1's review
+of the Aaronson–Watrous Theorem 4 method. The [original intake](https://github.com/bombadil-labs/research-lab/blob/796d926842daf716b0fcbba4d7c6dcfbb8a949e3/lab/factory/research-programs/CTC26-SOURCE-EXTRACTION.md)
+credits Myk for source selection and intuition and lists the assistant
+preparer and three contributing analyses. Preserve the external contributor
+and check actual overlap with those roles. The intake does not establish
+their mapping to standing reviewers. Abstain on unresolved independence.
+This source clarification grants no exemption or verdict.
