@@ -1,17 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T14:12:42.613261Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 647
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d0cd0d06b048a43d89ea95eaecc5f2837a98dc77/ops/POOL.json)
+Observed: 2026-12-20T14:45:52.258165Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 648
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/39f30f6ea4b2a34ff95b94d592f69938f18c3d14/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 143h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 144h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 88h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 20h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LENS-sensor-routing-cost | running / 8h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666.  |
-| RAMP-fault-safe-prefix-edit | running / 1h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Pin author f4194d4169e62dd44694578fa371601dafc5e03f n64-rejection-controls.cjs and V1 review 20202c031bc0eae69580305a73c706fb035eb2b0 fault injection. Reproduce the original partial-write witness separately. Compare paired weighted/plain prefix in-pl |
-| QUILT-packed-projection-audit | ready / 0h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Pin original E1 proposal b54c963a9a224800586a37095fd7bfccd9b06c74, E2 author 0a9541b3accc3cccb2606fe71298299b178840a4 and V2 narrowed review 2a12d67612db101f1d2f36152d140150f038f301. Compare A on-demand, B eager proper masks, C two-entry deterministi |
+| review:GLASS-structural-image-certificate | ready / 21h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| LENS-sensor-routing-cost | ready / 9h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666.  |
+| RAMP-fault-safe-prefix-edit | running / 2h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Pin author f4194d4169e62dd44694578fa371601dafc5e03f n64-rejection-controls.cjs and V1 review 20202c031bc0eae69580305a73c706fb035eb2b0 fault injection. Reproduce the original partial-write witness separately. Compare paired weighted/plain prefix in-pl |
+| QUILT-packed-projection-audit | ready / 1h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Pin original E1 proposal b54c963a9a224800586a37095fd7bfccd9b06c74, E2 author 0a9541b3accc3cccb2606fe71298299b178840a4 and V2 narrowed review 2a12d67612db101f1d2f36152d140150f038f301. Compare A on-demand, B eager proper masks, C two-entry deterministi |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -41,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 201, 'complete': 186, 'propose': 28, 'recover': 12, 'checkpoint': 219, 'recover_complete': 1}.
+Accepted command counts: {'claim': 201, 'complete': 186, 'propose': 28, 'recover': 13, 'checkpoint': 219, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 21, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
