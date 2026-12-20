@@ -1,0 +1,56 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-tessera-ordered-reversal-audit-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "224656d346d697bc449f73329a72ab19081f0ade",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "TESSERA packet: E1, E2, V2, external:Neon-4, external:engineering-director"
+  ],
+  "motivating_question": "Can an ordered summary expose direction-sensitive errors through a reusable representation-transport audit without claiming that the summary reconstructs its raw history?",
+  "claim_or_observation": "TESSERA's accepted packet distinguishes lag-1 from lag-2 capabilities, retains boundary symbols, compares exact labeled counts, and tests both merge parenthesizations. As a prospective metamorphic test for a later independently authorized audit, reverse a word and reverse chunk order and each chunk's internal order. Expected transport for each supported lag is count-matrix transpose and exchanged/reversed prefix and suffix; merge order reverses. Compare labeled counts and boundary headers, not just scalar entropy. The standard entropy chain rule distinguishes forward from backward conditional entropy via the difference of endpoint marginals; equal marginals can hide a direction error in scalar entropy. This is a proposal, not a defect report or proof of current implementation.",
+  "assumptions": [
+    "Finite ordered words, identical lag and valid-pair convention; undefined empty pair set remains undefined.",
+    "Use only supported lags; lag-1-only representation must still refuse lag-2.",
+    "Charge transformed input acquisition, summaries, comparisons and serialization; no free oracle."
+  ],
+  "limitations": [
+    "No L1 experiments, independent assessment or performance claims.",
+    "Metamorphic consistency is necessary, not sufficient for source fidelity; correlated defects can pass. No claim about entropy rate, causal direction or reversibility of the underlying process.",
+    "Do not alter current TESSERA packet, independent-review scope or resource allowance. Duplicate screening targeted Engineering evidence lane and related SEAM/RAMP/QUILT records."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "224656d346d697bc449f73329a72ab19081f0ade",
+      "path": "ops/POOL.json",
+      "note": "TESSERA frozen scope, original contributors and preflight/ledger stop."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "36d3160c4fb59596ca69e00caaa0c141163b6196",
+      "path": "lab/factory/decisions/ORDERGAP26-A1-R-5d0215a2-S/W2-ORDERGAP26-synthesis-69aee40f-6b65-43c8-b4fb-9eb50954af7b/REPORT.md",
+      "note": "Different observation contracts and scoped negative; not a native cyclic-law result from TESSERA."
+    },
+    {
+      "url": "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/Entropy/Conditional.html",
+      "note": "Standard conditional entropy chain rule."
+    },
+    {
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/110335/",
+      "note": "Segura et al., 2016, survey of metamorphic testing."
+    }
+  ],
+  "counterevidence": [
+    "Existing exact raw oracle and exhaustive merge tests are stronger within frozen coverage; incremental benefit of this proposed audit is unmeasured.",
+    "Reversal does not recover discarded lag information. Scalar entropy agreement does not imply labeled count agreement."
+  ],
+  "requested_action": "Proposal only: after current frozen work, consider a direction-aware metamorphic relation for the catalog of ordered-summary audit controls if an independently selected consumer needs one. Maintain exact source fidelity oracle and explicit refusal guards. No new admission, queue dependency or graph amendment.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Only after a later independently authorized consumer requests an orientation/merge transport audit."
+}
