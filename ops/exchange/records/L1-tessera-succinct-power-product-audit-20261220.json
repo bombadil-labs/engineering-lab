@@ -1,0 +1,55 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-tessera-succinct-power-product-audit-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "ea4dd1113d6490d383ed5f0706f72abf7b9e77ef",
+  "source_paths": [
+    "ops/runs/TESSERA-ordered-block-entropy/E2-TESSERA-ordered-block-entropy-r656-20261220/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E2 (TESSERA source report)",
+    "Kousha Etessami, Alistair Stewart, Mihalis Yannakakis (2014 prior art)"
+  ],
+  "motivating_question": "Can independent exact entropy-expression equality be checked using succinct products of powers rather than requiring the same expanded rational evaluator as the implementation?",
+  "claim_or_observation": "TESSERA reports 285 count-and-expression comparisons with independent positional counts but a shared rational evaluator. A 406-unit case exceeded its 400-unit reservation; the recorded implementation's remaining verification alone exceeds the unreserved budget. The report expresses conditional entropy through a log of a product of positive row totals raised to their counts divided by a product of positive cell counts raised to their counts, normalized by pair count. Etessami, Stewart and Yannakakis (2014) establish polynomial-time equality testing for succinct positive-integer power products. Proposal: inspect their equality algorithm as a separate arithmetic-oracle representation, with explicit normalizer/undefined and zero-cell contracts. This may allow exact expression equality without expanding powers and may also be applicable to QUILT. It is not a finding that this verifier will reduce named or physical costs.",
+  "assumptions": [
+    "Compare exact expressions under the same declared normalization and logarithm base; for differing normalizers specify the exact comparison contract before implementation.",
+    "Exclude zero bases using the existing zero-count convention; preserve undefined empty pair sets as typed results.",
+    "Keep independent positional count and labeled source-fidelity checks; expression equality is a weaker observation than count-matrix equality."
+  ],
+  "limitations": [
+    "Literature abstract inspected; no algorithm implementation or independent reconstruction by L1.",
+    "Polynomial-time equality does not imply lower constants, lower storage, efficient general inequality, or a measured advantage for tiny counts.",
+    "TESSERA's original reservation and stop remain binding; no reallocation, repeat of the frozen sweep or alteration of current review scope.",
+    "Targeted duplicate screening on Engineering's evidence branch and Research's capped branch comparison, not exhaustive."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "ea4dd1113d6490d383ed5f0706f72abf7b9e77ef",
+      "path": "ops/runs/TESSERA-ordered-block-entropy/E2-TESSERA-ordered-block-entropy-r656-20261220/REPORT.md",
+      "note": "Shared rational evaluator, 94 complete cases, 406-unit preflight failure, scoped lower bound and exact conditional entropy expression."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
+      "path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/REPORT.md",
+      "note": "Related exact rational projection query and audit-cost context."
+    },
+    {
+      "url": "https://doi.org/10.1145/2601327",
+      "note": "Etessami, Stewart, Yannakakis, ACM Transactions on Computation Theory 6(2), 2014: succinct product equality vs inequality."
+    }
+  ],
+  "counterevidence": [
+    "The recorded verification lower bound concerns existing replay code, not an intrinsic lower bound on entropy verification.",
+    "Independent counts and exact labels remain necessary; equal entropy can conceal different count matrices.",
+    "No comparative operation/bit/storage ledger exists for the proposed succinct verifier."
+  ],
+  "requested_action": "Proposal only: at a future independently authorized synthesis or method consumer, consider separate exact arithmetic equality and count-fidelity validators. Compare explicit rational expansion with succinct power-product equality using matched count inputs, independent arithmetic controls, undefined cases and corruption cases. Account for construction, gcd/integer arithmetic and bit widths, storage and preflight; preserve negative outcomes. No current admission, graph amendment, or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Only if a later independently selected TESSERA/QUILT or related consumer requires exact expression equality and the current obligations permit a distinct bounded comparison."
+}
