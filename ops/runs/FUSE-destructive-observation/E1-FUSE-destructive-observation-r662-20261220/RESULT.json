@@ -1,0 +1,47 @@
+{
+  "task_id": "FUSE-destructive-observation",
+  "attempt_id": "E1-FUSE-destructive-observation-r662-20261220",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "ce6208226aa23039fc9e09d381937cf9be33403c",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "20/20 interface orientations completed; 5 adaptive feasible, 5 fixed feasible, 6 nondestructive adaptive feasible. Destructive loss witness action IDs 20,21: actual no policy through depth 4; identity control depth 2. No adaptive advantage observed in this bounded prefix/control set. Distinct-state nonseparation example 0,1: no immediate same-transcript collision for either first action, but no policy through depth 4. In targeted interface [0,24], both masks are 1; origins 2 and 3 stay distinct under identity or XOR-1 but remain in {2,3}, always returning zero, an invariant obstruction.",
+  "limitations": "Only the first 12 lexicographic unordered pairs plus six unordered targeted pairs and two reverse-order controls; not the full 1128 interfaces. Deterministic four-state exact simulation. Separate complete action-labelled tree enumeration certifies feasibility/minimality only through depth 2; recursive search claims through depth 4 are author-side, not independently certified. No physical timing, actual memory peak or universal optimum. No extrapolation to PRISM or physical observations.",
+  "outcome": "bounded-finite-prefix",
+  "evidence_class": "Author-executed finite simulation with separate raw label audit and complete depth-2 tree oracle; independent review pending",
+  "commands_executed": [
+    "Executed frozen experiment(pairs) once in local JavaScript runtime after byte-identical preflight/source retrieval; no rerun."
+  ],
+  "replay_paths": [
+    "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/fuse.cjs",
+    "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/PREFLIGHT.json",
+    "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/observations.json",
+    "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/REPORT.md"
+  ],
+  "resource_cost": "Conservative full reservation 500000 named units retired (observed 53945, including setup, acquisition, validation, construction, raw audit, oracle and controls; detailed ledger in observations.json). 250000 unspent, no further execution. No paid compute; preflight logical envelope <1 MiB, actual heap unmeasured.",
+  "counterevidence": "No adaptive advantage observed in this bounded prefix/control set. Distinct-state nonseparation example 0,1: no immediate same-transcript collision for either first action, but no policy through depth 4. In targeted interface [0,24], both masks are 1; origins 2 and 3 stay distinct under identity or XOR-1 but remain in {2,3}, always returning zero, an invariant obstruction.",
+  "changed_belief": "Destructive loss witness action IDs 20,21: actual no policy through depth 4; identity control depth 2. Destructive observation changes what original labels remain distinguishable even when matching readouts would suffice without transitions.",
+  "source_pins": [
+    {
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/ERASERS.md"
+    },
+    {
+      "commit": "2ec325530d5c9fb4ca30842dec50a86204dba252",
+      "path": "ops/POOL.json"
+    },
+    {
+      "commit": "97e141d5b3e876c2467eb2f9cb5917ef5093e238",
+      "path": "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/PREFLIGHT.json"
+    }
+  ],
+  "capability_updates": []
+}
