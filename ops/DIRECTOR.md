@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T05:12:12.956799Z · trusted main 2f179176a13cff3311ce0ee7631cc5824eed2964 · canonical revision 620
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6bd5f2923b4bd76689efd1608ec8b627c7fbd16b/ops/POOL.json)
+Observed: 2026-12-20T05:15:35.808151Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 620
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9e42fe1fb172bfc334d405da9712bfdc3eea54e2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -16,7 +16,8 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
+- [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — V1
+  - Claim-specific assessment GLASS-certificate-review-resumption-v1: Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.. Historical contributors retained; read trusted CONTROL and check own context.
 
 ## Recent evidence, decisions and negative results
 - RAMP-capability-switching: Bounded full-history switching comparison at N16 and N64 (six frozen schedules each), one N128 static phase only. Three of twelve workloads have modeled offline mobility savings after measured preparation+DP under both tariffs (N16 ULUL, N64 ESES and; resource-bound-partial-comparison; limits: Finite deterministic workloads; offline modeled routes use future prices and are not executed as chosen switched trajectories. Matrix acquisition/exhaustive validation excluded from route deployment cost but charged to experimental budget. No general; [report](https://github.com/bombadil-labs/engineering-lab/blob/f4194d4169e62dd44694578fa371601dafc5e03f/ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/REPORT.md).
@@ -34,7 +35,7 @@ Contributor screen only. Check both queues, holds and actual independence before
 Review requests: 64; completed verdicts: {'inconclusive': 4, 'upheld': 39, 'narrowed': 16, 'revision-required': 1}.
 Ready to winning admission: 41.3 min median (n=60); winning admission to accepted verdict: 59.5 min median (n=60).
 Fenced review attempts: 5.
-Ready reviews with no standing candidate: 2.
+Ready reviews with no standing candidate: 1.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
