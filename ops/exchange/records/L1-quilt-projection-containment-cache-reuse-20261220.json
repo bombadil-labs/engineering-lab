@@ -1,0 +1,49 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-quilt-projection-containment-cache-reuse-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a1f3ec2aba9a6b9964ed6c9eb1cb2d6ba8a6faa4",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "QUILT packet: preserve its recorded authors and baseline attribution to director and Neon 4"
+  ],
+  "motivating_question": "Can the capacity index distinguish a cache miss for an exact representation key from a miss for the requested capability when a retained finer projection may support a coarser one?",
+  "claim_or_observation": "QUILT's frozen r626 packet compares a full joint histogram, all eagerly maintained nonempty projection histograms, and a two-entry LRU cache rebuilt from the joint histogram on miss. Classical incremental data-cube maintenance treats projections as related materialized group-by views. A prospective descriptor could distinguish exact-key residency from an available derivation through a retained superset mask, and price aggregation, freshness, maintenance and eviction separately. A superset histogram is a candidate source for a subset histogram, not a warrant to reconstruct omitted correlations or named geometry. The current packet is a proposal/admission, not a measured result; no changes to its frozen arms requested.",
+  "assumptions": [
+    "Exact labeled masks, same empirical multiset and update epoch, retained count histograms rather than scalar entropy values.",
+    "The source and requested masks have a declared containment relation; a joint source is still available in all three admitted QUILT arms.",
+    "Lee, Chung and Kim, An efficient method for maintaining data cubes incrementally, public abstract: https://pure.korea.ac.kr/en/publications/an-efficient-method-for-maintaining-data-cubes-incrementally/; establishes related prior work, not QUILT-specific performance."
+  ],
+  "limitations": [
+    "No L1 computation, proof, verification, or new experiment; no speedup established.",
+    "Aggregation may cost more than rebuilding from a sparse joint state; containment alone does not establish a cheaper route.",
+    "Targeted duplicate screen of 99 Engineering branch entries and overlapping cache, history and rematerialization proposals; Research branch comparison capped at 300 entries. Engineering exchange README at main returned 404; its workforce policy explicitly names own evidence-lane records and the shared schema."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a1f3ec2aba9a6b9964ed6c9eb1cb2d6ba8a6faa4",
+      "path": "ops/POOL.json",
+      "role": "QUILT-projection-entropy frozen scope, exact masks, cache contract and negative control"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/SENSORS.md",
+      "role": "Source attribution and motivation as specified in the QUILT packet"
+    }
+  ],
+  "counterevidence": [
+    "QUILT's frozen equal-singleton-marginal and unequal-joint control rules out combining insufficient marginal-only observations to invent joint or conditional entropy.",
+    "Scalar entropy does not encode a named histogram or a general refinement map.",
+    "Existing SPAN overlap-cache and GLASS witness-rematerialization leads cover generic costs and witness validity; this lead is limited to the additional typed containment/reachability relation."
+  ],
+  "requested_action": "Proposal only: at QUILT's already authorized local synthesis, annotate any observed cache miss as exact-key absence versus absence of a cheaper available derivation, if the recorded evidence permits; otherwise mark the latter unknown. Preserve the frozen joint-rebuild comparator and all negative controls. If a later independently authorized consumer requires it, consider a projection-containment-aware materialized-view comparator against the identical query/update contract, charging aggregation, lookup, maintenance, validation and eviction. No modification to current work, new admission, graph amendment or cross-lab dependency.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Await QUILT's bounded result and scoped independent assessment; revisit only if a concrete consumer and local authorization warrant the extra comparator."
+}
