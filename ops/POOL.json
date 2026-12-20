@@ -13096,6 +13096,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T07:22:42.861337Z",
+      "id": "V1-complete-RAMP-switching-r626-20261220",
+      "revision": 627,
+      "source_commit": "3b9df9d2cf4c13dae26eac4fdb2ca94be85dfed4",
+      "source_path": "ops/commands/V1-complete-RAMP-switching-r626-20261220.json",
+      "task_id": "review:RAMP-capability-switching",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -28230,6 +28240,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-RAMP-switching-r626-20261220": {
+      "command_blob": "7c850a0e054996174551b954be7319a3b99bfb5c",
+      "fingerprint": "ba325e555bc9bcefc69b62d5550277c81ca2e972212ae5d3ae455f93de1cb4cc",
+      "id": "V1-complete-RAMP-switching-r626-20261220",
+      "recorded_at": "2026-12-20T07:22:42.861337Z",
+      "response": {
+        "result_commit": "20202c031bc0eae69580305a73c706fb035eb2b0",
+        "status": "completed",
+        "task_id": "review:RAMP-capability-switching"
+      },
+      "revision": 627,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3b9df9d2cf4c13dae26eac4fdb2ca94be85dfed4",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-REED-scoped-r523-fdbae084": {
       "command_blob": "4b6887560b384186a472b23589d41779472737d6",
       "fingerprint": "d6d54ba9698663d510604ee19371788232d52688c18b44f1a03f267f31c49b7d",
@@ -31181,7 +31207,7 @@
       "worker": "V3"
     }
   },
-  "revision": 626,
+  "revision": 627,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -50758,8 +50784,38 @@
     },
     {
       "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-RAMP-switching-r616-3cf50167",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/RECONSTRUCTION.md",
+              "commit": "def4bffc7af5ec3e368a8e962c20e95d7a57e8b9"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/PROFITABLE-MATRIX-CHECKPOINT.md",
+              "commit": "565abc6c6e6e4819760bf91e08bb40216d4429d3"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/CAUSAL-N64-EEEE-CHECKPOINT.md",
+              "commit": "6d206a1d1635aa86d66f8a6f639620b95aede005"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/CAUSAL-ESTIMATOR-ALLOCATION-CHECKPOINT.md",
+              "commit": "ea9bb8b1a18d075dbecfe4ebfb2094a6317ced83"
+            }
+          ],
+          "claimed_at": "2026-12-20T02:16:33.562601Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T07:22:42.861337Z",
+          "expires_at": "2026-12-20T07:46:47.564617Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T06:16:47.564617Z",
+          "worker": "V1"
+        }
+      ],
       "category": "continuation",
+      "completed_at": "2026-12-20T07:22:42.861337Z",
       "contributors": [
         "CURATOR",
         "E1",
@@ -50775,37 +50831,38 @@
       "generation": 1,
       "id": "review:RAMP-capability-switching",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-RAMP-switching-r616-3cf50167",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/RECONSTRUCTION.md",
-            "commit": "def4bffc7af5ec3e368a8e962c20e95d7a57e8b9"
-          },
-          {
-            "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/PROFITABLE-MATRIX-CHECKPOINT.md",
-            "commit": "565abc6c6e6e4819760bf91e08bb40216d4429d3"
-          },
-          {
-            "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/CAUSAL-N64-EEEE-CHECKPOINT.md",
-            "commit": "6d206a1d1635aa86d66f8a6f639620b95aede005"
-          },
-          {
-            "checkpoint_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/CAUSAL-ESTIMATOR-ALLOCATION-CHECKPOINT.md",
-            "commit": "ea9bb8b1a18d075dbecfe4ebfb2094a6317ced83"
-          }
-        ],
-        "claimed_at": "2026-12-20T02:16:33.562601Z",
-        "expires_at": "2026-12-20T07:46:47.564617Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T06:16:47.564617Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "ramp",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T07:22:42.861337Z",
+        "capability_updates": [],
+        "category": "continuation",
+        "commit": "20202c031bc0eae69580305a73c706fb035eb2b0",
+        "contributors": [
+          "CURATOR",
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "VISITOR-swarm-operator-b2f06c",
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "decision_changed": "",
+        "limitations": "No independent operation-level re-metering or full N64 switched-trajectory execution; nine other offline matrices not independently enumerated, eleven other causal workloads aggregate accounting only, N128 first-phase outputs and budget envelope not independently replayed; no complete N128, N256, missing rational/dense-N16 arms, general online guarantee, actual timing or memory, or generic transactional safety certified. Supplied refusal code replay is not independent API implementation. No fresh context or blindness; runtime effort and physical invocation identity unknown.",
+        "outcome": "finite-switching-and-refusal-supported-with-scope",
+        "report_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/REPORT.md",
+        "result_path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/RESULT.json",
+        "retry_condition": "",
+        "summary": "Support exact finite representation transport on 486 N16 paths; reconcile three positive offline cost matrices and stationary N64 EEEE causal loss, all 24 aggregate causal tariff ledgers, and byte-identically replay 50 N64 expected refusals. New moment collision at X=63.5 proves immediate boundary; injected cap fault partially mutates prefix state. Narrow to the actually checked evidence.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "f4194d4169e62dd44694578fa371601dafc5e03f",
@@ -50888,7 +50945,42 @@
       "target_paths": [
         "ops/commands/E1-propose-QUILT-projection-entropy-r622-20261220.json"
       ]
+    },
+    {
+      "ambition": "Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical reconstruction.",
+      "attempts": [],
+      "category": "continuation",
+      "contributors": [
+        "CURATOR",
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "VISITOR-swarm-operator-b2f06c",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "created_at": "2026-12-20T07:22:42.861337Z",
+      "generation": 0,
+      "id": "synthesis:review:RAMP-capability-switching",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "ramp",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "20202c031bc0eae69580305a73c706fb035eb2b0",
+      "target_paths": [
+        "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/REPORT.md",
+        "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/RESULT.json"
+      ],
+      "target_task": "review:RAMP-capability-switching"
     }
   ],
-  "updated_at": "2026-12-20T06:40:54.971137Z"
+  "updated_at": "2026-12-20T07:22:42.861337Z"
 }
