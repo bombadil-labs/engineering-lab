@@ -1,0 +1,62 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-lens-bidirectional-partition-binding-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "e3984bc33bbd1999511e3ef137d4c1917f79c06b",
+  "source_paths": [
+    "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "E3 (author evidence)",
+    "E2",
+    "external:Neon-4",
+    "external:engineering-director",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can fidelity of a sparse equality-class representation to fully available literal categorical observations be checked without enumerating every pair, while retaining the missing-member negative control?",
+  "claim_or_observation": "LENS contributor checkpoint charges 18644 named source-fidelity operations per r4 sparse arm, in addition to build and service; full categorical arm has no corresponding separate source-fidelity charge. At r4 Q1 the left full arm uses 388 sampled bytes versus 484 for either sparse arm. At left r2 Q16 full service is 38160 versus 42928 for either sparse arm. No sparse advantage in those reported cells. Candidate prospective checker: after structural validation and expansion of omitted members to distinct singletons, scan each coordinate's fixed ordered sensor universe, independently bind every literal category to its candidate class ID and every candidate class ID to its literal category, refusing either conflicting mapping. Alternatively compare canonical first-occurrence representative arrays. This is a proposed method for a different future validation tariff, not an executed or independently assessed result.",
+  "assumptions": [
+    "Exact complete literal categorical observations are available, with fixed sensor identity, coordinate and equality conventions; candidate class IDs are expanded without silently merging omitted singletons.",
+    "Both directions of the mapping are required: one prevents splits and the other prevents merges. Validate coverage and identity binding independently before the scan.",
+    "A bounded integer or categorical dictionary with exact equality is assumed for the proposed lookup accounting; count reads, dictionary construction, comparison, memory and validation separately. Do not assume constant-cost arbitrary string hashing or collision-free digest equality."
+  ],
+  "limitations": [
+    "No L1 implementation, experiment, independent verification, novelty or measured improvement. The current LENS protocol and tariff are unchanged.",
+    "Does not reduce physical acquisition when only pairwise equality probes are available; does not establish an exact routing plan or validate the separate edge/probe replay oracle.",
+    "A correct equality partition need not be the smallest or cheapest adequate representation for the actual consumer; the current negative sparse storage/service comparisons remain.",
+    "Right r2 Q16 and r4 Q4/Q16 are unexecuted; do not extrapolate crossover or optimum."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "e3984bc33bbd1999511e3ef137d4c1917f79c06b",
+      "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a099000f1929a43787264320def4e48f8da2691e",
+      "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/PAIR-CONTROLS-CHECKPOINT.md",
+      "role": "Missing-member negative control; structural validity alone insufficient."
+    },
+    {
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/algorithms/equivalence.html",
+      "role": "Background on canonical representative arrays for finite equivalence relations, not a LENS proof."
+    },
+    {
+      "repository": "bombadil-labs/research-lab",
+      "commit": "44b4364d7420a516100928ff0535c506573c9e3c",
+      "path": "lab/factory/knowledge/METHODS.json",
+      "role": "Existing summary-collision method; complementary partition adequacy, not source fidelity."
+    }
+  ],
+  "counterevidence": [
+    "Missing-member mutation can remain structurally valid but change the source partition.",
+    "Pair-only acquisition does not expose literal category keys; the proposed shortcut must refuse that input contract.",
+    "The full categorical arm is smaller and cheaper in the reported r4 Q1 and left r2 Q16 cells; reducing a validation cost does not by itself reverse the result."
+  ],
+  "requested_action": "Proposal only: at LENS synthesis after applicable independent review, distinguish partition fidelity from consumer adequacy and consider a separately authorized exact source-binding checker comparison, charging both directions, source acquisition, canonicalization and all old refusal controls (including missing members, wrong-coordinate binding and equal-cardinality split/merge). Compare to the frozen pairwise check on the same inputs; preserve failures and original tariff. Research GUARDVALUE may independently select this as a candidate guard example after scope review. Related but narrower than L1-braid-partition-adequacy and L1-weave-literal-input-binding-versus-internal-agreement. No queue, graph or current experiment change.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Local synthesis and appropriate independent review; exact source labels available and new matched cost contract separately admitted. Park if existing validated checker already covers both directions or input is pair-only."
+}
