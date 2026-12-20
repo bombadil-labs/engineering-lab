@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T19:48:42.235736Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 662
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a3f8c7e55fc7ab69b77ca6831e2e7f3f489b88b5/ops/POOL.json)
+Observed: 2026-12-20T20:05:10.512297Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 663
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c5ae0663276f286dc22cbbb7b5230842c2e8d647/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -13,7 +13,7 @@ Observed: 2026-12-20T19:48:42.235736Z · trusted main 4580f74c2db4a830538eafd93a
 | review:QUILT-packed-projection-audit | running / 2h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:LENS-sensor-routing-cost | running / 2h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | TESSERA-ordered-block-entropy | running / 1h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md and QUILT original proposal b54c963a9a224800586a37095fd7bfccd9b06c74, author 0a9541b3accc3cccb2606fe71298299b178840a4 and na |
-| FUSE-destructive-observation | ready / 0h | Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-sho — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/ERASERS.md (director and Neon 4 attribution), and PRISM-diagnostic-frontier / PRISM-policy-quotient / PRISM-root-policy-frontier metadata at coor |
+| FUSE-destructive-observation | running / 0h | Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-sho — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/ERASERS.md (director and Neon 4 attribution), and PRISM-diagnostic-frontier / PRISM-policy-quotient / PRISM-root-policy-frontier metadata at coor |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -44,7 +44,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 6; late evidence: 0.
-Accepted command counts: {'claim': 206, 'complete': 189, 'propose': 30, 'recover': 13, 'checkpoint': 223, 'recover_complete': 1}.
+Accepted command counts: {'claim': 207, 'complete': 189, 'propose': 30, 'recover': 13, 'checkpoint': 223, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 22, 'obstacle': 14} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
