@@ -1,0 +1,20 @@
+{
+  "task_id": "TESSERA-ordered-block-entropy",
+  "attempt_id": "E2-TESSERA-ordered-block-entropy-r656-20261220",
+  "generation": 1,
+  "target_commit": "dbda096663616481fe6030b44e91d983008a6bb0",
+  "dispatch": "89f8a9e0edbc3816fa8b693a08602e5dcc2e6563",
+  "prior_reserved": 0,
+  "reserve": 400000,
+  "cap": 1000000,
+  "cursor": {
+    "left_word_index": 0,
+    "end_exclusive": 15,
+    "right_word_index": 0,
+    "end_right_exclusive": 63
+  },
+  "words": "length ascending then binary lexicographic, 0..5",
+  "cases": 945,
+  "scope": "First 15 left words (length 0..3) x all 63 right words (length 0..5); compare B lag1 and C lag1/2 against raw position oracle. Exact rational products of row totals and cell counts, compare independently computed numerator and denominator by cross multiplication. B lag2 refusal each case. No workloads, triples or collision search this batch.",
+  "charge": "Conservative named-operation ledger: symbol acquisition, pair counting (read two + count update), summary header and boundary copies, matrix merge cell read/add/write, boundary tests, query row arithmetic, integer products (including width checks), equality and refusal checks. Charge 400000 full reservation if ledger lost, stop on discrepancy or cap. 945 cases <= 400 named units each plus 22000 setup/overhead. 16MiB envelope; max word length 8, pair count <=7, products <=7^7, cross products <=7^14 (<40 bits). No raw sidecar in summaries."
+}
