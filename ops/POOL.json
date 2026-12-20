@@ -13458,6 +13458,16 @@
       "task_id": "TESSERA-ordered-block-entropy",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T19:18:23.884752Z",
+      "id": "V1-checkpoint-QUILT-packed-478d9a1e",
+      "revision": 658,
+      "source_commit": "1038cc8ca086556bd828cfebf97688b04a963077",
+      "source_path": "ops/commands/V1-checkpoint-QUILT-packed-478d9a1e.json",
+      "task_id": "review:QUILT-packed-projection-audit",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -27917,6 +27927,35 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-checkpoint-QUILT-packed-478d9a1e": {
+      "command_blob": "1e283355e25f69a7f4e7f433f39ce056c1258ede",
+      "fingerprint": "3ae51e66eb69062aa33d232047bb6f04b162247b80ef8d94f24f03e871cd17ff",
+      "id": "V1-checkpoint-QUILT-packed-478d9a1e",
+      "recorded_at": "2026-12-20T19:18:23.884752Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RECONSTRUCTION.md",
+              "commit": "2463309791fe7453e7375bb5ecf4604c77bab6b0"
+            }
+          ],
+          "claimed_at": "2026-12-20T18:14:59.297118Z",
+          "expires_at": "2026-12-20T20:48:23.884752Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T19:18:23.884752Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:QUILT-packed-projection-audit"
+      },
+      "revision": 658,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1038cc8ca086556bd828cfebf97688b04a963077",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-checkpoint-RAMP-causal-EEEE-374619d4": {
       "command_blob": "df3021dea1a81a795d266ad03365b673bd19cefc",
       "fingerprint": "88fa549c7ccafd8a2eb57ecdb7d8313702a76af69fa43774dd653a0f6e035537",
@@ -32342,7 +32381,7 @@
       "worker": "V3"
     }
   },
-  "revision": 657,
+  "revision": 658,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52694,10 +52733,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RECONSTRUCTION.md",
+            "commit": "2463309791fe7453e7375bb5ecf4604c77bab6b0"
+          }
+        ],
         "claimed_at": "2026-12-20T18:14:59.297118Z",
-        "expires_at": "2026-12-20T19:44:59.297118Z",
+        "expires_at": "2026-12-20T20:48:23.884752Z",
         "generation": 1,
-        "progress_at": "2026-12-20T18:14:59.297118Z",
+        "progress_at": "2026-12-20T19:18:23.884752Z",
         "worker": "V1"
       },
       "program": "quilt",
@@ -52780,5 +52825,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T18:26:47.348629Z"
+  "updated_at": "2026-12-20T19:18:23.884752Z"
 }
