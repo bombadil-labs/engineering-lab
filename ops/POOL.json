@@ -13306,6 +13306,16 @@
       "task_id": "review:GLASS-structural-image-certificate",
       "type": "recover",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T14:45:46.097092Z",
+      "id": "E3-recover-LENS-r647-20261220",
+      "revision": 648,
+      "source_commit": "269165a54bc0178e7cceb98aa22dc3c196bfcec1",
+      "source_path": "ops/commands/E3-recover-LENS-r647-20261220.json",
+      "task_id": "LENS-sensor-routing-cost",
+      "type": "recover",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -27021,6 +27031,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-recover-LENS-r647-20261220": {
+      "command_blob": "dd22bbba5fe0d25750cd5d5ade3202c3f30e3fc1",
+      "fingerprint": "dcfefc3cd6fc68f68d4ab0efd37f306da3b9b0e0a54ba2230243c58a67fa473b",
+      "id": "E3-recover-LENS-r647-20261220",
+      "recorded_at": "2026-12-20T14:45:46.097092Z",
+      "response": {
+        "saved_paths": 5,
+        "status": "ready",
+        "task_id": "LENS-sensor-routing-cost"
+      },
+      "revision": 648,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "269165a54bc0178e7cceb98aa22dc3c196bfcec1",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-recover-SPAN-r387-20261217": {
       "command_blob": "d2ff42482b236d5956214a157d6ea59c64a07c42",
       "fingerprint": "f8a59f07cd5af46a503b60d5700cee7e3c6f3e404c88995a117b1e2f6654b305",
@@ -31990,7 +32016,7 @@
       "worker": "V3"
     }
   },
-  "revision": 647,
+  "revision": 648,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51708,53 +51734,88 @@
     },
     {
       "ambition": "Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/FIRST-PAIR-CHECKPOINT.md",
+              "commit": "94aaabb5257ed28e7beeab563d709b8eeff9ffd4"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/PAIR-CONTROLS-CHECKPOINT.md",
+              "commit": "a099000f1929a43787264320def4e48f8da2691e"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/REPLICATED-AUDIT-BUDGET-STOP.md",
+              "commit": "89d550742f8749d888f0a70a28c975031bbb7ed6"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R2-BOUNDED-AUDIT-CHECKPOINT.md",
+              "commit": "92e9fbe013f394e4a99263ee770bfd7156c9e686"
+            },
+            {
+              "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md",
+              "commit": "e3984bc33bbd1999511e3ef137d4c1917f79c06b"
+            }
+          ],
+          "claimed_at": "2026-12-20T05:47:23.424862Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-20T14:45:46.097092Z",
+          "expires_at": "2026-12-20T12:14:17.750341Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T10:44:17.750341Z",
+          "recovered_by": "E3",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
       "contributors": [
         "E2",
+        "E3",
         "external:Neon-4",
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T05:24:06.553205Z",
-      "generation": 1,
+      "generation": 2,
       "id": "LENS-sensor-routing-cost",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/FIRST-PAIR-CHECKPOINT.md",
-            "commit": "94aaabb5257ed28e7beeab563d709b8eeff9ffd4"
-          },
-          {
-            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/PAIR-CONTROLS-CHECKPOINT.md",
-            "commit": "a099000f1929a43787264320def4e48f8da2691e"
-          },
-          {
-            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/REPLICATED-AUDIT-BUDGET-STOP.md",
-            "commit": "89d550742f8749d888f0a70a28c975031bbb7ed6"
-          },
-          {
-            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R2-BOUNDED-AUDIT-CHECKPOINT.md",
-            "commit": "92e9fbe013f394e4a99263ee770bfd7156c9e686"
-          },
-          {
-            "checkpoint_path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md",
-            "commit": "e3984bc33bbd1999511e3ef137d4c1917f79c06b"
-          }
-        ],
-        "claimed_at": "2026-12-20T05:47:23.424862Z",
-        "expires_at": "2026-12-20T12:14:17.750341Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T10:44:17.750341Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "lens",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E3-LENS-sensor-routing-r621-20261220",
+          "final_result": false,
+          "head": "269165a54bc0178e7cceb98aa22dc3c196bfcec1",
+          "lane": "ops/commands-e3",
+          "paths": [
+            {
+              "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/FIRST-PAIR-CHECKPOINT.md",
+              "sha": "7ad92dfb3e882369a7a3d31acd0fdf74ffa8ca51"
+            },
+            {
+              "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/PAIR-CONTROLS-CHECKPOINT.md",
+              "sha": "67964fdb7173a19edf027f7135ec73b16359b040"
+            },
+            {
+              "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R2-BOUNDED-AUDIT-CHECKPOINT.md",
+              "sha": "055d3a987dc167328d5b10d484ce588d6cd5f627"
+            },
+            {
+              "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md",
+              "sha": "5d417adca88fab6d69e21e442b3f52c7ebb67ef3"
+            },
+            {
+              "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/REPLICATED-AUDIT-BUDGET-STOP.md",
+              "sha": "01aad370cc28be31b17ec64fddc8484e9030ea91"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666. These establish anonymous agreement-order bounds and exact cost but not physical routing or end-to-end representation economics; do not re-review them. Assume known output IDs, known sensor IDs, exact noiseless single-sensor equality probes, distinct output tuples, trusted bijection, all-pass certificate only. Compare (A) full categorical table, (B) sparse per-sensor non-singleton reading classes with explicit singleton complements, (C) pooled indexed pair counts plus anonymous common-reading triples for overlap cap 1 (cost-only, explicitly refuse physical routing absent labels). B must reconstruct only equality classes, not literal categorical values. Physical query is equality to the proposed output on named sensor, with target reference acquisition charged; if consumer cannot perform that equality operation, reject rather than silently use full codebook. From A and B produce minimum-cost named probe schedule using same exact subset elimination recurrence, independently verify the resulting directed compatibility graph acyclic and replay each named probe against A. Freeze both 12-output SENSORS twins and disjoint replicated copies r=1,2,4 for acquisition/storage/verification measurements; exact optimizer limited to n<=12, larger copies only known constructive certificate and explicitly no new optimization claim. Include sensor-label permutations (same anonymous counts, potentially different named schedules), duplicate-class/missing-class-member/overlapping-class and unknown-sensor controls; detect malformed B and distinguish internal partition consistency from external source fidelity. Compare B built from direct table scan vs enumerating labeled pair equality comparisons; charge acquisition even if compressed representation is small, and report pre-existing B separately from cold build. For each arm record sensor reads, pair comparisons, class membership/index operations, exact optimizer operations, certificate validation edge checks, reference acquisition, encoded payload bytes under fixed documented integer format and transient state. Compare cold and repeated audit workloads (1, 4, 16 identical queries with proposed permutation relabeled), no free cache, no wall-time claims. Test whether A and B have equal exact costs and valid physically executable plans on matched cases; if C cannot route, demonstrate a named-sensor permutation ambiguity or explicitly delimit what C can recover. Named-sensor routing is a new engineering contract, not a novelty claim about partitions or prior mathematical results.",
       "selection_reason": "Dispatch ae6be271276fce8bf1af9215080ff01415d05a79 and home 4580f74c2db4a830538eafd93ae7acf6caea122b explicitly permit one bounded idle proposal. Canonical r620 has zero engineering owners/ready tasks, four review obligations, no active investigations. Latest 20 investigation admissions by creation category 10 continuation/7 exploration/3 obstacle; 60/25/15 guidance is not a quota. No eligible directed continuation or matching prior task; do not extend parked lines or preempt P1 GLASS review. New P2 exploration, focused on validation and representation conversion cost, with entropy/observation interest high. Source attribution includes director and Neon 4; no standing reviewer identified as a source contributor, actual overlap still must be checked.",
-      "status": "running",
+      "status": "ready",
       "stop": "Hard cumulative cap 5,000,000 named logical operations with precharge, 64 MiB conservative payload/transient cap, n<=12 exact DP and n<=48 for construction/verification only. Stop on unexplained exact mismatch, invalid premise, cap or frozen workload completion; retain partial cursor and named costs. No paid compute, deployment, scope expansion, review or additional admission in proposal wake.",
       "success": "Replayable named schedules with same optimum on frozen n<=12 cases or an exact counterexample; matched acceptance/refusal behavior and quantified build/validate/store/query tradeoff with an explicit break-even or no savings. Preserve separate trusted-input and source-validation costs; report if no gain or no genuine route without extra reference acquisition. No positive result required.",
       "target_commit": "7e9f80488bc2226c88f09b62f94bc4027d019af1",
@@ -52109,5 +52170,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T14:12:35.960456Z"
+  "updated_at": "2026-12-20T14:45:46.097092Z"
 }
