@@ -13518,6 +13518,16 @@
       "task_id": "FUSE-destructive-observation",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T20:13:53.043454Z",
+      "id": "V1-complete-QUILT-packed-6fad02d9",
+      "revision": 664,
+      "source_commit": "29cdb011baf4a6f33ecc0d92c9ee855fed4fc5e9",
+      "source_path": "ops/commands/V1-complete-QUILT-packed-6fad02d9.json",
+      "task_id": "review:QUILT-packed-projection-audit",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -29447,6 +29457,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-QUILT-packed-6fad02d9": {
+      "command_blob": "89b45b1810b728cfe414dbed6e548b1a83ae8acf",
+      "fingerprint": "3efaeb6d579a35535daf649818aab24f571447d693d1f1ecc53f4584f4086054",
+      "id": "V1-complete-QUILT-packed-6fad02d9",
+      "recorded_at": "2026-12-20T20:13:53.043454Z",
+      "response": {
+        "result_commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
+        "status": "completed",
+        "task_id": "review:QUILT-packed-projection-audit"
+      },
+      "revision": 664,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "29cdb011baf4a6f33ecc0d92c9ee855fed4fc5e9",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-RAMP-switching-r626-20261220": {
       "command_blob": "7c850a0e054996174551b954be7319a3b99bfb5c",
       "fingerprint": "ba325e555bc9bcefc69b62d5550277c81ca2e972212ae5d3ae455f93de1cb4cc",
@@ -32550,7 +32576,7 @@
       "worker": "V3"
     }
   },
-  "revision": 663,
+  "revision": 664,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52887,8 +52913,26 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-QUILT-packed-r655-62202cbc",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RECONSTRUCTION.md",
+              "commit": "2463309791fe7453e7375bb5ecf4604c77bab6b0"
+            }
+          ],
+          "claimed_at": "2026-12-20T18:14:59.297118Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T20:13:53.043454Z",
+          "expires_at": "2026-12-20T20:48:23.884752Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T19:18:23.884752Z",
+          "worker": "V1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-20T20:13:53.043454Z",
       "contributors": [
         "E1",
         "E2",
@@ -52900,25 +52944,34 @@
       "generation": 1,
       "id": "review:QUILT-packed-projection-audit",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-QUILT-packed-r655-62202cbc",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RECONSTRUCTION.md",
-            "commit": "2463309791fe7453e7375bb5ecf4604c77bab6b0"
-          }
-        ],
-        "claimed_at": "2026-12-20T18:14:59.297118Z",
-        "expires_at": "2026-12-20T20:48:23.884752Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T19:18:23.884752Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T20:13:53.043454Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
+        "contributors": [
+          "E1",
+          "E2",
+          "V1",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Exact finite stationary d4 only; independent wire model does not replay author's incremental cache or invalid-input implementation; shared oracle query counter not independently metered. d6 bound limited to direct rebuild; no d6/alternating execution, physical timing, heap, universal ranking or fresh context. Actual execution effort and physical invocation unknown.",
+        "outcome": "finite-packed-audit-comparison-supported-with-scope",
+        "report_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/REPORT.md",
+        "result_path": "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent direct-row analytical re-accounting matches all 18 arm/meter fields, peaks and hit/miss counts. Independent wire model matches 402 normal snapshots and 300 rational queries; 26 corruption controls rejected. Packed C dominates dense C on named counters but loses to dense A by 756 at equal weights; direct d6 rebuild alone exceeds 1.5M remaining reservation. Corrected prior missing boundary-query snapshot.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "60099de62b98d7287c09959901b32d77757e1816",
@@ -53049,7 +53102,38 @@
       "target_paths": [
         "ops/commands/E3-propose-FUSE-destructive-observation-r661-20261220.json"
       ]
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "V1",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T20:13:53.043454Z",
+      "generation": 0,
+      "id": "synthesis:review:QUILT-packed-projection-audit",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
+      "target_paths": [
+        "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/REPORT.md",
+        "ops/runs/review:QUILT-packed-projection-audit/V1-QUILT-packed-r655-62202cbc/RESULT.json"
+      ],
+      "target_task": "review:QUILT-packed-projection-audit"
     }
   ],
-  "updated_at": "2026-12-20T20:05:02.318990Z"
+  "updated_at": "2026-12-20T20:13:53.043454Z"
 }
