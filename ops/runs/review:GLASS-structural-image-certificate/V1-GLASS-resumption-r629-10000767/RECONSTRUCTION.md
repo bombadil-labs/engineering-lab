@@ -1,0 +1,24 @@
+# GLASS — scoped generation-3 comparison plan
+
+Target 08d81680fd34303cb5def184abfc7e870632dde1, accepted claim receipt V1-claim-GLASS-resumption-r629-10000767 at r630, original attempt V1-GLASS-resumption-r629-10000767, generation 3. Scope under GLASS-certificate-review-resumption-v1: Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.
+
+Dispatch ae6be271276fce8bf1af9215080ff01415d05a79, Engineering main 4580f74c2db4a830538eafd93ae7acf6caea122b; Research main 80d08982742a0b8feeff10d0980c29aceefa24af. Canonical Engineering r632 4b4a6055ef00cafa9783fc61f30b1c4496046818, Research r2363 b6411b04f02f2fe300d8fcd2eea39f75ccd3a0b3. Both enabled, only Engineering owns V1; prior Research completion r2302, original GLASS reconstruction r608 and recovery r613 accepted. Registered enabled scheduler corroborated by alternate readback; prior invocation with matching marker 10000767-0d2f-46a6-bbe8-077e519b210d terminal. Actual physical invocation identity and execution effort remain unknown. Cooperative invocation marker 63853723-e91d-41fa-866c-52bc815e73a7; first supplied clock 2026-12-20T09:11:36Z. No new material overlap identified. No fresh or blind claim.
+
+Preserve original reconstruction 68c85b43426638b38e299ccce0c84941817981f8 (blob 0778d2d593833999d15b06643fda0075b9c0ab5a, unchanged at lane head ef9c48e92789286c997490862fc92df1e5a386b4); fenced generation 1 is not resumed. No canonical late result or final artifact in recovery inventory. Prior contract and proof outline, queue headline and cost summary are visible; author implementation and full report/result not deliberately opened this wake.
+
+## Independent F11 control, before comparison
+
+Extend the preserved rational countercontrol to the actual field. For distinct lambda_i, take diagonal B, T_ii=0, T_ij=e_i phi_j/(lambda_i-lambda_j). Test two choices over F11:
+
+- lambda=(0,1,2,3,4,5), e=(0,1,1,1,1,1), phi=lambda. Computed T rows: [0,0,0,0,0,0]; [0,0,9,4,6,7]; [0,1,0,8,9,2]; [0,6,2,0,7,3]; [0,4,1,3,0,6]; [0,3,8,7,4,0]. Residual BT-TB+B-e phi is zero, all six tr(B^k T) are zero, ordered Krylov rank 5.
+- lambda=(1,2,3,4,5,6), e=ones, phi=lambda. Residual zero, all six moments zero, rank 6.
+
+Executed in local tool JavaScript with modular arithmetic, explicit matrix multiplication and Gaussian elimination modulo 11; no paid or external compute. Reproduce by forming T by the above formula and calculating the residual, tr(B^k T) k=0..5, and rank of columns B^k e by elimination modulo 11. These are synthetic exact algebraic controls, not full chart inputs or author replay. The diagonal residual forces e_i phi_i=lambda_i. Thus for separable *invertible* B every e_i is nonzero and cyclicity already follows in the splitting field. The counterexample only survives if zero is a permitted eigenvalue; whether actual shifted spectral guard excludes it is not yet established. This is the decisive distinction: guard dependence under the full frozen contract versus necessity under the partial residual/moment predicate.
+
+## Bounded comparison sequence
+
+1. Obtain accepted receipt for this plan before opening remaining target evidence. Compare the actual candidate guard ordering, shifted spectral assumption, recovered f separability, ordered Krylov rank and zero-root/noncyclic controls against the two witnesses. If the full guard itself excludes zero, classify the noncyclic example only as partial-predicate witness; do not claim a full-chart failure. Check commuting-diagonal perturbations and six trace checks against the previous reconstruction.
+2. Inspect the exact author implementation and immutable checkpoint outputs to test BP=PD, PM=TP, residual/trace equations, chart moments/parity and signed identified-cover orientation. Separate independently derived implications from supplied-code replay and source inspection. Stop and preserve first unexplained mismatch.
+3. Reconcile finite matched population and named costs by success/refusal category; independently reproduce a discriminating subset if executable within scope. Do not infer physical resource savings, arbitrary-image completeness, omitted guard irredundancy, or full liveness from reported samples. If implementation or replay evidence is unavailable, narrow or abstain explicitly.
+
+No verdict, target implementation verification, comparative cost audit or proof of full certificate equivalence in this checkpoint. Only the two independent F11 synthetic controls and plan are new.
