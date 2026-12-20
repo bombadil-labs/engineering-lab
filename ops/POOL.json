@@ -13356,6 +13356,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T17:29:48.889743Z",
+      "id": "E2-complete-QUILT-packed-resource-stop-r652-20261220",
+      "revision": 653,
+      "source_commit": "66436a6da0360b78b1ff86643b6db398f3d599c7",
+      "source_path": "ops/commands/E2-complete-QUILT-packed-resource-stop-r652-20261220.json",
+      "task_id": "QUILT-packed-projection-audit",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -24009,6 +24019,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-QUILT-packed-resource-stop-r652-20261220": {
+      "command_blob": "72123d4ce60e4b58819d4f56170bf4e6af4bf946",
+      "fingerprint": "659386554a4ef530518d2776b2f0ed55152f0494db618f349d3821f25480f06d",
+      "id": "E2-complete-QUILT-packed-resource-stop-r652-20261220",
+      "recorded_at": "2026-12-20T17:29:48.889743Z",
+      "response": {
+        "result_commit": "60099de62b98d7287c09959901b32d77757e1816",
+        "status": "completed",
+        "task_id": "QUILT-packed-projection-audit"
+      },
+      "revision": 653,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "66436a6da0360b78b1ff86643b6db398f3d599c7",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-QUILT-resource-stop-r636-20261220": {
       "command_blob": "e78e5ab75dfbbbc993efe8d2b4b58c9e174a82a9",
       "fingerprint": "ba95ffdae1f5d29320c4cec4cfb617c98dbedf13f6f1b2484c9a847157fe7c01",
@@ -32147,7 +32173,7 @@
       "worker": "V3"
     }
   },
-  "revision": 652,
+  "revision": 653,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52310,8 +52336,26 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
+              "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34"
+            }
+          ],
+          "claimed_at": "2026-12-20T15:23:55.592074Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T17:29:48.889743Z",
+          "expires_at": "2026-12-20T17:57:52.354458Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T16:27:52.354458Z",
+          "worker": "E2"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-20T17:29:48.889743Z",
       "contributors": [
         "E1",
         "E2",
@@ -52323,25 +52367,32 @@
       "generation": 1,
       "id": "QUILT-packed-projection-audit",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
-            "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34"
-          }
-        ],
-        "claimed_at": "2026-12-20T15:23:55.592074Z",
-        "expires_at": "2026-12-20T17:57:52.354458Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T16:27:52.354458Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T17:29:48.889743Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "60099de62b98d7287c09959901b32d77757e1816",
+        "contributors": [
+          "E1",
+          "E2",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "d4 stationary only, named explicit accounting not physical runtime/heap; shared oracle separate, native work incomplete; d6 cost bound applies to existing direct reference rebuild, not all exact audits. Prospective reuse subtotal untested. No independent review, universal ranking or wider workload claim.",
+        "outcome": "resource-bound-partial-comparison",
+        "report_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/REPORT.md",
+        "result_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "Six matched d4 stationary arms, 300 exact entropy answers, 456 snapshot audits, 54 refusal controls. Packed C dominates dense C on recorded service, explicit byte work and verification but costs 756 units MORE than dense A under equal weights (correction to prior private summary); packed C beats packed A by 343. Packed B saves 80,570 equal-weight units vs dense B. Existing direct reference routine alone costs 2,469,888 units for 67 d6 normal snapshots, exceeding remaining 1.5M precharge; no d6 execution.",
+        "worker": "E2"
+      },
       "scope": "Pin original E1 proposal b54c963a9a224800586a37095fd7bfccd9b06c74, E2 author 0a9541b3accc3cccb2606fe71298299b178840a4 and V2 narrowed review 2a12d67612db101f1d2f36152d140150f038f301. Compare A on-demand, B eager proper masks, C two-entry deterministic LRU, each with dense original versus compact mask-coordinate bins (2^popcount(m), explicit bit packing/unpacking) and deterministic fixed-width unsigned 16-bit count payload, sufficient for N<=256. Include mask identifiers, cache order, shape/version metadata, joint histogram and explicit serialization/decoding; no hidden raw row sidecar except independent oracle. Separate logical service and verification units, encoded bytes, byte-processing work, cold setup, transient overlap, and exact validation cost; do not compare mixed tariffs as physical time. Use original frozen N64/d4 stationary schedule first and paired dense baseline. If safe, test original N256/d6 stationary schedule in all three compact arms, and alternating only if all paired arms can be prepaid; no unmatched performance claim. Same exact prime-exponent entropy contract and raw-row rational BigInt oracle. Explicit full/empty alias and malformed/absent old/mask guards; verify unchanged payload and cache order upon rejection. Independently decode audit snapshots and compare each histogram to raw-row projection at frozen checkpoints (initial, after each event, final and rejection controls); charge actual validation, not just byte count. Inject one incorrect count and one incorrect mask/order header to test refusal; no probabilistic hash as exact certificate. Compare with dense d4 evidence without reinterpreting original ASCII ledger; report weighted cost thresholds as functions of nonnegative tariffs, not universal rankings. V1 and V3 are preliminary standing review candidates only; actual independence and adopted design require later checks. No new review authority.",
-      "status": "running",
+      "status": "completed",
       "stop": "Separate new admission and cap of 3,000,000 named charged units including oracle, decoding, validation, failed tests and byte processing; 32 MiB conservative serialized/transient cap, 8192-bit integer cap. Precharge each matched group using conservative bound; stop on unexplained mismatch, unsafe bound, cap or completion. No reset or reclamation of parent ledger, no paid compute, no broader workloads or d>6.",
       "success": "Exact agreement and rejection controls for all admitted arms, or minimal counterexample; report separate cost ledgers and whether compact layout plus exact decoding removes the d6 audit obstacle under the new cap. Preserve negative or dominated cases and exact omitted cursor.",
       "target_commit": "8861001ed56631a670845096bea08f1e9ea463c4",
@@ -52384,7 +52435,37 @@
         "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/RESULT.json"
       ],
       "target_task": "RAMP-fault-safe-prefix-edit"
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T17:29:48.889743Z",
+      "generation": 0,
+      "id": "review:QUILT-packed-projection-audit",
+      "kind": "review",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "60099de62b98d7287c09959901b32d77757e1816",
+      "target_paths": [
+        "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/REPORT.md",
+        "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/RESULT.json"
+      ],
+      "target_task": "QUILT-packed-projection-audit"
     }
   ],
-  "updated_at": "2026-12-20T16:42:54.340635Z"
+  "updated_at": "2026-12-20T17:29:48.889743Z"
 }
