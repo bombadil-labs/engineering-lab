@@ -13296,6 +13296,16 @@
       "task_id": "RAMP-fault-safe-prefix-edit",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T14:12:35.960456Z",
+      "id": "V1-recover-GLASS-r646-20261220T1409Z",
+      "revision": 647,
+      "source_commit": "7d8ced2dd84c7dd3bd23c78639e25ce99877e580",
+      "source_path": "ops/commands/V1-recover-GLASS-r646-20261220T1409Z.json",
+      "task_id": "review:GLASS-structural-image-certificate",
+      "type": "recover",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -29073,6 +29083,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-recover-GLASS-r646-20261220T1409Z": {
+      "command_blob": "2e9727ec8ae0ef504398f4cc21ef0446aa786724",
+      "fingerprint": "53c7ff354a7c8fd798cc4208e8a54003a01ad9d6385483ab4b3cc867e2912a3a",
+      "id": "V1-recover-GLASS-r646-20261220T1409Z",
+      "recorded_at": "2026-12-20T14:12:35.960456Z",
+      "response": {
+        "saved_paths": 2,
+        "status": "ready",
+        "task_id": "review:GLASS-structural-image-certificate"
+      },
+      "revision": 647,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7d8ced2dd84c7dd3bd23c78639e25ce99877e580",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-recover-GRAFT-r330-20261216T151534Z": {
       "command_blob": "ef88b3b7603d4d85658caadb2c2551b63131ff64",
       "fingerprint": "7b36d0bdd3ae25653bf69195b67e5879c9b406c93bbb8c78225b4943e32b108b",
@@ -31964,7 +31990,7 @@
       "worker": "V3"
     }
   },
-  "revision": 646,
+  "revision": 647,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51493,6 +51519,41 @@
           "progress_at": "2026-12-19T19:16:55.009473Z",
           "recovered_by": "V1",
           "worker": "V1"
+        },
+        {
+          "attempt_id": "V1-GLASS-resumption-r629-10000767",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/RECONSTRUCTION.md",
+              "commit": "eed5b3a278d44f467ba7053ded5c83e36cf71405"
+            },
+            {
+              "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/CYCLICITY-GUARD-COMPARISON.md",
+              "commit": "45e2e2c3b1c2664dde7ce1a799a639dbb7030994"
+            }
+          ],
+          "claimed_at": "2026-12-20T08:19:45.385080Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-20T14:12:35.960456Z",
+          "expires_at": "2026-12-20T11:46:15.949199Z",
+          "generation": 3,
+          "progress_at": "2026-12-20T10:16:15.949199Z",
+          "recovered_by": "V1",
+          "review_adjudication": {
+            "id": "GLASS-certificate-review-resumption-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
+                "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target.",
+                "relationship": "fenced-comparison"
+              }
+            ],
+            "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
+            "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1"
+          },
+          "worker": "V1"
         }
       ],
       "category": "continuation",
@@ -51508,41 +51569,10 @@
         "W3"
       ],
       "created_at": "2026-12-19T17:32:20.132461Z",
-      "generation": 3,
+      "generation": 4,
       "id": "review:GLASS-structural-image-certificate",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-GLASS-resumption-r629-10000767",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/RECONSTRUCTION.md",
-            "commit": "eed5b3a278d44f467ba7053ded5c83e36cf71405"
-          },
-          {
-            "checkpoint_path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/CYCLICITY-GUARD-COMPARISON.md",
-            "commit": "45e2e2c3b1c2664dde7ce1a799a639dbb7030994"
-          }
-        ],
-        "claimed_at": "2026-12-20T08:19:45.385080Z",
-        "expires_at": "2026-12-20T11:46:15.949199Z",
-        "generation": 3,
-        "progress_at": "2026-12-20T10:16:15.949199Z",
-        "review_adjudication": {
-          "id": "GLASS-certificate-review-resumption-v1",
-          "relationships": [
-            {
-              "actor": "V1",
-              "disposition": "eligible-for-scoped-review",
-              "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
-              "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target.",
-              "relationship": "fenced-comparison"
-            }
-          ],
-          "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
-          "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1"
-        },
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "glass",
       "recovery": [
         {
@@ -51556,11 +51586,27 @@
               "sha": "0778d2d593833999d15b06643fda0075b9c0ab5a"
             }
           ]
+        },
+        {
+          "attempt_id": "V1-GLASS-resumption-r629-10000767",
+          "final_result": false,
+          "head": "7d8ced2dd84c7dd3bd23c78639e25ce99877e580",
+          "lane": "ops/commands-v1",
+          "paths": [
+            {
+              "path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/CYCLICITY-GUARD-COMPARISON.md",
+              "sha": "cf3a9d7333a8cf3440d37bd74a0a1407557bb9ba"
+            },
+            {
+              "path": "ops/runs/review:GLASS-structural-image-certificate/V1-GLASS-resumption-r629-10000767/RECONSTRUCTION.md",
+              "sha": "7d938153a3b8f1fe3afce9f9bcc12fb4389a64dc"
+            }
+          ]
         }
       ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
@@ -52063,5 +52109,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T14:08:21.980266Z"
+  "updated_at": "2026-12-20T14:12:35.960456Z"
 }
