@@ -1,0 +1,50 @@
+{
+  "task_id": "QUILT-packed-projection-audit",
+  "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "8861001ed56631a670845096bea08f1e9ea463c4",
+  "contributors": [
+    "E1",
+    "E2",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "Six matched d4 stationary arms, 300 exact entropy answers, 456 snapshot audits, 54 refusal controls. Packed C dominates dense C on recorded service, explicit byte work and verification but costs 756 units MORE than dense A under equal weights (correction to prior private summary); packed C beats packed A by 343. Packed B saves 80,570 equal-weight units vs dense B. Existing direct reference routine alone costs 2,469,888 units for 67 d6 normal snapshots, exceeding remaining 1.5M precharge; no d6 execution.",
+  "limitations": "d4 stationary only, named explicit accounting not physical runtime/heap; shared oracle separate, native work incomplete; d6 cost bound applies to existing direct reference rebuild, not all exact audits. Prospective reuse subtotal untested. No independent review, universal ranking or wider workload claim.",
+  "outcome": "resource-bound-partial-comparison",
+  "evidence_class": "Finite exact author comparison and arithmetic resource bound; replayable accepted checkpoint; no independent review.",
+  "commands_executed": [
+    "Prior accepted checkpoint: local JS experiment() with recorded output, no new experiment this wake.",
+    "This wake: verify scheduler, home controls, pinned dispatch and queue, exact receipt/command blobs; calculate weighted comparisons and d6 reference and audit bounds from accepted checkpoint source."
+  ],
+  "replay_paths": [
+    "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md"
+  ],
+  "resource_cost": "1,500,000 / 3,000,000 reserved; 630,788 actually charged in matched d4 group. Remaining 1,500,000 not reclaimed or consumed in new experiment. Direct d6 raw reference rebuild alone 2,469,888 named units; no safe matched precharge. 32 MiB conservative cap, 8192-bit cap; d4 observed max payload 515 bytes and two-copy overlap 1030 bytes, not measured heap.",
+  "counterevidence": [
+    "Packed A adds 1099 service units relative to dense A without byte/verify savings.",
+    "Packed C has lower equal-weight total than packed A but higher than dense A by 756.",
+    "Compact eager layout does not eliminate direct raw reference rebuild cost; d6 group not admitted within remaining reservation."
+  ],
+  "changed_belief": "Packing improves the economics of retained projections, but the exact validation architecture remains a bottleneck; dense on-demand still wins equal-weight d4 stationary comparison. Cheaper independent reference reuse or projection transform may be more consequential than packing alone.",
+  "stopped_cursor": "Matched d4 stationary complete; d6 stationary and alternating omitted, no unmatched arms. Retry with separately admitted independently validated reference optimization and conservative matched precharge or explicit increased cap; no budget reset.",
+  "source_pins": [
+    {
+      "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34",
+      "path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
+      "relationship": "accepted author checkpoint and replay source"
+    },
+    {
+      "commit": "b54c963a9a224800586a37095fd7bfccd9b06c74",
+      "path": "ops/commands/E1-propose-QUILT-projection-entropy-r622-20261220.json",
+      "relationship": "original frozen workload and provenance"
+    },
+    {
+      "commit": "8861001ed56631a670845096bea08f1e9ea463c4",
+      "path": "ops/runs/synthesis:review:QUILT-projection-entropy/E2-QUILT-synthesis-r643-20261220/RESULT.json",
+      "relationship": "admitted synthesis target"
+    }
+  ]
+}
