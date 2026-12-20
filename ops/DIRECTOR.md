@@ -1,17 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T19:27:10.105422Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 659
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/0fb455408aa161fdcc7afd4f5d0df940799ea4eb/ops/POOL.json)
+Observed: 2026-12-20T19:37:28.878855Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 660
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/30130b50a103520d8bc2c0988a55101008233d36/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 149h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 93h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 25h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 26h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAMP-fault-safe-prefix-edit | ready / 4h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:QUILT-packed-projection-audit | running / 1h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:LENS-sensor-routing-cost | ready / 1h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:QUILT-packed-projection-audit | running / 2h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:LENS-sensor-routing-cost | running / 1h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | TESSERA-ordered-block-entropy | running / 1h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Conceptual motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS}.md and QUILT original proposal b54c963a9a224800586a37095fd7bfccd9b06c74, author 0a9541b3accc3cccb2606fe71298299b178840a4 and na |
 
 ## Review routing
@@ -21,7 +21,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 - [review:RAMP-fault-safe-prefix-edit](https://github.com/bombadil-labs/engineering-lab/commit/99c7a54c99f457bd40ac50925ca0a4eabf1abbfc) — V3
-- [review:LENS-sensor-routing-cost](https://github.com/bombadil-labs/engineering-lab/commit/72fe5d3988d53ca9d5e4f03bf4e428f645fcfa4a) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - LENS-sensor-routing-cost: Named sparse partitions reproduce both exact n=12 minimum probe counts (12/11) and named schedules; all 84 replicated arm-query audits passed for tested constructive certificates. Anonymous indexed pair/triple counts survive a sensor permutation that; resource-bound-partial-comparison; limits: Finite noiseless synthetic twins, known IDs, distinct tuples, trusted permutation and all-pass contract. Physical reference acquisition and probes simulated; no hardware, runtime, measured heap, universal routing impossibility or new optimality above; [report](https://github.com/bombadil-labs/engineering-lab/blob/72fe5d3988d53ca9d5e4f03bf4e428f645fcfa4a/ops/runs/LENS-sensor-routing-cost/E3-LENS-closeout-r651-20261220/REPORT.md).
@@ -44,7 +43,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 6; late evidence: 0.
-Accepted command counts: {'claim': 205, 'complete': 189, 'propose': 29, 'recover': 13, 'checkpoint': 222, 'recover_complete': 1}.
+Accepted command counts: {'claim': 206, 'complete': 189, 'propose': 29, 'recover': 13, 'checkpoint': 222, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 22, 'obstacle': 14} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
