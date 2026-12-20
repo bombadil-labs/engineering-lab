@@ -13478,6 +13478,16 @@
       "task_id": "TESSERA-ordered-block-entropy",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T19:37:22.075020Z",
+      "id": "V2-claim-LENS-sensor-routing-r659-8d474ca6",
+      "revision": 660,
+      "source_commit": "3e52f738aa3fda21cdeb25774831d14cecdc6ead",
+      "source_path": "ops/commands/V2-claim-LENS-sensor-routing-r659-8d474ca6.json",
+      "task_id": "review:LENS-sensor-routing-cost",
+      "type": "claim",
+      "worker": "V2"
     }
   ],
   "late_results": [],
@@ -30368,6 +30378,29 @@
       "status": "accepted",
       "worker": "V2"
     },
+    "V2-claim-LENS-sensor-routing-r659-8d474ca6": {
+      "command_blob": "25cb9ed4f63f0f0ba318f6178ae2c04e80c844ab",
+      "fingerprint": "2cb919825898ad27752b3c225efa026adf0c157fcc6acc30ddf57ed2d53f809e",
+      "id": "V2-claim-LENS-sensor-routing-r659-8d474ca6",
+      "recorded_at": "2026-12-20T19:37:22.075020Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V2-LENS-sensor-routing-r659-8d474ca6",
+          "claimed_at": "2026-12-20T19:37:22.075020Z",
+          "expires_at": "2026-12-20T21:07:22.075020Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T19:37:22.075020Z",
+          "worker": "V2"
+        },
+        "status": "running",
+        "task_id": "review:LENS-sensor-routing-cost"
+      },
+      "revision": 660,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "3e52f738aa3fda21cdeb25774831d14cecdc6ead",
+      "status": "accepted",
+      "worker": "V2"
+    },
     "V2-claim-LINT-crt-r307-20261216": {
       "command_blob": "bf7cf92b281183f039bca9d2577f0240e81cd2b3",
       "fingerprint": "80fc6e6a43e750a2581ff35a7cfa746bbfcdaa429073707d57575d2782d904c5",
@@ -32420,7 +32453,7 @@
       "worker": "V3"
     }
   },
-  "revision": 659,
+  "revision": 660,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52809,15 +52842,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T17:47:34.604152Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:LENS-sensor-routing-cost",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V2-LENS-sensor-routing-r659-8d474ca6",
+        "claimed_at": "2026-12-20T19:37:22.075020Z",
+        "expires_at": "2026-12-20T21:07:22.075020Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T19:37:22.075020Z",
+        "worker": "V2"
+      },
       "program": "lens",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "72fe5d3988d53ca9d5e4f03bf4e428f645fcfa4a",
@@ -52870,5 +52910,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T19:26:59.538763Z"
+  "updated_at": "2026-12-20T19:37:22.075020Z"
 }
