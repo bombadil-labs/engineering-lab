@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T08:19:50.272435Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 630
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8a2879d25041c6fa33f08d1bc4128d47c37c16e4/ops/POOL.json)
+Observed: 2026-12-20T08:30:09.959659Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 631
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/decc7cb2729ae092fd2867406cc090b070df77a8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,9 +9,9 @@ Observed: 2026-12-20T08:19:50.272435Z · trusted main 4580f74c2db4a830538eafd93a
 | review:TRANSFER-BABEL-unknown-gap | ready / 138h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 82h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | running / 14h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| LENS-sensor-routing-cost | running / 2h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666.  |
+| LENS-sensor-routing-cost | running / 3h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666.  |
 | QUILT-projection-entropy | running / 2h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Motivation only: engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/SENSORS.md distinguishes projection entropy profiles from named geometry; ERASERS.md attributes baseline to director and Neon 4. Do not re-review those resu |
-| synthesis:review:RAMP-capability-switching | ready / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:RAMP-capability-switching | ready / 1h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 197, 'complete': 182, 'propose': 28, 'recover': 11, 'checkpoint': 211, 'recover_complete': 1}.
+Accepted command counts: {'claim': 197, 'complete': 182, 'propose': 28, 'recover': 11, 'checkpoint': 212, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 20, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
