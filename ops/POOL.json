@@ -13558,6 +13558,16 @@
       "task_id": "FUSE-destructive-observation",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T21:47:25.951788Z",
+      "id": "E3-complete-QUILT-packed-synthesis-r667-20261220",
+      "revision": 668,
+      "source_commit": "bbc3c2679922999fef771e68bcbac068c03d103a",
+      "source_path": "ops/commands/E3-complete-QUILT-packed-synthesis-r667-20261220.json",
+      "task_id": "synthesis:review:QUILT-packed-projection-audit",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -27141,6 +27151,22 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-complete-QUILT-packed-synthesis-r667-20261220": {
+      "command_blob": "c514ef2c32120e7691d49fd37c84958dd04c8c82",
+      "fingerprint": "8260c62bf805142cbd21eada81c532482b0cf64490dc1cf46e25d78c6c61f0f3",
+      "id": "E3-complete-QUILT-packed-synthesis-r667-20261220",
+      "recorded_at": "2026-12-20T21:47:25.951788Z",
+      "response": {
+        "result_commit": "055988132dc654a7b8398d63b0ce6cba93cfa05b",
+        "status": "completed",
+        "task_id": "synthesis:review:QUILT-packed-projection-audit"
+      },
+      "revision": 668,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bbc3c2679922999fef771e68bcbac068c03d103a",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-RAMP-synthesis-r500-20261218": {
       "command_blob": "7b8260cd9942df045df089e339db80a8f7737210",
       "fingerprint": "fc73e22ed4ca98e7097c575818437b4b8ac27b068b32053842a3f5021dbad659",
@@ -32661,7 +32687,7 @@
       "worker": "V3"
     }
   },
-  "revision": 667,
+  "revision": 668,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53242,8 +53268,20 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-QUILT-packed-synthesis-r665-20261220",
+          "claimed_at": "2026-12-20T20:48:51.294164Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-20T21:47:25.951788Z",
+          "expires_at": "2026-12-20T22:18:51.294164Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T20:48:51.294164Z",
+          "worker": "E3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-20T21:47:25.951788Z",
       "contributors": [
         "E1",
         "E2",
@@ -53256,19 +53294,35 @@
       "generation": 1,
       "id": "synthesis:review:QUILT-packed-projection-audit",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-QUILT-packed-synthesis-r665-20261220",
-        "claimed_at": "2026-12-20T20:48:51.294164Z",
-        "expires_at": "2026-12-20T22:18:51.294164Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T20:48:51.294164Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-20T21:47:25.951788Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "055988132dc654a7b8398d63b0ce6cba93cfa05b",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "continue",
+        "decision_changed": "Do not spend another continuation on packing alone. Test an independently sourced exact audit transform and reuse with stale-state controls before a wider comparison. V3 only preliminary candidate by retained labels; actual contribution/exposure check required, otherwise park.",
+        "limitations": "Finite stationary d4 only; no d6 execution, physical timing, independent review by E3, or universal ranking. V1 did not independently replay actual incremental cache/invalid edit implementation or meter shared oracle query cost. No claim that reference reuse is already safe or cheaper.",
+        "outcome": "bounded-continuation-design",
+        "report_path": "ops/runs/synthesis:review:QUILT-packed-projection-audit/E3-QUILT-packed-synthesis-r665-20261220/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:QUILT-packed-projection-audit/E3-QUILT-packed-synthesis-r665-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve narrowed d4 evidence. Packed C beats dense C but loses to dense A at equal weights by 756. Independent labeled audit architecture, not further packing alone, is the next discriminating obstacle. Freeze direct-reference versus transform and reuse comparison, with explicit source-fidelity boundary.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "04dcff39e0807b3d713284091bed53eaadd75a50",
@@ -53339,7 +53393,38 @@
         "ops/runs/FUSE-destructive-observation/E1-FUSE-destructive-observation-r662-20261220/RESULT.json"
       ],
       "target_task": "FUSE-destructive-observation"
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-20T21:47:25.951788Z",
+      "generation": 0,
+      "id": "QUILT-independent-audit-transform",
+      "kind": "investigation",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Pin author 60099de62b98d7287c09959901b32d77757e1816 and narrowed review 04dcff39e0807b3d713284091bed53eaadd75a50. Independent auditor has its own known initial raw rows and ordered valid edit stream; no use of producer joint histogram as trusted source. Same frozen stationary d4/N64 schedule and, only after full precharge, d6/N256 from original proposal b54c963a9a224800586a37095fd7bfccd9b06c74. Compare three exact reference construction arms: direct raw-row per-mask scans; independently build raw joint then recursively eliminate fixed coordinates by summing pairs of child bins to all compact labeled marginals at every snapshot; same transform rebuilt after each accepted edit and reused on query-only events. Include empty/full masks, compare all labeled bins (including absent dense positions as zero) against direct raw oracle at every snapshot; separate experimental oracle charges. Compare cold setup, raw acquisition, edit validation/invalidation, arithmetic, label mapping, residency and total byte/verification costs; no free input log or reuse. Decode producer snapshots separately every time, even when reference reused; compare all labeled counts, expected cache order, mask/shape metadata and length. Include stale reference after genuine edit, changed count with equal entropy via permutation, same epoch/different content, swapped cache order, malformed edit with no state mutation, missing independent source and corrupted input sequence; require refusal rather than claim source fidelity. Epoch label alone not certificate. First stage reference-only comparison; only if complete matched group conservatively prepaid may run paired dense A and packed C full consumer audits, both using identical audit policy and separately metered validation. No unpaired performance conclusion. d4 first, d6 only if safe. No physical timing, wider workload, novelty or independent-review claim. V3 is preliminary remaining candidate by labels only; preserve actual contributor checks.",
+      "status": "ready",
+      "stop": "New separate cap 3,000,000 cumulative named operations including all oracle, byte, validation, failed controls and preflight charges; 32 MiB conservative logical storage/transient envelope and 8192-bit cap. Persist conservative precharge/cursor for each matched group; no reclamation from prior ledger. Stop at unexplained discrepancy, unsafe next-group bound, cap or frozen completion. No external spend or scope expansion. Separate accepted execution admission required.",
+      "success": "Exact agreement of all admitted reference arms and labeled audits or minimal counterexample; demonstrate stale/invalid source refusal and quantify whether transform and reuse independently reduce named cost with overhead. If matched consumer comparison not safe, report exact cursor, bound and remaining uncertainty, no implied ranking.",
+      "target_commit": "055988132dc654a7b8398d63b0ce6cba93cfa05b",
+      "target_paths": [
+        "ops/runs/synthesis:review:QUILT-packed-projection-audit/E3-QUILT-packed-synthesis-r665-20261220/REPORT.md",
+        "ops/runs/synthesis:review:QUILT-packed-projection-audit/E3-QUILT-packed-synthesis-r665-20261220/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-20T21:13:45.970008Z"
+  "updated_at": "2026-12-20T21:47:25.951788Z"
 }
