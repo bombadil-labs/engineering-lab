@@ -13336,6 +13336,16 @@
       "task_id": "QUILT-packed-projection-audit",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T16:27:52.354458Z",
+      "id": "E2-checkpoint-QUILT-packed-d4-r650-20261220",
+      "revision": 651,
+      "source_commit": "726db159f3a3b78db9f4fac7809b2b9440b6894b",
+      "source_path": "ops/commands/E2-checkpoint-QUILT-packed-d4-r650-20261220.json",
+      "task_id": "QUILT-packed-projection-audit",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -21311,6 +21321,35 @@
       "revision": 631,
       "schema": "engineering-receipt-v1",
       "source_commit": "775ea9880f678f8dbfc1ce1fb0b8bcb5c147b6e3",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-QUILT-packed-d4-r650-20261220": {
+      "command_blob": "c4452c950b7de96e7fd667df74dfd391dd07c37d",
+      "fingerprint": "50559d073de05590d416dcb5362059e0613f2313a1059ce621828e5a16da4ebf",
+      "id": "E2-checkpoint-QUILT-packed-d4-r650-20261220",
+      "recorded_at": "2026-12-20T16:27:52.354458Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
+              "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34"
+            }
+          ],
+          "claimed_at": "2026-12-20T15:23:55.592074Z",
+          "expires_at": "2026-12-20T17:57:52.354458Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T16:27:52.354458Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "QUILT-packed-projection-audit"
+      },
+      "revision": 651,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "726db159f3a3b78db9f4fac7809b2b9440b6894b",
       "status": "accepted",
       "worker": "E2"
     },
@@ -32075,7 +32114,7 @@
       "worker": "V3"
     }
   },
-  "revision": 650,
+  "revision": 651,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52246,10 +52285,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/QUILT-packed-projection-audit/E2-QUILT-packed-projection-audit-r649-20261220/PACKED-D4-STATIONARY-CHECKPOINT.md",
+            "commit": "92bd38a2f9e0673461501a57fa2896deabd00d34"
+          }
+        ],
         "claimed_at": "2026-12-20T15:23:55.592074Z",
-        "expires_at": "2026-12-20T16:53:55.592074Z",
+        "expires_at": "2026-12-20T17:57:52.354458Z",
         "generation": 1,
-        "progress_at": "2026-12-20T15:23:55.592074Z",
+        "progress_at": "2026-12-20T16:27:52.354458Z",
         "worker": "E2"
       },
       "program": "quilt",
@@ -52301,5 +52346,5 @@
       "target_task": "RAMP-fault-safe-prefix-edit"
     }
   ],
-  "updated_at": "2026-12-20T15:23:55.592074Z"
+  "updated_at": "2026-12-20T16:27:52.354458Z"
 }
