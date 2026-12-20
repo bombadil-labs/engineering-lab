@@ -13286,6 +13286,16 @@
       "task_id": "synthesis:review:QUILT-projection-entropy",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-20T14:08:21.980266Z",
+      "id": "E1-claim-RAMP-fault-safe-r645-20261220",
+      "revision": 646,
+      "source_commit": "6c4a816c950cdd2bace3004645be87bc1a368c1b",
+      "source_path": "ops/commands/E1-claim-RAMP-fault-safe-r645-20261220.json",
+      "task_id": "RAMP-fault-safe-prefix-edit",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -18815,6 +18825,29 @@
       "revision": 361,
       "schema": "engineering-receipt-v1",
       "source_commit": "76be62914dde80f7d61e91c68ecd168fb55323a4",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-RAMP-fault-safe-r645-20261220": {
+      "command_blob": "3cfdc6995a1261782b1322ccb6510bf6e27349c1",
+      "fingerprint": "c2c5d2117ec2631e9f8e2429fa18fbf41b5cc3e6bbc6a6d53a8c7a6171bd6d51",
+      "id": "E1-claim-RAMP-fault-safe-r645-20261220",
+      "recorded_at": "2026-12-20T14:08:21.980266Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-RAMP-fault-safe-r645-20261220",
+          "claimed_at": "2026-12-20T14:08:21.980266Z",
+          "expires_at": "2026-12-20T15:38:21.980266Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T14:08:21.980266Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "RAMP-fault-safe-prefix-edit"
+      },
+      "revision": 646,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6c4a816c950cdd2bace3004645be87bc1a368c1b",
       "status": "accepted",
       "worker": "E1"
     },
@@ -31931,7 +31964,7 @@
       "worker": "V3"
     }
   },
-  "revision": 645,
+  "revision": 646,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51976,15 +52009,22 @@
         "W3"
       ],
       "created_at": "2026-12-20T12:12:48.278898Z",
-      "generation": 0,
+      "generation": 1,
       "id": "RAMP-fault-safe-prefix-edit",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-RAMP-fault-safe-r645-20261220",
+        "claimed_at": "2026-12-20T14:08:21.980266Z",
+        "expires_at": "2026-12-20T15:38:21.980266Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T14:08:21.980266Z",
+        "worker": "E1"
+      },
       "program": "ramp",
       "recovery": [],
       "result": null,
       "scope": "Pin author f4194d4169e62dd44694578fa371601dafc5e03f n64-rejection-controls.cjs and V1 review 20202c031bc0eae69580305a73c706fb035eb2b0 fault injection. Reproduce the original partial-write witness separately. Compare paired weighted/plain prefix in-place baseline, conservative preflight with reservation of named edit cost before first write, and staged copy/publish (single logical publication, charge copy and temporary overlap). Exact finite BigInt integers and D=lcm(1..N), N16 then N64 if budget; f(n)=((17*n+3)%11)-5; edits at first, midpoint, last with increments -1,0,+1; deterministic fresh state per fault test. For each arm record normal successful edit, decoded coefficient equality and exact direct rational query at X=0,1,N/2+1/2,N,N+1. For representative first/mid/last nonzero edits inject each reachable named meter boundary before/after paired writes, plus enough budget and insufficient preflight cases. Failure contract: unchanged observable state and paired arrays, no false success; subsequent valid edit/query agrees with untouched oracle; report budget-counter state separately and charge failed tests, preflight, copy, validation, serialization and oracle. For reserved arm do not silently suppress post-reservation non-meter exceptions: scope only named deterministic meter faults, explicitly document assumptions. For staged arm distinguish failed staging from successful commit, count publication as one specified logical event, no unmodeled native concurrency guarantee. Record first mismatch, exact cursor, per-arm logical operations, summed integer-width proxy and retained/peak serialized payload; distinguish guards that require extra resources from claims of universally cheaper edits. Do not execute other representations, adaptive policies or larger N. Preserve V1 fault attribution; V3 sole preliminary standing reviewer subject to actual provenance and alias checks. No new review authority.",
-      "status": "ready",
+      "status": "running",
       "stop": "1000000 newly charged named operations including failed arms, oracle, preflight, copying and validation; 32 MiB conservative serialized payload and 8192-bit integer cap; preflight each bounded batch, stop before unsafe execution or first unexplained mismatch with exact cursor. N16 first; N64 only when bounded remaining resources suffice. No paid compute or scope expansion.",
       "success": "Reproduce baseline witness and either demonstrate finite fault-safe alternatives with unchanged state and correct successful controls under frozen meter boundaries, or locate precise counterexamples/resource obstacle. Price the guard, staging, validation and failure costs separately; no universal atomicity claim.",
       "target_commit": "139ef11a2588843b6c682e25b0c8b93ebadb7717",
@@ -52023,5 +52063,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T13:25:25.965658Z"
+  "updated_at": "2026-12-20T14:08:21.980266Z"
 }
