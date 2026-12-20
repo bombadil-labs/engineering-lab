@@ -1,0 +1,45 @@
+{
+  "task_id": "RAMP-fault-safe-prefix-edit",
+  "attempt_id": "E1-RAMP-fault-safe-r645-20261220",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "139ef11a2588843b6c682e25b0c8b93ebadb7717",
+  "contributors": [
+    "CURATOR",
+    "E1",
+    "E2",
+    "E3",
+    "V1",
+    "V2",
+    "VISITOR-swarm-operator-b2f06c",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "summary": "One N16 first-position fault-matrix harness invocation returned Error: guard without a ledger or cursor. Stop under unverified remaining budget; no comparison result or witness reproduction claimed.",
+  "limitations": "Failed harness only. No per-arm outcomes, measured cumulative cost, exact cursor, width/payload verification, independently verified replay, or general atomicity claim. Global cap limits accepted ticks only; denied tick accounting and preflight bound inadequate. N16 matrix and N64 separate witness execution unverified.",
+  "outcome": "blocked-resource-ledger-loss",
+  "evidence_class": "Author-observed execution failure; source-level analysis of already reported fault witness; no new validated empirical result",
+  "commands_executed": [
+    "One local JavaScript experiment() invocation; outer error result exactly {\"error\":\"Error: guard\"}; not rerun."
+  ],
+  "replay_paths": [
+    "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/failed-fault-first.cjs",
+    "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/REPORT.md"
+  ],
+  "resource_cost": "Exact count unknown; at most 1,000,000 accepted named ticks by hard guard, not a verified all-in cost. Conservatively retire entire 1,000,000 allowance; no further experimental operations, no paid compute. Width and serialized peak not returned.",
+  "counterevidence": "Harness failed before returning any records; no support for fault-safe arms or refutation. V1 source-level partial-write witness retained.",
+  "changed_belief": "A fault-safety test requires failure-safe accounting and cursor persistence before trustworthy comparison.",
+  "retry_condition": "Director adjudication of retired budget and separately authorized attempt; persist per-case costs and exact cursor on exception, charge denied ticks, certify small preflight including validation/recovery before first execution.",
+  "source_pins": [
+    {
+      "commit": "f4194d4169e62dd44694578fa371601dafc5e03f",
+      "path": "ops/runs/RAMP-capability-switching/E1-RAMP-switching-recovered-r517-20261218/n64-rejection-controls.cjs"
+    },
+    {
+      "commit": "20202c031bc0eae69580305a73c706fb035eb2b0",
+      "path": "ops/runs/review:RAMP-capability-switching/V1-RAMP-switching-r616-3cf50167/REPORT.md"
+    }
+  ],
+  "capability_updates": []
+}
