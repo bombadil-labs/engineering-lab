@@ -13166,6 +13166,16 @@
       "task_id": "review:GLASS-structural-image-certificate",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T09:29:05.950878Z",
+      "id": "E2-checkpoint-QUILT-edit-heavy-r633-20261220",
+      "revision": 634,
+      "source_commit": "e763c18fee2fa2095b66ac20669f91d6c8df7f1b",
+      "source_path": "ops/commands/E2-checkpoint-QUILT-edit-heavy-r633-20261220.json",
+      "task_id": "QUILT-projection-entropy",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -20993,6 +21003,43 @@
       "revision": 312,
       "schema": "engineering-receipt-v1",
       "source_commit": "a5381cec3dcd9ec4fe26d836464065da59a267ce",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-QUILT-edit-heavy-r633-20261220": {
+      "command_blob": "62e1330bc810d6fbff18f965ba8190155d65e853",
+      "fingerprint": "48c3809ec8c42c3d7ba85ac3160e22f8775c5f4f5661e5fa8ef31f6d9c744c0e",
+      "id": "E2-checkpoint-QUILT-edit-heavy-r633-20261220",
+      "recorded_at": "2026-12-20T09:29:05.950878Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-QUILT-projection-entropy-r624-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-01.md",
+              "commit": "ec8d9cf306b3e6dad0d35d40aab7129bc6f35825"
+            },
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
+              "commit": "138295a20f0b27c6095c41477ae7cb7c921f1c3a"
+            },
+            {
+              "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md",
+              "commit": "73ebc8be511a8756b4990e7c1cf3806358e16d3d"
+            }
+          ],
+          "claimed_at": "2026-12-20T06:26:36.339273Z",
+          "expires_at": "2026-12-20T10:59:05.950878Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T09:29:05.950878Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "QUILT-projection-entropy"
+      },
+      "revision": 634,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e763c18fee2fa2095b66ac20669f91d6c8df7f1b",
       "status": "accepted",
       "worker": "E2"
     },
@@ -31479,7 +31526,7 @@
       "worker": "V3"
     }
   },
-  "revision": 633,
+  "revision": 634,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51242,12 +51289,16 @@
           {
             "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-02.md",
             "commit": "138295a20f0b27c6095c41477ae7cb7c921f1c3a"
+          },
+          {
+            "checkpoint_path": "ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/CHECKPOINT-03.md",
+            "commit": "73ebc8be511a8756b4990e7c1cf3806358e16d3d"
           }
         ],
         "claimed_at": "2026-12-20T06:26:36.339273Z",
-        "expires_at": "2026-12-20T10:00:01.224335Z",
+        "expires_at": "2026-12-20T10:59:05.950878Z",
         "generation": 1,
-        "progress_at": "2026-12-20T08:30:01.224335Z",
+        "progress_at": "2026-12-20T09:29:05.950878Z",
         "worker": "E2"
       },
       "program": "quilt",
@@ -51299,5 +51350,5 @@
       "target_task": "review:RAMP-capability-switching"
     }
   ],
-  "updated_at": "2026-12-20T09:15:23.896376Z"
+  "updated_at": "2026-12-20T09:29:05.950878Z"
 }
