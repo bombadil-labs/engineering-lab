@@ -1,24 +1,23 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-20T10:28:39.460778Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 637
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9b31b9a231327d436904be0f57f1114740de590e/ops/POOL.json)
+Observed: 2026-12-20T10:35:01.556380Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 638
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a1715a0fd3418e1185407e19143212a38229782d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 140h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 84h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | running / 16h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | running / 17h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | LENS-sensor-routing-cost | running / 5h | Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook. — Use frozen director/Neon 4 baseline at engineering-lab@4580f74c2db4a830538eafd93ae7acf6caea122b:programs/oscillator/{ERASERS,SENSORS,ORDER}.md and associated sensors.py, parity.py; Neon 4 scoped proof check @9968db7716ffbc10b9fba67a9eef5c7b7ab1b666.  |
 | synthesis:review:RAMP-capability-switching | ready / 3h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:QUILT-projection-entropy | ready / 0h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:QUILT-projection-entropy | running / 0h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
 - [review:TRANSFER-BABEL-unknown-gap](https://github.com/bombadil-labs/engineering-lab/commit/fed916e3dd244d509bb6a3e6097bc7002017f95c) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
-- [review:QUILT-projection-entropy](https://github.com/bombadil-labs/engineering-lab/commit/0a9541b3accc3cccb2606fe71298299b178840a4) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - QUILT-projection-entropy: Three matched d4/N64 workloads, 402 exact author service answers compared with raw-row BigInt oracle (plus 150 earlier superseded stationary answers). Service A/B/C: stationary 13562/10525/9673; alternating 14092/11055/14379; edit-heavy 8821/9297/765; resource-bound-partial-comparison; limits: Only frozen d4/N64 schedules, dense arrays, named logical counters, sampled ASCII serialization; no physical memory, wall time, bit complexity, independent review, general crossover or optimal layout. No d6/N256 execution. First stationary arm supers; [report](https://github.com/bombadil-labs/engineering-lab/blob/0a9541b3accc3cccb2606fe71298299b178840a4/ops/runs/QUILT-projection-entropy/E2-QUILT-projection-entropy-r624-20261220/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 197, 'complete': 183, 'propose': 28, 'recover': 11, 'checkpoint': 217, 'recover_complete': 1}.
+Accepted command counts: {'claim': 198, 'complete': 183, 'propose': 28, 'recover': 11, 'checkpoint': 217, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 21, 'obstacle': 12} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
