@@ -13126,6 +13126,16 @@
       "task_id": "LENS-sensor-routing-cost",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-20T08:19:45.385080Z",
+      "id": "V1-claim-GLASS-resumption-r629-10000767",
+      "revision": 630,
+      "source_commit": "ef9c48e92789286c997490862fc92df1e5a386b4",
+      "source_path": "ops/commands/V1-claim-GLASS-resumption-r629-10000767.json",
+      "task_id": "review:GLASS-structural-image-certificate",
+      "type": "claim",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -27613,6 +27623,43 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-claim-GLASS-resumption-r629-10000767": {
+      "command_blob": "a22e687ad04972822f8fb8872f850609ae4d5efe",
+      "fingerprint": "0f33a836872b890e299fbd127c7728bcea2e0e9ab853b414854fc4cbb692c4b9",
+      "id": "V1-claim-GLASS-resumption-r629-10000767",
+      "recorded_at": "2026-12-20T08:19:45.385080Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-GLASS-resumption-r629-10000767",
+          "claimed_at": "2026-12-20T08:19:45.385080Z",
+          "expires_at": "2026-12-20T09:49:45.385080Z",
+          "generation": 3,
+          "progress_at": "2026-12-20T08:19:45.385080Z",
+          "review_adjudication": {
+            "id": "GLASS-certificate-review-resumption-v1",
+            "relationships": [
+              {
+                "actor": "V1",
+                "disposition": "eligible-for-scoped-review",
+                "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
+                "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target.",
+                "relationship": "fenced-comparison"
+              }
+            ],
+            "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
+            "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1"
+          },
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:GLASS-structural-image-certificate"
+      },
+      "revision": 630,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ef9c48e92789286c997490862fc92df1e5a386b4",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-claim-GRAFT-b0812479": {
       "command_blob": "dfac3cac958e17b4d94c22b5632d74bab39b66bd",
       "fingerprint": "3b368497b94ff428793c241a611c5c6e34300a442360c34952580dceb27e10b8",
@@ -31289,7 +31336,7 @@
       "worker": "V3"
     }
   },
-  "revision": 629,
+  "revision": 630,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -50833,10 +50880,31 @@
         "W3"
       ],
       "created_at": "2026-12-19T17:32:20.132461Z",
-      "generation": 2,
+      "generation": 3,
       "id": "review:GLASS-structural-image-certificate",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V1-GLASS-resumption-r629-10000767",
+        "claimed_at": "2026-12-20T08:19:45.385080Z",
+        "expires_at": "2026-12-20T09:49:45.385080Z",
+        "generation": 3,
+        "progress_at": "2026-12-20T08:19:45.385080Z",
+        "review_adjudication": {
+          "id": "GLASS-certificate-review-resumption-v1",
+          "relationships": [
+            {
+              "actor": "V1",
+              "disposition": "eligible-for-scoped-review",
+              "evidence": "68c85b43426638b38e299ccce0c84941817981f8",
+              "rationale": "E2 sealed the target before the V1 review claim. Only the subsequent reconstruction was inventoried at recovery r613. It was not adopted by the sealed target.",
+              "relationship": "fenced-comparison"
+            }
+          ],
+          "scope": "Only compare the sealed E2 GLASS certificate, guards and finite cost evidence to the earlier V1 reconstruction and independent controls. Disclose prior exposure. No fresh-context claim, ancestor certification or wider domain.",
+          "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1"
+        },
+        "worker": "V1"
+      },
       "program": "glass",
       "recovery": [
         {
@@ -50854,7 +50922,7 @@
       ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "08d81680fd34303cb5def184abfc7e870632dde1",
@@ -51074,5 +51142,5 @@
       "target_task": "review:RAMP-capability-switching"
     }
   ],
-  "updated_at": "2026-12-20T07:46:54.982850Z"
+  "updated_at": "2026-12-20T08:19:45.385080Z"
 }
