@@ -13468,6 +13468,16 @@
       "task_id": "review:QUILT-packed-projection-audit",
       "type": "checkpoint",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-20T19:26:59.538763Z",
+      "id": "E2-checkpoint-TESSERA-pair-prefix-r658-20261220",
+      "revision": 659,
+      "source_commit": "a0dfaff208ff8e2bb478b036e346d5a4c1c111cf",
+      "source_path": "ops/commands/E2-checkpoint-TESSERA-pair-prefix-r658-20261220.json",
+      "task_id": "TESSERA-ordered-block-entropy",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -21796,6 +21806,35 @@
       "revision": 387,
       "schema": "engineering-receipt-v1",
       "source_commit": "9cf2eed623191ca4778a0ced6f454caec266ca07",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-checkpoint-TESSERA-pair-prefix-r658-20261220": {
+      "command_blob": "24ca18b818f4beda659b4ca29dc30b887eba212a",
+      "fingerprint": "8a79b4d1559f5e1bbceca386b4256003dd8f99c87627641c12f364139fb5ae48",
+      "id": "E2-checkpoint-TESSERA-pair-prefix-r658-20261220",
+      "recorded_at": "2026-12-20T19:26:59.538763Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-TESSERA-ordered-block-entropy-r656-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/TESSERA-ordered-block-entropy/E2-TESSERA-ordered-block-entropy-r656-20261220/CHECKPOINT-01.json",
+              "commit": "80dd91b5ae42ce87b3ea09dcaa4e649ab82e006f"
+            }
+          ],
+          "claimed_at": "2026-12-20T18:26:47.348629Z",
+          "expires_at": "2026-12-20T20:56:59.538763Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T19:26:59.538763Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "TESSERA-ordered-block-entropy"
+      },
+      "revision": 659,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a0dfaff208ff8e2bb478b036e346d5a4c1c111cf",
       "status": "accepted",
       "worker": "E2"
     },
@@ -32381,7 +32420,7 @@
       "worker": "V3"
     }
   },
-  "revision": 658,
+  "revision": 659,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52805,10 +52844,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E2-TESSERA-ordered-block-entropy-r656-20261220",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/TESSERA-ordered-block-entropy/E2-TESSERA-ordered-block-entropy-r656-20261220/CHECKPOINT-01.json",
+            "commit": "80dd91b5ae42ce87b3ea09dcaa4e649ab82e006f"
+          }
+        ],
         "claimed_at": "2026-12-20T18:26:47.348629Z",
-        "expires_at": "2026-12-20T19:56:47.348629Z",
+        "expires_at": "2026-12-20T20:56:59.538763Z",
         "generation": 1,
-        "progress_at": "2026-12-20T18:26:47.348629Z",
+        "progress_at": "2026-12-20T19:26:59.538763Z",
         "worker": "E2"
       },
       "program": "tessera",
@@ -52825,5 +52870,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T19:18:23.884752Z"
+  "updated_at": "2026-12-20T19:26:59.538763Z"
 }
