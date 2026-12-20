@@ -13266,6 +13266,16 @@
       "task_id": "synthesis:review:RAMP-capability-switching",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T12:21:06.467053Z",
+      "id": "E2-claim-QUILT-synthesis-r643-20261220",
+      "revision": 644,
+      "source_commit": "121b079bce58d891cabd951b62026a6819dcbcc0",
+      "source_path": "ops/commands/E2-claim-QUILT-synthesis-r643-20261220.json",
+      "task_id": "synthesis:review:QUILT-projection-entropy",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -23050,6 +23060,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-claim-QUILT-synthesis-r643-20261220": {
+      "command_blob": "ed7a420f6cc51cdcdb411d1b538cd7599d590254",
+      "fingerprint": "6389077b3ec758d61e5fc2dfffe47e236de93c6b6be1d108585ce28e45a29cca",
+      "id": "E2-claim-QUILT-synthesis-r643-20261220",
+      "recorded_at": "2026-12-20T12:21:06.467053Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-QUILT-synthesis-r643-20261220",
+          "claimed_at": "2026-12-20T12:21:06.467053Z",
+          "expires_at": "2026-12-20T13:51:06.467053Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T12:21:06.467053Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:QUILT-projection-entropy"
+      },
+      "revision": 644,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "121b079bce58d891cabd951b62026a6819dcbcc0",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-claim-RAMP-r478-20261218": {
       "command_blob": "5aea8d51592ea0241ea9acf3b7e378f0b2d63281",
       "fingerprint": "fa9753bd7f2fc56fa1d6d501b1ac4191236fc038f3b0bb83daedd177afb16c53",
@@ -31872,7 +31905,7 @@
       "worker": "V3"
     }
   },
-  "revision": 643,
+  "revision": 644,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -51849,15 +51882,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T11:32:49.520273Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:QUILT-projection-entropy",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-QUILT-synthesis-r643-20261220",
+        "claimed_at": "2026-12-20T12:21:06.467053Z",
+        "expires_at": "2026-12-20T13:51:06.467053Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T12:21:06.467053Z",
+        "worker": "E2"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "2a12d67612db101f1d2f36152d140150f038f301",
@@ -51902,5 +51942,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-20T12:12:48.278898Z"
+  "updated_at": "2026-12-20T12:21:06.467053Z"
 }
