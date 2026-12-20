@@ -13326,6 +13326,16 @@
       "task_id": "RAMP-fault-safe-prefix-edit",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-20T15:23:55.592074Z",
+      "id": "E2-claim-QUILT-packed-projection-audit-r649-20261220",
+      "revision": 650,
+      "source_commit": "b786fb48cbdfc54e1d4687ca105cf95749175aad",
+      "source_path": "ops/commands/E2-claim-QUILT-packed-projection-audit-r649-20261220.json",
+      "task_id": "QUILT-packed-projection-audit",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -23126,6 +23136,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-claim-QUILT-packed-projection-audit-r649-20261220": {
+      "command_blob": "fee5eabd9a5b6fad2823e73acfc11808892fa15a",
+      "fingerprint": "827385c09d91dbda56ae99892ff9b2cfa6e812e3a612bd77b648d9eaada2efc3",
+      "id": "E2-claim-QUILT-packed-projection-audit-r649-20261220",
+      "recorded_at": "2026-12-20T15:23:55.592074Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+          "claimed_at": "2026-12-20T15:23:55.592074Z",
+          "expires_at": "2026-12-20T16:53:55.592074Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T15:23:55.592074Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "QUILT-packed-projection-audit"
+      },
+      "revision": 650,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b786fb48cbdfc54e1d4687ca105cf95749175aad",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-claim-QUILT-projection-entropy-r624-20261220": {
       "command_blob": "1ba3d3d73ada172ad234bbf597a17a3a622ace94",
       "fingerprint": "85a61c74afd97bbdb5542e92c0f89d55172d204941ef1b921fddb0b800f000bc",
@@ -32042,7 +32075,7 @@
       "worker": "V3"
     }
   },
-  "revision": 649,
+  "revision": 650,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -52208,15 +52241,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-20T13:25:25.965658Z",
-      "generation": 0,
+      "generation": 1,
       "id": "QUILT-packed-projection-audit",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-QUILT-packed-projection-audit-r649-20261220",
+        "claimed_at": "2026-12-20T15:23:55.592074Z",
+        "expires_at": "2026-12-20T16:53:55.592074Z",
+        "generation": 1,
+        "progress_at": "2026-12-20T15:23:55.592074Z",
+        "worker": "E2"
+      },
       "program": "quilt",
       "recovery": [],
       "result": null,
       "scope": "Pin original E1 proposal b54c963a9a224800586a37095fd7bfccd9b06c74, E2 author 0a9541b3accc3cccb2606fe71298299b178840a4 and V2 narrowed review 2a12d67612db101f1d2f36152d140150f038f301. Compare A on-demand, B eager proper masks, C two-entry deterministic LRU, each with dense original versus compact mask-coordinate bins (2^popcount(m), explicit bit packing/unpacking) and deterministic fixed-width unsigned 16-bit count payload, sufficient for N<=256. Include mask identifiers, cache order, shape/version metadata, joint histogram and explicit serialization/decoding; no hidden raw row sidecar except independent oracle. Separate logical service and verification units, encoded bytes, byte-processing work, cold setup, transient overlap, and exact validation cost; do not compare mixed tariffs as physical time. Use original frozen N64/d4 stationary schedule first and paired dense baseline. If safe, test original N256/d6 stationary schedule in all three compact arms, and alternating only if all paired arms can be prepaid; no unmatched performance claim. Same exact prime-exponent entropy contract and raw-row rational BigInt oracle. Explicit full/empty alias and malformed/absent old/mask guards; verify unchanged payload and cache order upon rejection. Independently decode audit snapshots and compare each histogram to raw-row projection at frozen checkpoints (initial, after each event, final and rejection controls); charge actual validation, not just byte count. Inject one incorrect count and one incorrect mask/order header to test refusal; no probabilistic hash as exact certificate. Compare with dense d4 evidence without reinterpreting original ASCII ledger; report weighted cost thresholds as functions of nonnegative tariffs, not universal rankings. V1 and V3 are preliminary standing review candidates only; actual independence and adopted design require later checks. No new review authority.",
-      "status": "ready",
+      "status": "running",
       "stop": "Separate new admission and cap of 3,000,000 named charged units including oracle, decoding, validation, failed tests and byte processing; 32 MiB conservative serialized/transient cap, 8192-bit integer cap. Precharge each matched group using conservative bound; stop on unexplained mismatch, unsafe bound, cap or completion. No reset or reclamation of parent ledger, no paid compute, no broader workloads or d>6.",
       "success": "Exact agreement and rejection controls for all admitted arms, or minimal counterexample; report separate cost ledgers and whether compact layout plus exact decoding removes the d6 audit obstacle under the new cap. Preserve negative or dominated cases and exact omitted cursor.",
       "target_commit": "8861001ed56631a670845096bea08f1e9ea463c4",
@@ -52261,5 +52301,5 @@
       "target_task": "RAMP-fault-safe-prefix-edit"
     }
   ],
-  "updated_at": "2026-12-20T15:11:37.935417Z"
+  "updated_at": "2026-12-20T15:23:55.592074Z"
 }
