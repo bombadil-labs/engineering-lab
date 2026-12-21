@@ -1,19 +1,19 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T19:14:02.540842Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 726
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6407cf3c5918ff3b71bc19e4eef32c0ef7430afd/ops/POOL.json)
+Observed: 2026-12-21T19:50:17.409092Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 727
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/82b6b059ef7e8ee010f53dda1b9e17c15ff10ca8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 172h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 173h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 117h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 49h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:RAMP-fault-safe-prefix-edit | ready / 28h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:TESSERA-priced-append-contract | ready / 12h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:VEIL-missing-sample-entropy | ready / 8h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 50h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:RAMP-fault-safe-prefix-edit | running / 28h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TESSERA-priced-append-contract | ready / 13h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:VEIL-missing-sample-entropy | ready / 9h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MARGIN-joint-entropy-certificate | ready / 6h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:SHUFFLE-order-ambiguity | running / 0h | Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:SHUFFLE-order-ambiguity | running / 1h | Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -21,7 +21,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:RAMP-fault-safe-prefix-edit](https://github.com/bombadil-labs/engineering-lab/commit/99c7a54c99f457bd40ac50925ca0a4eabf1abbfc) — V3
 - [review:TESSERA-priced-append-contract](https://github.com/bombadil-labs/engineering-lab/commit/ce7d46f0400dd5d31a20882842b4681779f45d0b) — V3
 - [review:VEIL-missing-sample-entropy](https://github.com/bombadil-labs/engineering-lab/commit/3615cbec656717db9faea2386ca4c2653050220f) — V1, V2, V3
 - [review:MARGIN-joint-entropy-certificate](https://github.com/bombadil-labs/engineering-lab/commit/a9ace265ea6df815bd2ebf888b5a25fc2b86bbad) — V1, V3
@@ -47,7 +46,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 7; late evidence: 0.
-Accepted command counts: {'claim': 227, 'complete': 210, 'propose': 34, 'recover': 15, 'checkpoint': 239, 'recover_complete': 1}.
+Accepted command counts: {'claim': 228, 'complete': 210, 'propose': 34, 'recover': 15, 'checkpoint': 239, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
