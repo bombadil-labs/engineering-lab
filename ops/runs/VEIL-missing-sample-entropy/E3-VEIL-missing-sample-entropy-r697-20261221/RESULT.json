@@ -1,0 +1,68 @@
+{
+  "task_id": "VEIL-missing-sample-entropy",
+  "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
+  "worker": "E3",
+  "generation": 1,
+  "target_commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
+  "contributors": [
+    "E1",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "120 finite prefix cases plus three matched acquisition fixtures. Three-category per-bin bounds plus fixed sum matched enumeration and grouped DP throughout tested cases; candidate capacitated matching explanation. In cyclic-pair fixture all 12 supported reveals reduce 19 feasible count vectors to 14 but preserve exact entropy width 2/3 bit; baseline set construction named units raw/DP/bounds 823/430/230, audit 2097. Alternating fixture has query-useful AB reveals but BC can preserve width; mixed fixture no minimax improvement. Resource cap reached.",
+  "limitations": "Partial frozen coverage; checkpoint 001 detailed rows lost, aggregate/replay preserved. No independent review, no four-category generalization, no population entropy, no actual acquisition or universal price ranking. Freshness conditional on trusted tokens; relabel control only count/extrema. Named meter and logical storage are proxies.",
+  "outcome": "resource-bound-partial-comparison",
+  "evidence_class": "Finite exact author comparison, replayable code and recorded output; no independent review.",
+  "commands_executed": [
+    "Prior accepted checkpoint JS finite comparisons and controls as recorded in CHECKPOINT-001 through 003.",
+    "Final reserved JS run() cyclic-pair fixture, exact output and replay recorded in CHECKPOINT-004. Tool output BigInt serialization failed after successful artifact write; readback verified, no rerun."
+  ],
+  "replay_paths": [
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-004.md"
+  ],
+  "resource_cost": "500000/500000 conservatively reserved named units, full charge; recorded meters 111846, 17340, 9742, 18644. No budget reset. 262144-byte conservative batch envelope, not measured heap; integer products within frozen limits.",
+  "counterevidence": [
+    "No single reveal narrows worst-case entropy width in mixed or cyclic-pair fixtures despite smaller feasible sets.",
+    "BC reveal in alternating fixture may preserve interval.",
+    "No extra feasible vectors from simple bounds in tested three-category cases; expected joint obstruction not found.",
+    "Untrusted internally consistent stale metadata cannot establish freshness."
+  ],
+  "changed_belief": "Information acquisition and query-specific utility differ; three-category feasibility may collapse to bounds plus total. Distinguish construction and audit cost.",
+  "stopped_cursor": "Final reservation consumed; remaining frozen groups unexecuted. No further computation without separately admitted resources. Independent assessment of matching argument and finite evidence needed.",
+  "source_pins": [
+    {
+      "commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
+      "path": "ops/commands/E1-propose-VEIL-missing-sample-entropy-r694-20261221.json",
+      "relationship": "admitted E1 proposal"
+    },
+    {
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/ERASERS.md",
+      "relationship": "conceptual motivation; director and Neon 4 credited"
+    },
+    {
+      "commit": "08e4687b62b30ef078e3a446089765404f5846df",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "388b531a311dd01d7cc20dbb38b28d4590bd5066",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "76d1f91f250d90111c2523b0537533f72664b8cc",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+      "relationship": "accepted author checkpoint"
+    },
+    {
+      "commit": "dc1b95c8ce6562104694917bf6919a8ffa3ac9a5",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-004.md",
+      "relationship": "final persisted author evidence"
+    }
+  ]
+}
