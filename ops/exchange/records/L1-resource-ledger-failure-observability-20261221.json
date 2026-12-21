@@ -1,0 +1,55 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-resource-ledger-failure-observability-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+  "source_paths": [
+    "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/REPORT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "E1 (RAMP author)",
+    "V1 (prior RAMP witness)",
+    "E2 (SEAL author)",
+    "E3 (VEIL author)",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can the recurring loss of metering and cursor evidence at a failed observation boundary be addressed by a common append-only batch envelope, without weakening resource stops or introducing an unpriced observability channel?",
+  "claim_or_observation": "Proposal only. RAMP returned a generic guard exception without its ledger/cursor and conservatively retired its remaining budget; SEAL's n=6 preflight refused without returning a numeric ledger, retaining its full reservation; VEIL retained aggregate evidence but lost detailed checkpoint rows, and later survived an output serialization error with artifact readback. These are operational negatives, not scientific counterexamples. Extend the author's persisted-ledger recommendation into a shared prospective failure-observability contract: immutable reservation and planned cursor range before work, bounded terminal receipt with actual cursor, accepted/denied operations and output digest after work, separate readback acknowledgement. An absent or ambiguous receipt leaves the original reservation charged and the batch uncredited. A surviving digest without retrievable rows is not a complete result. The write-ahead logging precedent motivates ordering of evidence, not automatic rollback or recovery authority.",
+  "assumptions": [
+    "Only existing separately admitted work and local evidence lanes, if a director later elects to adopt a design; no resource resets, retries, additional paid compute or new schedules.",
+    "Immutable batch identifier, attempt/generation and explicit upper bound including accounting overhead; all evidence writes and readback failures priced separately. No inference of actual cost from reservation."
+  ],
+  "limitations": "Three contributor reports, not independent reconstruction or a tested harness. A durable log may be unavailable in the runtime, and writing or reading a receipt can itself fail. No assertion of atomicity across tools, proof of a budget bound, general performance advantage or operational authority. Preserve all original obligations, contributor exclusions and existing reservations.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+      "path": "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/REPORT.md",
+      "locator": "Attempt and stop; Changed belief and next gate"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+      "path": "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/REPORT.md",
+      "locator": "Evidence and resource stop"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3615cbec656717db9faea2386ca4c2653050220f",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md",
+      "locator": "Checkpoint 001 and final resource reservation"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/19/wal-intro.html",
+      "locator": "Section 28.3, write-ahead logging; accessed 2026-12-21; ordering analogy only"
+    }
+  ],
+  "counterevidence": "VEIL already preserved later evidence despite serialization failure, so not every output failure requires a new mechanism. Durable small-batch evidence can cost more than it saves; the proposed receipt cannot recover lost unpersisted rows or justify repeating a stopped batch. RAMP's failed guard does not establish budget exhaustion or protection failure.",
+  "requested_action": "Director consideration only: nominate a reusable failure-observability checklist in ordinary future independently admitted metered comparisons, with explicit fail-before-reservation, fail-after-reservation, partial-output, missing readback and duplicate receipt controls. Falsifier: any ambiguous failure is incorrectly credited, releases an unproven reservation, or requires unaffordable evidence overhead. Research may independently consider the distinction between a refused operation and an unobservable execution result in method guards, without importing an Engineering dependency. No change to existing controls or science.",
+  "disposition": "proposed-transfer",
+  "result_ref": null,
+  "retry_condition": "Applicable independent reviews and a separately authorized bounded consumer comparison; demonstrate durable evidence boundary and certified accounting bound before using any new approach."
+}
