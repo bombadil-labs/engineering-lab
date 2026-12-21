@@ -14048,6 +14048,16 @@
       "task_id": "synthesis:review:QUILT-independent-audit-transform",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T15:44:59.760233Z",
+      "id": "V3-SEAL-36b365c3-claim",
+      "revision": 717,
+      "source_commit": "b6b1b4fc2a18aab9de6dac066fb505df2ce6d55b",
+      "source_path": "ops/commands/V3-SEAL-36b365c3-claim.json",
+      "task_id": "review:SEAL-bijection-promise-cost",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -33780,6 +33790,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SEAL-36b365c3-claim": {
+      "command_blob": "d70b728059b2e75ed8129e9ab43eaae8577a5e24",
+      "fingerprint": "ee6b97126bf84f3d8a03ddeeb242a75d3fa9d625ea619926ec0b506bbc604f1d",
+      "id": "V3-SEAL-36b365c3-claim",
+      "recorded_at": "2026-12-21T15:44:59.760233Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-SEAL-36b365c3",
+          "claimed_at": "2026-12-21T15:44:59.760233Z",
+          "expires_at": "2026-12-21T17:14:59.760233Z",
+          "generation": 3,
+          "progress_at": "2026-12-21T15:44:59.760233Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:SEAL-bijection-promise-cost"
+      },
+      "revision": 717,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b6b1b4fc2a18aab9de6dac066fb505df2ce6d55b",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SEAM-a079016d-checkpoint": {
       "command_blob": "269d257b6f1730014a20d4c46237e9f1eae53b72",
       "fingerprint": "9404da0a6ac3b59b87a73e1673dec485e82fa9fd92ffa26115b250d1a2e221b7",
@@ -34250,7 +34283,7 @@
       "worker": "V3"
     }
   },
-  "revision": 716,
+  "revision": 717,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55466,10 +55499,17 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T01:27:15.481891Z",
-      "generation": 2,
+      "generation": 3,
       "id": "review:SEAL-bijection-promise-cost",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-SEAL-36b365c3",
+        "claimed_at": "2026-12-21T15:44:59.760233Z",
+        "expires_at": "2026-12-21T17:14:59.760233Z",
+        "generation": 3,
+        "progress_at": "2026-12-21T15:44:59.760233Z",
+        "worker": "V3"
+      },
       "program": "seal",
       "recovery": [
         {
@@ -55482,7 +55522,7 @@
       ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
@@ -56010,5 +56050,5 @@
       "target_task": "review:QUILT-independent-audit-transform"
     }
   ],
-  "updated_at": "2026-12-21T15:07:20.294581Z"
+  "updated_at": "2026-12-21T15:44:59.760233Z"
 }
