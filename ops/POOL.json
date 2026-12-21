@@ -14028,6 +14028,16 @@
       "task_id": "review:SEAL-bijection-promise-cost",
       "type": "recover",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-21T14:50:21.310115Z",
+      "id": "V3-QUILT-d4227d0f-complete",
+      "revision": 715,
+      "source_commit": "924933524640eb33c0e6da9890861009f4ef2e97",
+      "source_path": "ops/commands/V3-QUILT-d4227d0f-complete.json",
+      "task_id": "review:QUILT-independent-audit-transform",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -33653,6 +33663,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-QUILT-d4227d0f-complete": {
+      "command_blob": "c5f7cce360b7096b15624b3153118a6583ff0505",
+      "fingerprint": "dd9a7e3dedfc4db763bdf2fe3c0bf59a25994d3fa37dde805d9d82b1649c4100",
+      "id": "V3-QUILT-d4227d0f-complete",
+      "recorded_at": "2026-12-21T14:50:21.310115Z",
+      "response": {
+        "result_commit": "d4709acfdb5258996e969bbc1a9009f9a3fa06a7",
+        "status": "completed",
+        "task_id": "review:QUILT-independent-audit-transform"
+      },
+      "revision": 715,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "924933524640eb33c0e6da9890861009f4ef2e97",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-REED-claim-1a59b118": {
       "command_blob": "3bf89b5df582e2d2bf28902da6dc2f3eb44c92e5",
       "fingerprint": "15b5e6ccc31d0982e449f5c1a0807389863c8172a3b49176016410648d23eab0",
@@ -34191,7 +34217,7 @@
       "worker": "V3"
     }
   },
-  "revision": 714,
+  "revision": 715,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55176,8 +55202,26 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-QUILT-d4227d0f",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RECONSTRUCTION.md",
+              "commit": "83267a0a4aab3b8e5db2442105a974524da67237"
+            }
+          ],
+          "claimed_at": "2026-12-21T13:47:18.087378Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T14:50:21.310115Z",
+          "expires_at": "2026-12-21T15:18:45.034628Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T13:48:45.034628Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T14:50:21.310115Z",
       "contributors": [
         "E1",
         "E2",
@@ -55191,25 +55235,36 @@
       "generation": 1,
       "id": "review:QUILT-independent-audit-transform",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-QUILT-d4227d0f",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RECONSTRUCTION.md",
-            "commit": "83267a0a4aab3b8e5db2442105a974524da67237"
-          }
-        ],
-        "claimed_at": "2026-12-21T13:47:18.087378Z",
-        "expires_at": "2026-12-21T15:18:45.034628Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T13:48:45.034628Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T14:50:21.310115Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "d4709acfdb5258996e969bbc1a9009f9a3fa06a7",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Only d4/N64 stationary. Independent implementation covers counts; producer decoders and meters were checked by inspection and supplied-code replay. No external source authentication, chronological completeness, physical speed, normal-workload winner independent of accounting, or d6 claim.",
+        "outcome": "scoped-independent-review-complete",
+        "report_path": "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/REPORT.md",
+        "result_path": "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld for the frozen d4 stationary workload. The independent reference agrees at 5,265 labeled cells. Exact target replay produced 67 snapshots, 50 query comparisons per arm, 17 builds and all 13 expected control outcomes. Every encoded histogram bin is compared with its labeled reference; relabeling stale content with the current epoch failed the first-edit check.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
@@ -55880,7 +55935,40 @@
         "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/RESULT.json"
       ],
       "target_task": "MARGIN-joint-entropy-certificate"
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T14:50:21.310115Z",
+      "generation": 0,
+      "id": "synthesis:review:QUILT-independent-audit-transform",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "d4709acfdb5258996e969bbc1a9009f9a3fa06a7",
+      "target_paths": [
+        "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/REPORT.md",
+        "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RESULT.json"
+      ],
+      "target_task": "review:QUILT-independent-audit-transform"
     }
   ],
-  "updated_at": "2026-12-21T14:09:59.454718Z"
+  "updated_at": "2026-12-21T14:50:21.310115Z"
 }
