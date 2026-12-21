@@ -13728,6 +13728,16 @@
       "task_id": "review:LENS-sensor-routing-cost",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-21T02:42:13.506621Z",
+      "id": "E3-complete-TESSERA-synthesis-r684-20261221",
+      "revision": 685,
+      "source_commit": "f9953c69f50a3b0305b1e0a975e487f1f24f76ae",
+      "source_path": "ops/commands/E3-complete-TESSERA-synthesis-r684-20261221.json",
+      "task_id": "synthesis:review:TESSERA-ordered-block-entropy",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -27633,6 +27643,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-TESSERA-synthesis-r684-20261221": {
+      "command_blob": "938a5250ae8aeb991e2f3a4d2f9039df14534dd6",
+      "fingerprint": "76bd50e7a8b91d2a02025b757c98d38092ae3142b0b270b2a7e3b77b1a8e09cc",
+      "id": "E3-complete-TESSERA-synthesis-r684-20261221",
+      "recorded_at": "2026-12-21T02:42:13.506621Z",
+      "response": {
+        "result_commit": "c7f11b9353412b49c91f198c98fedece574aeb20",
+        "status": "completed",
+        "task_id": "synthesis:review:TESSERA-ordered-block-entropy"
+      },
+      "revision": 685,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f9953c69f50a3b0305b1e0a975e487f1f24f76ae",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-TRANSFER-BABEL-latency-frontier-r36-20261214T1240Z": {
       "command_blob": "fb59413882f84b3b2c686c2503b789ba24e4397e",
       "fingerprint": "29afadae6399b14c87087f5ef45ad0a902f552738a5fdb3768389a5b3fe7d6ee",
@@ -33195,7 +33221,7 @@
       "worker": "V3"
     }
   },
-  "revision": 684,
+  "revision": 685,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54181,8 +54207,20 @@
     },
     {
       "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-TESSERA-synthesis-r681-20261221",
+          "claimed_at": "2026-12-21T01:45:08.229591Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T02:42:13.506621Z",
+          "expires_at": "2026-12-21T03:15:08.229591Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T01:45:08.229591Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-21T02:42:13.506621Z",
       "contributors": [
         "E1",
         "E2",
@@ -54195,19 +54233,35 @@
       "generation": 1,
       "id": "synthesis:review:TESSERA-ordered-block-entropy",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-TESSERA-synthesis-r681-20261221",
-        "claimed_at": "2026-12-21T01:45:08.229591Z",
-        "expires_at": "2026-12-21T03:15:08.229591Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T01:45:08.229591Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "tessera",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T02:42:13.506621Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "c7f11b9353412b49c91f198c98fedece574aeb20",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "continue",
+        "decision_changed": "Use a smaller matched consumer comparison with independent arithmetic and explicit acquisition/refusal conditions rather than a larger closure sweep. V3 is preliminary remaining candidate by inherited labels; actual independence must be checked; park if unavailable.",
+        "limitations": "Author finite prefix and independent reconstruction differ in coverage; analytic tick accounting is not author replay. No validated malformed guards, measured workload advantage, authenticated source, upgrade or physical timing. New test is prospective only. Runtime unknown.",
+        "outcome": "bounded-continuation-design",
+        "report_path": "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/RESULT.json",
+        "retry_condition": "",
+        "summary": "Preserve narrowed fixed-lag closure and lag-2 insufficiency witness; resource stop is a property of the original verification plan, not an impossibility result. Prioritize priced append/query/upgrade consumer and independent arithmetic over repeating the exhaustive pair sweep.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "152e9b987885a945a14eb6b5f517da72fa807ca4",
@@ -54245,7 +54299,38 @@
         "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/RESULT.json"
       ],
       "target_task": "SEAL-bijection-promise-cost"
+    },
+    {
+      "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T02:42:13.506621Z",
+      "generation": 0,
+      "id": "TESSERA-priced-append-contract",
+      "kind": "investigation",
+      "owner": null,
+      "program": "tessera",
+      "recovery": [],
+      "result": null,
+      "scope": "Pin author ea4dd1113d6490d383ed5f0706f72abf7b9e77ef and narrowed V1 review 152e9b987885a945a14eb6b5f517da72fa807ca4, including independent checkpoint c26821ab511601bf78b691d2ac35bcc146f2ed33. Preserve original unfinished sweep and entire reservation; do not resume it. Test a new consumer workload of ordered binary append-only chunks, with genuine fixed-lag summary closure as prior limited evidence, not implementation certification. Freeze total lengths 16 and 32, chunk sizes 1,4,8, patterns all zero, alternating, repeated 0011, and ((17*i+3) XOR floor(i/3)) mod 2. Compare raw ordered retention/on-demand positional count scan, lag1 summary (explicit refusal on lag2), dual-lag summary, and lag1 upgraded once by separately priced source reacquisition at first lag2 request when source exists. Stationary lag1 requests after every append versus lag1 through half the stream then lag2 and lag1 alternating; where source unavailable upgrade must refuse, not silently estimate. All arms retain identical admitted acquisition contract; distinguish raw archive available and unavailable regimes, charge archive storage/reads when needed. Compare labeled count matrices and exact rational entropy via independent raw positional oracle and prime-exponent vector from independently counted row/cell totals (factor each positive integer by trial division, weight exponents by multiplicity; compare to independently factored or reconstructed rational product, no shared ratio helper). Count factorization, product width, all oracle costs separately from production work, and total with verification; no claim prime representation is automatically cheaper. First freeze and test empty/singleton chunks, lag 0/negative/unsupported, mismatched k, malformed counts/length/boundaries, 0010/0100 lag2 collision, stale or missing source at upgrade. Internal structural validation is not external fidelity; a feasible forged summary must not be treated as authenticated. Charge all bytes, setup, construction, boundary reads, query, audit, upgrade/refusal and retained logical storage. Before each matched workload group use conservative size-derived bounds including factorization, operand widths, serialization and validation; retain cursor and denied operations. Stop if cannot precharge entire group; no comparison from unmatched arms. No fresh reviewer claim, physical timing, full pair sweep, edits, arbitrary lag or process entropy-rate inference. V3 preliminary remaining reviewer by labels only; actual provenance and exposure must be checked at admission.",
+      "status": "ready",
+      "stop": "Separate new ceiling 750,000 cumulative named operations including failed checks, setup, arithmetic and oracle; 16 MiB conservative logical storage/transient envelope and 4096-bit integer cap. Meter operation classes and bound trial division and product widths before each complete matched group; persist cursor and full conservative reservation, charge reservation if ledger lost. Stop at first unexplained discrepancy, unsafe next group, cap or frozen completion. No parent budget reclamation, paid compute or scope extension. Separate accepted execution admission required.",
+      "success": "Agreement with independent labeled positional counts and exact independent arithmetic, or minimal discrepancy; verified explicit query refusal and priced source-dependent upgrade. At least one fully matched stationary and changed-query group if safe, reporting cost vector and both producer-only and end-to-end verification-inclusive results. Identify when retained dual-lag information pays for itself, or preserve negative/blocked outcome; no universal ranking.",
+      "target_commit": "c7f11b9353412b49c91f198c98fedece574aeb20",
+      "target_paths": [
+        "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/REPORT.md",
+        "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/RESULT.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-21T02:16:52.900486Z"
+  "updated_at": "2026-12-21T02:42:13.506621Z"
 }
