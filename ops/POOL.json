@@ -13708,6 +13708,16 @@
       "task_id": "synthesis:review:TESSERA-ordered-block-entropy",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T02:11:36.773782Z",
+      "id": "E1-checkpoint-SHUFFLE-order-ambiguity-r682-20261221",
+      "revision": 683,
+      "source_commit": "b910af45519ef612989d3772bf75acfabea2cc56",
+      "source_path": "ops/commands/E1-checkpoint-SHUFFLE-order-ambiguity-r682-20261221.json",
+      "task_id": "SHUFFLE-order-ambiguity",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -18404,6 +18414,35 @@
       "revision": 534,
       "schema": "engineering-receipt-v1",
       "source_commit": "c7a606751032d8c310df8969c36f56003b2c6376",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-SHUFFLE-order-ambiguity-r682-20261221": {
+      "command_blob": "20af4f9cee99d798be85f94e13ff5e2be1674d50",
+      "fingerprint": "c9e20520d97357f7a36f94c87a418ad8d6cd57db6ab93e72bc05aed029db9aa6",
+      "id": "E1-checkpoint-SHUFFLE-order-ambiguity-r682-20261221",
+      "recorded_at": "2026-12-21T02:11:36.773782Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-CHECKPOINT.md",
+              "commit": "b957fb284238e056c5c6bc549208d68394e06f75"
+            }
+          ],
+          "claimed_at": "2026-12-21T01:09:51.823311Z",
+          "expires_at": "2026-12-21T03:41:36.773782Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T02:11:36.773782Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "SHUFFLE-order-ambiguity"
+      },
+      "revision": 683,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b910af45519ef612989d3772bf75acfabea2cc56",
       "status": "accepted",
       "worker": "E1"
     },
@@ -33123,7 +33162,7 @@
       "worker": "V3"
     }
   },
-  "revision": 682,
+  "revision": 683,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54075,10 +54114,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-CHECKPOINT.md",
+            "commit": "b957fb284238e056c5c6bc549208d68394e06f75"
+          }
+        ],
         "claimed_at": "2026-12-21T01:09:51.823311Z",
-        "expires_at": "2026-12-21T02:39:51.823311Z",
+        "expires_at": "2026-12-21T03:41:36.773782Z",
         "generation": 1,
-        "progress_at": "2026-12-21T01:09:51.823311Z",
+        "progress_at": "2026-12-21T02:11:36.773782Z",
         "worker": "E1"
       },
       "program": "shuffle",
@@ -54162,5 +54207,5 @@
       "target_task": "SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T01:45:08.229591Z"
+  "updated_at": "2026-12-21T02:11:36.773782Z"
 }
