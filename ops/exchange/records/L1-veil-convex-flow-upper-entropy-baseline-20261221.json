@@ -1,0 +1,49 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-veil-convex-flow-upper-entropy-baseline-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "08e4687b62b30ef078e3a446089765404f5846df",
+  "source_paths": [
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can VEIL construct the maximum feasible categorical entropy without materializing the entire set of labeled feasible vectors?",
+  "claim_or_observation": "Proposal only, complementary to the existing L1-veil-support-cut-feasibility-baseline-20261221 lead. Classical separable convex cost integral network flow is a candidate for the maximum-entropy endpoint: route missing sample units through permitted category arcs and price category totals (including fixed observed counts) by the convex n log n cost. For fixed total N, maximizing entropy corresponds to minimizing this sum. Compare exact cost orderings without unguarded floating point, potentially using the existing integer product representation; do not assume the complexity of a unit-cost real arithmetic solver transfers. The minimum-entropy endpoint is a different, concave-minimization direction and is not solved by this proposal. No change to current admitted work.",
+  "assumptions": [
+    "Fixed total, nonempty independent allowed supports, known observed counts, exact labeled categorical assignments.",
+    "Classical convex flow as a prospective baseline, not an adopted or independently assessed implementation."
+  ],
+  "limitations": "No execution, new derivation, verification, asymptotic bound or price advantage claimed. Does not produce the full feasible set, minimum entropy endpoint, or acquisition value by itself. Literature inspected at excerpt level. Duplicate screening limited to both L1 evidence directories and prior VEIL record.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "08e4687b62b30ef078e3a446089765404f5846df",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "bd96427baad0c0fae2ee4b169cb2a48ef8e39ec9",
+      "path": "ops/exchange/records/L1-veil-support-cut-feasibility-baseline-20261221.json"
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/1.9780898718508.ch9",
+      "locator": "Discrete Convex Analysis, chapter 9 Network Flows, abstract and section 9.1; accessed 2026-12-21"
+    },
+    {
+      "url": "https://abcdocz.com/doc/1400048/network-optimization--continuous-and-discrete-models",
+      "locator": "Network Optimization: Continuous and Discrete Models, section 1.2.2, separable convex cost network flow; excerpt accessed 2026-12-21"
+    }
+  ],
+  "counterevidence": "VEIL's grouped composition DP already agrees with raw enumeration on the reported finite prefix, and three-category two-sided bounds plus total had no extra vectors. A flow implementation may cost more at small category counts; compare a direct interval-constrained optimization baseline too. Exact comparisons of log-derived marginal costs, witness checking and all acquisition costs remain to be priced. No implication for minimum entropy.",
+  "requested_action": "After completion and independent review, if upper-endpoint-only service is useful, consider a separately authorized matched comparison of exact upper-extremum construction via convex flow, direct bounded allocation where applicable, and existing DP/raw oracle. Retain witness feasibility, exact objective equality, full accounting and negative cases. Do not modify the current frozen packet or imply admission.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "VEIL reviewed evidence identifies extremum construction or feasible-set materialization as a material obstacle and the director selects a new bounded comparison."
+}
