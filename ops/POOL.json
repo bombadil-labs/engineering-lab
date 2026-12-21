@@ -13958,6 +13958,16 @@
       "task_id": "MARGIN-joint-entropy-certificate",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T10:42:48.457802Z",
+      "id": "E3-complete-VEIL-r707-20261221",
+      "revision": 708,
+      "source_commit": "5667ab3bf181ef937a780b30b0c75277678af8c3",
+      "source_path": "ops/commands/E3-complete-VEIL-r707-20261221.json",
+      "task_id": "VEIL-missing-sample-entropy",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -28313,6 +28323,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-VEIL-r707-20261221": {
+      "command_blob": "e42ddb637398b9614c07ef3470c76ccd5a4334a0",
+      "fingerprint": "3a48dc45b97ed8455072ad805d1802fd5ed911a14816b9199dcf761c9e674115",
+      "id": "E3-complete-VEIL-r707-20261221",
+      "recorded_at": "2026-12-21T10:42:48.457802Z",
+      "response": {
+        "result_commit": "3615cbec656717db9faea2386ca4c2653050220f",
+        "status": "completed",
+        "task_id": "VEIL-missing-sample-entropy"
+      },
+      "revision": 708,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5667ab3bf181ef937a780b30b0c75277678af8c3",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-WEAVE-coordinate-synthesis-r603-20261219": {
       "command_blob": "b66cd438ec9d81a06e96bdc57b50e949c3727461",
       "fingerprint": "8073f5b07eb4fd444ebd000e6e5c427a4803b8f567870d5d8e9f5447b058c28a",
@@ -33947,7 +33973,7 @@
       "worker": "V3"
     }
   },
-  "revision": 707,
+  "revision": 708,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55306,8 +55332,34 @@
     },
     {
       "ambition": "Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertainty.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+              "commit": "08e4687b62b30ef078e3a446089765404f5846df"
+            },
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
+              "commit": "388b531a311dd01d7cc20dbb38b28d4590bd5066"
+            },
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+              "commit": "76d1f91f250d90111c2523b0537533f72664b8cc"
+            }
+          ],
+          "claimed_at": "2026-12-21T06:44:17.795990Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T10:42:48.457802Z",
+          "expires_at": "2026-12-21T11:13:49.296288Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T09:43:49.296288Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-21T10:42:48.457802Z",
       "contributors": [
         "E1",
         "external:Neon-4",
@@ -55317,34 +55369,32 @@
       "generation": 1,
       "id": "VEIL-missing-sample-entropy",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
-            "commit": "08e4687b62b30ef078e3a446089765404f5846df"
-          },
-          {
-            "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
-            "commit": "388b531a311dd01d7cc20dbb38b28d4590bd5066"
-          },
-          {
-            "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
-            "commit": "76d1f91f250d90111c2523b0537533f72664b8cc"
-          }
-        ],
-        "claimed_at": "2026-12-21T06:44:17.795990Z",
-        "expires_at": "2026-12-21T11:13:49.296288Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T09:43:49.296288Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "veil",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T10:42:48.457802Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "3615cbec656717db9faea2386ca4c2653050220f",
+        "contributors": [
+          "E1",
+          "E3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Partial frozen coverage; checkpoint 001 detailed rows lost, aggregate/replay preserved. No independent review, no four-category generalization, no population entropy, no actual acquisition or universal price ranking. Freshness conditional on trusted tokens; relabel control only count/extrema. Named meter and logical storage are proxies.",
+        "outcome": "resource-bound-partial-comparison",
+        "report_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md",
+        "result_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/RESULT.json",
+        "retry_condition": "",
+        "summary": "120 finite prefix cases plus three matched acquisition fixtures. Three-category per-bin bounds plus fixed sum matched enumeration and grouped DP throughout tested cases; candidate capacitated matching explanation. In cyclic-pair fixture all 12 supported reveals reduce 19 feasible count vectors to 14 but preserve exact entropy width 2/3 bit; baseline set construction named units raw/DP/bounds 823/430/230, audit 2097. Alternating fixture has query-useful AB reveals but BC can preserve width; mixed fixture no minimax improvement. Resource cap reached.",
+        "worker": "E3"
+      },
       "scope": "Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4 attribution): indistinguishable observations can support different worlds. No adoption of its algorithm, LENS parked work, or pending SHUFFLE/QUILT conclusions. New consumer sees labeled observed counts for 3 categories, plus each missing sample's nonempty allowed category subset and known total N; no probability model or free missing values. Compare raw assignment enumeration and count-vector DP with repeated support groups; exact feasible count vectors and entropy extrema via product of positive counts raised to their counts (for fixed N, H=log2(N)-log2(product)/N). Freeze observed count vectors with sum <=4, missing count 0..3, sorted multisets of all seven nonempty supports; for a bounded larger adversarial set use three observed vectors (4,0,0),(2,1,1),(0,0,0) and four support schedules of length 6 (all unrestricted, alternating two overlapping pairs, cyclic pairs, singleton/restricted mix). Test whether simple independent per-bin bounds admit impossible joint counts; retain a minimal witness if found. In selected larger fixtures compare no reveal, reveal one missing value under fixed index, and reveal one value using worst-case remaining entropy interval width (compare ratios of exact products, not rounded logs); enumerate every feasible returned label, charge policy computation, observation and all audit work; no assumption that a narrower feasible set always narrows the interval. Distinguish hypothetical acquisition with source accessible from missing source; refuse acquisition when unavailable. Test empty N (undefined), contradictory total, invalid supports, out-of-support answers, stale count metadata, category relabeling. Report conditional-on-input bounds, not external authenticity or population entropy. No temporal query, order restoration, existing investigation replay or claim of independent review.",
       "selection_reason": "Fresh Dispatch 7aac012b493850f1a9cccb32f42db579acd16c77 and coordination fd383b46d39fd27126e56bada2c9ee3c686dc7db r694; E1 prior completion accepted, one engineering slot free, no ready engineering work. Directed underrepresented in recent starts but no eligible reviewed continuation; do not reopen parked lines. P2 exploration, high entropy/observation interest and E1 adversarial acquisition/switching focus. Distinct missing-value (not erased order, append, projection cache or named-routing) consumer. V1–V3 preliminary candidates only, actual independence required.",
-      "status": "running",
+      "status": "completed",
       "stop": "Maximum 500,000 cumulative named operations including failed checks, independent oracle, policy selection, integer arithmetic and validation; 16 MiB conservative logical storage/transient envelope and 4096-bit integer limit. Persist cursor and conservative full batch reservation before each matched group, meter denied operations, charge full reservation if ledger lost. Stop at first unexplained mismatch, unsafe next batch, cap or frozen completion. No paid compute, scope extension or experiment until separately accepted claim.",
       "success": "Exact agreement of independently enumerated feasible labeled count sets and rational-product extrema, or a minimized discrepancy. At least one fully matched acquisition comparison if safe; retain counterexamples and whether support constraints or observation choice improve worst-case ambiguity after paying named operation and modeled acquisition costs. Report explicit scope, denied observations and no universal ranking.",
       "target_commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
@@ -55489,7 +55539,36 @@
       "target_paths": [
         "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json"
       ]
+    },
+    {
+      "ambition": "Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertainty.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T10:42:48.457802Z",
+      "generation": 0,
+      "id": "review:VEIL-missing-sample-entropy",
+      "kind": "review",
+      "owner": null,
+      "program": "veil",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "3615cbec656717db9faea2386ca4c2653050220f",
+      "target_paths": [
+        "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md",
+        "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/RESULT.json"
+      ],
+      "target_task": "VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-21T10:10:39.408006Z"
+  "updated_at": "2026-12-21T10:42:48.457802Z"
 }
