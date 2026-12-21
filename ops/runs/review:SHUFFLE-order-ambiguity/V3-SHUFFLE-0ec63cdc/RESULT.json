@@ -1,0 +1,41 @@
+{
+  "task_id": "review:SHUFFLE-order-ambiguity",
+  "attempt_id": "V3-SHUFFLE-0ec63cdc",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+  "reviewed_target_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "The independent raw-word enumeration reproduced the 981-case prefix aggregates and all 32 selected matrix counts, exact entropy extrema, modeled reads and payload sizes. Both endpoints determined entropy for five of eight selected workloads.",
+  "limitations": "The full ordered-pair and triple sweep was unfinished. Matrix cardinalities and extrema were independently checked on the selected rows; the evidence file does not contain each internal DP state. Reads and bits assume known framing and prospective source access. The service tariff is model-specific; physical costs and per-arm audit costs were not verified.",
+  "outcome": "Finite SHUFFLE uncertainty and modeled transmission comparison upheld.",
+  "evidence_class": "Pre-disclosure reconstruction and independent exact enumeration compared with frozen author evidence.",
+  "commands_executed": [
+    "Python standard library enumeration (prior RECONSTRUCTION.md)",
+    "Python exact Fraction enumeration of 981 prefix annotations and comparison with 32 closeout records",
+    "Summed reported payloads, mean widths and zero-width counts across eight selected sources."
+  ],
+  "replay_paths": [
+    "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/RECONSTRUCTION.md",
+    "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/REPORT.md",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-EVIDENCE.json",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/CLOSEOUT-EVIDENCE.json"
+  ],
+  "resource_cost": "Local bounded enumeration over binary strings of the specified short block lengths. No paid compute or extension of the author reservation.",
+  "counterevidence": [
+    "Four first-endpoint matrices for 0101|001 give the same entropy width as the nine histogram-only matrices.",
+    "Both endpoints still leave three of eight selected workloads ambiguous, and cost 78 modeled bits against 51 raw."
+  ],
+  "changed_belief": "Learning endpoints can remove compatible matrices without reducing the entropy interval. On this selected workload both endpoints also cost more bits than raw order.",
+  "next_test": "For a broader claim, separately admit the remaining histogram combinations and specify framing and per-arm audit charges."
+}
