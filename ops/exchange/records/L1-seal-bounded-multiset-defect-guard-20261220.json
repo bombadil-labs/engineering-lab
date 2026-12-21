@@ -1,0 +1,51 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seal-bounded-multiset-defect-guard-20261220",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+  "source_paths": [
+    "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/REPORT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E2",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can a cheaply transmitted exact global guard become sufficient on an independently certified bounded multiset-defect domain, without treating the defect bound as free?",
+  "claim_or_observation": "Proposal only. SEAL's contributor now gives a combined local certificate plus two-moment false acceptance at n=7, not merely a moment collision. The report also describes conditional sufficiency of one or two moments under independently guaranteed replacement bounds. Classical polynomial set reconciliation (Minsky, Trachtenberg, Zippel, 2003) motivates considering the degree of a residual discrepancy, rather than total population, as the resource parameter. A future design could compare a bounded number of exact power sums or polynomial evaluation guards on multiplicity-aware residuals, with an explicit independently justified defect bound, against unrestricted bit-vector/histogram and direct row-ID audits. Investigate generalized moment sufficiency via Newton identities; no claim that the classical set protocol directly handles repeated IDs or unbounded defects.",
+  "assumptions": [
+    "Known finite label universe, exact integer identities, equal population lengths; defect means multiset replacements, not set symmetric difference.",
+    "A separately trusted mechanism establishes the maximum defect count before relying on a bounded guard. Acquisition, validation, internal memory, arithmetic bit growth, and evidence transmission are all charged.",
+    "Exact all-input guard remains the fallback; no probabilistic fingerprint is an exact substitute."
+  ],
+  "limitations": "Abstract and formalization-entry metadata inspected, not proof replay. No experiment, independent SEAL assessment, generalized proof, novelty or cost advantage asserted. Set reconciliation is a motivating analogue, not a directly applicable multiset theorem. No change to frozen SEAL obligations.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+      "path": "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/REPORT.md",
+      "locator": "Direct mathematical counterexample; conditional channel accounting"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2b73e278c0a064b7cfd123c6eca22a6beb7857b7",
+      "path": "ops/exchange/records/L1-seal-exact-streaming-bijection-baseline-20261220.json"
+    },
+    {
+      "url": "https://hdl.handle.net/1813/5803",
+      "locator": "Minsky, Trachtenberg, Zippel, Cornell technical report, 27 Sep 2000; related IEEE publication Sep 2003, DOI 10.1109/TIT.2003.815784"
+    },
+    {
+      "url": "https://isa-afp.org/entries/Set_Reconciliation.html",
+      "locator": "Hofmeier and Karayel, Set Reconciliation, 3 Dec 2025, abstract; bound on symmetric set difference"
+    }
+  ],
+  "counterevidence": "The author's n=7 assignment passes both moments and the conditional local checks despite duplicate destinations. A defect bound cannot be certified by those same insufficient moments. Multisets differ from sets; unrestricted exact guards and direct acquisition may dominate; n=6 preflight failed and n=7 controls were not executed.",
+  "requested_action": "After applicable independent review, consider a bounded-defect guard only if a consumer can independently establish the defect bound at a meaningful cost. State the precise domain and falsifier (a false accept within the bound or a bound-establishment cost that erases any saving); include outside-bound adversarial witnesses, duplicate labels, exact bit costs and explicit fallback/refusal. Research GUARDVALUE may independently use this as a proposed example of precondition acquisition, not as a dependency.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "SEAL reviewed; an actual consumer with a defensible defect bound identified; separate admission and metering repair before any experiment."
+}
