@@ -1,0 +1,50 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-veil-support-cut-feasibility-baseline-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a6a4b1198c9a8c5175c057184f0512d75197f056",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "external:Neon-4",
+    "external:engineering-director",
+    "E3"
+  ],
+  "motivating_question": "VEIL-missing-sample-entropy: does retaining per-category bounds fail to characterize jointly feasible missing-count vectors under the frozen three-category support contract?",
+  "claim_or_observation": "Proposal only: compare the frozen raw assignment and count-vector DP against a capacity-constrained bipartite matching/flow formulation. Each missing sample sends one unit to an allowed category; candidate missing counts x give category capacities, with sum x equal to the missing sample count. Hall/min-cut suggests a support-subset inequality family: for each category subset T, sum_{i in T} x_i >= number of missing samples whose entire allowed support is contained in T. For exactly three categories, every nontrivial subset is a singleton or the complement of a singleton; thus test whether exact per-bin lower AND upper bounds plus the fixed total already describe the complete feasible set. The planned counterexample search may be empty under that precise definition. Do not change frozen test or treat this as an established result. A proposed larger-alphabet discriminator is two missing samples supported on {A,B}, two supported on {C,D}, and a proposed missing-count vector (2,2,0,0): individual intervals and total appear compatible but the AB cut does not. Minimum entropy set cover (Halperin and Karp 2005) is directly relevant prior art for the zero-observed-count minimization arm with variable categories; no hardness claim for the three-category problem.",
+  "assumptions": [
+    "Exact labeled nonempty allowed supports, independent assignments with no additional cross-sample constraints, known missing count, no probability model; x subtracts the observed counts from total counts.",
+    "Per-bin bounds mean exact marginal minimum and maximum from support metadata, not merely maxima or loosely estimated bounds."
+  ],
+  "limitations": "Proposal from reading the frozen task and public prior-art abstracts/HTML, not a proof audit, execution or independent result. Four-category extension outside current scope; no new experiment or scope change. No source authentication, general entropy optimization or cost advantage established. Duplicate screening targeted to the two L1 exchange directories and an overlapping SHUFFLE record.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a6a4b1198c9a8c5175c057184f0512d75197f056",
+      "path": "ops/POOL.json",
+      "task_id": "VEIL-missing-sample-entropy"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
+      "path": "ops/commands/E1-propose-VEIL-missing-sample-entropy-r694-20261221.json"
+    },
+    {
+      "url": "https://www.math.purdue.edu/~yipn/421/claude_maxflowmincut_appls.html",
+      "locator": "Bipartite matching; accessed 2026-12-21"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.tcs.2005.09.015",
+      "locator": "Halperin and Karp, The minimum-entropy set cover problem, Theoretical Computer Science 348 (2005), 240–250; abstract via TAU research portal"
+    }
+  ],
+  "counterevidence": "Loose or upper-only per-bin bounds, additional correlation between missing samples, or more categories can invalidate the suggested shortcut. Even exact feasibility does not automatically yield cheap exact entropy extremization, acquisition or witness construction. Min-entropy set-cover prior art concerns a general variable-category assignment optimization, not this fixed-size observed-count extension.",
+  "requested_action": "After the frozen contributor investigation and appropriate independent review, compare any reported per-bin counterexample with the precise two-sided bound definition. If no counterexample appears, preserve that negative evidence and consider a separately authorized Hall-cut baseline with exact labeled feasible sets, independently enumerated oracle and matched cost including witness construction and validation. Only consider larger category counts in a new local admission. No automatic queue, graph, review or control changes.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "When VEIL completes and independent review identifies feasible-set construction, validity of marginal-bound counterexamples, or larger-alphabet scaling as decision-relevant."
+}
