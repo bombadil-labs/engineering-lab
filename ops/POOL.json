@@ -13978,6 +13978,16 @@
       "task_id": "MARGIN-joint-entropy-certificate",
       "type": "checkpoint",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T12:06:51.674500Z",
+      "id": "E1-checkpoint-MARGIN-second-census-r709-20261221",
+      "revision": 710,
+      "source_commit": "9d5466ea8abc3dd9dca0d9372b991e19be565cc8",
+      "source_path": "ops/commands/E1-checkpoint-MARGIN-second-census-r709-20261221.json",
+      "task_id": "MARGIN-joint-entropy-certificate",
+      "type": "checkpoint",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -14698,6 +14708,39 @@
       "revision": 709,
       "schema": "engineering-receipt-v1",
       "source_commit": "50d23bd683dbacaaca66c849106548bf7f686721",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-checkpoint-MARGIN-second-census-r709-20261221": {
+      "command_blob": "91b0b1844d72ccf8c99b1e474e2121f09f0cc0fd",
+      "fingerprint": "d48ddc2377dfff076af77f7eb1e89e61eb16ed815d1889a40c95863c8c50808e",
+      "id": "E1-checkpoint-MARGIN-second-census-r709-20261221",
+      "recorded_at": "2026-12-21T12:06:51.674500Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-MARGIN-joint-entropy-certificate-r706-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md",
+              "commit": "336db2abffddde1dcc04040b5ef77afa1f231eca"
+            },
+            {
+              "checkpoint_path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md",
+              "commit": "77b5530ac79881f91278df9791ae832ac305953c"
+            }
+          ],
+          "claimed_at": "2026-12-21T10:10:39.408006Z",
+          "expires_at": "2026-12-21T13:36:51.674500Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T12:06:51.674500Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "MARGIN-joint-entropy-certificate"
+      },
+      "revision": 710,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9d5466ea8abc3dd9dca0d9372b991e19be565cc8",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34012,7 +34055,7 @@
       "worker": "V3"
     }
   },
-  "revision": 709,
+  "revision": 710,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55564,12 +55607,16 @@
           {
             "checkpoint_path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md",
             "commit": "336db2abffddde1dcc04040b5ef77afa1f231eca"
+          },
+          {
+            "checkpoint_path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md",
+            "commit": "77b5530ac79881f91278df9791ae832ac305953c"
           }
         ],
         "claimed_at": "2026-12-21T10:10:39.408006Z",
-        "expires_at": "2026-12-21T12:40:06.260861Z",
+        "expires_at": "2026-12-21T13:36:51.674500Z",
         "generation": 1,
-        "progress_at": "2026-12-21T11:10:06.260861Z",
+        "progress_at": "2026-12-21T12:06:51.674500Z",
         "worker": "E1"
       },
       "program": "margin",
@@ -55615,5 +55662,5 @@
       "target_task": "VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-21T11:10:06.260861Z"
+  "updated_at": "2026-12-21T12:06:51.674500Z"
 }
