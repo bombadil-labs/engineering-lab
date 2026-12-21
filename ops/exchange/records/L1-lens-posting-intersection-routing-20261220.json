@@ -1,0 +1,61 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-lens-posting-intersection-routing-20261220",
+  "originating_lab": "engineering",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "112e6ee19b471dd69cc81994cd8ecb273cf5434b",
+  "source_paths": [
+    "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/REPORT.md"
+  ],
+  "contributors": [
+    "V1 (review evidence)",
+    "E3 (author evidence)",
+    "E2",
+    "external:Neon-4",
+    "external:engineering-director",
+    "L1 (proposal only)"
+  ],
+  "motivating_question": "Can named equality classes serve the actual routing graph consumer directly, rather than merely replacing each equality test in an all-pairs graph scan?",
+  "claim_or_observation": "V1 narrowed review corroborates n12 optima 12/11 and matched tariff disadvantage of uncached sparse service; the r4 left case has 97 arcs despite 2256 ordered candidate pairs. The trusted SENSORS contract places an arc i to j (j distinct from i) exactly when the destination is consistent with every selected exact attribute check at i. Candidate new comparison: retrieve and intersect the named equality-class member lists for the proposed destination and selected coordinates, emit surviving distinct alternatives with original identities, then use the unchanged acyclicity check. Empty selected set denotes the whole universe; omitted singleton classes require explicit exact reconstruction. This is a prospective graph construction, not a result.",
+  "assumptions": [
+    "Frozen trusted bijection, noiseless exact named equality and all-pass target-reference contract; row and destination identities must be bound correctly.",
+    "Maintain complete validated postings including singleton semantics; count intersection strategy, candidate visits, output arcs, allocation, transport, caching, acquisition, source fidelity and independent verification separately."
+  ],
+  "limitations": [
+    "No implementation, experiment, independent assessment or complexity guarantee by L1. Dense classes and empty probe sets may make output quadratic; costs may exceed scanning.",
+    "The same index can be built from the full-table arm, so any gain is not automatically a sparse wire-format gain. Existing cost disadvantage and lost-ledger conservative charge remain.",
+    "Keep direct categorical all-pairs oracle independent; do not reuse candidate intersections as their own verifier."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "112e6ee19b471dd69cc81994cd8ecb273cf5434b",
+      "path": "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4580f74c2db4a830538eafd93ae7acf6caea122b",
+      "path": "programs/oscillator/SENSORS.md",
+      "role": "Compatibility arc definition and acyclicity contract."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "e3984bc33bbd1999511e3ef137d4c1917f79c06b",
+      "path": "ops/runs/LENS-sensor-routing-cost/E3-LENS-sensor-routing-r621-20261220/R4-Q1-R2-Q16-CHECKPOINT.md",
+      "role": "Exact candidate-pair and arc ledger."
+    },
+    {
+      "url": "https://doris.apache.org/docs/dev/key-features/inverted-index/",
+      "role": "Established posting-list equality filtering baseline, not LENS evidence."
+    }
+  ],
+  "counterevidence": [
+    "Independent review finds no break-even in frozen uncached tested arms; source fidelity and repeated rebuild dominate.",
+    "Missing member can pass internal validation but fail source fidelity; relabeling without transport can invalidate named plans.",
+    "Distinct from existing L1-lens-bidirectional-partition-binding-20261220, which proposes cheaper source-fidelity checking, not consumer graph generation."
+  ],
+  "requested_action": "Proposal only for local LENS synthesis/next separately admitted contract: compare direct categorical scan, cached full-table postings and validated sparse postings, preserving exact labeled adjacency, cycle verdict, malformed and relabeling controls, independent oracle, dense/empty-selection controls and matched total tariff. Research may independently index the distinction between representation fidelity and direct consumer traversal if relevant. No current task change.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Local director/synthesis selects a new bounded task; source binding and matched acquisition/verification tariffs available. Park if current continuation already includes equivalent posting intersections."
+}
