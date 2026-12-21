@@ -14078,6 +14078,16 @@
       "task_id": "synthesis:review:QUILT-independent-audit-transform",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T16:52:11.702329Z",
+      "id": "V3-SEAL-36b365c3-complete",
+      "revision": 720,
+      "source_commit": "fdfa4e63fe9fee6a0601d50105fe9a9eb3348535",
+      "source_path": "ops/commands/V3-SEAL-36b365c3-complete.json",
+      "task_id": "review:SEAL-bijection-promise-cost",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -33878,6 +33888,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SEAL-36b365c3-complete": {
+      "command_blob": "9036976100a1fdf83dc80db576a32eb630a37e41",
+      "fingerprint": "7da32074e5d734a9efc2b068d9d6eb5737d43682e4bc2ee7dca27fa6d1cc9a10",
+      "id": "V3-SEAL-36b365c3-complete",
+      "recorded_at": "2026-12-21T16:52:11.702329Z",
+      "response": {
+        "result_commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
+        "status": "completed",
+        "task_id": "review:SEAL-bijection-promise-cost"
+      },
+      "revision": 720,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fdfa4e63fe9fee6a0601d50105fe9a9eb3348535",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SEAM-a079016d-checkpoint": {
       "command_blob": "269d257b6f1730014a20d4c46237e9f1eae53b72",
       "fingerprint": "9404da0a6ac3b59b87a73e1673dec485e82fa9fd92ffa26115b250d1a2e221b7",
@@ -34348,7 +34374,7 @@
       "worker": "V3"
     }
   },
-  "revision": 719,
+  "revision": 720,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55553,9 +55579,26 @@
           "progress_at": "2026-12-21T09:19:40.377910Z",
           "recovered_by": "V1",
           "worker": "V1"
+        },
+        {
+          "attempt_id": "V3-SEAL-36b365c3",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RECONSTRUCTION.md",
+              "commit": "0bb04109fd82b413027dfe018136ce543e550b7f"
+            }
+          ],
+          "claimed_at": "2026-12-21T15:44:59.760233Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T16:52:11.702329Z",
+          "expires_at": "2026-12-21T17:16:23.361681Z",
+          "generation": 3,
+          "progress_at": "2026-12-21T15:46:23.361681Z",
+          "worker": "V3"
         }
       ],
       "category": "exploration",
+      "completed_at": "2026-12-21T16:52:11.702329Z",
       "contributors": [
         "E2",
         "E3",
@@ -55567,20 +55610,7 @@
       "generation": 3,
       "id": "review:SEAL-bijection-promise-cost",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-SEAL-36b365c3",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RECONSTRUCTION.md",
-            "commit": "0bb04109fd82b413027dfe018136ce543e550b7f"
-          }
-        ],
-        "claimed_at": "2026-12-21T15:44:59.760233Z",
-        "expires_at": "2026-12-21T17:16:23.361681Z",
-        "generation": 3,
-        "progress_at": "2026-12-21T15:46:23.361681Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "seal",
       "recovery": [
         {
@@ -55591,9 +55621,31 @@
           "paths": []
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T16:52:11.702329Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "The seven-ID enumeration covers one mask tuple. Six-ID preflight stopped before the scan and returned no numeric ledger. No general optimum, sweep feasibility, relabeling robustness, transport timing or measured cost follows.",
+        "outcome": "Scoped four-ID optimum and fixed seven-ID counterexample upheld.",
+        "report_path": "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/REPORT.md",
+        "result_path": "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RESULT.json",
+        "retry_condition": "",
+        "summary": "Four IDs require eight row comparisons alone or four with an independently trusted permutation. At seven IDs the submitted mask has 112 row-compatible assignments, one permutation, and four assignments matching both target moments.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
@@ -56148,7 +56200,38 @@
         "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RESULT.json"
       ],
       "target_task": "review:QUILT-independent-audit-transform"
+    },
+    {
+      "ambition": "Expose and price the observation contract needed to turn a permutation certificate into an end-to-end assignment audit when the bijection itself is not trusted.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T16:52:11.702329Z",
+      "generation": 0,
+      "id": "synthesis:review:SEAL-bijection-promise-cost",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "seal",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
+      "target_paths": [
+        "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/REPORT.md",
+        "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RESULT.json"
+      ],
+      "target_task": "review:SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T16:08:45.340754Z"
+  "updated_at": "2026-12-21T16:52:11.702329Z"
 }
