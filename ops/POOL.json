@@ -13898,6 +13898,16 @@
       "task_id": "VEIL-missing-sample-entropy",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T08:31:15.232536Z",
+      "id": "E2-complete-FUSE-synthesis-r701-20261221",
+      "revision": 702,
+      "source_commit": "a3155e2b928e6a7688e41bee35b6c0ed6325a0d6",
+      "source_path": "ops/commands/E2-complete-FUSE-synthesis-r701-20261221.json",
+      "task_id": "synthesis:review:FUSE-destructive-observation",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -24648,6 +24658,22 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-complete-FUSE-synthesis-r701-20261221": {
+      "command_blob": "b2b3e7b3f8cdc3f0ef789868651f237335ba91b8",
+      "fingerprint": "fadad46d33bfb638a7e47be6f6a40e9745515d497716305ae2ece6c10bfdf1b7",
+      "id": "E2-complete-FUSE-synthesis-r701-20261221",
+      "recorded_at": "2026-12-21T08:31:15.232536Z",
+      "response": {
+        "result_commit": "ab7fc207ee010c77c11dced3f080742e5c681dc3",
+        "status": "completed",
+        "task_id": "synthesis:review:FUSE-destructive-observation"
+      },
+      "revision": 702,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a3155e2b928e6a7688e41bee35b6c0ed6325a0d6",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-complete-GLASS-certificate-r601-20261219": {
       "command_blob": "5722e9d15a441fc697dfb692bdaa64d4dc8acd21",
       "fingerprint": "685abd34db7a16a6d1a98fa5d4e42fc0fe2915e978147bcf04cacaee5291a0ca",
@@ -33740,7 +33766,7 @@
       "worker": "V3"
     }
   },
-  "revision": 701,
+  "revision": 702,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55164,8 +55190,20 @@
     },
     {
       "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-FUSE-synthesis-r699-20261221",
+          "claimed_at": "2026-12-21T07:30:18.265730Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T08:31:15.232536Z",
+          "expires_at": "2026-12-21T09:00:18.265730Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T07:30:18.265730Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-21T08:31:15.232536Z",
       "contributors": [
         "E1",
         "E2",
@@ -55180,19 +55218,36 @@
       "generation": 1,
       "id": "synthesis:review:FUSE-destructive-observation",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E2-FUSE-synthesis-r699-20261221",
-        "claimed_at": "2026-12-21T07:30:18.265730Z",
-        "expires_at": "2026-12-21T09:00:18.265730Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T07:30:18.265730Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "fuse",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T08:31:15.232536Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "ab7fc207ee010c77c11dced3f080742e5c681dc3",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "park",
+        "decision_changed": "Narrowed independent review supports both directions of intervention effect, but a larger frozen adaptive/fixed comparison lacks standing independent review coverage; do not promote a general claim or authorize another sweep.",
+        "limitations": "Synthesis only; 20 orientations, four exact noiseless states, known deterministic read-before-transition actions. No full 1128-interface sweep, general adaptive equivalence, independently re-instrumented cost, physical timing, measured heap or real observer cost advantage.",
+        "outcome": "reviewed-narrowed-finite-distinguishability-parked-independent-coverage",
+        "report_path": "ops/runs/synthesis:review:FUSE-destructive-observation/E2-FUSE-synthesis-r699-20261221/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:FUSE-destructive-observation/E2-FUSE-synthesis-r699-20261221/RESULT.json",
+        "retry_condition": "Director-authorized genuine independent claim coverage with contributor, legacy alias and exposure screening, or exact trusted claim-specific adjudication for a new immutable target; separate bounded admission with explicit costs and frozen controls. Retain all prior contributors and charges. Do not relabel the continuation as exploration.",
+        "summary": "V1 narrowed review independently matches 40 actual/identity worlds through depth 4, 44 fixed and 44 adaptive traces and collision lists. Destructive loss and dynamics-enabled distinguishability both supported; no adaptive gap in the frozen sample. Park continuation for independent coverage.",
+        "worker": "E2"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "233fa0420f6fe21db470a44b6140c112a4618011",
@@ -55203,5 +55258,5 @@
       "target_task": "review:FUSE-destructive-observation"
     }
   ],
-  "updated_at": "2026-12-21T07:47:56.556733Z"
+  "updated_at": "2026-12-21T08:31:15.232536Z"
 }
