@@ -1,0 +1,40 @@
+{
+  "task_id": "SHUFFLE-order-ambiguity",
+  "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "d66cab8fb18d3cf741076c3091a3f4ce784cfec5",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "981 prefix annotation cases and 32 selected paired/triple cases agree on exact labeled sets and entropy extrema; eight final controls pass. Boundary acquisition can narrow uncertainty and reduce service computation, but neither universally resolves entropy nor guarantees a transmission or total-cost win.",
+  "limitations": "Resource-bounded finite prefix, not full larger paired/triple exhaustive coverage. Known block framing, modeled acquisition and payload, pooled audit/validation, no hardware or bit-complexity claims, limited invalid metadata controls, no independent review.",
+  "outcome": "resource-bound-partial-comparison",
+  "evidence_class": "Finite author computation with exact integer comparisons and raw enumeration, replayable; not independent review.",
+  "commands_executed": [
+    "Prior available JS runtime replay() in prefix.cjs after persistent prefix reservation, accepted checkpoint r683.",
+    "Current available JS runtime replay() in closeout.cjs after persistent final reservation and byte verification; exact receipt and ownership checks."
+  ],
+  "replay_paths": [
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/prefix.cjs",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-EVIDENCE.json",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-RESERVATION.json",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/closeout.cjs",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/CLOSEOUT-RESERVATION.json",
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/CLOSEOUT-EVIDENCE.json"
+  ],
+  "resource_cost": "158335 observed named operations, 500000 conservatively reserved of 500000; no budget remains. <16 MiB conservative logical envelope, not measured heap.",
+  "counterevidence": [
+    "Full endpoints can retain ambiguity: 0101 vs 0011, H 0 vs 2/3.",
+    "First endpoints for 0101|001 shrink matrix set 9 to 4 but leave entropy width 1 bit; full endpoints retain width about 0.459 bits.",
+    "Full endpoint metadata costs 78 modeled bits vs raw 51 and service 1125 vs 169 on the selected sources; histogram alone costs 42 bits but is exact only for 1/8 workloads.",
+    "Audit/validation costs pooled; unexecuted full paired/triple sweep cannot support a universal claim."
+  ],
+  "changed_belief": "Acquiring a boundary may reduce uncertainty and exact-construction cost, but the value is representation- and location-dependent; fewer compatible matrices need not narrow entropy and added metadata can exceed the original ordered payload.",
+  "stopped_cursor": "All one-block n=0..6 and paired lengths <=1 annotation cases, then eight selected paired/triple sources and eight controls; full remaining paired/triple exhaustive sweep not run, budget exhausted. New admission needed for broader coverage and per-arm audit/explicit wire framing."
+}
