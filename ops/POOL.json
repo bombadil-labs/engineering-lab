@@ -14018,6 +14018,16 @@
       "task_id": "review:QUILT-independent-audit-transform",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T14:09:59.454718Z",
+      "id": "V1-recover-SEAL-r713-retry-462d8887",
+      "revision": 714,
+      "source_commit": "a08ebd78cb736006b27dd694768fd8f1a0d502b0",
+      "source_path": "ops/commands/V1-recover-SEAL-r713-retry-462d8887.json",
+      "task_id": "review:SEAL-bijection-promise-cost",
+      "type": "recover",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -31202,6 +31212,22 @@
       "status": "rejected",
       "worker": "V1"
     },
+    "V1-recover-SEAL-r713-retry-462d8887": {
+      "command_blob": "508d89ac544701db5557446221532d84971fbd53",
+      "fingerprint": "ece1a7ab1fb3260f20e168721186f8df60207e1082ad3c45bfaa28cd510a8f78",
+      "id": "V1-recover-SEAL-r713-retry-462d8887",
+      "recorded_at": "2026-12-21T14:09:59.454718Z",
+      "response": {
+        "saved_paths": 0,
+        "status": "ready",
+        "task_id": "review:SEAL-bijection-promise-cost"
+      },
+      "revision": 714,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a08ebd78cb736006b27dd694768fd8f1a0d502b0",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V2-checkpoint-ANVIL-incidence-r240-20261215": {
       "command_blob": "117ba70445abd07494b08d63fec4c16d79729bde",
       "fingerprint": "6c5c6209e96ee244f2dfeb9cfbf627fdd23f835bdcbed78d103b9319586fc39a",
@@ -34165,7 +34191,7 @@
       "worker": "V3"
     }
   },
-  "revision": 713,
+  "revision": 714,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55330,31 +55356,45 @@
     },
     {
       "ambition": "Expose and price the observation contract needed to turn a permutation certificate into an end-to-end assignment audit when the bijection itself is not trusted.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-SEAL-r703-921e0367",
+          "claimed_at": "2026-12-21T09:19:40.377910Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-21T14:09:59.454718Z",
+          "expires_at": "2026-12-21T10:49:40.377910Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T09:19:40.377910Z",
+          "recovered_by": "V1",
+          "worker": "V1"
+        }
+      ],
       "category": "exploration",
       "contributors": [
         "E2",
         "E3",
+        "V1",
         "external:Neon-4",
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T01:27:15.481891Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:SEAL-bijection-promise-cost",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-SEAL-r703-921e0367",
-        "claimed_at": "2026-12-21T09:19:40.377910Z",
-        "expires_at": "2026-12-21T10:49:40.377910Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T09:19:40.377910Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "seal",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V1-SEAL-r703-921e0367",
+          "final_result": false,
+          "head": "a08ebd78cb736006b27dd694768fd8f1a0d502b0",
+          "lane": "ops/commands-v1",
+          "paths": []
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
@@ -55842,5 +55882,5 @@
       "target_task": "MARGIN-joint-entropy-certificate"
     }
   ],
-  "updated_at": "2026-12-21T13:48:45.034628Z"
+  "updated_at": "2026-12-21T14:09:59.454718Z"
 }
