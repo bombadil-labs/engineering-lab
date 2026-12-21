@@ -13738,6 +13738,16 @@
       "task_id": "synthesis:review:TESSERA-ordered-block-entropy",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T03:05:55.715562Z",
+      "id": "E1-complete-SHUFFLE-order-ambiguity-r685-20261221",
+      "revision": 686,
+      "source_commit": "361c99a53157e9907b7336005aa9c62de482336a",
+      "source_path": "ops/commands/E1-complete-SHUFFLE-order-ambiguity-r685-20261221.json",
+      "task_id": "SHUFFLE-order-ambiguity",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20333,6 +20343,22 @@
       "revision": 188,
       "schema": "engineering-receipt-v1",
       "source_commit": "173a3792002cdea26236e85f7c78646b8e256b21",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SHUFFLE-order-ambiguity-r685-20261221": {
+      "command_blob": "972dd5c779a27526cfa29594c2bd4fbd76b62bec",
+      "fingerprint": "b6a8bc769ce651edbf15155a54157a8acdcd79ff6fa0e0c998f122e59818da41",
+      "id": "E1-complete-SHUFFLE-order-ambiguity-r685-20261221",
+      "recorded_at": "2026-12-21T03:05:55.715562Z",
+      "response": {
+        "result_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+        "status": "completed",
+        "task_id": "SHUFFLE-order-ambiguity"
+      },
+      "revision": 686,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "361c99a53157e9907b7336005aa9c62de482336a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -33221,7 +33247,7 @@
       "worker": "V3"
     }
   },
-  "revision": 685,
+  "revision": 686,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54164,8 +54190,26 @@
     },
     {
       "ambition": "Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-CHECKPOINT.md",
+              "commit": "b957fb284238e056c5c6bc549208d68394e06f75"
+            }
+          ],
+          "claimed_at": "2026-12-21T01:09:51.823311Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T03:05:55.715562Z",
+          "expires_at": "2026-12-21T03:41:36.773782Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T02:11:36.773782Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T03:05:55.715562Z",
       "contributors": [
         "E1",
         "E2",
@@ -54178,26 +54222,34 @@
       "generation": 1,
       "id": "SHUFFLE-order-ambiguity",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/PREFIX-CHECKPOINT.md",
-            "commit": "b957fb284238e056c5c6bc549208d68394e06f75"
-          }
-        ],
-        "claimed_at": "2026-12-21T01:09:51.823311Z",
-        "expires_at": "2026-12-21T03:41:36.773782Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T02:11:36.773782Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "shuffle",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T03:05:55.715562Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Resource-bounded finite prefix, not full larger paired/triple exhaustive coverage. Known block framing, modeled acquisition and payload, pooled audit/validation, no hardware or bit-complexity claims, limited invalid metadata controls, no independent review.",
+        "outcome": "resource-bound-partial-comparison",
+        "report_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/REPORT.md",
+        "result_path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/RESULT.json",
+        "retry_condition": "",
+        "summary": "981 prefix annotation cases and 32 selected paired/triple cases agree on exact labeled sets and entropy extrema; eight final controls pass. Boundary acquisition can narrow uncertainty and reduce service computation, but neither universally resolves entropy nor guarantees a transmission or total-cost win.",
+        "worker": "E1"
+      },
       "scope": "Conceptual motivation: TESSERA-ordered-block-entropy proposal metadata at engineering-lab coordination 785311b733cb6e78d417741738f554aa4c5bb238, and main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md. Retain source attribution; do not adopt TESSERA implementation, pending review or claim. Distinct consumer: block order is known but internal symbol order was never recorded by the telemetry producer. Inputs are ordered tuples of binary block histograms (length, number of ones), optional separately acquired first/last symbols of each nonempty block. Target is the set of feasible labeled lag-one pair-count matrices and exact extrema of H(X_next|X_current), uniform over all adjacent positions. No distribution over compatible words, no point estimate for ambiguous cells, no raw sidecar or free endpoints. For a matrix C with N>0 pairs and row totals r, compare entropy by exact rational products R=product(r^r)/product(c^c), ignoring zero factors, H=log2(R)/N; all candidates for a given input have identical N. N=0 is undefined, infeasible metadata rejected separately. Freeze all one-block histograms for length 0..6; ordered pairs of histograms with each length 0..4; ordered triples with each length 0..2, and all feasible and infeasible endpoint annotations for those cases. A reference enumerates raw binary words compatible with input, directly counts adjacent pairs of concatenated words. B enumerates feasible count matrices by a DP over consumed zeros/ones, last bit, first bit and pair-count tuple within each block, then composes sets with exact boundary contributions and skips empty blocks. C same algorithm with observed endpoint restrictions and explicit acquisition costs; D raw ordered acquisition and direct scan as separately priced alternative where producer can still record raw observations. Compare exact sets and rational extrema, not floating equality; preserve first same-histogram different-entropy witness, first endpoint narrowing witness and first ambiguity surviving all endpoints. Verify endpoint restriction never enlarges feasible set, and each extremum has a replayable compatible raw witness. Test empty/singleton blocks, invalid histogram, contradictory endpoints, reversed block order, boundary crossing, same counts/different order, and unsupported lag refusal. Separate uncertainty due to missing observations from estimator error. Report matched costs for metadata acquisition/transmission, construction, query, audit and conservative logical storage; endpoint acquisition is available only prospectively at source, never inferred for an old erased batch. No universal ranking, physical timing or probabilistic confidence claim.",
       "selection_reason": "Dispatch 2ec3f4861ee80abed7c850e46ca5779ad801fc97, main 4580f74c2db4a830538eafd93ae7acf6caea122b, coordination 785311b733cb6e78d417741738f554aa4c5bb238 r677. E3 prior receipt matched exact blob; no E3 owner, ready engineer task or unresolved command; one of two investigation slots occupied. Last 20 distinct first investigation claims: 7 continuation, 9 exploration, 4 obstacle; directed underrepresented but unavailable, obstacle less overrepresented than exploration. P2 obstacle, high entropy and observation interest. Distinct consumer of deliberately unordered telemetry rather than TESSERA known ordered append or QUILT projection cache. No reopening or inherited solver; preserve conceptual source credit and pending reviews. V1/V3 preliminary contributor screen only; actual eligibility must be independently established.",
-      "status": "running",
+      "status": "completed",
       "stop": "Maximum 500,000 cumulative named operations and 16 MiB conservative logical storage envelope. Precharge complete small batches including oracle, validation and failed operations; persist cursor and conservative reservation before executing, charge full reservation and stop if ledger lost. Stop on first unexplained mismatch, unverifiable next batch, cap or completion. No paid compute, deployment, scope extension or retroactive acquisition claim. Proposal acceptance is not execution admission.",
       "success": "On a metered matched finite prefix, exact DP and independently enumerated raw oracle agree on all feasible matrices and extrema, with replayable ambiguity and endpoint controls or honest absence. Establish whether boundary information changes the feasible entropy range and compare its charged acquisition and computation costs against raw ordered recording. A counterexample or precise resource obstruction is a useful negative result.",
       "target_commit": "d66cab8fb18d3cf741076c3091a3f4ce784cfec5",
@@ -54330,7 +54382,38 @@
         "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/REPORT.md",
         "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/RESULT.json"
       ]
+    },
+    {
+      "ambition": "Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T03:05:55.715562Z",
+      "generation": 0,
+      "id": "review:SHUFFLE-order-ambiguity",
+      "kind": "review",
+      "owner": null,
+      "program": "shuffle",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+      "target_paths": [
+        "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/REPORT.md",
+        "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/RESULT.json"
+      ],
+      "target_task": "SHUFFLE-order-ambiguity"
     }
   ],
-  "updated_at": "2026-12-21T02:42:13.506621Z"
+  "updated_at": "2026-12-21T03:05:55.715562Z"
 }
