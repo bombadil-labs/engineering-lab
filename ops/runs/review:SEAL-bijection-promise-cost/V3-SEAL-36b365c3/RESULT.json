@@ -1,0 +1,44 @@
+{
+  "task_id": "review:SEAL-bijection-promise-cost",
+  "attempt_id": "V3-SEAL-36b365c3",
+  "worker": "V3",
+  "generation": 3,
+  "target_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+  "reviewed_target_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+  "contributors": [
+    "E2",
+    "E3",
+    "V1",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Four IDs require eight row comparisons alone or four with an independently trusted permutation. At seven IDs the submitted mask has 112 row-compatible assignments, one permutation, and four assignments matching both target moments.",
+  "limitations": "The seven-ID enumeration covers one mask tuple. Six-ID preflight stopped before the scan and returned no numeric ledger. No general optimum, sweep feasibility, relabeling robustness, transport timing or measured cost follows.",
+  "outcome": "Scoped four-ID optimum and fixed seven-ID counterexample upheld.",
+  "evidence_class": "Independent exhaustive four-ID reconstruction; targeted post-disclosure seven-ID replay; conditional accounting.",
+  "commands_executed": [
+    "Prior accepted Python four-ID reconstruction",
+    "JavaScript audit4 on all 12 returned tuples and audit7 for the specified seven-ID mask"
+  ],
+  "replay_paths": [
+    "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RECONSTRUCTION.md",
+    "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/REPORT.md",
+    "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/checkpoint.json"
+  ],
+  "resource_cost": "This wake tested 12 × 256 four-ID assignments and 112 compatible seven-ID assignments. No six-ID sweep or paid compute.",
+  "counterevidence": [
+    "First sum fails for 10/12 tied optima.",
+    "Three non-permutations pass the seven-ID mask and both sums.",
+    "Six-ID stopped preflight supplies no optimum."
+  ],
+  "changed_belief": "The first sum can succeed or fail depending on which tied optimum is returned. Even both exact sums cannot replace the permutation promise for the specified seven-ID mask.",
+  "next_test": "Only a separately admitted six-ID test with durable counters before its guard could establish a six-ID result.",
+  "source_pins": [
+    "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+    "0bb04109fd82b413027dfe018136ce543e550b7f",
+    "5d1886191bd2621b5bf1900f7c383d107853d70f"
+  ]
+}
