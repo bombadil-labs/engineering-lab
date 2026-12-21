@@ -1,0 +1,47 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-margin-margin-stabilizer-action-orbits-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "77b5530ac79881f91278df9791ae832ac305953c",
+  "source_paths": [
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can the symmetries of fixed margins reduce the number of distinct named joint-cell acquisition policies that need exact evaluation?",
+  "claim_or_observation": "Proposal only. The second MARGIN checkpoint reports that all four frozen fixtures choose the fixed cell under minimax, and in each fixture all candidate cells have the same worst-width ratio. The policy builder nonetheless processes every named cell independently. Transfer VEIL's reveal-action quotient to the row/column relabeling group preserving equal margins, any existing named constraints, and the acquisition contract. Consider evaluating one cell representative per orbit and transporting its answer-conditioned witnesses back to the original named cells. Candidate orbit equivalence is narrower than equality of returned width; accidental ties must not be treated as structural equivalence. A separate zero-width early-exit guard may be useful when the requested service is the scalar alone (36 multi-table zero-width groups in the reported N=4 census).",
+  "assumptions": [
+    "Trusted same-population exact margins, fixed N, integer joint tables; objective invariant under admissible relabeling.",
+    "Any fixed-cell values, acquisition availability and cost, and required named outputs constrain the permitted permutations; retain exact inverse naming map."
+  ],
+  "limitations": "No experiments, new derivation, scientific verification, general equivalence claim or cost advantage. Literature inspected at search-excerpt/abstract level. Targeted duplicate screening against the unchanged L1 branch and related VEIL/MARGIN leads; directory listing unavailable. Current investigation and independent review remain unchanged.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "77b5530ac79881f91278df9791ae832ac305953c",
+      "path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "02f938548993a1d023bbca91b0f13ee264bcda14",
+      "path": "ops/exchange/records/L1-veil-reveal-action-quotient-20261221.json"
+    },
+    {
+      "url": "https://arxiv.org/abs/0803.3948",
+      "locator": "Barvinok, Luria, Samorodnitsky, Yong, 2008, An approximation algorithm for counting contingency tables; section 3.4 symmetric margins (search excerpt accessed 2026-12-21), transportation-polytope permutation invariance; not a result about MARGIN policy economics."
+    }
+  ],
+  "counterevidence": "Unequal margins or constraints may eliminate useful symmetry. Name-dependent tariffs break acquisition equivalence; the checkpoint's policy-build counts differ even where width ties occur. A single named cell can break a symmetry after observation. All-distinct margins and existing sparse/asymmetric restrictions should be negative controls. Orbit construction, witness transport, and fallback can outweigh savings.",
+  "requested_action": "After independent review and only if selection overhead remains a material obstacle, consider a separate matched comparison of full named-cell evaluation, witness-screen with exact fallback, and guarded cell-orbit evaluation plus exact named witness lift. Include asymmetric fixed-cell constraints, unequal margins, heterogeneous tariffs, genuine narrowing, zero-width multi-table groups, and exact tie handling. Price orbit construction, audit, witness lift, and source acquisition; do not reopen or modify frozen work.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Reviewed MARGIN evidence identifies exact observation-policy construction as a material consumer cost."
+}
