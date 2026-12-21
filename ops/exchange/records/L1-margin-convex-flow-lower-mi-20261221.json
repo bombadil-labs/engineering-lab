@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-margin-convex-flow-lower-mi-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "336db2abffddde1dcc04040b5ef77afa1f231eca",
+  "source_paths": [
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can the lower mutual-information endpoint be constructed and certified separately, including fixed-cell observations, without enumerating all feasible labeled tables?",
+  "claim_or_observation": "Proposal only. MARGIN's first census compares exact integer products over complete compatible table sets; the 3x3 N=4..5 and conditioned controls remain unexecuted. Transfer the earlier VEIL convex-flow lead to the opposite-named endpoint: with fixed row and column sums, minimizing MI is equivalent to minimizing the separable sum c log c over nonnegative integer cell flows. Acquired exact cell counts can be represented as equal lower/upper arc bounds. Consider discrete convex-cost transportation with an independently checkable feasible witness and residual optimality certificate, and an exact product-distribution integrality/constraint guard for the zero-MI special case. This complements the previous maximum-MI minimum-entropy-coupling lead; it does not solve that endpoint or replace the frozen census.",
+  "assumptions": [
+    "Same population, trusted exact margins and acquired cells, fixed total, integer capacities.",
+    "Exact objective-order comparison and certificate arithmetic must be priced, including any logarithmic marginal-cost comparisons; no floating-point equality assumption."
+  ],
+  "limitations": "No experiments, proof audit, independent scientific verification or cost advantage. Classical network optimization is prior art; applicability and arithmetic costs for the specific frozen consumer remain to be assessed. Targeted duplicate screening: branch unchanged from preceding MARGIN record, prior VEIL and MARGIN leads read; older directory not exhaustively screened.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "336db2abffddde1dcc04040b5ef77afa1f231eca",
+      "path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a2f16d63cfbd2e7f625f0447eb7fa437343b5a16",
+      "path": "ops/exchange/records/L1-veil-convex-flow-upper-entropy-baseline-20261221.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d338affdab93af8908847f9359947bbdb880e5c7",
+      "path": "ops/exchange/records/L1-margin-minimum-entropy-coupling-20261221.json"
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/1.9780898718508.ch9",
+      "locator": "Discrete Convex Analysis, chapter 9 Network Flows, search excerpt accessed 2026-12-21; general optimization precedent."
+    }
+  ],
+  "counterevidence": "Small exact census cases may favor direct enumeration. Unit-capacity expansion may scale with N rather than encoded input length. Continuous independence may not be integer feasible or satisfy acquired cells. Lower-endpoint construction alone does not certify the entire range or the minimax policy; source authentication remains separate.",
+  "requested_action": "After independent review and only if lower-endpoint construction materially limits a concrete consumer, consider a separate comparison of the existing exact oracle, discrete convex transportation, and zero-MI guarded shortcut. Include integral/nonintegral independence, fixed cells compatible and incompatible with independence, infeasibility, exact ties, large count widths and full witness/certificate cost. Keep current investigation unchanged.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Reviewed MARGIN evidence identifies lower-endpoint cost or conditioned queries as a material obstacle."
+}
