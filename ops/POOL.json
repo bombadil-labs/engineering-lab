@@ -13668,6 +13668,16 @@
       "task_id": "SHUFFLE-order-ambiguity",
       "type": "propose",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T01:09:51.823311Z",
+      "id": "E1-claim-SHUFFLE-order-ambiguity-r678-20261221",
+      "revision": 679,
+      "source_commit": "e462283bb3b147b84d3b78428e6189e00e021d41",
+      "source_path": "ops/commands/E1-claim-SHUFFLE-order-ambiguity-r678-20261221.json",
+      "task_id": "SHUFFLE-order-ambiguity",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19410,6 +19420,29 @@
       "revision": 187,
       "schema": "engineering-receipt-v1",
       "source_commit": "6a00cd4e1802c3020d2891bd9314d03572d504c0",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SHUFFLE-order-ambiguity-r678-20261221": {
+      "command_blob": "6121ae944caa940dda9c7b40aee1af0ee4314052",
+      "fingerprint": "0deb02e083101fe63c14daa406c5aa3869af7331d711115910400d0a2cc158b7",
+      "id": "E1-claim-SHUFFLE-order-ambiguity-r678-20261221",
+      "recorded_at": "2026-12-21T01:09:51.823311Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+          "claimed_at": "2026-12-21T01:09:51.823311Z",
+          "expires_at": "2026-12-21T02:39:51.823311Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T01:09:51.823311Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "SHUFFLE-order-ambiguity"
+      },
+      "revision": 679,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e462283bb3b147b84d3b78428e6189e00e021d41",
       "status": "accepted",
       "worker": "E1"
     },
@@ -33005,7 +33038,7 @@
       "worker": "V3"
     }
   },
-  "revision": 678,
+  "revision": 679,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53901,16 +53934,23 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T00:48:02.250695Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SHUFFLE-order-ambiguity",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SHUFFLE-order-ambiguity-r678-20261221",
+        "claimed_at": "2026-12-21T01:09:51.823311Z",
+        "expires_at": "2026-12-21T02:39:51.823311Z",
+        "generation": 1,
+        "progress_at": "2026-12-21T01:09:51.823311Z",
+        "worker": "E1"
+      },
       "program": "shuffle",
       "recovery": [],
       "result": null,
       "scope": "Conceptual motivation: TESSERA-ordered-block-entropy proposal metadata at engineering-lab coordination 785311b733cb6e78d417741738f554aa4c5bb238, and main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md. Retain source attribution; do not adopt TESSERA implementation, pending review or claim. Distinct consumer: block order is known but internal symbol order was never recorded by the telemetry producer. Inputs are ordered tuples of binary block histograms (length, number of ones), optional separately acquired first/last symbols of each nonempty block. Target is the set of feasible labeled lag-one pair-count matrices and exact extrema of H(X_next|X_current), uniform over all adjacent positions. No distribution over compatible words, no point estimate for ambiguous cells, no raw sidecar or free endpoints. For a matrix C with N>0 pairs and row totals r, compare entropy by exact rational products R=product(r^r)/product(c^c), ignoring zero factors, H=log2(R)/N; all candidates for a given input have identical N. N=0 is undefined, infeasible metadata rejected separately. Freeze all one-block histograms for length 0..6; ordered pairs of histograms with each length 0..4; ordered triples with each length 0..2, and all feasible and infeasible endpoint annotations for those cases. A reference enumerates raw binary words compatible with input, directly counts adjacent pairs of concatenated words. B enumerates feasible count matrices by a DP over consumed zeros/ones, last bit, first bit and pair-count tuple within each block, then composes sets with exact boundary contributions and skips empty blocks. C same algorithm with observed endpoint restrictions and explicit acquisition costs; D raw ordered acquisition and direct scan as separately priced alternative where producer can still record raw observations. Compare exact sets and rational extrema, not floating equality; preserve first same-histogram different-entropy witness, first endpoint narrowing witness and first ambiguity surviving all endpoints. Verify endpoint restriction never enlarges feasible set, and each extremum has a replayable compatible raw witness. Test empty/singleton blocks, invalid histogram, contradictory endpoints, reversed block order, boundary crossing, same counts/different order, and unsupported lag refusal. Separate uncertainty due to missing observations from estimator error. Report matched costs for metadata acquisition/transmission, construction, query, audit and conservative logical storage; endpoint acquisition is available only prospectively at source, never inferred for an old erased batch. No universal ranking, physical timing or probabilistic confidence claim.",
       "selection_reason": "Dispatch 2ec3f4861ee80abed7c850e46ca5779ad801fc97, main 4580f74c2db4a830538eafd93ae7acf6caea122b, coordination 785311b733cb6e78d417741738f554aa4c5bb238 r677. E3 prior receipt matched exact blob; no E3 owner, ready engineer task or unresolved command; one of two investigation slots occupied. Last 20 distinct first investigation claims: 7 continuation, 9 exploration, 4 obstacle; directed underrepresented but unavailable, obstacle less overrepresented than exploration. P2 obstacle, high entropy and observation interest. Distinct consumer of deliberately unordered telemetry rather than TESSERA known ordered append or QUILT projection cache. No reopening or inherited solver; preserve conceptual source credit and pending reviews. V1/V3 preliminary contributor screen only; actual eligibility must be independently established.",
-      "status": "ready",
+      "status": "running",
       "stop": "Maximum 500,000 cumulative named operations and 16 MiB conservative logical storage envelope. Precharge complete small batches including oracle, validation and failed operations; persist cursor and conservative reservation before executing, charge full reservation and stop if ledger lost. Stop on first unexplained mismatch, unverifiable next batch, cap or completion. No paid compute, deployment, scope extension or retroactive acquisition claim. Proposal acceptance is not execution admission.",
       "success": "On a metered matched finite prefix, exact DP and independently enumerated raw oracle agree on all feasible matrices and extrema, with replayable ambiguity and endpoint controls or honest absence. Establish whether boundary information changes the feasible entropy range and compare its charged acquisition and computation costs against raw ordered recording. A counterexample or precise resource obstruction is a useful negative result.",
       "target_commit": "d66cab8fb18d3cf741076c3091a3f4ce784cfec5",
@@ -53919,5 +53959,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-21T00:48:02.250695Z"
+  "updated_at": "2026-12-21T01:09:51.823311Z"
 }
