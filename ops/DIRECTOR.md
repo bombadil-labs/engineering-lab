@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T09:19:47.089424Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 704
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ebb4c21d66d4b5a7a5f0f30c87fdf2f5f3cb93e8/ops/POOL.json)
+Observed: 2026-12-21T09:23:09.246393Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 705
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/153554cc05ad235f5b8ac06c827752b904ec8c1e/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -15,6 +15,7 @@ Observed: 2026-12-21T09:19:47.089424Z · trusted main 4580f74c2db4a830538eafd93a
 | review:SHUFFLE-order-ambiguity | ready / 6h | Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | VEIL-missing-sample-entropy | running / 3h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4 attribution): indistinguishable observations can support different worlds. No adoption of its algorithm, LENS parked work, or pe |
 | review:TESSERA-priced-append-contract | ready / 2h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| MARGIN-joint-entropy-certificate | ready / 0h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4); coordination 4f82ee40493d543f2840236ee765ce0aecf0c1db QUILT-projection-entropy singleton-marginal ambiguity control and VEIL-m |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -48,7 +49,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 8; late evidence: 0.
-Accepted command counts: {'claim': 220, 'complete': 203, 'propose': 33, 'recover': 14, 'checkpoint': 233, 'recover_complete': 1}.
+Accepted command counts: {'claim': 220, 'complete': 203, 'propose': 34, 'recover': 14, 'checkpoint': 233, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 25, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
