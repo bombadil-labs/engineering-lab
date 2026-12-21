@@ -14158,6 +14158,16 @@
       "task_id": "review:RAMP-fault-safe-prefix-edit",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T19:51:33.113844Z",
+      "id": "V3-RAMP-422a178d-checkpoint",
+      "revision": 728,
+      "source_commit": "16e8a37755367b7c124015d4ce7f9e3579b04099",
+      "source_path": "ops/commands/V3-RAMP-422a178d-checkpoint.json",
+      "task_id": "review:RAMP-fault-safe-prefix-edit",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -33900,6 +33910,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-RAMP-422a178d-checkpoint": {
+      "command_blob": "508f4b149d31ca590cc09297f1f4ded248e80ef1",
+      "fingerprint": "8694d36a09f1eb2755c4434dbd9c0211d95bc9db7574808b0cf81cdac25df2e2",
+      "id": "V3-RAMP-422a178d-checkpoint",
+      "recorded_at": "2026-12-21T19:51:33.113844Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-RAMP-422a178d",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:RAMP-fault-safe-prefix-edit/V3-RAMP-422a178d/RECONSTRUCTION.md",
+              "commit": "6ea25ff92918090df64718835d00a71a1e0a15ff"
+            }
+          ],
+          "claimed_at": "2026-12-21T19:50:09.695417Z",
+          "expires_at": "2026-12-21T21:21:33.113844Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T19:51:33.113844Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:RAMP-fault-safe-prefix-edit"
+      },
+      "revision": 728,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "16e8a37755367b7c124015d4ce7f9e3579b04099",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-RAMP-422a178d-claim": {
       "command_blob": "470aaef1056aca0483bfe0b8355ac0a513d8bf41",
       "fingerprint": "c7bfd083cfcc45a1af04e62923dd2eb1ed50ac122f5318e5d0e54ca2d44802a5",
@@ -34597,7 +34636,7 @@
       "worker": "V3"
     }
   },
-  "revision": 727,
+  "revision": 728,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54919,10 +54958,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-RAMP-422a178d",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:RAMP-fault-safe-prefix-edit/V3-RAMP-422a178d/RECONSTRUCTION.md",
+            "commit": "6ea25ff92918090df64718835d00a71a1e0a15ff"
+          }
+        ],
         "claimed_at": "2026-12-21T19:50:09.695417Z",
-        "expires_at": "2026-12-21T21:20:09.695417Z",
+        "expires_at": "2026-12-21T21:21:33.113844Z",
         "generation": 1,
-        "progress_at": "2026-12-21T19:50:09.695417Z",
+        "progress_at": "2026-12-21T19:51:33.113844Z",
         "worker": "V3"
       },
       "program": "ramp",
@@ -56578,5 +56623,5 @@
       "target_task": "review:SHUFFLE-order-ambiguity"
     }
   ],
-  "updated_at": "2026-12-21T19:50:09.695417Z"
+  "updated_at": "2026-12-21T19:51:33.113844Z"
 }
