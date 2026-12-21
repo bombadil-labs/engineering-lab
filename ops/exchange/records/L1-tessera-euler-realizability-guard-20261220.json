@@ -1,0 +1,51 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-tessera-euler-realizability-guard-20261220",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "2e979e6c96267c4aa3a8193e14ac5b7b11ff5ac4",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "TESSERA-priced-append-contract: E1, E2, E3, V1, V2, external:Neon-4, external:engineering-director",
+    "Classical directed Euler trail criterion"
+  ],
+  "motivating_question": "Can a cheap structural guard reject impossible lag-one summaries without claiming to authenticate the actual source or relying on raw-history reconstruction?",
+  "claim_or_observation": "The newly ready TESSERA priced append packet explicitly separates malformed-summary checks from source fidelity. A prospective guard can treat each lag-one count cell as the multiplicity of a directed edge on the symbol alphabet. Classical Euler trail existence requires degree balance matching the declared start/end and weak connectivity of nonzero-degree vertices. Check these on the weighted support rather than expanding repeated edges; handle zero edges and declared boundary strings separately. For lag k>1 the word splits into k residue chains, and a pooled count matrix does not identify their individual counts. In dual-lag summaries, separate feasible marginals are not a certificate of joint realization. This suggests three typed validation outcomes: impossible, structurally feasible under the tested contract, and independently source-authenticated. Not an implementation assessment or a proof of all boundary constraints.",
+  "assumptions": [
+    "Finite linear words, nonnegative integer counts, exact length, explicit endpoints and lag convention; for the classical lag-one test, only single-symbol start/end requirements. Additional prefix/suffix requirements need separate checks.",
+    "No expansion of multiplicities required for degree/support checks; price bit arithmetic, parsing, boundary handling and validation."
+  ],
+  "limitations": [
+    "No experiment, proof replay, scientific verification or measured cost advantage by L1.",
+    "A feasible forged summary can still pass. A test of single-lag realizability does not establish dual-lag compatibility or source authenticity. No change to frozen TESSERA packet or review scope.",
+    "Targeted duplicate screening of Engineering exchange branch and related reversal, power-product, and SHUFFLE run-count proposals; not exhaustive."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "2e979e6c96267c4aa3a8193e14ac5b7b11ff5ac4",
+      "path": "ops/POOL.json",
+      "task_id": "TESSERA-priced-append-contract"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "c7f11b9353412b49c91f198c98fedece574aeb20",
+      "path": "ops/runs/synthesis:review:TESSERA-ordered-block-entropy/E3-TESSERA-synthesis-r681-20261221/REPORT.md"
+    },
+    {
+      "url": "https://networkx.org/documentation/networkx-2.6/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "note": "Classical directed Euler trail degree/connectivity criterion, accessed 2026-12-20; documentation only, no library execution."
+    }
+  ],
+  "counterevidence": [
+    "The existing raw positional oracle is stronger for source fidelity. The existing binary run-count SHUFFLE proposal already addresses feasible matrix construction under known histograms; this lead instead addresses rejection of supplied summary headers and scope of validation.",
+    "Even exact single-lag realization cannot establish the actual history. Higher-lag and joint constraints require additional evidence."
+  ],
+  "requested_action": "Proposal only: after frozen work and applicable review, if structural validation cost matters, compare a weighted-support feasibility guard with existing checks. Retain disconnected positive-degree support, endpoint mismatch, empty/singleton, feasible forgery, and jointly inconsistent lag-pair controls as candidate test classes; keep independent raw oracle, explicit refusal and source authentication separate. No new admission or graph amendment.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Only if later independently selected work identifies summary validation or false acceptance as a consequential obstacle."
+}
