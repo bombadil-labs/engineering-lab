@@ -14118,6 +14118,16 @@
       "task_id": "review:SHUFFLE-order-ambiguity",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T18:10:36.842185Z",
+      "id": "E1-complete-SEAL-synthesis-r723-20261221",
+      "revision": 724,
+      "source_commit": "f35d3c4a8867da990d3fc7970c71f6d33ddabc1e",
+      "source_path": "ops/commands/E1-complete-SEAL-synthesis-r723-20261221.json",
+      "task_id": "synthesis:review:SEAL-bijection-promise-cost",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20860,6 +20870,22 @@
       "revision": 409,
       "schema": "engineering-receipt-v1",
       "source_commit": "eb8d9a352bbc02496833bb72fcd237c6e390199a",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SEAL-synthesis-r723-20261221": {
+      "command_blob": "a8eea8d05cb08654e4abaa661aafd7b1c9af9546",
+      "fingerprint": "67d63e9765528fab6bea9ce389e9b64f194ab49965c4b1f92b61585dc4ecf0b3",
+      "id": "E1-complete-SEAL-synthesis-r723-20261221",
+      "recorded_at": "2026-12-21T18:10:36.842185Z",
+      "response": {
+        "result_commit": "ab8fa238dbac62d2633d70f4dc0fd16841427072",
+        "status": "completed",
+        "task_id": "synthesis:review:SEAL-bijection-promise-cost"
+      },
+      "revision": 724,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f35d3c4a8867da990d3fc7970c71f6d33ddabc1e",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34479,7 +34505,7 @@
       "worker": "V3"
     }
   },
-  "revision": 723,
+  "revision": 724,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56321,8 +56347,20 @@
     },
     {
       "ambition": "Expose and price the observation contract needed to turn a permutation certificate into an end-to-end assignment audit when the bijection itself is not trusted.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SEAL-synthesis-r720-20261221",
+          "claimed_at": "2026-12-21T17:09:39.320369Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T18:10:36.842185Z",
+          "expires_at": "2026-12-21T18:39:39.320369Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T17:09:39.320369Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-21T18:10:36.842185Z",
       "contributors": [
         "E2",
         "E3",
@@ -56335,19 +56373,35 @@
       "generation": 1,
       "id": "synthesis:review:SEAL-bijection-promise-cost",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-SEAL-synthesis-r720-20261221",
-        "claimed_at": "2026-12-21T17:09:39.320369Z",
-        "expires_at": "2026-12-21T18:39:39.320369Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T17:09:39.320369Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "seal",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T18:10:36.842185Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "ab8fa238dbac62d2633d70f4dc0fd16841427072",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "park",
+        "decision_changed": "A smaller certificate is not a cheaper end-to-end audit unless the observation contract makes its global premise independently available and prices it. The SEAL review supplies the missing premise evidence for LENS but not a real consumer; another census alone would not change the choice.",
+        "limitations": "Four-ID exhaustive scope and one seven-ID mask only; six-ID preflight stopped without numeric ledger; no measured implementation cost, privacy guarantee, or generalized optimum. V2 has LENS review exposure; independence not established.",
+        "outcome": "park at observation-contract boundary",
+        "report_path": "ops/runs/synthesis:review:SEAL-bijection-promise-cost/E1-SEAL-synthesis-r720-20261221/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SEAL-bijection-promise-cost/E1-SEAL-synthesis-r720-20261221/RESULT.json",
+        "retry_condition": "Concrete consumer with authenticated acquisition/disclosure and failure contract, direct audit unavailable or materially different, falsifiable matched-cost test that can change implementation choice, and documented independent coverage (including V2 LENS exposure check or separately authorized reviewer). If six-ID evidence matters, separately admit durable preflight counters and bounded replay with schema/relabel controls; no budget reset.",
+        "summary": "Scoped reviewed four-ID optimum is eight independent comparisons versus four conditional on trusted permutation; seven-ID fixed mask admits three non-permutations passing both moments. Direct ID audit dominates extra histogram work under same trusted disclosed-ID channel in the named model; restricted disclosure is a different contract. No consumer yet justifies another synthetic sweep.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
@@ -56358,5 +56412,5 @@
       "target_task": "review:SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T17:54:57.328939Z"
+  "updated_at": "2026-12-21T18:10:36.842185Z"
 }
