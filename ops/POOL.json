@@ -14088,6 +14088,16 @@
       "task_id": "review:SEAL-bijection-promise-cost",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T17:09:39.320369Z",
+      "id": "E1-claim-SEAL-synthesis-r720-20261221",
+      "revision": 721,
+      "source_commit": "dfdf381a91c334855582b0738ea74cde3a89bde4",
+      "source_path": "ops/commands/E1-claim-SEAL-synthesis-r720-20261221.json",
+      "task_id": "synthesis:review:SEAL-bijection-promise-cost",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19944,6 +19954,29 @@
       "revision": 408,
       "schema": "engineering-receipt-v1",
       "source_commit": "8ca04d7d4468ecb1eb544c8fd97c50ddfeff4350",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SEAL-synthesis-r720-20261221": {
+      "command_blob": "be4177b8dda97dbd28e4e21846897f8f1244b68c",
+      "fingerprint": "841976c53c45d9872c1cb2420b38fb8c79138098c458db83cd91b4b08addfbb9",
+      "id": "E1-claim-SEAL-synthesis-r720-20261221",
+      "recorded_at": "2026-12-21T17:09:39.320369Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SEAL-synthesis-r720-20261221",
+          "claimed_at": "2026-12-21T17:09:39.320369Z",
+          "expires_at": "2026-12-21T18:39:39.320369Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T17:09:39.320369Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SEAL-bijection-promise-cost"
+      },
+      "revision": 721,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "dfdf381a91c334855582b0738ea74cde3a89bde4",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34374,7 +34407,7 @@
       "worker": "V3"
     }
   },
-  "revision": 720,
+  "revision": 721,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56214,15 +56247,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T16:52:11.702329Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SEAL-bijection-promise-cost",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SEAL-synthesis-r720-20261221",
+        "claimed_at": "2026-12-21T17:09:39.320369Z",
+        "expires_at": "2026-12-21T18:39:39.320369Z",
+        "generation": 1,
+        "progress_at": "2026-12-21T17:09:39.320369Z",
+        "worker": "E1"
+      },
       "program": "seal",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
@@ -56233,5 +56273,5 @@
       "target_task": "review:SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T16:52:11.702329Z"
+  "updated_at": "2026-12-21T17:09:39.320369Z"
 }
