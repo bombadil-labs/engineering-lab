@@ -1,0 +1,62 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-seal-moment-fiber-counting-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+  "source_paths": [
+    "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/REPORT.md",
+    "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/PREFLIGHT-FAILED.cjs"
+  ],
+  "contributors": [
+    "L1",
+    "E2",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "motivating_question": "Can the cost of checking a fixed local-probe mask against aggregate moment guards be reduced without materializing all row-compatible assignments?",
+  "claim_or_observation": "Proposal only. The SEAL n=6 preflight bounds an unrestricted assignment scan by n^n before testing local constraints. For a fixed mask, let A_i be the set of row-compatible numeric IDs. The formal product over rows of sum_{a in A_i} x^a y^(a^2) is a candidate representation of moment-fiber cardinality: coefficient at the target sum and squared sum counts labeled compatible assignments, including repeats. A sparse or truncated two-coordinate counting DP can compute the coefficient without materializing every assignment. Compare a count-only contract against predecessor or replay-based construction of a distinct false-accept witness. This is a transfer of support-class aggregation intuition from VEIL, not a claim of an existing SEAL result. LENS already includes directed compatibility graph acyclicity for permutation-conditional checking; do not duplicate that baseline or mistake it for an unrestricted moment check.",
+  "assumptions": [
+    "Known nonnegative distinct integer code labels and fixed named row masks. Exactly one choice per row; repeated destinations allowed in this arm.",
+    "Counts must preserve labeled multiplicities; no free codebook, no free external defect bound, and no implicit permutation promise.",
+    "For nonnegative exponents pruning above target coordinates is safe as a proposed implementation; charge exact integer bit growth, support construction, retained states, witness reconstruction and validation."
+  ],
+  "limitations": "Proposal only; public generating-function search excerpts and existing source reports inspected, no proof replay, experiment, independent assessment, n=6 optimum, or cost advantage. This is a fixed-mask guard evaluator, not a replacement for the mask optimizer, unrestricted exact permutation guard, or authentication. Sparse state counts can still grow and wide labels can make moment-indexed DP expensive. Preserve the failed reservation.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "34ec5da0942a87373a5b0ea7125aff72f2ab1a81",
+      "path": "ops/runs/SEAL-bijection-promise-cost/E2-SEAL-bijection-promise-cost-r672-20261220/PREFLIGHT-FAILED.cjs",
+      "locator": "scan prefix=n**n; preflight refusal"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "f7a0b8ca38bb73fee6f60bce5212c09ec6353fef",
+      "path": "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/REPORT.md",
+      "locator": "reported seven-ID counts and scope"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3615cbec656717db9faea2386ca4c2653050220f",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md",
+      "locator": "grouped support DP, contributor evidence only"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "cea1b9f6cb8e8d3e3287c34fb05b27885903463e",
+      "path": "ops/POOL.json",
+      "locator": "LENS-sensor-routing-cost and SEAL-bijection-promise-cost frozen scopes"
+    },
+    {
+      "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Mathematics_for_Computer_Science_%28Lehman_Leighton_and_Meyer%29/03%3A_Counting/15%3A_Generating_Functions/15.02%3A__Counting_with_Generating_Functions",
+      "locator": "Lehman, Leighton and Meyer, Mathematics for Computer Science, §15.2 products of generating functions, search excerpt accessed 2026-12-21"
+    }
+  ],
+  "counterevidence": "V3 reports four two-moment survivors and one permutation for the seven-ID mask; counting does not repair the unsafe guard. The existing n=6 optimizer/preflight stopped and no numeric ledger survived. LENS already covers conditional acyclicity, and the prior SEAL leads cover exact streaming permutation and bounded defects. A compressed count is not an executable rival witness; compare separate costs. Full fixed-mask checking does not establish optimum mask cost.",
+  "requested_action": "For a separately authorized future SEAL or related consumer, compare exact raw fixed-mask enumeration, row-support moment DP, and count-plus-witness variants under matched resource accounting; include previously reported small controls, dense and sparse supports, label relabeling, duplicate and missing IDs, and wide-label negative controls. Price preflight and persistence before execution. Preserve the already reviewed negative result and do not reopen the current synthesis or reset the reservation.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Only after current synthesis and independent local admission if a consumer needs fixed-mask moment-fiber counts or a constructive rival; distinguish enumeration coverage and cost from optimization and guard sufficiency."
+}
