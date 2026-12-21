@@ -1,0 +1,47 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-shuffle-decision-specific-boundary-value-20261220",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+  "source_paths": [
+    "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/REPORT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "When does acquiring an endpoint change a consumer's actual decision, rather than merely shrink the feasible set or an entropy interval?",
+  "claim_or_observation": "SHUFFLE contributor reports that in 0101|001, observing first endpoints reduces feasible matrix count from 9 to 4 but leaves entropy width 1 bit; observing last endpoints narrows the width to about 0.459 bits. Full endpoints retain that width. The reverse ordering has a different first/last response. This motivates a decision-specific observation value descriptor: for a declared threshold tau, an exact interval [L,U] can certify H<=tau if U<=tau, certify H>tau if L>tau, and otherwise abstain. A narrower interval need not change this decision; an observation can also be worthwhile for another consumer without changing entropy extrema. Blackwell's classical comparison of experiments supplies conceptual prior art about information and decision problems; the SHUFFLE setting uses feasible sets without a probability over histories, not a direct invocation of Blackwell's expected-risk theorem.",
+  "assumptions": [
+    "Declared threshold, strict boundary convention and refusal semantics fixed before comparison.",
+    "Same ordered source blocks and independent labeled-count/extremum oracle; no prior distribution over compatible words."
+  ],
+  "limitations": "Proposal only, not an experiment or independent review. SHUFFLE data are selected finite workloads and contributor evidence. Classical primary source inspected at abstract level. Duplicate screening targeted Engineering L1 exchange filenames and related SHUFFLE and GLASS records; Research L1 branch unavailable by guessed ref. No claim of expected benefit, universal endpoint ordering or cheaper implementation.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
+      "path": "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "12ed041e3bba08581a2e84f71b2c11c9f7a0448e",
+      "path": "ops/exchange/records/L1-shuffle-run-count-feasible-matrix-baseline-20261220.json"
+    },
+    {
+      "url": "https://doi.org/10.1525/9780520411586-009",
+      "locator": "David Blackwell, Comparison of Experiments (1951), pp. 93–102, summary; accessed 2026-12-20"
+    }
+  ],
+  "counterevidence": "In the eight selected workloads full endpoints require 78 modeled payload bits versus 51 for raw order and still leave three entropy intervals nonzero; histogram-only needs 42 bits and resolves one. An entropy interval can remain unchanged despite strict feasible-set reduction. Cost of exact threshold comparison, acquisition, framing, audit and any refusal must be charged. No outcome distribution is available.",
+  "requested_action": "After independent review, consider a separately authorized matched consumer comparison: predeclare threshold and equality convention, compare raw order, histogram, first/last/both endpoints and any existing run-count representation; report exact decided/refused outcomes and acquisition/validation/construction/query costs, including threshold equality, reversal, empty and contradictory metadata. Keep ambiguity and exact source witnesses. No task, review, graph or queue mutation.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Only after independent SHUFFLE assessment and a concrete decision-only consumer motivates a new local packet; otherwise retain as a conceptual cost/observation distinction."
+}
