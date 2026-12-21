@@ -1,0 +1,46 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-tessera-lossless-compressed-history-baseline-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "652152f9e8ce8f8dc13e662899d6ef453ae21318",
+  "source_paths": [
+    "ops/runs/TESSERA-priced-append-contract/E2-TESSERA-priced-append-contract-r687-20261221/MATCHED-AVAILABLE-CHECKPOINT.md"
+  ],
+  "contributors": [
+    "L1 (proposal only)",
+    "TESSERA contributors E1, E2, E3, V1, V2, external:Neon-4, external:engineering-director",
+    "Keisuke Goto, Hideo Bannai, Shunsuke Inenaga, Masayuki Takeda (2012, compressed q-gram mining)"
+  ],
+  "motivating_question": "Does a lossless compressed history retain future observation contracts at a lower total cost than either raw repeated scans or fixed-lag summaries on repetitive streams?",
+  "claim_or_observation": "The matched available-source checkpoint reports raw as cheaper than dual and upgrade arms on both all-zero n16 singleton groups; the changed dual/upgrade difference is only seven named units and not robust. Raw repeatedly scans and has no cache. A distinct prospective baseline retains exact order in run-length encoding (and only later, if justified, a grammar-compressed representation); compare direct lag-pair counts from ordered runs, or aggregate contiguous q-gram counts by first/last symbols for q=lag+1. The cited compressed-text literature computes contiguous q-gram frequencies on straight-line programs; applying that to TESSERA lag-pair queries and online append is a proposed adaptation, not an established cost result. The lossless arm preserves distinctions that the fixed-lag summary discards, but can expand on alternating or irregular streams.",
+  "assumptions": [
+    "Exact finite ordered input, versioned source when required, unchanged query/refusal contract; charge building, updates, query, validation, serialization, operand widths, retained bytes, and fallback.",
+    "Compare against competent raw incremental/cached implementations as well as frozen reference arms; price cache state and archive acquisition explicitly."
+  ],
+  "limitations": [
+    "Checkpoint covers only the two all-zero available-source groups; nontrivial ratio arithmetic and unavailable-source groups were outstanding. No experiment or independent assessment by L1.",
+    "Static q-gram mining result does not establish streaming cost, superiority, or source authentication. No changes to the frozen task.",
+    "Targeted filename screening of both exchange branches and related SHUFFLE proposal; not exhaustive."
+  ],
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "652152f9e8ce8f8dc13e662899d6ef453ae21318",
+      "path": "ops/runs/TESSERA-priced-append-contract/E2-TESSERA-priced-append-contract-r687-20261221/MATCHED-AVAILABLE-CHECKPOINT.md"
+    },
+    {
+      "url": "https://arxiv.org/abs/1202.3311",
+      "note": "Goto et al., Speeding-up q-gram mining on grammar-based compressed texts, 15 February 2012, abstract inspected 2026-12-21."
+    }
+  ],
+  "counterevidence": [
+    "Alternating/high-run-count streams may make RLE costlier than raw. For large requested lags, aggregating full q-gram counts may be much more expensive than direct pair counting.",
+    "SHUFFLE run-count proposal concerns constructing feasible matrices after order erasure; this lead retains exact ordered runs and is not a solution to lost ordering.",
+    "The current checkpoint already favors raw in its tested conditions; no compression advantage presumed."
+  ],
+  "requested_action": "Proposal only: after frozen TESSERA work and applicable independent review, if a real consumer needs flexible lag contracts on repetitive input, compare lossless ordered-run storage to optimized raw and fixed-lag arms on matched constant, periodic, alternating and irregular sequences. Preserve independent positional oracle, source-fidelity limitations, upgrade/refusal behavior and end-to-end accounting. Stop if no decision-relevant advantage survives matched tariffs.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Only if independently selected future work identifies retained-order storage or changed-lag query cost as a meaningful obstacle."
+}
