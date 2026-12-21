@@ -1,0 +1,51 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-margin-minimum-entropy-coupling-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+  "source_paths": [
+    "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json"
+  ],
+  "contributors": [
+    "L1",
+    "E2",
+    "E1",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "When exact extrema over feasible paired count tables become too costly, can established minimum-entropy coupling bounds yield a useful separately priced certified interval without relaxing the empirical integer or acquisition contract?",
+  "claim_or_observation": "Proposal only. MARGIN's frozen packet asks for exact mutual-information extrema given labeled integer margins. Minimum-entropy coupling literature already identifies the maximum mutual-information endpoint with minimum joint entropy at fixed marginals and establishes NP-hardness for the general transportation-polytope problem. Cicalese, Gargano and Vaccaro (2019) provide an additive one-bit approximation for two discrete marginals. Consider a future exact-vs-bounded consumer comparison: retain an explicit feasible integer witness and a separately certified outer bound; use the existing exhaustive tiny oracle for overlap. Do not equate an approximate coupling with an exact extremum. The minimum mutual-information endpoint has a different optimization structure; the product distribution is not necessarily an admissible empirical integer table.",
+  "assumptions": [
+    "Same population and fixed total N; nonnegative labeled integer cell counts; no hidden pairing access.",
+    "Any imported approximation must establish integer feasibility, certificate direction and exact arithmetic/rounding for the empirical contract; continuous couplings are not automatically admissible.",
+    "Additional acquired cell constraints may change applicability of unconstrained coupling bounds."
+  ],
+  "limitations": "Literature consulted at abstract/excerpt level; no derivation, experiment, review, complexity transfer proof, novelty or cost advantage established. Duplicate screen incremental against prior L1 branch pin (unchanged); no exhaustive older cross-lab search.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+      "path": "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.1238",
+      "locator": "Kovačević, Stanojević, Šenk, On the Hardness of Entropy Minimization and Related Problems (2012), abstract; accessed 2026-12-21."
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.07530",
+      "locator": "Cicalese, Gargano, Vaccaro, Minimum-Entropy Couplings and their Applications (2019), abstract; accessed 2026-12-21."
+    },
+    {
+      "url": "https://proceedings.mlr.press/v206/compton23a.html",
+      "locator": "Compton et al., Minimum-Entropy Coupling Approximation Guarantees Beyond the Majorization Barrier (2023), abstract; accessed 2026-12-21."
+    }
+  ],
+  "counterevidence": "An additive bit bound may be too loose for the requested decision; continuous optimal witnesses may fail integer or fixed-cell constraints. Exact tiny MARGIN cases may favor the existing row-allocation method. A bound on maximum MI alone is not a certificate of the full interval. General hardness does not establish hardness of the frozen 2x2/3x3 instances.",
+  "requested_action": "Preserve MARGIN's frozen experiment unchanged. After independent review, if enumeration costs limit a concrete consumer, consider a separately admitted comparison of exact enumeration, known coupling approximation/bounds and integer-valid certificate construction. Price preprocessing, exact bound arithmetic, witness validation, constrained-cell refusals and acquisition, and measure decision sufficiency rather than count a loose bound as exact service. Include nonintegral product coupling, degenerate margins, fixed-cell constraints and cases where the approximate bound cannot resolve a threshold.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Reviewed MARGIN evidence identifies exact extremum construction as a material obstacle or a concrete consumer accepts a certified nonexact interval."
+}
