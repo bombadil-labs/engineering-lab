@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-shuffle-run-count-feasible-matrix-baseline-20261220",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "6c41ecb6d32dcfb970aaccce3695196572c2eb3b",
+  "source_paths": [
+    "ops/POOL.json"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "SHUFFLE-order-ambiguity: price exact feasible lag-one count matrices and conditional entropy extrema after within-block order erasure.",
+  "claim_or_observation": "Proposal only: consider a run-count parameterization instead of a DP across every consumed symbol and four pair counts. For a nonempty binary block with known symbol counts n0,n1 and candidate first and last bits, alternate zero and one runs. Candidate run counts r0,r1 must respect endpoint parity and 1<=ri<=ni for present symbols (ri=0 for absent symbols). Within-symbol pair counts are ni-ri; directed crossing counts are determined by the alternating run labels. Classical runs counting motivates enumerating only feasible run structures and constructing a compatible word by assigning positive run lengths totaling the corresponding symbol counts. Empty blocks need a separate identity case. Across blocks retain endpoints and exact boundary contributions. A candidate compact set representation may reduce construction overhead; no benchmark or generalization claimed.",
+  "assumptions": [
+    "Binary, linear lag-one adjacent-position counts; no wraparound; exact known block histograms and block order; endpoint observations only when actually acquired.",
+    "No distribution on compatible words, no use of runs-test probability assumptions. Preserve all labeled matrices and witnesses, not just entropy extrema."
+  ],
+  "limitations": "No experiment, proof replay, independent assessment, or performance claim. Public HTML prior-art excerpts consulted. Duplicate screening limited to Engineering L1 comparison and related TESSERA reversal record. Frozen SHUFFLE packet and review exclusions unchanged. Not a solution to higher lags or arbitrary alphabets.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "6c41ecb6d32dcfb970aaccce3695196572c2eb3b",
+      "path": "ops/POOL.json",
+      "task_id": "SHUFFLE-order-ambiguity"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d66cab8fb18d3cf741076c3091a3f4ce784cfec5",
+      "path": "ops/commands/E3-propose-SHUFFLE-order-ambiguity-r677-20261221.json"
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35d.htm",
+      "locator": "NIST/SEMATECH e-Handbook, Runs Test for Detecting Non-randomness; binary run count definition, accessed 2026-12-20"
+    },
+    {
+      "url": "https://stats.stackexchange.com/questions/459952/exact-distribution-of-number-of-transitions-in-a-binary-vector-of-length-n/460192",
+      "locator": "April 2020 answer, positive compositions of fixed symbol counts into alternating runs; accessed 2026-12-20"
+    }
+  ],
+  "counterevidence": "Boundary observation does not necessarily determine the run count or entropy; run count alone without endpoint information does not determine all directed labeled counts. Across many blocks union/composition of feasible sets and exact extremum comparisons may still dominate cost. The frozen DP and raw-word oracle remain essential comparators.",
+  "requested_action": "After the current frozen task and applicable independent review, consider a separately authorized comparison of endpoint-conditioned run-count parameterization against the existing DP; meter construction, materialization, cross-block composition, witness generation, and exact comparison including invalid and empty cases. Retain ambiguity, refusal and independently enumerated raw-word oracle. No queue or graph mutation.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Only if the completed SHUFFLE investigation identifies feasible-set construction or composition as a consequential cost; otherwise retain as prior-art context."
+}
