@@ -13768,6 +13768,16 @@
       "task_id": "TESSERA-priced-append-contract",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-21T04:15:46.173991Z",
+      "id": "V1-complete-LENS-115f2238",
+      "revision": 689,
+      "source_commit": "8d2bd3bef52afa2797bd0c56cce3f072e4ffd732",
+      "source_path": "ops/commands/V1-complete-LENS-115f2238.json",
+      "task_id": "review:LENS-sensor-routing-cost",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -30056,6 +30066,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-LENS-115f2238": {
+      "command_blob": "ae0fcab25bfd138db352d4b2513cea19f53ceef5",
+      "fingerprint": "ab41702ab215bd76ddc406fdad42e77f3adff07ec8b3b3dda0d9f92586929590",
+      "id": "V1-complete-LENS-115f2238",
+      "recorded_at": "2026-12-21T04:15:46.173991Z",
+      "response": {
+        "result_commit": "112e6ee19b471dd69cc81994cd8ecb273cf5434b",
+        "status": "completed",
+        "task_id": "review:LENS-sensor-routing-cost"
+      },
+      "revision": 689,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8d2bd3bef52afa2797bd0c56cce3f072e4ffd732",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-LINT-5f914917": {
       "command_blob": "bb4efabd404efa563e900f7d79d775bdd3f914b9",
       "fingerprint": "d79ceebff1b0186c5a0d65ff934147e72da6169fc4292292216040815aed8937",
@@ -33319,7 +33345,7 @@
       "worker": "V3"
     }
   },
-  "revision": 688,
+  "revision": 689,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53743,9 +53769,26 @@
           "progress_at": "2026-12-20T19:39:59.318158Z",
           "recovered_by": "V2",
           "worker": "V2"
+        },
+        {
+          "attempt_id": "V1-LENS-r683-138e824a",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/RECONSTRUCTION.md",
+              "commit": "acb4faca4403666c86281a00cfaacc998f56ddd2"
+            }
+          ],
+          "claimed_at": "2026-12-21T02:16:52.900486Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T04:15:46.173991Z",
+          "expires_at": "2026-12-21T04:44:38.622506Z",
+          "generation": 3,
+          "progress_at": "2026-12-21T03:14:38.622506Z",
+          "worker": "V1"
         }
       ],
       "category": "exploration",
+      "completed_at": "2026-12-21T04:15:46.173991Z",
       "contributors": [
         "E2",
         "E3",
@@ -53757,20 +53800,7 @@
       "generation": 3,
       "id": "review:LENS-sensor-routing-cost",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-LENS-r683-138e824a",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/RECONSTRUCTION.md",
-            "commit": "acb4faca4403666c86281a00cfaacc998f56ddd2"
-          }
-        ],
-        "claimed_at": "2026-12-21T02:16:52.900486Z",
-        "expires_at": "2026-12-21T04:44:38.622506Z",
-        "generation": 3,
-        "progress_at": "2026-12-21T03:14:38.622506Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "lens",
       "recovery": [
         {
@@ -53786,9 +53816,31 @@
           ]
         }
       ],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T04:15:46.173991Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "112e6ee19b471dd69cc81994cd8ecb273cf5434b",
+        "contributors": [
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Frozen finite noiseless synthetic trusted bijection/all-pass contract. Independent reconstruction and analytic tariff count, not supplied-code replay, physical validation or independent reproduction of all author control outputs. No fresh-context/physical identity/effort claim. No actual wire, timing, heap or reference acquisition measurements; no n>12 optimum, universal routing impossibility or universal cost bound. Failed-run partial ledger unavailable; charged preallocation retained. No budget reset.",
+        "outcome": "named-routing-equivalence-supported-uncached-economic-disadvantage-scoped",
+        "report_path": "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/REPORT.md",
+        "result_path": "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/RESULT.json",
+        "retry_condition": "",
+        "summary": "Accepted independent named equality reconstruction and exact n12 optima 12/11; post-checkpoint replicated sink/edge and tariff accounting matches R2 204296 and R4+left r2 Q16 474412, full charged total 4818349/5000000. Named identity transport necessary for tested plans; source fidelity separate from structural validity. Tested uncached B service costs +298/+596 per query at n24/n48, and modeled payload larger; trusted preindexed optimizer saves 1680 but cold validated build reverses it.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "72fe5d3988d53ca9d5e4f03bf4e428f645fcfa4a",
@@ -54498,7 +54550,38 @@
         "ops/runs/SHUFFLE-order-ambiguity/E1-SHUFFLE-order-ambiguity-r678-20261221/RESULT.json"
       ],
       "target_task": "SHUFFLE-order-ambiguity"
+    },
+    {
+      "ambition": "Make a physically routable exact permutation audit from sparse observer-identity data and determine when retaining the extra distinctions is worth its acquisition, validation and storage cost relative to a full sensor codebook.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T04:15:46.173991Z",
+      "generation": 0,
+      "id": "synthesis:review:LENS-sensor-routing-cost",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "lens",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "112e6ee19b471dd69cc81994cd8ecb273cf5434b",
+      "target_paths": [
+        "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/REPORT.md",
+        "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/RESULT.json"
+      ],
+      "target_task": "review:LENS-sensor-routing-cost"
     }
   ],
-  "updated_at": "2026-12-21T03:29:29.365299Z"
+  "updated_at": "2026-12-21T04:15:46.173991Z"
 }
