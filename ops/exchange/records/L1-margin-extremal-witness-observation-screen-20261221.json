@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-margin-extremal-witness-observation-screen-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "3615cbec656717db9faea2386ca4c2653050220f",
+  "source_paths": [
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E3",
+    "E2",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "Can already retained exact extremal witnesses cheaply screen out a prospective observation that cannot narrow worst-case uncertainty, before enumerating every answer branch?",
+  "claim_or_observation": "Proposal only. VEIL final checkpoint 004 reports 19 feasible count vectors initially, 14 after each supported single reveal, but both exact product extrema 64 and 1024 persist for every answer. MARGIN's frozen packet already requires compatible table witnesses at each extremum and evaluates a minimax choice of one joint cell. Consider a prospective post-review transfer: screen a candidate cell using compatible endpoint witnesses that agree on its value. Ask whether the witness pair can certify a full-width possible answer, avoiding exhaustive branch evaluation for candidates with that certificate. If witnesses disagree or feasibility is not established, retain the ordinary exact branch evaluation or explicitly unresolved status. Do not change the admitted experiment.",
+  "assumptions": [
+    "Original extrema are exact and independently assessed before reuse; witnesses satisfy all original and acquired constraints.",
+    "Worst-case remaining interval width is the consumer objective; answer and acquisition are exact, with no hidden joint access. A certificate for a single cell does not automatically cover multi-step policies, probabilistic utility, or other objectives."
+  ],
+  "limitations": "No experiments, derivation audit, independent verification, novelty or speedup established. VEIL is contributor evidence pending review. Incremental L1 evidence-branch comparison was unchanged since the previous MARGIN lead; older duplicate screening is incomplete because directory retrieval failed. Constraint-programming literature on bound supports is related context only, not a proof for this consumer.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "3615cbec656717db9faea2386ca4c2653050220f",
+      "path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/REPORT.md"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+      "path": "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "d338affdab93af8908847f9359947bbdb880e5c7",
+      "path": "ops/exchange/records/L1-margin-minimum-entropy-coupling-20261221.json"
+    },
+    {
+      "url": "https://ijcai.org/proceedings/2003/36",
+      "locator": "A Fast and Simple Algorithm for Bounds Consistency of the AllDifferent Constraint (2003), definition of bound support; search excerpt consulted 2026-12-21; methodological analogy only."
+    }
+  ],
+  "counterevidence": "A particular retained witness pair may disagree even when another extremal pair agrees. Seeking alternative witnesses may cost more than ordinary branching; positive acquisition cost or a different objective changes utility. VEIL's incomplete finite coverage and charged resource stop remain; no general no-value conclusion. MARGIN exact small tables may make the additional screen uneconomic.",
+  "requested_action": "After the existing independent review and only if branch evaluation cost is a material obstacle, consider a separately admitted comparison of full minimax branch enumeration, a single stored witness-pair screen with exact fallback, and an optimized baseline. Include agreeing and disagreeing witnesses, alternate optima, degenerate intervals, heterogeneous acquisition costs, impossible answers and a case with genuine worst-case narrowing. Price all witness construction/validation, comparisons and fallback. Keep frozen VEIL and MARGIN packets unchanged and retain attribution if adopted.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Reviewed MARGIN evidence shows that policy branch evaluation is material and exact endpoint witnesses are available; VEIL result receives independent assessment."
+}
