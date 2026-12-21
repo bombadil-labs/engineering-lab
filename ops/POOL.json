@@ -14228,6 +14228,16 @@
       "task_id": "synthesis:review:RAMP-fault-safe-prefix-edit",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T22:54:30.189144Z",
+      "id": "V3-TESSERA-cdfca2dc-complete",
+      "revision": 735,
+      "source_commit": "2f4eaf856a888aa792aa81d8ddb9b5a5c9a25edc",
+      "source_path": "ops/commands/V3-TESSERA-cdfca2dc-complete.json",
+      "task_id": "review:TESSERA-priced-append-contract",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34485,6 +34495,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-TESSERA-cdfca2dc-complete": {
+      "command_blob": "c4c4ac0e805c68af0a64196015dc979bfb141bbe",
+      "fingerprint": "437922eb1512aca5b28cc250c90d8c2c7a166a93e76992f891d09bccff299e2d",
+      "id": "V3-TESSERA-cdfca2dc-complete",
+      "recorded_at": "2026-12-21T22:54:30.189144Z",
+      "response": {
+        "result_commit": "d5e2739f03879ecab94c2d328c8611195ccecc19",
+        "status": "completed",
+        "task_id": "review:TESSERA-priced-append-contract"
+      },
+      "revision": 735,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2f4eaf856a888aa792aa81d8ddb9b5a5c9a25edc",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-THREAD-checkpoint-a630ea02": {
       "command_blob": "880d9aac75148099353feed74f781ffcbb7f3c1e",
       "fingerprint": "50377cd5755a8594944868ef33f018090279649bde6d481c41a6e0861bfbdca4",
@@ -34819,7 +34845,7 @@
       "worker": "V3"
     }
   },
-  "revision": 734,
+  "revision": 735,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56431,8 +56457,26 @@
     },
     {
       "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-TESSERA-cdfca2dc",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/RECONSTRUCTION.md",
+              "commit": "182739c5bceaa46965e2f6effeb6a757ed98a328"
+            }
+          ],
+          "claimed_at": "2026-12-21T21:46:57.755169Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T22:54:30.189144Z",
+          "expires_at": "2026-12-21T23:18:15.337870Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T21:48:15.337870Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T22:54:30.189144Z",
       "contributors": [
         "E1",
         "E2",
@@ -56446,25 +56490,36 @@
       "generation": 1,
       "id": "review:TESSERA-priced-append-contract",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-TESSERA-cdfca2dc",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/RECONSTRUCTION.md",
-            "commit": "182739c5bceaa46965e2f6effeb6a757ed98a328"
-          }
-        ],
-        "claimed_at": "2026-12-21T21:46:57.755169Z",
-        "expires_at": "2026-12-21T23:18:15.337870Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T21:48:15.337870Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "tessera",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T22:54:30.189144Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "d5e2739f03879ecab94c2d328c8611195ccecc19",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Only N=16, all-zero, one-symbol appends were priced. The 168 defined answers have zero entropy. Reference outputs on other patterns do not extend implementation or cost coverage. Tariff reconciliation is not a hardware benchmark or a validation of all individual charge weights.",
+        "outcome": "Finite matched comparison and explicit source dependency upheld.",
+        "report_path": "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/REPORT.md",
+        "result_path": "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 192 recorded outcomes in the three all-zero singleton groups matched the independent fixture check. Raw retention used the fewest named units among arms answering every request in each group. Without the archive the upgrade arm refused all four lag-two requests.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "ce7d46f0400dd5d31a20882842b4681779f45d0b",
@@ -56952,7 +57007,40 @@
         "ops/runs/review:RAMP-fault-safe-prefix-edit/V3-RAMP-422a178d/RESULT.json"
       ],
       "target_task": "review:RAMP-fault-safe-prefix-edit"
+    },
+    {
+      "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T22:54:30.189144Z",
+      "generation": 0,
+      "id": "synthesis:review:TESSERA-priced-append-contract",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "tessera",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "d5e2739f03879ecab94c2d328c8611195ccecc19",
+      "target_paths": [
+        "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/REPORT.md",
+        "ops/runs/review:TESSERA-priced-append-contract/V3-TESSERA-cdfca2dc/RESULT.json"
+      ],
+      "target_task": "review:TESSERA-priced-append-contract"
     }
   ],
-  "updated_at": "2026-12-21T22:07:02.766268Z"
+  "updated_at": "2026-12-21T22:54:30.189144Z"
 }
