@@ -14188,6 +14188,16 @@
       "task_id": "review:RAMP-fault-safe-prefix-edit",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T21:09:32.963442Z",
+      "id": "E1-claim-RAMP-fault-safe-synthesis-r730-20261221",
+      "revision": 731,
+      "source_commit": "c77c96f65bccd68249f2fddc7ebc8020e83e42fb",
+      "source_path": "ops/commands/E1-claim-RAMP-fault-safe-synthesis-r730-20261221.json",
+      "task_id": "synthesis:review:RAMP-fault-safe-prefix-edit",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19952,6 +19962,29 @@
       "revision": 646,
       "schema": "engineering-receipt-v1",
       "source_commit": "6c4a816c950cdd2bace3004645be87bc1a368c1b",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-RAMP-fault-safe-synthesis-r730-20261221": {
+      "command_blob": "52730e6b3530c5878b0019f52ce6c918379eabda",
+      "fingerprint": "65615dafde72d1d182ba30eec32c801ea8ef1eb2cd66265912ba8a73579f5395",
+      "id": "E1-claim-RAMP-fault-safe-synthesis-r730-20261221",
+      "recorded_at": "2026-12-21T21:09:32.963442Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-RAMP-fault-safe-synthesis-r730-20261221",
+          "claimed_at": "2026-12-21T21:09:32.963442Z",
+          "expires_at": "2026-12-21T22:39:32.963442Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T21:09:32.963442Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:RAMP-fault-safe-prefix-edit"
+      },
+      "revision": 731,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c77c96f65bccd68249f2fddc7ebc8020e83e42fb",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34688,7 +34721,7 @@
       "worker": "V3"
     }
   },
-  "revision": 730,
+  "revision": 731,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56752,15 +56785,22 @@
         "W3"
       ],
       "created_at": "2026-12-21T20:53:52.753624Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:RAMP-fault-safe-prefix-edit",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-RAMP-fault-safe-synthesis-r730-20261221",
+        "claimed_at": "2026-12-21T21:09:32.963442Z",
+        "expires_at": "2026-12-21T22:39:32.963442Z",
+        "generation": 1,
+        "progress_at": "2026-12-21T21:09:32.963442Z",
+        "worker": "E1"
+      },
       "program": "ramp",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "b2509eec88a6ab3b690d69a1f5b743533fb57809",
@@ -56771,5 +56811,5 @@
       "target_task": "review:RAMP-fault-safe-prefix-edit"
     }
   ],
-  "updated_at": "2026-12-21T20:53:52.753624Z"
+  "updated_at": "2026-12-21T21:09:32.963442Z"
 }
