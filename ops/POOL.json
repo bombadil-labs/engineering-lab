@@ -13938,6 +13938,16 @@
       "task_id": "MARGIN-joint-entropy-certificate",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-21T09:43:49.296288Z",
+      "id": "E3-checkpoint-VEIL-mixed003-r705-20261221",
+      "revision": 706,
+      "source_commit": "ca54dd82087a1e54e1892f68836fdd5902f40310",
+      "source_path": "ops/commands/E3-checkpoint-VEIL-mixed003-r705-20261221.json",
+      "task_id": "VEIL-missing-sample-entropy",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -26462,6 +26472,43 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-checkpoint-VEIL-mixed003-r705-20261221": {
+      "command_blob": "5b740551e6e34306748e3cf1a5a9cb738d5507e3",
+      "fingerprint": "030d39ddb28f22cc5a5eba1799c5a0f54c784f08160eee71ab4d5b413350e36c",
+      "id": "E3-checkpoint-VEIL-mixed003-r705-20261221",
+      "recorded_at": "2026-12-21T09:43:49.296288Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+              "commit": "08e4687b62b30ef078e3a446089765404f5846df"
+            },
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
+              "commit": "388b531a311dd01d7cc20dbb38b28d4590bd5066"
+            },
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+              "commit": "76d1f91f250d90111c2523b0537533f72664b8cc"
+            }
+          ],
+          "claimed_at": "2026-12-21T06:44:17.795990Z",
+          "expires_at": "2026-12-21T11:13:49.296288Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T09:43:49.296288Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "VEIL-missing-sample-entropy"
+      },
+      "revision": 706,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "ca54dd82087a1e54e1892f68836fdd5902f40310",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-checkpoint-VEIL-prefix001-r700-20261221": {
       "command_blob": "9f124db1dda86ef49cdb2f29c9d125e044e1dda1",
       "fingerprint": "c51376d3481eab016b9d8e87e59be7bbbf189395ddc326317263f921ffe797fe",
@@ -33867,7 +33914,7 @@
       "worker": "V3"
     }
   },
-  "revision": 705,
+  "revision": 706,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55247,12 +55294,16 @@
           {
             "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
             "commit": "388b531a311dd01d7cc20dbb38b28d4590bd5066"
+          },
+          {
+            "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+            "commit": "76d1f91f250d90111c2523b0537533f72664b8cc"
           }
         ],
         "claimed_at": "2026-12-21T06:44:17.795990Z",
-        "expires_at": "2026-12-21T10:13:46.229846Z",
+        "expires_at": "2026-12-21T11:13:49.296288Z",
         "generation": 1,
-        "progress_at": "2026-12-21T08:43:46.229846Z",
+        "progress_at": "2026-12-21T09:43:49.296288Z",
         "worker": "E3"
       },
       "program": "veil",
@@ -55400,5 +55451,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-21T09:22:59.026594Z"
+  "updated_at": "2026-12-21T09:43:49.296288Z"
 }
