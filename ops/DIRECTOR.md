@@ -1,17 +1,17 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T21:09:42.119578Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 731
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fb3e6b251c7b87d42c5efb8a57dba693a9da8b9d/ops/POOL.json)
+Observed: 2026-12-21T21:47:02.261889Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 732
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/efb484fb339e63bee52c27f4af9690669563efec/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 174h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 175h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 119h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 51h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:TESSERA-priced-append-contract | ready / 14h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:VEIL-missing-sample-entropy | ready / 10h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MARGIN-joint-entropy-certificate | ready / 7h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 52h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TESSERA-priced-append-contract | running / 15h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:VEIL-missing-sample-entropy | ready / 11h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MARGIN-joint-entropy-certificate | ready / 8h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:RAMP-fault-safe-prefix-edit | running / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
@@ -20,7 +20,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:TESSERA-priced-append-contract](https://github.com/bombadil-labs/engineering-lab/commit/ce7d46f0400dd5d31a20882842b4681779f45d0b) — V3
 - [review:VEIL-missing-sample-entropy](https://github.com/bombadil-labs/engineering-lab/commit/3615cbec656717db9faea2386ca4c2653050220f) — V1, V2, V3
 - [review:MARGIN-joint-entropy-certificate](https://github.com/bombadil-labs/engineering-lab/commit/a9ace265ea6df815bd2ebf888b5a25fc2b86bbad) — V1, V3
 
@@ -45,7 +44,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 6; late evidence: 0.
-Accepted command counts: {'claim': 229, 'complete': 212, 'propose': 34, 'recover': 15, 'checkpoint': 240, 'recover_complete': 1}.
+Accepted command counts: {'claim': 230, 'complete': 212, 'propose': 34, 'recover': 15, 'checkpoint': 240, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
