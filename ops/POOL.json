@@ -13698,6 +13698,16 @@
       "task_id": "SEAL-bijection-promise-cost",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-21T01:45:08.229591Z",
+      "id": "E3-claim-TESSERA-synthesis-r681-20261221",
+      "revision": 682,
+      "source_commit": "199285aa231cde898756ae9034e2569a7a98d31c",
+      "source_path": "ops/commands/E3-claim-TESSERA-synthesis-r681-20261221.json",
+      "task_id": "synthesis:review:TESSERA-ordered-block-entropy",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -26843,6 +26853,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-TESSERA-synthesis-r681-20261221": {
+      "command_blob": "a4b3cb5939d6e66b1f7d55f73d89e89bdbfd932e",
+      "fingerprint": "5617a496b9654277fc3264935ae1592ae5bf102e362ceb099d2fb6371dbd483a",
+      "id": "E3-claim-TESSERA-synthesis-r681-20261221",
+      "recorded_at": "2026-12-21T01:45:08.229591Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-TESSERA-synthesis-r681-20261221",
+          "claimed_at": "2026-12-21T01:45:08.229591Z",
+          "expires_at": "2026-12-21T03:15:08.229591Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T01:45:08.229591Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:TESSERA-ordered-block-entropy"
+      },
+      "revision": 682,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "199285aa231cde898756ae9034e2569a7a98d31c",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-TRANSFER-BABEL-latency-frontier-r35-20261214T1240Z": {
       "command_blob": "0f42540321d2d2b5bb2dd3c881098c7e87512098",
       "fingerprint": "9cae5cc1db2b575ba5aa5bea1eb22db107cd858d266fbf5469aebe9ab20dee25",
@@ -33090,7 +33123,7 @@
       "worker": "V3"
     }
   },
-  "revision": 681,
+  "revision": 682,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54074,15 +54107,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T01:19:35.673713Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:TESSERA-ordered-block-entropy",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-TESSERA-synthesis-r681-20261221",
+        "claimed_at": "2026-12-21T01:45:08.229591Z",
+        "expires_at": "2026-12-21T03:15:08.229591Z",
+        "generation": 1,
+        "progress_at": "2026-12-21T01:45:08.229591Z",
+        "worker": "E3"
+      },
       "program": "tessera",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "152e9b987885a945a14eb6b5f517da72fa807ca4",
@@ -54122,5 +54162,5 @@
       "target_task": "SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T01:27:15.481891Z"
+  "updated_at": "2026-12-21T01:45:08.229591Z"
 }
