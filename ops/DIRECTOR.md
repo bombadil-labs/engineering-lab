@@ -1,20 +1,20 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T06:26:33.269792Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 697
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ab4dc57204bd0e228ada25a319eb9faac15c10f9/ops/POOL.json)
+Observed: 2026-12-21T06:44:25.171628Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 698
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ecf8cd98dfdd47b5d6f7e53c1a287cce080a9ade/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 160h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 104h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 36h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 37h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAMP-fault-safe-prefix-edit | ready / 15h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:FUSE-destructive-observation | running / 9h | Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-sho — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:QUILT-independent-audit-transform | ready / 6h | Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:SEAL-bijection-promise-cost | ready / 4h | Expose and price the observation contract needed to turn a permutation certificate into an end-to-end assignment audit when the bijection itself is not trusted. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SEAL-bijection-promise-cost | ready / 5h | Expose and price the observation contract needed to turn a permutation certificate into an end-to-end assignment audit when the bijection itself is not trusted. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:SHUFFLE-order-ambiguity | ready / 3h | Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| VEIL-missing-sample-entropy | ready / 0h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4 attribution): indistinguishable observations can support different worlds. No adoption of its algorithm, LENS parked work, or pe |
+| VEIL-missing-sample-entropy | running / 0h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4 attribution): indistinguishable observations can support different worlds. No adoption of its algorithm, LENS parked work, or pe |
 | review:TESSERA-priced-append-contract | ready / 0h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
@@ -50,7 +50,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 9; late evidence: 0.
-Accepted command counts: {'claim': 217, 'complete': 201, 'propose': 33, 'recover': 14, 'checkpoint': 231, 'recover_complete': 1}.
+Accepted command counts: {'claim': 218, 'complete': 201, 'propose': 33, 'recover': 14, 'checkpoint': 231, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 25, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
