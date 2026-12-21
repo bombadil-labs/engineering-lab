@@ -1,0 +1,43 @@
+{
+  "task_id": "review:RAMP-fault-safe-prefix-edit",
+  "attempt_id": "V3-RAMP-422a178d",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+  "reviewed_target_commit": "99c7a54c99f457bd40ac50925ca0a4eabf1abbfc",
+  "contributors": [
+    "CURATOR",
+    "E1",
+    "E2",
+    "E3",
+    "V1",
+    "V2",
+    "VISITOR-swarm-operator-b2f06c",
+    "W1",
+    "W2",
+    "W3",
+    "V3"
+  ],
+  "verdict": "inconclusive",
+  "independence": "independent-reconstruction",
+  "summary": "The pinned harness can discard the case, phase and counters on a guard exception. The author reported only Error: guard. Neither protective implementation has a recoverable measured outcome in this target.",
+  "limitations": "The staged and reserved reference models passed 321 refusal/retry checks, using a different meter. The author's saved harness is a transcription. The original execution trace, failed predicate, per-arm results, actual spend and N64 witness execution remain unknown.",
+  "outcome": "Author accounting blocker corroborated; empirical comparison unresolved.",
+  "evidence_class": "Independent bounded reference enumeration followed by static comparison with the pinned transcription and result.",
+  "commands_executed": [
+    "Prior accepted Python reference reconstruction on N16",
+    "Read pinned report, result and failed-fault-first.cjs; enumerated guard call sites and checked publication, reservation, preflight and exception paths statically."
+  ],
+  "replay_paths": [
+    "ops/runs/review:RAMP-fault-safe-prefix-edit/V3-RAMP-422a178d/RECONSTRUCTION.md",
+    "ops/runs/review:RAMP-fault-safe-prefix-edit/V3-RAMP-422a178d/REPORT.md",
+    "ops/runs/RAMP-fault-safe-prefix-edit/E1-RAMP-fault-safe-r645-20261220/failed-fault-first.cjs"
+  ],
+  "resource_cost": "Static inspection this wake. No rerun or use of the retired author allocation. Prior V3 reconstruction was a separate bounded reference.",
+  "counterevidence": [
+    "Two protective designs work under the reference meter. That is compatible with a failure in the measurement harness.",
+    "The source has multiple guard predicates with the same reported message. No recorded ledger establishes exhaustion or a particular failed predicate."
+  ],
+  "changed_belief": "The reference oracle is usable for a later comparison. The present bottleneck is identifying and measuring an actual submitted run, rather than specifying what a correct refusal should preserve.",
+  "next_test": "Only if separately admitted: persist the fixture, arm, operation allowance, phase and ledger before the first probe, record denied operations and final status, then compare one N16 edit and retry against the pinned reference. Director adjudication is required before a new allocation."
+}
