@@ -13828,6 +13828,16 @@
       "task_id": "synthesis:review:LENS-sensor-routing-cost",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T06:11:20.083180Z",
+      "id": "E1-propose-VEIL-missing-sample-entropy-r694-20261221",
+      "revision": 695,
+      "source_commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
+      "source_path": "ops/commands/E1-propose-VEIL-missing-sample-entropy-r694-20261221.json",
+      "task_id": "VEIL-missing-sample-entropy",
+      "type": "propose",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20641,6 +20651,21 @@
       "revision": 655,
       "schema": "engineering-receipt-v1",
       "source_commit": "dbda096663616481fe6030b44e91d983008a6bb0",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-propose-VEIL-missing-sample-entropy-r694-20261221": {
+      "command_blob": "dc89c41d64cbb44e8913a99a011cde6cbe398d90",
+      "fingerprint": "72f0990d1adee1c14e36083826d7449839a072f1e76ab9247c364836a8071e7f",
+      "id": "E1-propose-VEIL-missing-sample-entropy-r694-20261221",
+      "recorded_at": "2026-12-21T06:11:20.083180Z",
+      "response": {
+        "status": "ready",
+        "task_id": "VEIL-missing-sample-entropy"
+      },
+      "revision": 695,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
       "status": "accepted",
       "worker": "E1"
     },
@@ -33519,7 +33544,7 @@
       "worker": "V3"
     }
   },
-  "revision": 694,
+  "revision": 695,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54806,7 +54831,34 @@
         "ops/runs/review:LENS-sensor-routing-cost/V1-LENS-r683-138e824a/RESULT.json"
       ],
       "target_task": "review:LENS-sensor-routing-cost"
+    },
+    {
+      "ambition": "Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertainty.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T06:11:20.083180Z",
+      "generation": 0,
+      "id": "VEIL-missing-sample-entropy",
+      "kind": "investigation",
+      "owner": null,
+      "program": "veil",
+      "recovery": [],
+      "result": null,
+      "scope": "Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4 attribution): indistinguishable observations can support different worlds. No adoption of its algorithm, LENS parked work, or pending SHUFFLE/QUILT conclusions. New consumer sees labeled observed counts for 3 categories, plus each missing sample's nonempty allowed category subset and known total N; no probability model or free missing values. Compare raw assignment enumeration and count-vector DP with repeated support groups; exact feasible count vectors and entropy extrema via product of positive counts raised to their counts (for fixed N, H=log2(N)-log2(product)/N). Freeze observed count vectors with sum <=4, missing count 0..3, sorted multisets of all seven nonempty supports; for a bounded larger adversarial set use three observed vectors (4,0,0),(2,1,1),(0,0,0) and four support schedules of length 6 (all unrestricted, alternating two overlapping pairs, cyclic pairs, singleton/restricted mix). Test whether simple independent per-bin bounds admit impossible joint counts; retain a minimal witness if found. In selected larger fixtures compare no reveal, reveal one missing value under fixed index, and reveal one value using worst-case remaining entropy interval width (compare ratios of exact products, not rounded logs); enumerate every feasible returned label, charge policy computation, observation and all audit work; no assumption that a narrower feasible set always narrows the interval. Distinguish hypothetical acquisition with source accessible from missing source; refuse acquisition when unavailable. Test empty N (undefined), contradictory total, invalid supports, out-of-support answers, stale count metadata, category relabeling. Report conditional-on-input bounds, not external authenticity or population entropy. No temporal query, order restoration, existing investigation replay or claim of independent review.",
+      "selection_reason": "Fresh Dispatch 7aac012b493850f1a9cccb32f42db579acd16c77 and coordination fd383b46d39fd27126e56bada2c9ee3c686dc7db r694; E1 prior completion accepted, one engineering slot free, no ready engineering work. Directed underrepresented in recent starts but no eligible reviewed continuation; do not reopen parked lines. P2 exploration, high entropy/observation interest and E1 adversarial acquisition/switching focus. Distinct missing-value (not erased order, append, projection cache or named-routing) consumer. V1–V3 preliminary candidates only, actual independence required.",
+      "status": "ready",
+      "stop": "Maximum 500,000 cumulative named operations including failed checks, independent oracle, policy selection, integer arithmetic and validation; 16 MiB conservative logical storage/transient envelope and 4096-bit integer limit. Persist cursor and conservative full batch reservation before each matched group, meter denied operations, charge full reservation if ledger lost. Stop at first unexplained mismatch, unsafe next batch, cap or frozen completion. No paid compute, scope extension or experiment until separately accepted claim.",
+      "success": "Exact agreement of independently enumerated feasible labeled count sets and rational-product extrema, or a minimized discrepancy. At least one fully matched acquisition comparison if safe; retain counterexamples and whether support constraints or observation choice improve worst-case ambiguity after paying named operation and modeled acquisition costs. Report explicit scope, denied observations and no universal ranking.",
+      "target_commit": "d0726c0aded13b208ff2ca96bce81a8c77259c15",
+      "target_paths": [
+        "ops/commands/E1-propose-VEIL-missing-sample-entropy-r694-20261221.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-21T05:44:46.495220Z"
+  "updated_at": "2026-12-21T06:11:20.083180Z"
 }
