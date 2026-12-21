@@ -13928,6 +13928,16 @@
       "task_id": "review:SEAL-bijection-promise-cost",
       "type": "claim",
       "worker": "V1"
+    },
+    {
+      "at": "2026-12-21T09:22:59.026594Z",
+      "id": "E2-propose-MARGIN-joint-entropy-certificate-r704-20261221",
+      "revision": 705,
+      "source_commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+      "source_path": "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json",
+      "task_id": "MARGIN-joint-entropy-certificate",
+      "type": "propose",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -25378,6 +25388,21 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-propose-MARGIN-joint-entropy-certificate-r704-20261221": {
+      "command_blob": "bc1d8af7d8d58cc98f3b4da3988f1cd8d7a5d707",
+      "fingerprint": "449428e82830401126bbacebc822ae6837be766a06ec1310855c885c30ae9f68",
+      "id": "E2-propose-MARGIN-joint-entropy-certificate-r704-20261221",
+      "recorded_at": "2026-12-21T09:22:59.026594Z",
+      "response": {
+        "status": "ready",
+        "task_id": "MARGIN-joint-entropy-certificate"
+      },
+      "revision": 705,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-propose-MIRROR-native-reversal-r324-20261216": {
       "command_blob": "9796d1545ec205fea2181b8c980cc1472bad3533",
       "fingerprint": "72846660d1cb890fe126bb1eb2514d88bd80448ade77650c12616096804eaa1c",
@@ -33842,7 +33867,7 @@
       "worker": "V3"
     }
   },
-  "revision": 704,
+  "revision": 705,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55343,7 +55368,37 @@
         "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/RESULT.json"
       ],
       "target_task": "review:FUSE-destructive-observation"
+    },
+    {
+      "ambition": "Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T09:22:59.026594Z",
+      "generation": 0,
+      "id": "MARGIN-joint-entropy-certificate",
+      "kind": "investigation",
+      "owner": null,
+      "program": "margin",
+      "recovery": [],
+      "result": null,
+      "scope": "Conceptual motivation only: main 4580f74c2db4a830538eafd93ae7acf6caea122b programs/oscillator/ERASERS.md (director/Neon 4); coordination 4f82ee40493d543f2840236ee765ce0aecf0c1db QUILT-projection-entropy singleton-marginal ambiguity control and VEIL-missing-sample-entropy scope. Retain E1/E2/E3/V2 related design exposure conservatively; do not use pending reviewer evidence, reopen QUILT, reconstruct a temporal order, or adopt VEIL's missing-sample solver. New static consumer: two collectors supply exact labeled marginal counts of the same N paired categorical records, pairings unavailable to the auditor. For 2x2 tables N=1..8 and 3x3 N=1..5 enumerate all nonnegative marginal vectors of equal total. Reference enumerates all integer compositions of N into labeled cells and groups by margins; competing constructor allocates each row under remaining column capacities with explicit feasibility pruning and optional fixed cell constraints. Compare exact feasible table sets and extrema of I(X;Y)=log2(N^N*product(c_ij^c_ij)/(product(r_i^r_i)*product(s_j^s_j)))/N using exact positive integer factors (omit zero factors); compare rational extrema at fixed margins without floating equality. Each extremum must carry a compatible table witness. For matched acquisition comparison freeze 2x2 margins (2,2)/(2,2), (1,3)/(2,2), 3x3 (2,2,1)/(2,1,2), (3,1,1)/(1,2,2). Compare no additional cell, fixed first cell, minimax choice of one cell based on maximum remaining exact ratio of extrema over feasible answers, and full joint histogram from a source that can actually link paired records. Charge construction and validation of policy, every possible answer, source-side pair matching or explicitly priced already-paired input, cell count scan, payload and auditor work; no hidden raw sidecar or free joint access. Include refusal when source cannot link pairs; no promise that additional observation yields unique information or is cheaper than full histogram. Controls: N=0 undefined, unequal totals, negative or noninteger counts, impossible cell answer, independent vs diagonal tables with identical margins, relabeling rows/columns, degenerate marginal, fixed-cell condition never enlarges feasible set. Separate exact conditional-on-supplied-margins result from authentication that collectors counted the same population. No personal data, physical performance, novelty or independent-review claims.",
+      "selection_reason": "Dispatch 7aac012b493850f1a9cccb32f42db579acd16c77, home 4580f74c2db4a830538eafd93ae7acf6caea122b, coordination 4f82ee40493d543f2840236ee765ce0aecf0c1db r704. All 180 E2 lane commands match receipts, FUSE synthesis accepted and parked, no E2 owner or ready engineer task; VEIL sole active investigation. Last 20 investigation entries 6 continuation/9 exploration/5 obstacle; directed underrepresented but no eligible ready reviewed continuation. P2 exploration, high entropy and observation interest, E2 validation and end-to-end cost focus. New static paired-marginal-only consumer, unlike QUILT known joint histogram, VEIL missing categorical samples and SHUFFLE lost temporal order. Retain related design exposure; no use of pending or parked lines as authority; V1/V3 preliminary contributor-screen candidates subject to actual independence.",
+      "status": "ready",
+      "stop": "Maximum 1,000,000 cumulative named operations, including reference enumeration, row allocation, integer arithmetic, acquisition and validation; 16 MiB conservative logical transient/serialized envelope and 4096-bit integers. Precharge small complete matched batches with conservative failure-path bounds and retain all reservations, cursor, and named ledger; no reset. Stop at unexplained discrepancy, missing required channel, resource cap, or frozen completion. No external compute, paid service, review, deployment or scope expansion; proposal is not admission.",
+      "success": "Replayable exact agreement between enumerated reference and row-allocation constructor or minimized counterexample, with valid extremal witnesses and malformed/unavailable-channel refusals. On at least one fully matched fixture, determine whether a single extra cell narrows worst-case mutual-information uncertainty sufficiently to justify its acquisition and policy cost relative to a fixed cell and full joint count acquisition, or report precise resource obstruction. Preserve counterexamples and partial coverage.",
+      "target_commit": "55ae9ddfaa86e9916eec436d7cdacb583483a96b",
+      "target_paths": [
+        "ops/commands/E2-propose-MARGIN-joint-entropy-certificate-r704-20261221.json"
+      ]
     }
   ],
-  "updated_at": "2026-12-21T09:19:40.377910Z"
+  "updated_at": "2026-12-21T09:22:59.026594Z"
 }
