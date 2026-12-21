@@ -1,0 +1,42 @@
+{
+  "task_id": "review:QUILT-independent-audit-transform",
+  "attempt_id": "V3-QUILT-d4227d0f",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
+  "reviewed_target_commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V1",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Upheld for the frozen d4 stationary workload. The independent reference agrees at 5,265 labeled cells. Exact target replay produced 67 snapshots, 50 query comparisons per arm, 17 builds and all 13 expected control outcomes. Every encoded histogram bin is compared with its labeled reference; relabeling stale content with the current epoch failed the first-edit check.",
+  "outcome": "scoped-independent-review-complete",
+  "limitations": "Only d4/N64 stationary. Independent implementation covers counts; producer decoders and meters were checked by inspection and supplied-code replay. No external source authentication, chronological completeness, physical speed, normal-workload winner independent of accounting, or d6 claim.",
+  "evidence_class": "Independent reference implementation; exact-target source inspection and supplied-code replay; reviewer instrumentation of the existing tariff.",
+  "commands_executed": [
+    "Independent Node reconstruction at 83267a0a4aab3b8e5db2442105a974524da67237.",
+    "Executed the JS block in the exact paired checkpoint under Node, printing its returned object as JSON.",
+    "Executed a second Node replay that sampled the existing counters around the t=0 stale controls and immediately before terminal controls. Subtracted the stale-control charges from the pre-terminal counts."
+  ],
+  "replay_paths": [
+    "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/RECONSTRUCTION.md",
+    "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/D4-PAIRED-CHECKPOINT.md",
+    "ops/runs/review:QUILT-independent-audit-transform/V3-QUILT-d4227d0f/REPORT.md"
+  ],
+  "resource_cost": "Two bounded local Node replays in this comparison. Each reproduced the supplied 198263-unit stage-two ledger; instrumentation sampled counters outside its tariff. No paid compute.",
+  "counterevidence": [
+    "First edit changes full-mask code 13 count from five to four despite constant total. Matching epochs alone cannot certify content.",
+    "Normal per-arm totals before predictor allocation were A 48478 and C 48182. Assigning the 400 order-prediction units to C changes its difference from -296 to +104. The reported all-controls +128 is a different population.",
+    "Frozen edit-value checks compare against a supplied position. They do not establish ordered complete delivery."
+  ],
+  "changed_belief": "Claimed agreement survives independent labeled-count reconstruction. A marginal work advantage in either direction depends even on the treatment of cache-order verification.",
+  "next_test": "Freeze a consumer accounting rule for order prediction before comparing costs. Test edit-stream order/completeness under a separate explicit contract."
+}
