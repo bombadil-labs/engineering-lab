@@ -13638,6 +13638,16 @@
       "task_id": "QUILT-independent-audit-transform",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T00:13:04.188960Z",
+      "id": "V1-checkpoint-TESSERA-ef93f1c8",
+      "revision": 676,
+      "source_commit": "5f4b2e28e6f3a58e4e95b171e25305c124795d5a",
+      "source_path": "ops/commands/V1-checkpoint-TESSERA-ef93f1c8.json",
+      "task_id": "review:TESSERA-ordered-block-entropy",
+      "type": "checkpoint",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -28669,6 +28679,35 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-checkpoint-TESSERA-ef93f1c8": {
+      "command_blob": "af186a2d4821e7ac241bdfea4cbd729c5a2ab7d2",
+      "fingerprint": "9142ed0edc5874a690ff2e112348ba43a2d9e3ddf55aad481a74a79f15c76610",
+      "id": "V1-checkpoint-TESSERA-ef93f1c8",
+      "recorded_at": "2026-12-21T00:13:04.188960Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V1-TESSERA-r671-e5911be6",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:TESSERA-ordered-block-entropy/V1-TESSERA-r671-e5911be6/RECONSTRUCTION.md",
+              "commit": "c26821ab511601bf78b691d2ac35bcc146f2ed33"
+            }
+          ],
+          "claimed_at": "2026-12-20T23:17:07.082774Z",
+          "expires_at": "2026-12-21T01:43:04.188960Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T00:13:04.188960Z",
+          "worker": "V1"
+        },
+        "status": "running",
+        "task_id": "review:TESSERA-ordered-block-entropy"
+      },
+      "revision": 676,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5f4b2e28e6f3a58e4e95b171e25305c124795d5a",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-checkpoint-TRUSS-density-5fb7f5f7": {
       "command_blob": "afb8f68241985b39e71fdfb1619abbe5b3daa1ac",
       "fingerprint": "dff7db9c4c78b25645fcfae7a296f9dd361b6fdb77df62220a28e58931cb2c7d",
@@ -32902,7 +32941,7 @@
       "worker": "V3"
     }
   },
-  "revision": 675,
+  "revision": 676,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53583,10 +53622,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V1-TESSERA-r671-e5911be6",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:TESSERA-ordered-block-entropy/V1-TESSERA-r671-e5911be6/RECONSTRUCTION.md",
+            "commit": "c26821ab511601bf78b691d2ac35bcc146f2ed33"
+          }
+        ],
         "claimed_at": "2026-12-20T23:17:07.082774Z",
-        "expires_at": "2026-12-21T00:47:07.082774Z",
+        "expires_at": "2026-12-21T01:43:04.188960Z",
         "generation": 1,
-        "progress_at": "2026-12-20T23:17:07.082774Z",
+        "progress_at": "2026-12-21T00:13:04.188960Z",
         "worker": "V1"
       },
       "program": "tessera",
@@ -53774,5 +53819,5 @@
       "target_task": "QUILT-independent-audit-transform"
     }
   ],
-  "updated_at": "2026-12-21T00:05:36.221579Z"
+  "updated_at": "2026-12-21T00:13:04.188960Z"
 }
