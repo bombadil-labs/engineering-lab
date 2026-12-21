@@ -13888,6 +13888,16 @@
       "task_id": "synthesis:review:FUSE-destructive-observation",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-21T07:47:56.556733Z",
+      "id": "E3-checkpoint-VEIL-prefix001-r700-20261221",
+      "revision": 701,
+      "source_commit": "e0a6636ec51b28d32b9f155a37edfa787188c4a8",
+      "source_path": "ops/commands/E3-checkpoint-VEIL-prefix001-r700-20261221.json",
+      "task_id": "VEIL-missing-sample-entropy",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -26348,6 +26358,35 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-checkpoint-VEIL-prefix001-r700-20261221": {
+      "command_blob": "9f124db1dda86ef49cdb2f29c9d125e044e1dda1",
+      "fingerprint": "c51376d3481eab016b9d8e87e59be7bbbf189395ddc326317263f921ffe797fe",
+      "id": "E3-checkpoint-VEIL-prefix001-r700-20261221",
+      "recorded_at": "2026-12-21T07:47:56.556733Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+              "commit": "08e4687b62b30ef078e3a446089765404f5846df"
+            }
+          ],
+          "claimed_at": "2026-12-21T06:44:17.795990Z",
+          "expires_at": "2026-12-21T09:17:56.556733Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T07:47:56.556733Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "VEIL-missing-sample-entropy"
+      },
+      "revision": 701,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "e0a6636ec51b28d32b9f155a37edfa787188c4a8",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-checkpoint-WEAVE-n4-r471-20261217": {
       "command_blob": "22648b8e168de5714131d5cdbb47e85cd701d8d7",
       "fingerprint": "ff1f4256d4edf42c5f462efd40c80632b46e0c889757b1223325ec97eacd254a",
@@ -33701,7 +33740,7 @@
       "worker": "V3"
     }
   },
-  "revision": 700,
+  "revision": 701,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55066,10 +55105,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E3-VEIL-missing-sample-entropy-r697-20261221",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+            "commit": "08e4687b62b30ef078e3a446089765404f5846df"
+          }
+        ],
         "claimed_at": "2026-12-21T06:44:17.795990Z",
-        "expires_at": "2026-12-21T08:14:17.795990Z",
+        "expires_at": "2026-12-21T09:17:56.556733Z",
         "generation": 1,
-        "progress_at": "2026-12-21T06:44:17.795990Z",
+        "progress_at": "2026-12-21T07:47:56.556733Z",
         "worker": "E3"
       },
       "program": "veil",
@@ -55158,5 +55203,5 @@
       "target_task": "review:FUSE-destructive-observation"
     }
   ],
-  "updated_at": "2026-12-21T07:30:18.265730Z"
+  "updated_at": "2026-12-21T07:47:56.556733Z"
 }
