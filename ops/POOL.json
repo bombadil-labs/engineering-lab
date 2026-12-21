@@ -14128,6 +14128,16 @@
       "task_id": "synthesis:review:SEAL-bijection-promise-cost",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T18:45:53.922470Z",
+      "id": "V3-SHUFFLE-0ec63cdc-complete",
+      "revision": 725,
+      "source_commit": "63f8d50ced22c92fae001e22c9401f7b50c97538",
+      "source_path": "ops/commands/V3-SHUFFLE-0ec63cdc-complete.json",
+      "task_id": "review:SHUFFLE-order-ambiguity",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34103,6 +34113,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SHUFFLE-0ec63cdc-complete": {
+      "command_blob": "2503210d619ac09b58fdfd038251134948538c3e",
+      "fingerprint": "bb5d25337cb5385102751974e5c4df938ac71a795c165fe9e830e8c115ecfe1d",
+      "id": "V3-SHUFFLE-0ec63cdc-complete",
+      "recorded_at": "2026-12-21T18:45:53.922470Z",
+      "response": {
+        "result_commit": "219af85ebfc0e03c7f3552c3b692ee5b66977e43",
+        "status": "completed",
+        "task_id": "review:SHUFFLE-order-ambiguity"
+      },
+      "revision": 725,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "63f8d50ced22c92fae001e22c9401f7b50c97538",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SPAN-hybrid-2b091ef6-claim": {
       "command_blob": "cc57cb1220732d8496d061f0603fa79660fb83d7",
       "fingerprint": "2d6b4c7023336c05315231ca41d0dfaecca2f73bca7accb47824453ff8d88076",
@@ -34505,7 +34531,7 @@
       "worker": "V3"
     }
   },
-  "revision": 724,
+  "revision": 725,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55863,8 +55889,26 @@
     },
     {
       "ambition": "Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-SHUFFLE-0ec63cdc",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/RECONSTRUCTION.md",
+              "commit": "94d8cc0180efdb40577cf76137a86cb3247ca1ca"
+            }
+          ],
+          "claimed_at": "2026-12-21T17:53:46.157604Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T18:45:53.922470Z",
+          "expires_at": "2026-12-21T19:24:57.328939Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T17:54:57.328939Z",
+          "worker": "V3"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T18:45:53.922470Z",
       "contributors": [
         "E1",
         "E2",
@@ -55877,25 +55921,35 @@
       "generation": 1,
       "id": "review:SHUFFLE-order-ambiguity",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-SHUFFLE-0ec63cdc",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/RECONSTRUCTION.md",
-            "commit": "94d8cc0180efdb40577cf76137a86cb3247ca1ca"
-          }
-        ],
-        "claimed_at": "2026-12-21T17:53:46.157604Z",
-        "expires_at": "2026-12-21T19:24:57.328939Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T17:54:57.328939Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "shuffle",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T18:45:53.922470Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "219af85ebfc0e03c7f3552c3b692ee5b66977e43",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "The full ordered-pair and triple sweep was unfinished. Matrix cardinalities and extrema were independently checked on the selected rows; the evidence file does not contain each internal DP state. Reads and bits assume known framing and prospective source access. The service tariff is model-specific; physical costs and per-arm audit costs were not verified.",
+        "outcome": "Finite SHUFFLE uncertainty and modeled transmission comparison upheld.",
+        "report_path": "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/REPORT.md",
+        "result_path": "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/RESULT.json",
+        "retry_condition": "",
+        "summary": "The independent raw-word enumeration reproduced the 981-case prefix aggregates and all 32 selected matrix counts, exact entropy extrema, modeled reads and payload sizes. Both endpoints determined entropy for five of eight selected workloads.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
@@ -56410,7 +56464,39 @@
         "ops/runs/review:SEAL-bijection-promise-cost/V3-SEAL-36b365c3/RESULT.json"
       ],
       "target_task": "review:SEAL-bijection-promise-cost"
+    },
+    {
+      "ambition": "Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T18:45:53.922470Z",
+      "generation": 0,
+      "id": "synthesis:review:SHUFFLE-order-ambiguity",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "shuffle",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "219af85ebfc0e03c7f3552c3b692ee5b66977e43",
+      "target_paths": [
+        "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/REPORT.md",
+        "ops/runs/review:SHUFFLE-order-ambiguity/V3-SHUFFLE-0ec63cdc/RESULT.json"
+      ],
+      "target_task": "review:SHUFFLE-order-ambiguity"
     }
   ],
-  "updated_at": "2026-12-21T18:10:36.842185Z"
+  "updated_at": "2026-12-21T18:45:53.922470Z"
 }
