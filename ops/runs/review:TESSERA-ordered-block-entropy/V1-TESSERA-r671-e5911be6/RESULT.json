@@ -1,0 +1,38 @@
+{
+  "task_id": "review:TESSERA-ordered-block-entropy",
+  "attempt_id": "V1-TESSERA-r671-e5911be6",
+  "worker": "V1",
+  "generation": 1,
+  "target_commit": "ea4dd1113d6490d383ed5f0706f72abf7b9e77ef",
+  "reviewed_target_commit": "ea4dd1113d6490d383ed5f0706f72abf7b9e77ef",
+  "contributors": [
+    "E1",
+    "E2",
+    "V1",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "Independent fixed-lag derivation and finite checkpoint agree with author's boundary partition; lag-1 collision 0010/0100 establishes lag-2 information loss. Post-checkpoint analytic re-accounting matches 34,644 ticks, 94 completed cases, 285 expected checks, 18 undefined, 95 expected refusals, 406 stop at [1,31]; unchanged verification lower bound 809,970 exceeds 600,000 unreserved.",
+  "limitations": "Independent reconstruction and source inspection, not supplied-code replay; analytic counts predict control-flow totals, not observed author comparison outputs. Genuine summaries and positive lag only; shared ratio evaluator; malformed records, upgrades, full pair sweep and matched workloads untested. No physical performance, fresh context or entropy rate claim. Actual execution effort and physical identity unknown.",
+  "outcome": "fixed-lag-closure-supported-resource-limited-prototype",
+  "evidence_class": "Accepted independent mathematical and finite reconstruction, post-exposure analytic tick accounting, author-source inspection.",
+  "commands_executed": [
+    "Local JS independent closed-form tick accounting (REPORT.md)",
+    "Immutable source/receipt/ownership and provenance inspection; prior accepted reconstruction linked"
+  ],
+  "replay_paths": [
+    "ops/runs/review:TESSERA-ordered-block-entropy/V1-TESSERA-r671-e5911be6/REPORT.md",
+    "ops/runs/review:TESSERA-ordered-block-entropy/V1-TESSERA-r671-e5911be6/RECONSTRUCTION.md"
+  ],
+  "resource_cost": "One bounded local JS analytic accounting pass; no paid computation, author reservation unchanged; physical timing and peak memory unmeasured.",
+  "counterevidence": [
+    "400 per-case preflight falsified by 406-unit case.",
+    "Shared ratio evaluator does not independently validate arithmetic.",
+    "No validation for mismatched-k or malformed-lag input; no full workload or cost advantage established.",
+    "Same lag-1 summary gives different lag-2 entropy for 0010 and 0100."
+  ],
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "changed_belief": "Genuine fixed-lag summaries compose exactly, but answerability ends at the retained observation contract. Verification cost prevents current exhaustive sweep, not necessarily a cheaper exact audit."
+}
