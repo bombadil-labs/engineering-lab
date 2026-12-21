@@ -13628,6 +13628,16 @@
       "task_id": "review:LENS-sensor-routing-cost",
       "type": "recover",
       "worker": "V2"
+    },
+    {
+      "at": "2026-12-21T00:05:36.221579Z",
+      "id": "E1-complete-QUILT-independent-audit-transform-r674-20261221",
+      "revision": 675,
+      "source_commit": "09c16f1c08196ef9d4d9c81b69783c13eee02135",
+      "source_path": "ops/commands/E1-complete-QUILT-independent-audit-transform-r674-20261221.json",
+      "task_id": "QUILT-independent-audit-transform",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20075,6 +20085,22 @@
       "revision": 362,
       "schema": "engineering-receipt-v1",
       "source_commit": "b6f4b000bd1c885992e7aed2431c2546cb4c5412",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-QUILT-independent-audit-transform-r674-20261221": {
+      "command_blob": "d726272e8326d1673e989e737e05367972ee114c",
+      "fingerprint": "9bc0a96b3985be2aeb0e23811a40a90e3791fdfdf00c0284f2242e5b74cdf5e2",
+      "id": "E1-complete-QUILT-independent-audit-transform-r674-20261221",
+      "recorded_at": "2026-12-21T00:05:36.221579Z",
+      "response": {
+        "result_commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
+        "status": "completed",
+        "task_id": "QUILT-independent-audit-transform"
+      },
+      "revision": 675,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "09c16f1c08196ef9d4d9c81b69783c13eee02135",
       "status": "accepted",
       "worker": "E1"
     },
@@ -32876,7 +32902,7 @@
       "worker": "V3"
     }
   },
-  "revision": 674,
+  "revision": 675,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -53611,8 +53637,26 @@
     },
     {
       "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-QUILT-independent-audit-transform-r668-20261220",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/D4-REFERENCE-CHECKPOINT.md",
+              "commit": "5c179e8553a93b1e491ab91e58e09021644b8656"
+            }
+          ],
+          "claimed_at": "2026-12-20T22:08:59.134261Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T00:05:36.221579Z",
+          "expires_at": "2026-12-21T00:43:22.782801Z",
+          "generation": 1,
+          "progress_at": "2026-12-20T23:13:22.782801Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T00:05:36.221579Z",
       "contributors": [
         "E1",
         "E2",
@@ -53626,25 +53670,34 @@
       "generation": 1,
       "id": "QUILT-independent-audit-transform",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E1-QUILT-independent-audit-transform-r668-20261220",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/D4-REFERENCE-CHECKPOINT.md",
-            "commit": "5c179e8553a93b1e491ab91e58e09021644b8656"
-          }
-        ],
-        "claimed_at": "2026-12-20T22:08:59.134261Z",
-        "expires_at": "2026-12-21T00:43:22.782801Z",
-        "generation": 1,
-        "progress_at": "2026-12-20T23:13:22.782801Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "quilt",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T00:05:36.221579Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite stationary d4 only, explicit named tariff not wall time or parent tariff, asymmetric extra packed order control, no separate normal-only meter, external source authentication and event ordering/completeness untested; no d6 or independent review.",
+        "outcome": "resource-bound-partial-comparison",
+        "report_path": "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/REPORT.md",
+        "result_path": "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/RESULT.json",
+        "retry_condition": "",
+        "summary": "d4 reference transform and edit-triggered reuse agree on all labeled counts; matched dense A / packed C audit reimplementation yields 67 snapshots and 50 exact rational comparisons per arm, 13 control outcomes. C saves service but adds byte and verification cost; aggregate C +128 before predictor cost, not clean normal-only ranking.",
+        "worker": "E1"
+      },
       "scope": "Pin author 60099de62b98d7287c09959901b32d77757e1816 and narrowed review 04dcff39e0807b3d713284091bed53eaadd75a50. Independent auditor has its own known initial raw rows and ordered valid edit stream; no use of producer joint histogram as trusted source. Same frozen stationary d4/N64 schedule and, only after full precharge, d6/N256 from original proposal b54c963a9a224800586a37095fd7bfccd9b06c74. Compare three exact reference construction arms: direct raw-row per-mask scans; independently build raw joint then recursively eliminate fixed coordinates by summing pairs of child bins to all compact labeled marginals at every snapshot; same transform rebuilt after each accepted edit and reused on query-only events. Include empty/full masks, compare all labeled bins (including absent dense positions as zero) against direct raw oracle at every snapshot; separate experimental oracle charges. Compare cold setup, raw acquisition, edit validation/invalidation, arithmetic, label mapping, residency and total byte/verification costs; no free input log or reuse. Decode producer snapshots separately every time, even when reference reused; compare all labeled counts, expected cache order, mask/shape metadata and length. Include stale reference after genuine edit, changed count with equal entropy via permutation, same epoch/different content, swapped cache order, malformed edit with no state mutation, missing independent source and corrupted input sequence; require refusal rather than claim source fidelity. Epoch label alone not certificate. First stage reference-only comparison; only if complete matched group conservatively prepaid may run paired dense A and packed C full consumer audits, both using identical audit policy and separately metered validation. No unpaired performance conclusion. d4 first, d6 only if safe. No physical timing, wider workload, novelty or independent-review claim. V3 is preliminary remaining candidate by labels only; preserve actual contributor checks.",
-      "status": "running",
+      "status": "completed",
       "stop": "New separate cap 3,000,000 cumulative named operations including all oracle, byte, validation, failed controls and preflight charges; 32 MiB conservative logical storage/transient envelope and 8192-bit cap. Persist conservative precharge/cursor for each matched group; no reclamation from prior ledger. Stop at unexplained discrepancy, unsafe next-group bound, cap or frozen completion. No external spend or scope expansion. Separate accepted execution admission required.",
       "success": "Exact agreement of all admitted reference arms and labeled audits or minimal counterexample; demonstrate stale/invalid source refusal and quantify whether transform and reuse independently reduce named cost with overhead. If matched consumer comparison not safe, report exact cursor, bound and remaining uncertainty, no implied ranking.",
       "target_commit": "055988132dc654a7b8398d63b0ce6cba93cfa05b",
@@ -53687,7 +53740,39 @@
       "target_paths": [
         "ops/commands/E2-propose-SEAL-bijection-promise-cost-r669-20261220.json"
       ]
+    },
+    {
+      "ambition": "Maintain exact distributional observation under changes of requested projection, and determine when retaining or switching projection-specific representations reduces total observation cost without silently losing the ability to answer a new entropy query.",
+      "attempts": [],
+      "category": "obstacle",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T00:05:36.221579Z",
+      "generation": 0,
+      "id": "review:QUILT-independent-audit-transform",
+      "kind": "review",
+      "owner": null,
+      "program": "quilt",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "4453aad8372db7b8169e9f17dad243d80b087b2f",
+      "target_paths": [
+        "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/REPORT.md",
+        "ops/runs/QUILT-independent-audit-transform/E1-QUILT-independent-audit-transform-r668-20261220/RESULT.json"
+      ],
+      "target_task": "QUILT-independent-audit-transform"
     }
   ],
-  "updated_at": "2026-12-20T23:31:25.330767Z"
+  "updated_at": "2026-12-21T00:05:36.221579Z"
 }
