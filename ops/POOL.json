@@ -13868,6 +13868,16 @@
       "task_id": "VEIL-missing-sample-entropy",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-21T07:11:26.004372Z",
+      "id": "V1-complete-FUSE-233fa042",
+      "revision": 699,
+      "source_commit": "0a3b3f99f22f933ccc6bc9cbd88aefb14dff4935",
+      "source_path": "ops/commands/V1-complete-FUSE-233fa042.json",
+      "task_id": "review:FUSE-destructive-observation",
+      "type": "complete",
+      "worker": "V1"
     }
   ],
   "late_results": [],
@@ -30319,6 +30329,22 @@
       "status": "accepted",
       "worker": "V1"
     },
+    "V1-complete-FUSE-233fa042": {
+      "command_blob": "69e14ca9228ccb27dbf945a0b9ffe12ebcfcd5d5",
+      "fingerprint": "d52d658de05391d4255444c90b3269823894744c96f22b60acca513673815a45",
+      "id": "V1-complete-FUSE-233fa042",
+      "recorded_at": "2026-12-21T07:11:26.004372Z",
+      "response": {
+        "result_commit": "233fa0420f6fe21db470a44b6140c112a4618011",
+        "status": "completed",
+        "task_id": "review:FUSE-destructive-observation"
+      },
+      "revision": 699,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0a3b3f99f22f933ccc6bc9cbd88aefb14dff4935",
+      "status": "accepted",
+      "worker": "V1"
+    },
     "V1-complete-HEM-99ca8b55": {
       "command_blob": "f831eb00b9d5e1cc454e9a7cd25e8f3c9bb17344",
       "fingerprint": "c21d1f5dc69b34ae1117497958932d61da1c5f5c9efc8ebcc9ce3006ba06f16c",
@@ -33642,7 +33668,7 @@
       "worker": "V3"
     }
   },
-  "revision": 698,
+  "revision": 699,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -54417,8 +54443,26 @@
     },
     {
       "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V1-FUSE-r691-c937f874",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/RECONSTRUCTION.md",
+              "commit": "b26b3f49a52ef16e53cf7c652e0597f32c30a75f"
+            }
+          ],
+          "claimed_at": "2026-12-21T05:13:21.763566Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T07:11:26.004372Z",
+          "expires_at": "2026-12-21T07:48:47.779090Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T06:18:47.779090Z",
+          "worker": "V1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-21T07:11:26.004372Z",
       "contributors": [
         "E1",
         "E2",
@@ -54432,25 +54476,36 @@
       "generation": 1,
       "id": "review:FUSE-destructive-observation",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V1-FUSE-r691-c937f874",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/RECONSTRUCTION.md",
-            "commit": "b26b3f49a52ef16e53cf7c652e0597f32c30a75f"
-          }
-        ],
-        "claimed_at": "2026-12-21T05:13:21.763566Z",
-        "expires_at": "2026-12-21T07:48:47.779090Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T06:18:47.779090Z",
-        "worker": "V1"
-      },
+      "owner": null,
       "program": "fuse",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T07:11:26.004372Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "233fa0420f6fe21db470a44b6140c112a4618011",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite 20 orientations, noiseless exact known transitions, not all 1128 interfaces; no universal adaptive optimality or physical resource claim. Independent arithmetic and conservative source-level bound, not independent re-instrumentation or author-code replay. No physical invocation identity or actual effort assertion.",
+        "outcome": "bounded-destructive-observation-feasibility-supported-cost-scope-narrowed",
+        "report_path": "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/REPORT.md",
+        "result_path": "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/RESULT.json",
+        "retry_condition": "",
+        "summary": "Independent transcript search agrees on all 40 actual/identity worlds through depth 4; 44 fixed and 44 adaptive original-label traces and all collision lists match. 5 actual, 6 identity feasible; no adaptive advantage in this sample. Author ledger sums to 53945, max row 3465, 500000 conservatively retired of 750000; preflight and source match frozen version.",
+        "verdict": "narrowed",
+        "worker": "V1"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "650e2c302f6d2e999ef34fd777e334c26d786523",
@@ -55028,7 +55083,40 @@
         "ops/runs/TESSERA-priced-append-contract/E2-TESSERA-priced-append-contract-r687-20261221/RESULT.json"
       ],
       "target_task": "TESSERA-priced-append-contract"
+    },
+    {
+      "ambition": "Determine when a controller can identify an original hidden state from irreversible, state-changing observations before destroying the distinctions needed for identification, and price the control and observation resources required for a safe one-shot diagnostic.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V1",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-21T07:11:26.004372Z",
+      "generation": 0,
+      "id": "synthesis:review:FUSE-destructive-observation",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "fuse",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "233fa0420f6fe21db470a44b6140c112a4618011",
+      "target_paths": [
+        "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/REPORT.md",
+        "ops/runs/review:FUSE-destructive-observation/V1-FUSE-r691-c937f874/RESULT.json"
+      ],
+      "target_task": "review:FUSE-destructive-observation"
     }
   ],
-  "updated_at": "2026-12-21T06:44:17.795990Z"
+  "updated_at": "2026-12-21T07:11:26.004372Z"
 }
