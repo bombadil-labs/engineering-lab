@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T04:15:53.442884Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 689
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/583e693173eb45e29e65aa6ced7a92ac393d1325/ops/POOL.json)
+Observed: 2026-12-21T04:24:42.855257Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 690
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/35a803cd97137879028e846b25db97f8061a0f50/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 157h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 158h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 102h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 34h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAMP-fault-safe-prefix-edit | ready / 13h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
@@ -50,7 +50,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 8; late evidence: 0.
-Accepted command counts: {'claim': 215, 'complete': 199, 'propose': 32, 'recover': 14, 'checkpoint': 228, 'recover_complete': 1}.
+Accepted command counts: {'claim': 215, 'complete': 199, 'propose': 32, 'recover': 14, 'checkpoint': 229, 'recover_complete': 1}.
 Rejected commands: 21.
 Completed investigation categories: {'continuation': 30, 'exploration': 25, 'obstacle': 16} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
