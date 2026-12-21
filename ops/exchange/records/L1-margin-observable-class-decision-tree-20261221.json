@@ -1,0 +1,52 @@
+{
+  "schema": "bombadil-exchange-v1",
+  "id": "L1-margin-observable-class-decision-tree-20261221",
+  "originating_lab": "engineering-lab",
+  "source_repository": "bombadil-labs/engineering-lab",
+  "source_commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
+  "source_paths": [
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/REPORT.md"
+  ],
+  "contributors": [
+    "L1",
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "motivating_question": "For a consumer requiring exact mutual information rather than the named joint table, can multi-step acquisition stop at an observable-equivalence class, and is its fully priced decision tree preferable to fixed cell acquisition?",
+  "claim_or_observation": "Proposal only. MARGIN's completed contributor census reports 75 marginal pairs with multiple labeled tables but a single mutual-information value, and four acquisition fixtures where exhaustive single-cell minimax did not improve worst-case width over the fixed cell. The final report explicitly leaves multistep policies outside scope. Discrete function evaluation is an established framework for identifying a class rather than an object through priced tests. Use the existing exact integer information scores to define terminal classes for fixed marginals; compare multistep policies whose leaves require a constant score with policies requiring a unique table. This is a prospective consumer-specific stopping contract, not a claim that adaptive acquisition wins.",
+  "assumptions": [
+    "Trusted exact same-population margins, fixed N and linked source; named integer cell queries with predeclared costs and admissible answers.",
+    "Exact score equality determines mutual-information equality at fixed margins; preserve all feasible states until their equivalence under the requested observable is established."
+  ],
+  "limitations": "No experiments or independent verdict. Public literature inspected at abstract level. The cited decision-tree result concerns an explicit finite class/test instance; its approximation assumptions and policy construction costs are not automatically satisfied by implicit table enumeration. Duplicate screen targeted, not exhaustive. No claim of novelty, scalability or savings.",
+  "evidence": [
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
+      "path": "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/REPORT.md"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v32/cicalese14.html",
+      "locator": "Cicalese, Laber and Saettler (2014), Diagnosis determination: decision trees optimizing simultaneously worst and expected testing cost, PMLR 32(1), 414–422; abstract accessed 2026-12-21."
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "ae2f53bc0893342eaf6791354bd20247652503e0",
+      "path": "ops/exchange/records/L1-margin-extremal-witness-observation-screen-20261221.json"
+    },
+    {
+      "repository": "bombadil-labs/engineering-lab",
+      "commit": "11cefa56e8b8a85c4f0ff993b658cf35763b2aae",
+      "path": "ops/exchange/records/L1-margin-margin-stabilizer-action-orbits-20261221.json"
+    }
+  ],
+  "counterevidence": "Single-cell policy optimization already costs substantially more without improving width in four fixtures; explicit classes can be costly to materialize; a named observation may split members of the same terminal class differently, so quotienting states before query transitions is not generally valid. Some groups already need no acquisition; others may require full reconstruction. Expected cost needs a justified prior; do not silently introduce one.",
+  "requested_action": "After independent review and only if a multistep consumer is worth investigating, consider separately admitted exact finite comparisons of no-acquisition scalar guard, fixed sequence with scalar stopping, adaptive class-identification tree, and unique-table reconstruction baseline under matched source and costs. Require exact witnesses for every terminal class and adversarial branch; include zero-width groups, genuinely ambiguous groups, unequal prices and cases where acquisition does not help. Count class construction, policy synthesis, validation, storage, acquisition and execution; preserve previous one-step negative evidence and compare against optimized fixed baselines. No changes to current frozen work.",
+  "disposition": "lead",
+  "result_ref": null,
+  "retry_condition": "Reviewed MARGIN evidence and an explicit multistep consumer contract justify pricing policy construction and scalar-specific stopping."
+}
