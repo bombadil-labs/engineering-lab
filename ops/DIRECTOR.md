@@ -1,18 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-21T20:53:58.451849Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 730
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/eca0a608bf0754b35dfcf5eeff36ce8c6ddc3469/ops/POOL.json)
+Observed: 2026-12-21T21:09:42.119578Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 731
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fb3e6b251c7b87d42c5efb8a57dba693a9da8b9d/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 174h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 118h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 119h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 51h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:TESSERA-priced-append-contract | ready / 14h | Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:VEIL-missing-sample-entropy | ready / 10h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MARGIN-joint-entropy-certificate | ready / 7h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:RAMP-fault-safe-prefix-edit | ready / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:RAMP-fault-safe-prefix-edit | running / 0h | Compile exact retarded arithmetic observation into an update/query representation that preserves the requested observer contract, while exposing when retaining two aggregate moments is sufficient for future observation but insufficient for historical — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -45,7 +45,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 6; late evidence: 0.
-Accepted command counts: {'claim': 228, 'complete': 212, 'propose': 34, 'recover': 15, 'checkpoint': 240, 'recover_complete': 1}.
+Accepted command counts: {'claim': 229, 'complete': 212, 'propose': 34, 'recover': 15, 'checkpoint': 240, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
