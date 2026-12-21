@@ -14098,6 +14098,16 @@
       "task_id": "synthesis:review:SEAL-bijection-promise-cost",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-21T17:53:46.157604Z",
+      "id": "V3-SHUFFLE-0ec63cdc-claim",
+      "revision": 722,
+      "source_commit": "8084a8db3970258417ddb085448feee2f23fdfbd",
+      "source_path": "ops/commands/V3-SHUFFLE-0ec63cdc-claim.json",
+      "task_id": "review:SHUFFLE-order-ambiguity",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34005,6 +34015,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SHUFFLE-0ec63cdc-claim": {
+      "command_blob": "f6176addd495df203f8f9140821bbce913e6c20d",
+      "fingerprint": "879d331a4a1262928399aec90865bf925e00df0e229e90b04584fec1fe7851de",
+      "id": "V3-SHUFFLE-0ec63cdc-claim",
+      "recorded_at": "2026-12-21T17:53:46.157604Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-SHUFFLE-0ec63cdc",
+          "claimed_at": "2026-12-21T17:53:46.157604Z",
+          "expires_at": "2026-12-21T19:23:46.157604Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T17:53:46.157604Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:SHUFFLE-order-ambiguity"
+      },
+      "revision": 722,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "8084a8db3970258417ddb085448feee2f23fdfbd",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SPAN-hybrid-2b091ef6-claim": {
       "command_blob": "cc57cb1220732d8496d061f0603fa79660fb83d7",
       "fingerprint": "2d6b4c7023336c05315231ca41d0dfaecca2f73bca7accb47824453ff8d88076",
@@ -34407,7 +34440,7 @@
       "worker": "V3"
     }
   },
-  "revision": 721,
+  "revision": 722,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -55776,15 +55809,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T03:05:55.715562Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:SHUFFLE-order-ambiguity",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-SHUFFLE-0ec63cdc",
+        "claimed_at": "2026-12-21T17:53:46.157604Z",
+        "expires_at": "2026-12-21T19:23:46.157604Z",
+        "generation": 1,
+        "progress_at": "2026-12-21T17:53:46.157604Z",
+        "worker": "V3"
+      },
       "program": "shuffle",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "4ea333da65b2f20d0a8635b8a531b87b5b88f6ed",
@@ -56273,5 +56313,5 @@
       "target_task": "review:SEAL-bijection-promise-cost"
     }
   ],
-  "updated_at": "2026-12-21T17:09:39.320369Z"
+  "updated_at": "2026-12-21T17:53:46.157604Z"
 }
