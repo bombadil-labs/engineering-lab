@@ -14168,6 +14168,16 @@
       "task_id": "review:RAMP-fault-safe-prefix-edit",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-21T20:11:18.021815Z",
+      "id": "E1-complete-SHUFFLE-synthesis-r728-20261221",
+      "revision": 729,
+      "source_commit": "b0a3308461c661b70d29e7abbdafec04b5cb6f9d",
+      "source_path": "ops/commands/E1-complete-SHUFFLE-synthesis-r728-20261221.json",
+      "task_id": "synthesis:review:SHUFFLE-order-ambiguity",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20981,6 +20991,22 @@
       "revision": 686,
       "schema": "engineering-receipt-v1",
       "source_commit": "361c99a53157e9907b7336005aa9c62de482336a",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SHUFFLE-synthesis-r728-20261221": {
+      "command_blob": "43376b29bd40e2f4b2624248b5ef7f72c9f7321a",
+      "fingerprint": "91c00912aa78ca1f320b156b54ff86a96d99a805c461f628cb3a805a3b141b6a",
+      "id": "E1-complete-SHUFFLE-synthesis-r728-20261221",
+      "recorded_at": "2026-12-21T20:11:18.021815Z",
+      "response": {
+        "result_commit": "faa12860680508d5ff32b4ff3713568b47012fc4",
+        "status": "completed",
+        "task_id": "synthesis:review:SHUFFLE-order-ambiguity"
+      },
+      "revision": 729,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "b0a3308461c661b70d29e7abbdafec04b5cb6f9d",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34636,7 +34662,7 @@
       "worker": "V3"
     }
   },
-  "revision": 728,
+  "revision": 729,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56585,8 +56611,20 @@
     },
     {
       "ambition": "Enable a consumer of deliberately order-erased batch telemetry to report certified uncertainty in temporal conditional entropy, and determine when acquiring boundary observations makes that uncertainty smaller enough to justify their cost.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SHUFFLE-synthesis-r725-20261221",
+          "claimed_at": "2026-12-21T19:12:42.091487Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-21T20:11:18.021815Z",
+          "expires_at": "2026-12-21T20:42:42.091487Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T19:12:42.091487Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-21T20:11:18.021815Z",
       "contributors": [
         "E1",
         "E2",
@@ -56600,19 +56638,35 @@
       "generation": 1,
       "id": "synthesis:review:SHUFFLE-order-ambiguity",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-SHUFFLE-synthesis-r725-20261221",
-        "claimed_at": "2026-12-21T19:12:42.091487Z",
-        "expires_at": "2026-12-21T20:42:42.091487Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T19:12:42.091487Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "shuffle",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-21T20:11:18.021815Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "faa12860680508d5ff32b4ff3713568b47012fc4",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "park",
+        "decision_changed": "Candidate-set reduction and functional uncertainty are different objectives. Extra endpoints do not guarantee end-to-end benefit; a larger census alone will not settle an actual acquisition choice.",
+        "limitations": "Incomplete ordered-pair/triple census; selected workloads, known framing and prospective access; modeled tariffs only, no per-arm audit or physical cost verification. V1 preliminary contributor screen only.",
+        "outcome": "park at acquisition-contract boundary",
+        "report_path": "ops/runs/synthesis:review:SHUFFLE-order-ambiguity/E1-SHUFFLE-synthesis-r725-20261221/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SHUFFLE-order-ambiguity/E1-SHUFFLE-synthesis-r725-20261221/RESULT.json",
+        "retry_condition": "Concrete consumer specifies permitted prospective observations, retention/privacy, framing, per-arm audit and width tolerance; separately admit matched fixed/adaptive/raw-if-permitted acquisition comparison including policy cost and durable budget; establish independent coverage including actual V1 exposure check or separately authorized reviewer. Preserve untested full sweep.",
+        "summary": "Scoped review upheld 981 prefix annotations and 32 selected rows. First endpoints can shrink matrix sets without reducing entropy width; full endpoints resolve 5/8 selected workloads at 78 modeled bits versus 51 raw bits resolving 8/8. Park pending a consequential prospective acquisition contract.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "219af85ebfc0e03c7f3552c3b692ee5b66977e43",
@@ -56623,5 +56677,5 @@
       "target_task": "review:SHUFFLE-order-ambiguity"
     }
   ],
-  "updated_at": "2026-12-21T19:51:33.113844Z"
+  "updated_at": "2026-12-21T20:11:18.021815Z"
 }
