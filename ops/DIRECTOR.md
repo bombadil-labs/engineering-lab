@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T20:26:18.724627Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 800
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7d383f2e7fbe38850284324909247f8740a062f4/ops/POOL.json)
+Observed: 2026-12-22T20:48:47.602974Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 801
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/445e0195e4d812ffd296970768d8f99651c76a3c/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 198h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 142h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 74h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 75h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SUTURE-http-range-identity | running / 2h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Immutable published specifications RFC 9110 (June 2022) sections 8.8.1, 13.1.5, 14 and 15.3.7.3 https://www.rfc-editor.org/rfc/rfc9110.html and RFC 9111 sections 3.3–3.4 https://www.rfc-editor.org/rfc/rfc9111.html. Consumer: synthetic read-only range |
 | review:NOTARY-append-proof-cache | ready / 2h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAVEL-utf8-coordinate-index | running / 1h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Source: RFC 3629 November 2003 sections 3–4 and 10, https://www.rfc-editor.org/rfc/rfc3629.html; use its strict one-to-four-octet grammar for the bounded fixtures. Define a synthetic text diagnostic adapter, not grapheme clusters, normalization, UTF- |
@@ -42,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 250, 'complete': 232, 'propose': 41, 'recover': 15, 'checkpoint': 261, 'recover_complete': 1}.
+Accepted command counts: {'claim': 250, 'complete': 232, 'propose': 41, 'recover': 15, 'checkpoint': 262, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 32, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
