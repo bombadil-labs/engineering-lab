@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T22:11:54.738667Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 803
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3f3da997e2803e51f63622430e3f63acc4dc2b2e/ops/POOL.json)
+Observed: 2026-12-22T22:27:18.755752Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 804
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/8d4cf0318578944fc2b4fb02ccfcf9e7f52b50fb/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 199h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 200h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 144h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 76h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SUTURE-http-range-identity | running / 4h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Immutable published specifications RFC 9110 (June 2022) sections 8.8.1, 13.1.5, 14 and 15.3.7.3 https://www.rfc-editor.org/rfc/rfc9110.html and RFC 9111 sections 3.3–3.4 https://www.rfc-editor.org/rfc/rfc9111.html. Consumer: synthetic read-only range |
-| review:NOTARY-append-proof-cache | ready / 3h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:NOTARY-append-proof-cache | ready / 4h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAVEL-utf8-coordinate-index | running / 3h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Source: RFC 3629 November 2003 sections 3–4 and 10, https://www.rfc-editor.org/rfc/rfc3629.html; use its strict one-to-four-octet grammar for the bounded fixtures. Define a synthetic text diagnostic adapter, not grapheme clusters, normalization, UTF- |
 
 ## Review routing
@@ -42,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 250, 'complete': 232, 'propose': 41, 'recover': 15, 'checkpoint': 264, 'recover_complete': 1}.
+Accepted command counts: {'claim': 250, 'complete': 232, 'propose': 41, 'recover': 15, 'checkpoint': 265, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 32, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
