@@ -1,0 +1,69 @@
+{
+  "task_id": "PALIMPSEST-net-change-audit",
+  "attempt_id": "E3-PALIMPSEST-r763-20261222",
+  "worker": "E3",
+  "generation": 1,
+  "target_commit": "4e6b314de00ccc8a255c4c26eb1452827d83df12",
+  "contributors": [
+    "E1",
+    "E3",
+    "external:SQLite-session-documentation-contributors"
+  ],
+  "summary": "All 1024 abstract committed histories agree between enumeration and transition DP. Endpoint-only representation leaves flag ambiguous in 9/16 groups and deletion count in 16/16; adding the flag resolves it but leaves count ambiguous in 25/25; both summaries resolve both queries in 64/64 groups. A freshly reserved pricing replay reproduces all ten prior aggregate rows, 760 requests, zero incorrect exact answers on genuine inputs, and all 11 control outcomes. Cheapest complete fixed-query service is flag (1463 vs raw 1957); cheapest complete switching service is both summaries (1672 vs raw 1919 and flag+archive 3059). A false archive with matching endpoints, header and flag returns wrong deletion count; structural consistency does not authenticate history.",
+  "limitations": "Abstract one-key, one-value, four-transition finite model; not SQLite binary changeset or conformance testing, actual DB benchmarks, security assurance, or general audit-query result. Hypothetical logical tariff; storage is logical envelope rather than measured heap or retention time. Cost oracle not independent; query truth and service reuse flag/count helpers in replay; enumeration vs DP is separate author comparison. Exact aggregate replay reconstructs lost detailed output rather than recovering original rows. Replay groups two separate endpoint comparisons at the same verification price as prior combined endpoint plus flag checks; guard tariff granularity is illustrative. Both-summary normal range checks do not establish joint feasibility; full finite reachability check separate and not priced in normal service. No independent review.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Finite exact author comparison and reconstructed replay with frozen source and complete output; no independent review.",
+  "commands_executed": [
+    "Accepted checkpoint 1: JS exhaustive enumeration and separate transition DP as recorded in CHECKPOINT-01.md.",
+    "Accepted checkpoint 2: JS modeled pricing and controls; aggregate preserved but original rows/source lost during sealing; see CHECKPOINT-02.md.",
+    "Fresh JS replay executed in tool runtime after durable RESERVATION-03 and source readback. pricing-replay-03.cjs is the exact frozen replay function plus Node console wrapper; Node not invoked. Output persisted and read back: 190 fixture-arm rows, 760 query outcomes, 11 controls and three joint reachability controls."
+  ],
+  "replay_paths": [
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-01.md",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/identifiability-01.cjs",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/identifiability-01.json",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-02.md",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/RESERVATION-01.json",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/RESERVATION-02.json",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/RESERVATION-03.json",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/pricing-replay-03.cjs",
+    "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/pricing-replay-03.json"
+  ],
+  "resource_cost": "200000/250000 named logical operations conservatively charged: 100000 identifiability, 50000 prior pricing run (full lost artifact reservation), 50000 new bounded replay. 50000 remain, not reset. Each group 1 MiB conservative logical storage reservation, 32-bit integers, not physical measurements; below 8 MiB/256-bit limits. No paid compute.",
+  "counterevidence": [
+    "Constant 0 and excursion through 2 have identical endpoints and differing flags; constant 0 and deletion/reinsert excursion have different deletion counts.",
+    "Flag-only switching service refuses 38/76 requests; lower cost does not compare like-for-like.",
+    "False archive [0,-1,0,0,0] for true constant 0 passes ordinary checks and returns 1 instead of 0.",
+    "Range guards alone accept impossible joint tuple i=0,e=absent,f=0,d=0; exact reachability rejects it."
+  ],
+  "changed_belief": "A net replication record is not a committed-history audit record; query-specific persistent summaries can replace history for fixed known queries but archive-on-demand introduces acquisition and authenticity costs. Switch workload changes which complete representation is cheapest in this tariff.",
+  "stopped_cursor": "Frozen finite comparison and modeled guard controls executed; stop at bounded result rather than extend scope or reset remaining budget. Independent review required.",
+  "source_pins": [
+    {
+      "commit": "4e6b314de00ccc8a255c4c26eb1452827d83df12",
+      "path": "ops/commands/E1-propose-PALIMPSEST-net-change-audit-r761-20261222.json",
+      "relationship": "E1 frozen proposal"
+    },
+    {
+      "commit": "4f2185f595b57b2c003b2420b8bd225ea8905c81",
+      "path": "ext/session/sqlite3session.h",
+      "repository": "sqlite/sqlite",
+      "relationship": "public source contract, documentation contributors credited"
+    },
+    {
+      "commit": "0dc4500edc1ad080b1a75ed0b035a32db6282e52",
+      "path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-01.md",
+      "relationship": "accepted identifiability checkpoint"
+    },
+    {
+      "commit": "f639765dcef7f1e5ad3ca2553d26281b6af274bd",
+      "path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-02.md",
+      "relationship": "accepted pricing checkpoint; original detailed output lost"
+    },
+    {
+      "commit": "397c18d0041708395a90788e4f7048938a9c5f8f",
+      "path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/pricing-replay-03.json",
+      "relationship": "fresh persisted replay output"
+    }
+  ]
+}
