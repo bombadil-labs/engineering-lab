@@ -14458,6 +14458,16 @@
       "task_id": "PRISMATIC-histogram-resolution",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T06:47:59.498337Z",
+      "id": "V3-ZEROPOINT-926258c5-complete",
+      "revision": 758,
+      "source_commit": "1727aa822684e5838aeaf8f314775e829cde6a2e",
+      "source_path": "ops/commands/V3-ZEROPOINT-926258c5-complete.json",
+      "task_id": "review:ZEROPOINT-reset-ambiguity",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -35443,6 +35453,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-ZEROPOINT-926258c5-complete": {
+      "command_blob": "1fbbda22f3cd0c301da1c754e0d0509dbb2c3d94",
+      "fingerprint": "84ca1670a2422669872a9fc1517473fd6d95b78aa19e52b5e759364e8062a966",
+      "id": "V3-ZEROPOINT-926258c5-complete",
+      "recorded_at": "2026-12-22T06:47:59.498337Z",
+      "response": {
+        "result_commit": "6396fe09dd12537d063b8dec6b832da99bfc8538",
+        "status": "completed",
+        "task_id": "review:ZEROPOINT-reset-ambiguity"
+      },
+      "revision": 758,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1727aa822684e5838aeaf8f314775e829cde6a2e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -35561,7 +35587,7 @@
       "worker": "V3"
     }
   },
-  "revision": 757,
+  "revision": 758,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -58075,8 +58101,26 @@
     },
     {
       "ambition": "Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-ZEROPOINT-926258c5",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/RECONSTRUCTION.md",
+              "commit": "9322639a12467a2f12ad1c1b44627c1cfed5d0bd"
+            }
+          ],
+          "claimed_at": "2026-12-22T05:50:16.520138Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T06:47:59.498337Z",
+          "expires_at": "2026-12-22T07:21:23.987905Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T05:51:23.987905Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T06:47:59.498337Z",
       "contributors": [
         "E1",
         "E2",
@@ -58086,25 +58130,32 @@
       "generation": 1,
       "id": "review:ZEROPOINT-reset-ambiguity",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-ZEROPOINT-926258c5",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/RECONSTRUCTION.md",
-            "commit": "9322639a12467a2f12ad1c1b44627c1cfed5d0bd"
-          }
-        ],
-        "claimed_at": "2026-12-22T05:50:16.520138Z",
-        "expires_at": "2026-12-22T07:21:23.987905Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T05:51:23.987905Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "zeropoint",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T06:47:59.498337Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "6396fe09dd12537d063b8dec6b832da99bfc8538",
+        "contributors": [
+          "E1",
+          "E2",
+          "V3",
+          "external:OpenTelemetry-specification-contributors"
+        ],
+        "decision_changed": "",
+        "limitations": "Completeness of stationary delivery must be known to interpret a missing marker as a true reset. Equal weights over histories and delivery groups are synthetic. A plausible false baseline can survive consistency checks. Costs omit archive creation and are hypothetical; no collector conformance or measured performance claim.",
+        "outcome": "scoped finite agreement",
+        "report_path": "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/REPORT.md",
+        "result_path": "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld for the frozen single-writer histories and declared tariff. All 1416 arm-specific observation keys across the five groups had the independently enumerated candidate totals and multiplicities. Across 675 cases, counter-only was exact in 201, kind-only in 287, trusted baseline or matching archive in 675. Absent archive falls back to counter-only.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c188408c771731cb3f42c95f6eb357b6a95eb336",
@@ -58146,7 +58197,36 @@
       "target_paths": [
         "ops/commands/E1-propose-PRISMATIC-histogram-resolution-r755-20261222.json"
       ]
+    },
+    {
+      "ambition": "Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "V3",
+        "external:OpenTelemetry-specification-contributors"
+      ],
+      "created_at": "2026-12-22T06:47:59.498337Z",
+      "generation": 0,
+      "id": "synthesis:review:ZEROPOINT-reset-ambiguity",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "zeropoint",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "6396fe09dd12537d063b8dec6b832da99bfc8538",
+      "target_paths": [
+        "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/REPORT.md",
+        "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/RESULT.json"
+      ],
+      "target_task": "review:ZEROPOINT-reset-ambiguity"
     }
   ],
-  "updated_at": "2026-12-22T06:29:57.946551Z"
+  "updated_at": "2026-12-22T06:47:59.498337Z"
 }
