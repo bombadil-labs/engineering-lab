@@ -14808,6 +14808,16 @@
       "task_id": "synthesis:review:VERGE-shallow-ancestry",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T17:29:50.086806Z",
+      "id": "E2-NOTARY-G3-checkpoint-r792-20261222",
+      "revision": 793,
+      "source_commit": "98fc0419aa11e82c838a71f70af8013a32e21702",
+      "source_path": "ops/commands/E2-NOTARY-G3-checkpoint-r792-20261222.json",
+      "task_id": "NOTARY-append-proof-cache",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -22271,6 +22281,43 @@
       "revision": 791,
       "schema": "engineering-receipt-v1",
       "source_commit": "1a5028c477103d2cc20f713ef1356e1d14408687",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-NOTARY-G3-checkpoint-r792-20261222": {
+      "command_blob": "bf8fa9edead95e5b736dd60995a07a379a5d6617",
+      "fingerprint": "0a29dd30501039b31cf539c22eef260b39578008617600b2c0e5ed7238680c43",
+      "id": "E2-NOTARY-G3-checkpoint-r792-20261222",
+      "recorded_at": "2026-12-22T17:29:50.086806Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-NOTARY-r782-20261222",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-CHECKPOINT.md",
+              "commit": "27ea7ed3902ebb62abeb26f6daecd14bc5490b81"
+            },
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md",
+              "commit": "719b91173bdc7932960581f5c5cec449b3f3ab46"
+            },
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md",
+              "commit": "54b09274dc06f1224af104a83891be13d1afb2d4"
+            }
+          ],
+          "claimed_at": "2026-12-22T14:25:50.942910Z",
+          "expires_at": "2026-12-22T18:59:50.086806Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T17:29:50.086806Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "NOTARY-append-proof-cache"
+      },
+      "revision": 793,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "98fc0419aa11e82c838a71f70af8013a32e21702",
       "status": "accepted",
       "worker": "E2"
     },
@@ -36713,7 +36760,7 @@
       "worker": "V3"
     }
   },
-  "revision": 792,
+  "revision": 793,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59766,12 +59813,16 @@
           {
             "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md",
             "commit": "719b91173bdc7932960581f5c5cec449b3f3ab46"
+          },
+          {
+            "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md",
+            "commit": "54b09274dc06f1224af104a83891be13d1afb2d4"
           }
         ],
         "claimed_at": "2026-12-22T14:25:50.942910Z",
-        "expires_at": "2026-12-22T17:58:43.563184Z",
+        "expires_at": "2026-12-22T18:59:50.086806Z",
         "generation": 1,
-        "progress_at": "2026-12-22T16:28:43.563184Z",
+        "progress_at": "2026-12-22T17:29:50.086806Z",
         "worker": "E2"
       },
       "program": "notary",
@@ -59972,5 +60023,5 @@
       "target_task": "review:VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T17:07:32.502526Z"
+  "updated_at": "2026-12-22T17:29:50.086806Z"
 }
