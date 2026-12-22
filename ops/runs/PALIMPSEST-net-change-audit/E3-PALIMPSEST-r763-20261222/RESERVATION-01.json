@@ -1,0 +1,28 @@
+{
+  "task_id": "PALIMPSEST-net-change-audit",
+  "attempt_id": "E3-PALIMPSEST-r763-20261222",
+  "generation": 1,
+  "receipt_revision": 764,
+  "cursor": {
+    "group": "identifiability",
+    "start": 0,
+    "end_exclusive": 1024,
+    "next": "matched service costs and validation controls"
+  },
+  "prior_charged": 0,
+  "reserved_and_charged": 100000,
+  "remaining_after_reservation": 150000,
+  "unit": "named logical state reads, transition updates, observation-key writes, group lookups, answer insertions and comparisons; conservative full reservation charged even if interrupted",
+  "bounds": {
+    "enumeration": "1024 traces at <= 45 logical operations each",
+    "dp": "4 initial states, 4 stages, <= 24 reachable (state,flag,count) tuples each, 4 successors, <= 5 logical operations per successor",
+    "raw": "1024 constrained four-transition oracle checks at <= 20 operations each",
+    "projection_comparison": "<= 1024 raw + <= 128 projected keys at <= 8 operations each",
+    "total_upper": 100000,
+    "logical_storage_bytes": 1048576,
+    "integer_bits": 32
+  },
+  "scope": "Full matched representation identifiability group, no pricing or validation claims. Abstract endpoint representation initial and final values encode net record; archived genuine full observations equivalent to raw when supplied. Known session and horizon.",
+  "source": "sqlite/sqlite@4f2185f595b57b2c003b2420b8bd225ea8905c81:ext/session/sqlite3session.h",
+  "admission": "cf14983786b65003ac2bcc5438e841e0a5af1edf"
+}
