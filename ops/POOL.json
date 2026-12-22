@@ -14828,6 +14828,16 @@
       "task_id": "SUTURE-http-range-identity",
       "type": "propose",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T18:25:38.603159Z",
+      "id": "E2-NOTARY-complete-r794-20261222",
+      "revision": 795,
+      "source_commit": "7d02cc904090760e277811c1a53a08b88fbf200c",
+      "source_path": "ops/commands/E2-NOTARY-complete-r794-20261222.json",
+      "task_id": "NOTARY-append-proof-cache",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -22343,6 +22353,22 @@
       "revision": 793,
       "schema": "engineering-receipt-v1",
       "source_commit": "98fc0419aa11e82c838a71f70af8013a32e21702",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-NOTARY-complete-r794-20261222": {
+      "command_blob": "1be64ae0683f7e03eb842440ea73dde2a8caecab",
+      "fingerprint": "8a1feb9cff634182acb2faf0ff44ef6422c2a2608b2b4ba34e37deb89e548727",
+      "id": "E2-NOTARY-complete-r794-20261222",
+      "recorded_at": "2026-12-22T18:25:38.603159Z",
+      "response": {
+        "result_commit": "6821770060c67ffeed053e95986bcb7d5cf46d1d",
+        "status": "completed",
+        "task_id": "NOTARY-append-proof-cache"
+      },
+      "revision": 795,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7d02cc904090760e277811c1a53a08b88fbf200c",
       "status": "accepted",
       "worker": "E2"
     },
@@ -36785,7 +36811,7 @@
       "worker": "V3"
     }
   },
-  "revision": 794,
+  "revision": 795,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59818,8 +59844,34 @@
     },
     {
       "ambition": "Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats independent proof acquisition or mirroring once validation and tree-head transitions are priced.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-NOTARY-r782-20261222",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-CHECKPOINT.md",
+              "commit": "27ea7ed3902ebb62abeb26f6daecd14bc5490b81"
+            },
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md",
+              "commit": "719b91173bdc7932960581f5c5cec449b3f3ab46"
+            },
+            {
+              "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md",
+              "commit": "54b09274dc06f1224af104a83891be13d1afb2d4"
+            }
+          ],
+          "claimed_at": "2026-12-22T14:25:50.942910Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T18:25:38.603159Z",
+          "expires_at": "2026-12-22T18:59:50.086806Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T17:29:50.086806Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T18:25:38.603159Z",
       "contributors": [
         "E2",
         "external:RFC9162-authors"
@@ -59828,34 +59880,30 @@
       "generation": 1,
       "id": "NOTARY-append-proof-cache",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-NOTARY-r782-20261222",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-CHECKPOINT.md",
-            "commit": "27ea7ed3902ebb62abeb26f6daecd14bc5490b81"
-          },
-          {
-            "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md",
-            "commit": "719b91173bdc7932960581f5c5cec449b3f3ab46"
-          },
-          {
-            "checkpoint_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md",
-            "commit": "54b09274dc06f1224af104a83891be13d1afb2d4"
-          }
-        ],
-        "claimed_at": "2026-12-22T14:25:50.942910Z",
-        "expires_at": "2026-12-22T18:59:50.086806Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T17:29:50.086806Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "notary",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T18:25:38.603159Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "6821770060c67ffeed053e95986bcb7d5cf46d1d",
+        "contributors": [
+          "E2",
+          "external:RFC9162-authors"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite synthetic 4,5,7,8,9,16-leaf heads; two equal-length seven-byte fixtures, fixed query sequences and one horizon. Trusted fixture heads; no signatures, real logs, CT endpoint conformance, global absence proof, malicious parser, cryptographic guarantee, measured memory/runtime, adaptive mirror or eviction. G3 uses implicit single-log session binding; G2 exercises explicit binding. Mirror assumes local verified prefix integrity. Tariffs are illustrative; logical framing/metadata and shared server tree preparation are modeled separately; named counters omit interpreter primitives. G2/G3 raw stdout not retained verbatim; exact replay scripts, observed summaries and SHA256 digests retained. No independent review.",
+        "outcome": "bounded-comparison-complete",
+        "report_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/REPORT.md",
+        "result_path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/RESULT.json",
+        "retry_condition": "",
+        "summary": "On two synthetic fixtures and six tree sizes, 12/12 recursive/stack root comparisons and 98/98 indexed inclusions agree. G2 validates 10 honest append transitions, rejects 60 altered consistency proofs and 81 invalid inclusion controls, accepts 10 mixed cached/fresh paths and returns unknown for 10 missing-node controls. G3 compares incremental mirror, individual proofs and two proof-cache request granularities: 480/480 correct queries, 20 rejected invalid controls and 10 unknowns. Cache beats individual proofs under both tariffs in both workloads but beats mirror only in compute-priced stationary service. No universal savings; mirror wins both traffic cases and switching compute. Revalidation hashes are not saved by proof-node reuse.",
+        "worker": "E2"
+      },
       "scope": "Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing per RFC, known trusted fixture heads (signature verification outside model, disclose cost exclusion), exact leaf index and size. Independent raw recursive tree/root oracle and proof verifier; compare complete mirror, individually fetched inclusion paths, and authenticated proof-node cache keyed by log identity, absolute subtree range and exact head; allow cross-head reuse only with explicit valid consistency proof and complete fresh root reconstruction, never trust cache metadata alone. Frozen sizes 4,5,7,8,9,16 and append transitions 4->5->7->8->9->16; two deterministic leaf sequences (unique indexed labels and repeated values), all legal leaf indices for correctness census; stationary repeated index 0 and switching indices [0,n-1,floor(n/2),1] at each head, each repeated twice, identical query lists across arms. For cache arm predeclare exact request granularity and reuse/eviction, include cold start, bytes retained/transmitted, requests, hash invocations including complete verifier, consistency proof acquisition and checking, leaf acquisition, cache lookup/binding, rejected attempts and missing data. Compare at least two explicit tariffs; distinguish server cost from client cost, no performance or cryptographic security claim based on finite fixtures. Controls: wrong leaf/index/size/root, swapped or truncated path, stale proof node at changed range, wrong log binding, invalid consistency proof, unavailable uncached node, cache poisoning and repeated leaf value; return unknown when evidence missing, reject invalid, never silently accept. Verify all positive results against raw independent oracle; test honest controls and expected negative/refusal outcomes. Falsifier: any invalid positive, or no savings for cache on matched complete service under either declared tariff. No real logs, production certificates, secret data, or remote compute.",
       "selection_reason": "Dispatch 4963e509fd312c00920d713506318c6107115c98; home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination 45e87e546b64d5d642efa944b71f2f48e918cb00 r778. All 191 E2 command blobs match canonical receipts, no E2 owner. PRISMATIC synthesis owned by E3; no ready investigation/synthesis. Last 20 investigation starts: 3 continuation, 11 exploration, 6 obstacle; directed work underrepresented but no ready directed task or eligible obstacle with documented retry gate met. P2 exploration, high observation interest. Distinct authenticated proof-cache question, not a relabeling of parked history/summary programs. No adopted prior implementation; V1–V3 preliminary contributor-screen candidates only, actual overlap unresolved.",
-      "status": "running",
+      "status": "completed",
       "stop": "At most 250000 cumulative named logical operations, including hashing, proof generation, validation, comparisons, acquisition proxies and failure cases; 8 MiB logical artifact/storage cap, fixed sizes and fixtures only. Precharge complete matched groups with durable reservations and cursors, charge lost reservations in full. Stop on unexplained discrepancy, unsafe reservation, resource cap, or frozen completion. No paid compute, external deployment, actual log probing, or execution before separate accepted claim.",
       "success": "Reproducible matched workload evidence with exact inclusion verification, explicit unknown/reject cases and full named cost ledger; show which workload and tariff favors which arm, or demonstrate no useful advantage. Report assumptions and counterevidence; distinguish trusted head identity, append-only consistency and individual inclusion. Preserve all fixture rows and replay code.",
       "target_commit": "aeb2a8b844f7e6c5fc5ce30fa5415643610678d6",
@@ -60072,7 +60120,34 @@
       "target_paths": [
         "ops/commands/E1-propose-SUTURE-http-range-identity-r793-20261222.json"
       ]
+    },
+    {
+      "ambition": "Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats independent proof acquisition or mirroring once validation and tree-head transitions are priced.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "external:RFC9162-authors"
+      ],
+      "created_at": "2026-12-22T18:25:38.603159Z",
+      "generation": 0,
+      "id": "review:NOTARY-append-proof-cache",
+      "kind": "review",
+      "owner": null,
+      "program": "notary",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "6821770060c67ffeed053e95986bcb7d5cf46d1d",
+      "target_paths": [
+        "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/REPORT.md",
+        "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/RESULT.json"
+      ],
+      "target_task": "NOTARY-append-proof-cache"
     }
   ],
-  "updated_at": "2026-12-22T18:09:27.695601Z"
+  "updated_at": "2026-12-22T18:25:38.603159Z"
 }
