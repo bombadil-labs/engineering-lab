@@ -1,0 +1,19 @@
+{
+  "task_id": "RAVEL-utf8-coordinate-index",
+  "attempt_id": "E2-RAVEL-r797-20261222",
+  "generation": 1,
+  "worker": "E2",
+  "target_commit": "c908a076b7ce5e9436840ef361a9292c21905013",
+  "prior_checkpoint": "2efd3638999547467496bc933fb68a54f2105b01",
+  "prior_receipt_revision": 800,
+  "observed_revision": 801,
+  "dispatch": "4963e509fd312c00920d713506318c6107115c98",
+  "group": "G2",
+  "cursor": "G2 reserved, unexecuted; G3 unexecuted",
+  "previous_charge": 50000,
+  "reserve": 70000,
+  "cumulative_charge": 120000,
+  "cap": 300000,
+  "storage_cap": 8388608,
+  "design": "Reuse exact G1 110 fixtures and query ranges. Separately classify oracle by strict decode plus per-scalar encoded widths and dictionary lookup (no candidate classification helper). Dense tables and sparse paired checkpoints at strides 4 and 16; full strict validation once per candidate index. Binary search for predecessor, bounded local rescan; metadata guard verifies available bytes, expected trusted identity, immutable verified-index identity, range/terminal structure and integrity against an independently held trusted seal for corrupted-index tests. Explicitly price seal validation separately as a full index scan; do not imply production security. Controls same-length shifted boundaries A😀 versus 😀A, unavailable bytes, invalid suffix, corrupted checkpoint value and terminal, wrong identity, negative/out-of-range. Structurally valid dishonest identity out of contract. No G3 workload/tariff conclusions. Counters include fixture generation, oracle, validation, construction, metadata checks, index reads, binary search comparisons, local byte steps, ledger and failed work. Hard stop at 70000 instrumented named ops or 8 MiB logical storage or first discrepancy; retain partial output, no refund."
+}
