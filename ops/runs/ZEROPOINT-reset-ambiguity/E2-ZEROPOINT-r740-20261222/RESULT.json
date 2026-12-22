@@ -1,0 +1,58 @@
+{
+  "task_id": "ZEROPOINT-reset-ambiguity",
+  "attempt_id": "E2-ZEROPOINT-r740-20261222",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "edfdb265ad5352ec1f858720cecfbc3c6f9ef056",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:OpenTelemetry-specification-contributors"
+  ],
+  "summary": "Finite enumeration and arithmetic oracle agree over 675 history/delivery cases; A counter-only exact 201, B kind-only 287, C trusted repeated baseline and D trusted archive each 675. D absent archive exact 201. Under declared equal-weight hypothetical cost tariffs, D with existing archive wins compact framing (21351 vs C 29295), C wins wide framing (29295 vs D 34623) and unavailable archive. Complete stationary delivery needs neither extension. Plausible false baseline passes structural checks.",
+  "limitations": "Synthetic single-writer bounded domain only, includes unknown-kind zero baseline as frozen. G1 aggregate and replay retained but original rows lost. No independent review, production implementation, conformance, actual archive creation or authentication costs, hardware/runtime/memory measurement, or empirical traffic weights. G4 costs are analytical tariffs, not measured decoder operations. Finite malformed controls not exhaustive.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Finite author-executed enumeration and arithmetic oracle, malformed controls, analytical cost tariffs; not independently reviewed.",
+  "commands_executed": [
+    "G1–G3 Code Mode JS local bounded enumerations and controls, replay in checkpoints.",
+    "G4 Code Mode JS aggregate arithmetic over recorded counts and declared tariffs; replay in REPORT.md."
+  ],
+  "replay_paths": [
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G1.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G2.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G3.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/PREFLIGHT-G4.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/REPORT.md"
+  ],
+  "resource_cost": "83104/150000 named logical units charged cumulatively (G1 full 20000 conservative; G2 38112; G3 21920; G4 3072); 66896 remaining. G4 40000 reserved; 1 MiB logical per-group envelope, no physical memory measurement; integer cap respected.",
+  "counterevidence": [
+    "Same final value 1 can imply increments 0 or 1; kind-only also fails for unknown baselines 0 vs 1.",
+    "Wide framing reverses compact archive cost advantage; final-only compact C beats D.",
+    "Plausible false baseline passes structural validation and yields a wrong exact answer; absent archive cannot resolve ambiguity."
+  ],
+  "changed_belief": "Baseline information, not reset classification, resolves lost-marker ambiguity; archive availability and framing costs can reverse complete-service rankings, and provenance is a separate necessary assumption.",
+  "stopped_cursor": "All five frozen groups, ten G3 controls and G4 conditional tariffs evaluated; stop at frozen completion.",
+  "source_pins": [
+    {
+      "commit": "edfdb265ad5352ec1f858720cecfbc3c6f9ef056",
+      "path": "ops/commands/E1-propose-ZEROPOINT-reset-ambiguity-r739-20261222.json"
+    },
+    {
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "0600e6cfbf0b01174c853d478395bc1a099547fa",
+      "path": "specification/metrics/data-model.md"
+    },
+    {
+      "commit": "70426fced3873bf0b3fbbecab93bfd10216ab5be",
+      "path": "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G1.md"
+    },
+    {
+      "commit": "034ce3776575457b3a5220caa04b92128a08d51f",
+      "path": "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G2.md"
+    },
+    {
+      "commit": "4e8c45c09d203f0889544ac3c12399f405d7a641",
+      "path": "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G3.md"
+    }
+  ]
+}
