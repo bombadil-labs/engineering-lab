@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T16:28:51.370203Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 791
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c3413ead5b4abd07ef1b2413969745caea05ffb3/ops/POOL.json)
+Observed: 2026-12-22T16:58:39.202423Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 791
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b9470433a9bd6bb2c4000ea3de96b09d84c32bc1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 194h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 138h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 70h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| NOTARY-append-proof-cache | running / 2h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing p |
-| synthesis:review:VERGE-shallow-ancestry | running / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:GLASS-structural-image-certificate | ready / 71h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| NOTARY-append-proof-cache | running / 3h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing p |
+| synthesis:review:VERGE-shallow-ancestry | running / 1h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
