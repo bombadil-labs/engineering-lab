@@ -1,0 +1,33 @@
+{
+  "task_id": "review:PRISMATIC-histogram-resolution",
+  "attempt_id": "V3-PRISMATIC-9ba1ddc6",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "67003adefab918b073b358dda22e876d287f4851",
+  "reviewed_target_commit": "67003adefab918b073b358dda22e876d287f4851",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:Prometheus-documentation-contributors",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Scoped agreement on the finite census, all 1280 recorded service answers, lookup and denial totals, and arithmetic under both hypothetical tariffs. For switching queries on the 20 selected windows, raw yields 80/80 exact, coarse 60/80, retained fine and available on-demand 77/80, unavailable on-demand 60/80. Available on-demand needs 13 retrievals. Fine summaries cannot distinguish (6,8) from (7,7) at threshold 7.",
+  "limitations": "Integer support 5–12, N=1..4, exact sum and count. The selection is prefix-biased. Prices use supplied component charges and index cost. No independent physical measurement, authentication guarantee, independent execution of all validator branches, or general production claim.",
+  "outcome": "scoped finite agreement",
+  "evidence_class": "Independent reconstruction followed by row-level comparison and tariff reaggregation.",
+  "commands_executed": [
+    "Prior accepted Python reconstruction r770.",
+    "Executed the independent JavaScript comparison in REPORT.md on the JSON evidence section of the pinned G4 record. No supplied code was executed in the comparison."
+  ],
+  "replay_paths": [
+    "ops/runs/review:PRISMATIC-histogram-resolution/V3-PRISMATIC-9ba1ddc6/RECONSTRUCTION.md",
+    "ops/runs/review:PRISMATIC-histogram-resolution/V3-PRISMATIC-9ba1ddc6/REPORT.md",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G4.md"
+  ],
+  "resource_cost": "Local finite enumeration of 494 windows and 1280 answer comparisons. Recomputed four tariffs on each of 16 rows. No paid compute.",
+  "counterevidence": "Available refinement still leaves three switching answers ambiguous. The two equal-sum windows (5,8) and (6,7) have the same coarse packet contents yet disagree at threshold 5; feasible fine counts need provenance to select the actual window. Cold index cost reverses the stationary raw/coarse ranking.",
+  "changed_belief": "The author preserved the off-boundary ambiguity in both the service outcome and the prices. The raw-versus-fine result depends on the specified workload and tariffs.",
+  "next_test": "For an extension, vary the window population and amortization horizon and measure index construction separately before applying these price rankings."
+}
