@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T11:52:03.376938Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 773
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/6cd62831e7b16a8662fd6b06a98ef4ba2e30126d/ops/POOL.json)
+Observed: 2026-12-22T12:05:34.996943Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 774
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/3a04609a804024c675f4d08e46d59628575abbe4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -9,7 +9,7 @@ Observed: 2026-12-22T11:52:03.376938Z · trusted main 4580f74c2db4a830538eafd93a
 | review:TRANSFER-BABEL-unknown-gap | ready / 189h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 133h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 66h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| VERGE-shallow-ancestry | ready / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Source git/git@c44beea485f0f2feaf460e2ac87fdd5608d63cf0:Documentation/technical/shallow.adoc (v2.51.0), https://git-scm.com/docs/shallow. Shallow boundary hides parent traversal, although raw commit objects still contain parent IDs. Consumer: read-on |
+| VERGE-shallow-ancestry | running / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Source git/git@c44beea485f0f2feaf460e2ac87fdd5608d63cf0:Documentation/technical/shallow.adoc (v2.51.0), https://git-scm.com/docs/shallow. Shallow boundary hides parent traversal, although raw commit objects still contain parent IDs. Consumer: read-on |
 | review:PALIMPSEST-net-change-audit | ready / 0h | Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | synthesis:review:PRISMATIC-histogram-resolution | ready / 0h | Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
@@ -42,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 241, 'complete': 225, 'propose': 38, 'recover': 15, 'checkpoint': 253, 'recover_complete': 1}.
+Accepted command counts: {'claim': 242, 'complete': 225, 'propose': 38, 'recover': 15, 'checkpoint': 253, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 30, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
