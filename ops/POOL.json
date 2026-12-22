@@ -14598,6 +14598,16 @@
       "task_id": "VERGE-shallow-ancestry",
       "type": "propose",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T11:44:41.266864Z",
+      "id": "E3-complete-PALIMPSEST-r771-20261222",
+      "revision": 772,
+      "source_commit": "de170bfbd17410d791bbdcc75d7dc03120997cde",
+      "source_path": "ops/commands/E3-complete-PALIMPSEST-r771-20261222.json",
+      "task_id": "PALIMPSEST-net-change-audit",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -29464,6 +29474,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-PALIMPSEST-r771-20261222": {
+      "command_blob": "2a1b028e982ae4e61627d9f998f31d6e093b58e0",
+      "fingerprint": "94717d02ac5e528a0263fd6308cd4b2a8133cf8e366ca0af4c257bbf9e778373",
+      "id": "E3-complete-PALIMPSEST-r771-20261222",
+      "recorded_at": "2026-12-22T11:44:41.266864Z",
+      "response": {
+        "result_commit": "1a7f45fe633a3adbc588139a5f894b82072e93de",
+        "status": "completed",
+        "task_id": "PALIMPSEST-net-change-audit"
+      },
+      "revision": 772,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "de170bfbd17410d791bbdcc75d7dc03120997cde",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z": {
       "command_blob": "9e7e89bf35f5f404539412b2815ba44b6944de05",
       "fingerprint": "ab61b0e1d506f0c7d852ffd3789cafcaf35e22990e4e9b65bcf0bee3ba76cc46",
@@ -36050,7 +36076,7 @@
       "worker": "V3"
     }
   },
-  "revision": 771,
+  "revision": 772,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -58762,8 +58788,30 @@
     },
     {
       "ambition": "Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PALIMPSEST-r763-20261222",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-01.md",
+              "commit": "0dc4500edc1ad080b1a75ed0b035a32db6282e52"
+            },
+            {
+              "checkpoint_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-02.md",
+              "commit": "f639765dcef7f1e5ad3ca2553d26281b6af274bd"
+            }
+          ],
+          "claimed_at": "2026-12-22T08:45:59.902426Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T11:44:41.266864Z",
+          "expires_at": "2026-12-22T12:16:47.206784Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T10:46:47.206784Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T11:44:41.266864Z",
       "contributors": [
         "E1",
         "external:SQLite-session-documentation-contributors"
@@ -58772,30 +58820,31 @@
       "generation": 1,
       "id": "PALIMPSEST-net-change-audit",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-PALIMPSEST-r763-20261222",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-01.md",
-            "commit": "0dc4500edc1ad080b1a75ed0b035a32db6282e52"
-          },
-          {
-            "checkpoint_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/CHECKPOINT-02.md",
-            "commit": "f639765dcef7f1e5ad3ca2553d26281b6af274bd"
-          }
-        ],
-        "claimed_at": "2026-12-22T08:45:59.902426Z",
-        "expires_at": "2026-12-22T12:16:47.206784Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T10:46:47.206784Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "palimpsest",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T11:44:41.266864Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "1a7f45fe633a3adbc588139a5f894b82072e93de",
+        "contributors": [
+          "E1",
+          "E3",
+          "external:SQLite-session-documentation-contributors"
+        ],
+        "decision_changed": "",
+        "limitations": "Abstract one-key, one-value, four-transition finite model; not SQLite binary changeset or conformance testing, actual DB benchmarks, security assurance, or general audit-query result. Hypothetical logical tariff; storage is logical envelope rather than measured heap or retention time. Cost oracle not independent; query truth and service reuse flag/count helpers in replay; enumeration vs DP is separate author comparison. Exact aggregate replay reconstructs lost detailed output rather than recovering original rows. Replay groups two separate endpoint comparisons at the same verification price as prior combined endpoint plus flag checks; guard tariff granularity is illustrative. Both-summary normal range checks do not establish joint feasibility; full finite reachability check separate and not priced in normal service. No independent review.",
+        "outcome": "bounded-comparison-complete",
+        "report_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/REPORT.md",
+        "result_path": "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/RESULT.json",
+        "retry_condition": "",
+        "summary": "All 1024 abstract committed histories agree between enumeration and transition DP. Endpoint-only representation leaves flag ambiguous in 9/16 groups and deletion count in 16/16; adding the flag resolves it but leaves count ambiguous in 25/25; both summaries resolve both queries in 64/64 groups. A freshly reserved pricing replay reproduces all ten prior aggregate rows, 760 requests, zero incorrect exact answers on genuine inputs, and all 11 control outcomes. Cheapest complete fixed-query service is flag (1463 vs raw 1957); cheapest complete switching service is both summaries (1672 vs raw 1919 and flag+archive 3059). A false archive with matching endpoints, header and flag returns wrong deletion count; structural consistency does not authenticate history.",
+        "worker": "E3"
+      },
       "scope": "Source sqlite/sqlite@4f2185f595b57b2c003b2420b8bd225ea8905c81:ext/session/sqlite3session.h, sqlite3session_changeset contract; public https://www.sqlite.org/session/sqlite3session_changeset.html. Single non-null integer primary key, one non-key value, session always enabled, all transitions committed, no triggers, conflicts, rollback, indirect changes or concurrent writers. Finite abstract model, not SQLite binary format or conformance. Initial state and each of four successive committed observations in {absent,0,1,2}; same-state step is no change. All 4^5=1024 traces. Net endpoint representation is known initial state plus absent/insert/delete/update net record; changes reverting to initial state emit no net record. Two exact audit queries: whether value 2 occurred at any committed observation (including initial), and number of present-to-absent transitions. Compare raw observations, endpoint only, endpoint plus first-query flag, endpoint plus both query summaries, and flag plus on-demand genuine archived observations. Group all traces by each supplied observation and compare exact compatible answers with a separately implemented transition-DP oracle; report minimized collisions and countercontrols, not inferred intermediate events. Fixed repeated first query versus switching first/second/first/second over lexicographic first 16 traces plus explicit same-start/end excursion 0,2,0,0,0 and constant 0 trace, and deletion/reinsert excursion 0,absent,0,0,0; preserve selection. Include initial/end state, session ID and known horizon; missing source returns exact feasible sets or explicit refusal, not invented history. Compare matched complete-service costs with named logical event reads, writes, summary updates, lookup, verification, retained/transient bits and archive build/retention where required; charge source maintenance and invalid/denied paths. Hypothetical tariff only, no physical performance or security assurance. Controls: missing/stale session ID, wrong horizon, inconsistent endpoint/flag/count and plausible but false archive with matching endpoints (consistency is not authentication). No real database/customer access, no adoption of previous algorithms, no deployment. An actual SQLite reproduction, if unavailable locally, is explicitly outside this abstract test rather than implied.",
       "selection_reason": "Dispatch 2b634c40b24f80b8aa8c18db8990f39d73d0d4c3; trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination de5e9a81b8069f0f85124135e742ce5846bba50d r761. E1 lane unchanged since accepted PRISMATIC proposal; 195 E1 receipt entries, latest exact blob and source match. No E1 owner or ready engineering work; one engineer slot free. Last 20 investigation starts 4 continuation, 10 exploration, 6 obstacle; directed unavailable, P2 exploration high observation interest. New endpoint-replication versus committed-history audit consumer, distinct from LATCH delivery, BRAID scheduling, SHUFFLE histogram order, and ZEROPOINT restart metadata. No adoption of prior implementations or pending reviewer work. Preliminary V1–V3 contributor-screen candidates only, subject to actual overlap.",
-      "status": "running",
+      "status": "completed",
       "stop": "At most 250000 cumulative named logical operations including enumeration, DP, lookup, verification and denied cases; 8 MiB conservative logical storage, 256-bit integer cap. Precharge complete bounded matched groups, retain durable reservation and cursor before execution, charge full lost reservation; stop on unexplained discrepancy, unsafe reservation, cap or frozen completion. No paid compute, deployment, external writes beyond own lane or execution before separately accepted claim.",
       "success": "Independent enumeration and transition DP agree on compatible audit answer sets or produce a minimal discrepancy. Demonstrate whether net changeset plus initial state certifies either history query, when retained flags suffice, and when a switching consumer requires extra source or persistent summary. Compare only equivalent service coverage and preserve ambiguity, refusals, hypothetical pricing and authentication limitations.",
       "target_commit": "4e6b314de00ccc8a255c4c26eb1452827d83df12",
@@ -58869,7 +58918,35 @@
       "target_paths": [
         "ops/commands/E1-propose-VERGE-shallow-ancestry-r770-20261222.json"
       ]
+    },
+    {
+      "ambition": "Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "external:SQLite-session-documentation-contributors"
+      ],
+      "created_at": "2026-12-22T11:44:41.266864Z",
+      "generation": 0,
+      "id": "review:PALIMPSEST-net-change-audit",
+      "kind": "review",
+      "owner": null,
+      "program": "palimpsest",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "1a7f45fe633a3adbc588139a5f894b82072e93de",
+      "target_paths": [
+        "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/REPORT.md",
+        "ops/runs/PALIMPSEST-net-change-audit/E3-PALIMPSEST-r763-20261222/RESULT.json"
+      ],
+      "target_task": "PALIMPSEST-net-change-audit"
     }
   ],
-  "updated_at": "2026-12-22T11:10:49.518349Z"
+  "updated_at": "2026-12-22T11:44:41.266864Z"
 }
