@@ -14328,6 +14328,16 @@
       "task_id": "ZEROPOINT-reset-ambiguity",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T02:54:07.579451Z",
+      "id": "V3-MARGIN-dcf38c72-claim",
+      "revision": 745,
+      "source_commit": "c631c88a27d197ba7cfbb7b97bdab3206f22fa5f",
+      "source_path": "ops/commands/V3-MARGIN-dcf38c72-claim.json",
+      "task_id": "review:MARGIN-joint-entropy-certificate",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -33902,6 +33912,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-MARGIN-dcf38c72-claim": {
+      "command_blob": "624fb6274af66de5260859717169fe8c58e54ffb",
+      "fingerprint": "0511098e5fc3b8e85acdbef8a319df42d2efbddb4dc824231c8b881f4ad768ca",
+      "id": "V3-MARGIN-dcf38c72-claim",
+      "recorded_at": "2026-12-22T02:54:07.579451Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-MARGIN-dcf38c72",
+          "claimed_at": "2026-12-22T02:54:07.579451Z",
+          "expires_at": "2026-12-22T04:24:07.579451Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T02:54:07.579451Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:MARGIN-joint-entropy-certificate"
+      },
+      "revision": 745,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c631c88a27d197ba7cfbb7b97bdab3206f22fa5f",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MIRROR-bbef17bf-stage1": {
       "command_blob": "0706931afa4dd1ceea1a3f4d62018feb4145d69f",
       "fingerprint": "c036f00ef246e64a41757ab856a5951f95a1886df81e5f789da94d8b5dac98cd",
@@ -35132,7 +35165,7 @@
       "worker": "V3"
     }
   },
-  "revision": 744,
+  "revision": 745,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57039,15 +57072,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T13:12:16.726468Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:MARGIN-joint-entropy-certificate",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-MARGIN-dcf38c72",
+        "claimed_at": "2026-12-22T02:54:07.579451Z",
+        "expires_at": "2026-12-22T04:24:07.579451Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T02:54:07.579451Z",
+        "worker": "V3"
+      },
       "program": "margin",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
@@ -57480,5 +57520,5 @@
       "target_task": "review:VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-22T02:25:54.339494Z"
+  "updated_at": "2026-12-22T02:54:07.579451Z"
 }
