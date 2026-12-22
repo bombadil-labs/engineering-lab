@@ -1,0 +1,86 @@
+{
+  "task_id": "SUTURE-http-range-identity",
+  "attempt_id": "E3-SUTURE-r795-20261222",
+  "worker": "E3",
+  "generation": 1,
+  "target_commit": "26f447ffe7f1d7f6e9dc70ec2cb90a4be3d31ca8",
+  "contributors": [
+    "E1",
+    "E3",
+    "external:RFC9110-and-RFC9111-authors"
+  ],
+  "summary": "Six ideal matched groups: guarded 240/240 exact; unsafe 8/60 wrong. Guarded fault controls 34 exact, 6 refusals, 0 wrong; unsafe 2 wrong. All five dishonest-origin controls wrong outside trusted contract. Actual loopback If-Range matched 206/16 bytes and stale 200/64 bytes. Retention vs exact range crosses at 6r+H<192 for fixed per-resource versions and 8r+H<96 for two-version switch-return; weak validators and one-version switch-return have no payload advantage. Alternating global version is confounded with resource key, not per-key churn.",
+  "limitations": "Finite synthetic trusted-origin fixtures, hand-written local HTTP origin, no production conformance, physical costs, security or independent review. Tariff sensitivity not measured prices. Global alternating schedule is confounded with key. Seed fault response shape checked but not independently oracle-checked. Actual HTTP response fields exclude status/request fields/framing; coding is synthetic, not compression. Unexecuted per-key alternating trace and actual production workload. No general optimality.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Finite synthetic author comparison, separate exact fixture oracle and actual local HTTP control; no independent review.",
+  "commands_executed": [
+    "Group 0 JS local execution as in CHECKPOINT-01.md.",
+    "Groups 1–2 JS local execution as in CHECKPOINT-02.md.",
+    "Group 3 fault controls JS local execution as in CHECKPOINT-03.md.",
+    "python group4-http.py actual loopback transactions as in CHECKPOINT-04.md.",
+    "Exact frozen finalGroups function invoked in JS tool runtime after durable precharge; complete output persisted and verified. Node wrapper in groups5-7.cjs is for replay, not invoked."
+  ],
+  "replay_paths": [
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-01.md",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/group0.js",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-00.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-02.md",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/groups1-2.js",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUPS-01-02.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-03.md",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/group3-faults.js",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-03.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-04.md",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/group4-http.py",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-04.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/groups5-7.cjs",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUPS-05-07.json"
+  ],
+  "resource_cost": "300000/300000 named logical operations conservatively charged (40000+80000+60000+40000+80000); accounted proxy 94364, remaining zero, no reset. Final output below 1 MiB logical bound, 8 MiB ceiling, 32-bit integer counts. No paid compute or physical cost claim.",
+  "counterevidence": [
+    "Weak/length-only retention at q2 returns first byte 0 rather than 109 and mixes versions.",
+    "Dishonest origin can send wrong bytes with matching strong tag; all five arms fail.",
+    "Fault recovery transfers 752 vs 648 bytes for retention vs exact range and offers worse coverage.",
+    "Strong global alternating trace confounds version with resource key; switch-return is the actual per-key churn test.",
+    "At request tariff 16 with zero additional overhead, switch-return C2 costs 512 vs exact B 480."
+  ],
+  "changed_belief": "Version-keyed fragment reuse can reduce payload yet add freshness and request costs; recurrence, strong identity and marginal request overhead determine whether it is useful. Payload savings alone neither price service nor prove authenticity.",
+  "stopped_cursor": "All frozen groups 0–7 executed; full logical budget charged. Stop without resetting; independent review needed; counterbalanced per-key alternating workload remains unexecuted.",
+  "source_pins": [
+    {
+      "commit": "26f447ffe7f1d7f6e9dc70ec2cb90a4be3d31ca8",
+      "path": "ops/commands/E1-propose-SUTURE-http-range-identity-r793-20261222.json",
+      "relationship": "E1 frozen proposal"
+    },
+    {
+      "commit": "1e4c30944e32157c10790a47bc559dc4c3772c79",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-01.md",
+      "relationship": "accepted checkpoint"
+    },
+    {
+      "commit": "6fb8ada50b9ca35a2d31fa69603e3603af24980b",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-02.md",
+      "relationship": "accepted checkpoint"
+    },
+    {
+      "commit": "ac7784342e0cbf69618c2fe581c5933ead0160b0",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-03.md",
+      "relationship": "accepted checkpoint"
+    },
+    {
+      "commit": "447e3a131ba4861241c079d8ea0b2ccd7248805c",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/CHECKPOINT-04.md",
+      "relationship": "accepted checkpoint"
+    },
+    {
+      "commit": "2a701236c60aa8177370c7e1cbdf3cec91b88a0d",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/groups5-7.cjs",
+      "relationship": "frozen final precharge and replay source"
+    },
+    {
+      "commit": "96e022a69644ce2c29a522b09f7e11a74369161a",
+      "path": "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUPS-05-07.json",
+      "relationship": "sealed final matched rows"
+    }
+  ]
+}
