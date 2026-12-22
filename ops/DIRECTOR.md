@@ -1,12 +1,12 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T04:08:03.168284Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 750
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a3eb11eb52c32c3ca67fbc61d6e4665c70c776a1/ops/POOL.json)
+Observed: 2026-12-22T04:31:35.002869Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 751
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/9dd6e633d7954caa6606fba39c2d3bc0fd29a436/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 181h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 182h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 126h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 58h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | ZEROPOINT-reset-ambiguity | running / 3h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Source and known obstacle: open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md, Resets and Gaps / Cumulative streams: handling unknown start time (development status). No implementat |
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 236, 'complete': 218, 'propose': 35, 'recover': 15, 'checkpoint': 245, 'recover_complete': 1}.
+Accepted command counts: {'claim': 236, 'complete': 218, 'propose': 35, 'recover': 15, 'checkpoint': 246, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
