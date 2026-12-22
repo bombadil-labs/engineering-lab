@@ -14258,6 +14258,16 @@
       "task_id": "synthesis:review:TESSERA-priced-append-contract",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T00:50:13.074748Z",
+      "id": "V3-VEIL-ac8ae7ad-claim",
+      "revision": 738,
+      "source_commit": "7b21e8154dbfc5ef3c8cad16426ee2998a39df4f",
+      "source_path": "ops/commands/V3-VEIL-ac8ae7ad-claim.json",
+      "task_id": "review:VEIL-missing-sample-entropy",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34718,6 +34728,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-VEIL-ac8ae7ad-claim": {
+      "command_blob": "bd813cd8e2040ba14b72d6b12c0cd81cc6e08a2c",
+      "fingerprint": "d00456d307a388d84d9375b6f0f165dddc77733b733d91a28839647aa0d194eb",
+      "id": "V3-VEIL-ac8ae7ad-claim",
+      "recorded_at": "2026-12-22T00:50:13.074748Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-VEIL-ac8ae7ad",
+          "claimed_at": "2026-12-22T00:50:13.074748Z",
+          "expires_at": "2026-12-22T02:20:13.074748Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T00:50:13.074748Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:VEIL-missing-sample-entropy"
+      },
+      "revision": 738,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "7b21e8154dbfc5ef3c8cad16426ee2998a39df4f",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-WEAVE-checkpoint-e8c04e15": {
       "command_blob": "2f9f36542949e916b838a90e18951753c2134c08",
       "fingerprint": "4044b1d7d717fcfa3096c958ff718d2f5bf2ccbcf4eb3613bb7f88ba8a7687c9",
@@ -34904,7 +34937,7 @@
       "worker": "V3"
     }
   },
-  "revision": 737,
+  "revision": 738,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56741,15 +56774,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-21T10:42:48.457802Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:VEIL-missing-sample-entropy",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-VEIL-ac8ae7ad",
+        "claimed_at": "2026-12-22T00:50:13.074748Z",
+        "expires_at": "2026-12-22T02:20:13.074748Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T00:50:13.074748Z",
+        "worker": "V3"
+      },
       "program": "veil",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "3615cbec656717db9faea2386ca4c2653050220f",
@@ -57137,5 +57177,5 @@
       "target_task": "review:TESSERA-priced-append-contract"
     }
   ],
-  "updated_at": "2026-12-22T00:11:55.995227Z"
+  "updated_at": "2026-12-22T00:50:13.074748Z"
 }
