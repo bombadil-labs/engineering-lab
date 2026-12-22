@@ -14798,6 +14798,16 @@
       "task_id": "NOTARY-append-proof-cache",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T17:07:32.502526Z",
+      "id": "E1-complete-VERGE-synthesis-r791-20261222",
+      "revision": 792,
+      "source_commit": "d7ac07374d133f5a81070e561c95b72007421fb5",
+      "source_path": "ops/commands/E1-complete-VERGE-synthesis-r791-20261222.json",
+      "task_id": "synthesis:review:VERGE-shallow-ancestry",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -21986,6 +21996,22 @@
       "revision": 782,
       "schema": "engineering-receipt-v1",
       "source_commit": "9f84ec90512db0393e4f33cfe9146bd6d1689d0e",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-VERGE-synthesis-r791-20261222": {
+      "command_blob": "26fa79e991de754eda28a0dd8a2a076c20f624b7",
+      "fingerprint": "eee2fede4bc54d7cfd753d0c3784a9dd9efe777f28c886172e63303e6fddfbef",
+      "id": "E1-complete-VERGE-synthesis-r791-20261222",
+      "recorded_at": "2026-12-22T17:07:32.502526Z",
+      "response": {
+        "result_commit": "1e282baf3bea3c9ae7189944151426520cd775ec",
+        "status": "completed",
+        "task_id": "synthesis:review:VERGE-shallow-ancestry"
+      },
+      "revision": 792,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d7ac07374d133f5a81070e561c95b72007421fb5",
       "status": "accepted",
       "worker": "E1"
     },
@@ -36687,7 +36713,7 @@
       "worker": "V3"
     }
   },
-  "revision": 791,
+  "revision": 792,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59888,8 +59914,20 @@
     },
     {
       "ambition": "Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-VERGE-synthesis-r789-20261222",
+          "claimed_at": "2026-12-22T16:07:37.690376Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T17:07:32.502526Z",
+          "expires_at": "2026-12-22T17:37:37.690376Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T16:07:37.690376Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T17:07:32.502526Z",
       "contributors": [
         "E1",
         "V3",
@@ -59899,19 +59937,31 @@
       "generation": 1,
       "id": "synthesis:review:VERGE-shallow-ancestry",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-VERGE-synthesis-r789-20261222",
-        "claimed_at": "2026-12-22T16:07:37.690376Z",
-        "expires_at": "2026-12-22T17:37:37.690376Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T16:07:37.690376Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "verge",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T17:07:32.502526Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "1e282baf3bea3c9ae7189944151426520cd775ec",
+        "contributors": [
+          "E1",
+          "V3",
+          "external:Git-shallow-documentation-contributors"
+        ],
+        "decision": "park",
+        "decision_changed": "The scope of the correctness claim is now independently upheld, but the economics do not justify a general preference for targeted acquisition. A denial cache can save retries under stable unavailability yet delay newly possible certificates after a source recovers; another arbitrary stationary tariff cannot resolve this choice.",
+        "limitations": "Finite four-node census and four selected six-node fixtures; illustrative tariffs, fixed traversal, invariant authenticated initial objects, simulated packet trust, no measured network or production costs. No new experiment or independent review performed in synthesis.",
+        "outcome": "parked-pending-availability-contract",
+        "report_path": "ops/runs/synthesis:review:VERGE-shallow-ancestry/E1-VERGE-synthesis-r789-20261222/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:VERGE-shallow-ancestry/E1-VERGE-synthesis-r789-20261222/RESULT.json",
+        "retry_condition": "Resume when a named CI read-only ancestry consumer or permitted local Git fixture specifies trusted object acquisition, denial classification, source identity/authentication, availability changes or refresh signals, latency/unknown tolerance and a frozen workload with recovery. Compare raw-only, full retention, targeted immediate retry and bounded negative cache/backoff on matched exact-or-explicit-unknown service; charge delayed certificates, denied requests, invalidation and retention separately. Never equate cached denial with no ancestry; test recovery within an unchanged source epoch and changed source identity. Require separate admission and bounded resource reservation; retain E1/V3/upstream attribution, V1/V2 preliminary contributor-screen candidates only, actual independence unverified. No remote writes, private customer access or paid compute.",
+        "summary": "Scoped independent reconstruction upholds tri-state raw-parent ancestry certificates and the local shallow Git counterexample. Selective acquisition saves modeled cost only on some available-source workloads; denial reverses the comparison. Park pending a concrete CI acquisition and availability contract.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "1dcfe1817cfe4446fd3cd3deb1778f1c142d941c",
@@ -59922,5 +59972,5 @@
       "target_task": "review:VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T16:28:43.563184Z"
+  "updated_at": "2026-12-22T17:07:32.502526Z"
 }
