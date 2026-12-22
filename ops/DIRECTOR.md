@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T10:31:51.788522Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 767
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/82fd0975e69a8b50fc1f02a99714d4759e0bc30a/ops/POOL.json)
+Observed: 2026-12-22T10:45:33.481944Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 768
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fe21a7e850994fffc2ed5f7d96352442daa47220/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 188h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 132h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 64h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 65h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PALIMPSEST-net-change-audit | running / 2h | Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions. — Source sqlite/sqlite@4f2185f595b57b2c003b2420b8bd225ea8905c81:ext/session/sqlite3session.h, sqlite3session_changeset contract; public https://www.sqlite.org/session/sqlite3session_changeset.html. Single non-null integer primary key, one non-key value |
-| review:PRISMATIC-histogram-resolution | ready / 0h | Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:PRISMATIC-histogram-resolution | running / 0h | Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -18,7 +18,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:PRISMATIC-histogram-resolution](https://github.com/bombadil-labs/engineering-lab/commit/67003adefab918b073b358dda22e876d287f4851) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - PRISMATIC-histogram-resolution: Across 494 bounded nonempty latency multisets, matched tuple and frequency-vector oracles agree. Coarse exact counts at thresholds 5,7,8,11 are 139,139,494,139; fine counts 494,255,494,494. In the frozen 20-window service comparison all arms give 80/; bounded-comparison-complete; limits: Integer values 5–12, N=1..4, exact count/sum, synthetic positive buckets, and 20 prefix-biased selected windows only. Tariffs and named operation counts are illustrative; no empirical workload weights, codec, runtime, physical storage, production tel; [report](https://github.com/bombadil-labs/engineering-lab/blob/67003adefab918b073b358dda22e876d287f4851/ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/REPORT.md).
@@ -41,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 240, 'complete': 223, 'propose': 37, 'recover': 15, 'checkpoint': 251, 'recover_complete': 1}.
+Accepted command counts: {'claim': 241, 'complete': 223, 'propose': 37, 'recover': 15, 'checkpoint': 251, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 29, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
