@@ -14308,6 +14308,16 @@
       "task_id": "review:VEIL-missing-sample-entropy",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T02:10:38.689583Z",
+      "id": "E1-claim-VEIL-synthesis-r742-20261222",
+      "revision": 743,
+      "source_commit": "c8a48c1b973a9c09812139135cc9f3d8ca920017",
+      "source_path": "ops/commands/E1-claim-VEIL-synthesis-r742-20261222.json",
+      "task_id": "synthesis:review:VEIL-missing-sample-entropy",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20463,6 +20473,29 @@
       "revision": 181,
       "schema": "engineering-receipt-v1",
       "source_commit": "c2a5886643939bb406c9c6eb678abe13f02c1a4e",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-VEIL-synthesis-r742-20261222": {
+      "command_blob": "90fecf3c5a2f46d0dfca446ec6b91be3973e015a",
+      "fingerprint": "f892e7bfd4f5a0fefdfed4faae06a1a584e898d37b69edcdbf088b9e36804169",
+      "id": "E1-claim-VEIL-synthesis-r742-20261222",
+      "recorded_at": "2026-12-22T02:10:38.689583Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-VEIL-synthesis-r742-20261222",
+          "claimed_at": "2026-12-22T02:10:38.689583Z",
+          "expires_at": "2026-12-22T03:40:38.689583Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T02:10:38.689583Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:VEIL-missing-sample-entropy"
+      },
+      "revision": 743,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c8a48c1b973a9c09812139135cc9f3d8ca920017",
       "status": "accepted",
       "worker": "E1"
     },
@@ -35060,7 +35093,7 @@
       "worker": "V3"
     }
   },
-  "revision": 742,
+  "revision": 743,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57376,15 +57409,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-22T01:55:17.179005Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:VEIL-missing-sample-entropy",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-VEIL-synthesis-r742-20261222",
+        "claimed_at": "2026-12-22T02:10:38.689583Z",
+        "expires_at": "2026-12-22T03:40:38.689583Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T02:10:38.689583Z",
+        "worker": "E1"
+      },
       "program": "veil",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "7c8a66acfd45b11d53b43f347c182a92520703fd",
@@ -57395,5 +57435,5 @@
       "target_task": "review:VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-22T01:55:17.179005Z"
+  "updated_at": "2026-12-22T02:10:38.689583Z"
 }
