@@ -14468,6 +14468,16 @@
       "task_id": "review:ZEROPOINT-reset-ambiguity",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T06:49:29.202976Z",
+      "id": "E3-claim-ZEROPOINT-synthesis-r758-20261222",
+      "revision": 759,
+      "source_commit": "d833df6818f2185f6c4fd6cf6f7b32ffdf125bfa",
+      "source_path": "ops/commands/E3-claim-ZEROPOINT-synthesis-r758-20261222.json",
+      "task_id": "synthesis:review:ZEROPOINT-reset-ambiguity",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -28745,6 +28755,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-ZEROPOINT-synthesis-r758-20261222": {
+      "command_blob": "b7906f16e0b9f0e7ee034752afc8e4a1a9fe3e0d",
+      "fingerprint": "22582a9308ad1091ad829fdc4d64d2ccb7c67b53cf62e387dbd4ff8aeec23244",
+      "id": "E3-claim-ZEROPOINT-synthesis-r758-20261222",
+      "recorded_at": "2026-12-22T06:49:29.202976Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-ZEROPOINT-synthesis-r758-20261222",
+          "claimed_at": "2026-12-22T06:49:29.202976Z",
+          "expires_at": "2026-12-22T08:19:29.202976Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T06:49:29.202976Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:ZEROPOINT-reset-ambiguity"
+      },
+      "revision": 759,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d833df6818f2185f6c4fd6cf6f7b32ffdf125bfa",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-ANVIL-synthesis-r298-20261216": {
       "command_blob": "8ad7ec8b1c0a24f37793b070377cf31ae296780e",
       "fingerprint": "e105d44233f5a3611a0f1805fb98afc1a534a6defc35e4c2e48a53a629e2d7bd",
@@ -35587,7 +35620,7 @@
       "worker": "V3"
     }
   },
-  "revision": 758,
+  "revision": 759,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -58209,15 +58242,22 @@
         "external:OpenTelemetry-specification-contributors"
       ],
       "created_at": "2026-12-22T06:47:59.498337Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:ZEROPOINT-reset-ambiguity",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-ZEROPOINT-synthesis-r758-20261222",
+        "claimed_at": "2026-12-22T06:49:29.202976Z",
+        "expires_at": "2026-12-22T08:19:29.202976Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T06:49:29.202976Z",
+        "worker": "E3"
+      },
       "program": "zeropoint",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "6396fe09dd12537d063b8dec6b832da99bfc8538",
@@ -58228,5 +58268,5 @@
       "target_task": "review:ZEROPOINT-reset-ambiguity"
     }
   ],
-  "updated_at": "2026-12-22T06:47:59.498337Z"
+  "updated_at": "2026-12-22T06:49:29.202976Z"
 }
