@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T05:25:59.029782Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 753
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/a55293d56b8de3100f4a06707c66934e7497731b/ops/POOL.json)
+Observed: 2026-12-22T05:50:21.898574Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 754
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/2e5aff43b8cd52f68797d6980ed7b1d7043c06b1/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 183h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 127h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 59h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ZEROPOINT-reset-ambiguity | ready / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 60h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ZEROPOINT-reset-ambiguity | running / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -17,7 +17,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:ZEROPOINT-reset-ambiguity](https://github.com/bombadil-labs/engineering-lab/commit/c188408c771731cb3f42c95f6eb357b6a95eb336) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - ZEROPOINT-reset-ambiguity: Finite enumeration and arithmetic oracle agree over 675 history/delivery cases; A counter-only exact 201, B kind-only 287, C trusted repeated baseline and D trusted archive each 675. D absent archive exact 201. Under declared equal-weight hypothetica; bounded-comparison-complete; limits: Synthetic single-writer bounded domain only, includes unknown-kind zero baseline as frozen. G1 aggregate and replay retained but original rows lost. No independent review, production implementation, conformance, actual archive creation or authenticat; [report](https://github.com/bombadil-labs/engineering-lab/blob/c188408c771731cb3f42c95f6eb357b6a95eb336/ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/REPORT.md).
@@ -40,7 +39,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 236, 'complete': 220, 'propose': 35, 'recover': 15, 'checkpoint': 246, 'recover_complete': 1}.
+Accepted command counts: {'claim': 237, 'complete': 220, 'propose': 35, 'recover': 15, 'checkpoint': 246, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 28, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
