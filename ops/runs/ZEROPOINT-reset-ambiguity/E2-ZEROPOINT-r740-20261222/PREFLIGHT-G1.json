@@ -1,0 +1,28 @@
+{
+  "task": "ZEROPOINT-reset-ambiguity",
+  "attempt": "E2-ZEROPOINT-r740-20261222",
+  "generation": 1,
+  "claim_receipt_revision": 741,
+  "source": "open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md",
+  "group": "G1",
+  "cursor": {
+    "start": 0,
+    "end_exclusive": 135,
+    "worlds": "true reset b=0; unknown b=0..3; lexicographic increments 0..2 cubed",
+    "delivery": "only final sample; initial marker and interiors absent"
+  },
+  "reservation": {
+    "named_logical_operations": 20000,
+    "logical_storage_bytes": 1048576,
+    "max_integer_bits": 256,
+    "charge_on_missing_ledger": 20000
+  },
+  "meter": "Conservative block charges: 32 units per world for generation and four arm observation key/set insertions; 32 units per distinct arm key for parse, candidate baseline loop (max 4), interval oracle, set comparison and tally; 32 units per witness extraction. Count full blocks before executing; charge entire reservation if ledger unavailable. Preflight maximum 135*32+ (135*4)*32+32 exceeds reservation; tighter distinct-key upper bound A=10, B=17, C=35, D=35, total 97; 4320+3104+32=7456, within reservation. Storage bound 135 worlds, at most 97 keys and <=7 outcomes per key, conservative 1MiB. No malformed or stationary groups in G1. Stop on mismatch or cap.",
+  "arms": {
+    "A": "final counter only",
+    "B": "trusted kind",
+    "C": "trusted kind and baseline",
+    "D": "on-demand trusted available baseline; no archive = A"
+  },
+  "cost_model": "common time/counter payload excluded; B one bit, C three bits, D one request with epoch identity and response with baseline (exact framing deferred); record coverage and candidate counts, defer full tariff and malformed tests."
+}
