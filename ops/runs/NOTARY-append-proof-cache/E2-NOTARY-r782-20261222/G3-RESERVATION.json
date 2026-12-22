@@ -1,0 +1,18 @@
+{
+  "task_id": "NOTARY-append-proof-cache",
+  "attempt_id": "E2-NOTARY-r782-20261222",
+  "worker": "E2",
+  "generation": 1,
+  "admission_revision": 783,
+  "coordination_revision": 792,
+  "prior_charge": 60000,
+  "reserved_operations": 100000,
+  "cumulative_charge": 160000,
+  "cap": 250000,
+  "storage_cap_bytes": 8388608,
+  "group": "G3 matched four variants (three strategies): mirror incremental leaf fetch and full head reconstruction, combined individual leaf+proof, authenticated cache leaf+missing nodes batched, authenticated cache separate missing node requests; two fixtures and stationary/switching repeated twice at each frozen size; all transitions validated, common precomputed server tree, all positive answers checked against independent oracle. Cache stores verified sibling ranges only, exact log/head/size binding and consistency-gated promotion; no eviction except invalid head transition, finite fixture. Price peak retained logical bytes, response bytes, requests, client hashes, client lookups/bindings/comparisons and server item reads. Two tariffs: traffic = bytes+64*requests+8*client_hash+client_other+server_reads+peak_retained/16; compute = bytes+4*requests+64*client_hash+client_other+server_reads+peak_retained/4. Shared server tree preparation and authenticated head supply reported separately. G2 negative/refusal costs reported separately from honest workload; integrated bad transition and missing/poison controls separately priced. No physical benchmark or signature cost.",
+  "cursor": "before first matched group",
+  "lost_reservation": "charge full reservation even if lost",
+  "dispatch": "4963e509fd312c00920d713506318c6107115c98",
+  "source": "https://www.rfc-editor.org/rfc/rfc9162.html"
+}
