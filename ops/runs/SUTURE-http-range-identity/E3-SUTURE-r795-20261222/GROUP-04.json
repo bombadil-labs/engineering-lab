@@ -1,0 +1,235 @@
+{
+  "rows": [
+    {
+      "name": "head-v0",
+      "method": "HEAD",
+      "request_headers": {},
+      "status": 200,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v0\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "64"
+        ]
+      ],
+      "body_hex": "",
+      "expected_hex": "",
+      "exact": true,
+      "payload": 0,
+      "response_field_bytes": 127
+    },
+    {
+      "name": "seed-v0",
+      "method": "GET",
+      "request_headers": {
+        "Range": "bytes=0-15"
+      },
+      "status": 206,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v0\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "16"
+        ],
+        [
+          "Content-Range",
+          "bytes 0-15/64"
+        ]
+      ],
+      "body_hex": "000306090c0f1215181b1e2124272a2d",
+      "expected_hex": "000306090c0f1215181b1e2124272a2d",
+      "exact": true,
+      "payload": 16,
+      "response_field_bytes": 157
+    },
+    {
+      "name": "match-v0",
+      "method": "GET",
+      "request_headers": {
+        "Range": "bytes=16-31",
+        "If-Range": "\"v0\""
+      },
+      "status": 206,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v0\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "16"
+        ],
+        [
+          "Content-Range",
+          "bytes 16-31/64"
+        ]
+      ],
+      "body_hex": "303336393c3f4245484b4e5154575a5d",
+      "expected_hex": "303336393c3f4245484b4e5154575a5d",
+      "exact": true,
+      "payload": 16,
+      "response_field_bytes": 158
+    },
+    {
+      "name": "mismatch-v0-to-v1",
+      "method": "GET",
+      "request_headers": {
+        "Range": "bytes=16-31",
+        "If-Range": "\"v0\""
+      },
+      "status": 200,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v1\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "64"
+        ]
+      ],
+      "body_hex": "6d707376797c7f8285888b8e9194979a9da0a3a6a9acafb2b5b8bbbec1c4c7cacdd0d3d6d9dcdfe2e5e8ebeef1f4f7fafd000306090c0f1215181b1e2124272a",
+      "expected_hex": "6d707376797c7f8285888b8e9194979a9da0a3a6a9acafb2b5b8bbbec1c4c7cacdd0d3d6d9dcdfe2e5e8ebeef1f4f7fafd000306090c0f1215181b1e2124272a",
+      "exact": true,
+      "payload": 64,
+      "response_field_bytes": 127
+    },
+    {
+      "name": "head-v1",
+      "method": "HEAD",
+      "request_headers": {},
+      "status": 200,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v1\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "64"
+        ]
+      ],
+      "body_hex": "",
+      "expected_hex": "",
+      "exact": true,
+      "payload": 0,
+      "response_field_bytes": 127
+    },
+    {
+      "name": "match-v1",
+      "method": "GET",
+      "request_headers": {
+        "Range": "bytes=16-31",
+        "If-Range": "\"v1\""
+      },
+      "status": 206,
+      "response_headers": [
+        [
+          "Server",
+          "BaseHTTP/0.6 Python/3.13.5"
+        ],
+        [
+          "Date",
+          "Tue, 22 Dec 2026 22:44:45 GMT"
+        ],
+        [
+          "ETag",
+          "\"v1\""
+        ],
+        [
+          "Accept-Ranges",
+          "bytes"
+        ],
+        [
+          "Content-Length",
+          "16"
+        ],
+        [
+          "Content-Range",
+          "bytes 16-31/64"
+        ]
+      ],
+      "body_hex": "9da0a3a6a9acafb2b5b8bbbec1c4c7ca",
+      "expected_hex": "9da0a3a6a9acafb2b5b8bbbec1c4c7ca",
+      "exact": true,
+      "payload": 16,
+      "response_field_bytes": 158
+    }
+  ],
+  "requests": 6,
+  "payload": 112,
+  "response_field_bytes": 854,
+  "peak_retained_demo_bytes": 112,
+  "proxy": 7020,
+  "charged": 40000,
+  "cumulative_charged": 220000,
+  "remaining": 80000,
+  "cursor": 5,
+  "scope": "synthetic loopback fixture; response field bytes exclude status line, terminal CRLF, request headers and transport framing"
+}
