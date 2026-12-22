@@ -1,0 +1,178 @@
+{
+  "task": "VERGE-shallow-ancestry",
+  "attempt": "E1-VERGE-r773-20261222",
+  "generation": 1,
+  "prior_checkpoint": "22e92c300f2298791b6ac8565f6c42124a3137d7",
+  "prior_charged": 200000,
+  "reserved": 100000,
+  "cumulative_ceiling": 300000,
+  "cursor": "all four six-node fixtures and matched workloads, then local Git if available",
+  "fixtures": [
+    {
+      "name": "chain",
+      "parents": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "keep": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "diamond",
+      "parents": [
+        [],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "keep": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "disconnected",
+      "parents": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "keep": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "merged",
+      "parents": [
+        [],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ],
+  "workloads": "8 queries: stationary first pair; switching alternating pairs. At query 4 (zero-based) change source snapshot token, invalidate acquired objects, retain initial trusted objects (identical frozen graph). No query-answer caching; endpoint pairs revalidated each query.",
+  "arms": [
+    "raw-only",
+    "targeted",
+    "full"
+  ],
+  "controls": "repeat both workloads with source valid, unavailable, malformed parent list, wrong object identity, and untrusted source; all nonvalid acquisitions charged and refused, never insert. Full arm attempts all missing objects at start of each epoch; targeted acquires as encountered, once per object per query. Oracle full closure; any definitive error stops.",
+  "tariff": {
+    "initial_and_per_query_retained_object": 1,
+    "parent_read": 1,
+    "request": 4,
+    "verification": 2,
+    "denial": 1,
+    "invalidation_per_acquired_object": 1,
+    "query_endpoint_validation": 2
+  },
+  "bound": "4*2*5*3*8=960 arm queries. At most six vertices and 5 parent edges per fixture, at most six acquisition attempts per query incl prefill, six retained objects, <=100 charged units per query including epoch setup and invalidation; 96000 bound leaves 4000 for oracle and local Git command-level logical counts. Full reservation charged, no reset. Logical storage below 8 MiB, integer cap 256 bits. If local Git unavailable report explicitly.",
+  "dispatch": "4963e509fd312c00920d713506318c6107115c98"
+}
