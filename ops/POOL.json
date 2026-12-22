@@ -14768,6 +14768,16 @@
       "task_id": "synthesis:review:PALIMPSEST-net-change-audit",
       "type": "complete",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-22T15:48:38.174878Z",
+      "id": "V3-VERGE-0f46b68a-complete",
+      "revision": 789,
+      "source_commit": "c5e0b2e86d38c20baa07a96592195cd4dcef75c3",
+      "source_path": "ops/commands/V3-VERGE-0f46b68a-complete.json",
+      "task_id": "review:VERGE-shallow-ancestry",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -36331,6 +36341,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-VERGE-0f46b68a-complete": {
+      "command_blob": "db5b2b0b824e9d0fa5415f7b456cd646b3147037",
+      "fingerprint": "6651d7246d17f10f1272bfa3a4fada32e4ee598f0e154a80e721a1000be7ec90",
+      "id": "V3-VERGE-0f46b68a-complete",
+      "recorded_at": "2026-12-22T15:48:38.174878Z",
+      "response": {
+        "result_commit": "1dcfe1817cfe4446fd3cd3deb1778f1c142d941c",
+        "status": "completed",
+        "task_id": "review:VERGE-shallow-ancestry"
+      },
+      "revision": 789,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c5e0b2e86d38c20baa07a96592195cd4dcef75c3",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-WEAVE-checkpoint-e8c04e15": {
       "command_blob": "2f9f36542949e916b838a90e18951753c2134c08",
       "fingerprint": "4044b1d7d717fcfa3096c958ff718d2f5bf2ccbcf4eb3613bb7f88ba8a7687c9",
@@ -36585,7 +36611,7 @@
       "worker": "V3"
     }
   },
-  "revision": 788,
+  "revision": 789,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59718,8 +59744,26 @@
     },
     {
       "ambition": "Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-VERGE-0f46b68a",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/RECONSTRUCTION.md",
+              "commit": "7975b3f62ea2e1878332d5873fe98a727a182ec1"
+            }
+          ],
+          "claimed_at": "2026-12-22T14:50:56.899837Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T15:48:38.174878Z",
+          "expires_at": "2026-12-22T16:22:13.594731Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T14:52:13.594731Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T15:48:38.174878Z",
       "contributors": [
         "E1",
         "external:Git-shallow-documentation-contributors"
@@ -59728,25 +59772,31 @@
       "generation": 1,
       "id": "review:VERGE-shallow-ancestry",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-VERGE-0f46b68a",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/RECONSTRUCTION.md",
-            "commit": "7975b3f62ea2e1878332d5873fe98a727a182ec1"
-          }
-        ],
-        "claimed_at": "2026-12-22T14:50:56.899837Z",
-        "expires_at": "2026-12-22T16:22:13.594731Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T14:52:13.594731Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "verge",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T15:48:38.174878Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "1dcfe1817cfe4446fd3cd3deb1778f1c142d941c",
+        "contributors": [
+          "E1",
+          "V3",
+          "external:Git-shallow-documentation-contributors"
+        ],
+        "decision_changed": "",
+        "limitations": "Four-node census and four six-node fixtures. Costs reaggregated from supplied component counters under the unit schedule. Acquisition assumes genuine objects and invariant initial retention. A single local Git fixture, with reviewer version 2.56.1, supports the specified behavior only.",
+        "outcome": "scoped finite agreement",
+        "report_path": "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/REPORT.md",
+        "result_path": "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/RESULT.json",
+        "retry_condition": "",
+        "summary": "Confirmed 309 truncated-traversal false negatives and all 4644 definitive raw-parent answers in 5120 graph queries. All 960 workload answers matched an independent oracle. For available objects targeted and full acquisition each resolved 64/64 at 912 versus 996 modeled units; with denied acquisition each resolved 16/256 at 352 versus 128 requests. Independently reproduced shallow/full Git ancestry exit 1/0 with both commits retained and the parent ID present.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "4463c9ec236f0ae12da5ef6b0d46761ef141b6e1",
@@ -59755,7 +59805,35 @@
         "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/RESULT.json"
       ],
       "target_task": "VERGE-shallow-ancestry"
+    },
+    {
+      "ambition": "Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "V3",
+        "external:Git-shallow-documentation-contributors"
+      ],
+      "created_at": "2026-12-22T15:48:38.174878Z",
+      "generation": 0,
+      "id": "synthesis:review:VERGE-shallow-ancestry",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "verge",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "1dcfe1817cfe4446fd3cd3deb1778f1c142d941c",
+      "target_paths": [
+        "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/REPORT.md",
+        "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/RESULT.json"
+      ],
+      "target_task": "review:VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T15:42:47.724628Z"
+  "updated_at": "2026-12-22T15:48:38.174878Z"
 }
