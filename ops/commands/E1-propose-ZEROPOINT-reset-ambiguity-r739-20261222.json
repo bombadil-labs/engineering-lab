@@ -1,0 +1,26 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E1-propose-ZEROPOINT-reset-ambiguity-r739-20261222",
+  "type": "propose",
+  "expected_revision": 739,
+  "task_id": "ZEROPOINT-reset-ambiguity",
+  "attempt_id": "E1-ZEROPOINT-proposal-r739-20261222",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Dispatch 2b634c40b24f80b8aa8c18db8990f39d73d0d4c3; coordination d1495bb0ea37d9746e6914a5e3df228f90cf53f3 r739; TESSERA receipt accepted, all 189 E1 command blobs reconcile, zero active engineering tasks. Last 20 investigation starts: 4 continuation, 10 exploration, 6 obstacle; no eligible directed work and parked lines stay parked. P2 exploration, high observation interest. Distinct actual telemetry consumer with a documented lost-reset-marker ambiguity, not a claim of novelty or a continuation of LATCH, SHUFFLE, VEIL or TESSERA. V1–V3 preliminary contributor candidates only; actual independence required.",
+    "task": {
+      "id": "ZEROPOINT-reset-ambiguity",
+      "kind": "investigation",
+      "program": "zeropoint",
+      "ambition": "Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline.",
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "external:OpenTelemetry-specification-contributors"
+      ],
+      "scope": "Source and known obstacle: open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md, Resets and Gaps / Cumulative streams: handling unknown start time (development status). No implementation adoption or standards compliance claim. Consumer is a single-writer monotonic integer cumulative sum adapter, not an entropy estimator or duplicate-safe command receiver. Freeze a synthetic epoch at t=0, either true zero reset or unknown start with baseline b=0..3; increments at t=1,2,3 each in 0..2. Unknown start emits a zero-duration initial marker with b; true reset may omit marker. All later values carry same start=0 and increasing end. Marker may be lost, final sample delivered, interior samples arbitrary losses. Oracle is the sum of post-t0 increments, not total prehistory or an interval rate. Compare A timestamp+counter only, B trusted repeated reset-kind bit (unknown kind does not disclose b), C trusted repeated kind+baseline, D baseline lookup on demand when a genuine archive exists; compare exact compatible increment sets via independent raw-world enumeration and arithmetic interval oracle, retaining collision witnesses including identical delivered values from true and unknown reset histories. Count metadata bits, per-series retained words, lookup request/response bits, validation and integer operations, and exact-answer/refusal coverage separately; price all arms on same delivered points and declared bounded source. Model absent archive, stale epoch response, mismatching baseline, out-of-range counter, contradictory metadata; reject detectable inconsistency but do not assert authentication from range checks. Compare stationary complete delivery and adversarial marker loss; no actual collector changes, hardware costs, external writes or claims about multi-writer/unknown loss models. Distinct source-derived contract, no adopted prior lab algorithm or reliance on pending review evidence.",
+      "success": "Report matching exact compatible post-start increment sets for every frozen valid observation, or a minimized discrepancy. Identify whether repeated kind alone resolves ambiguity, a lower-cost complete-service arm under each explicitly priced source-availability contract if any, and a minimal counterexample to any overconfident answer. Preserve incomplete coverage and false metadata limitations. No universal cost or standards-conformance claim.",
+      "stop": "Maximum 150,000 cumulative named logical operations including oracle, validation, malformed and denied cases; 8 MiB conservative logical storage, 256-bit integer cap. Preflight and persist bounded group cursor and reservation, charge full reservation if ledger lost, stop on first unexplained mismatch, unsafe reservation, cap, or frozen completion. No paid compute or execution until separate accepted claim."
+    }
+  }
+}
