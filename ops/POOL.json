@@ -14648,6 +14648,16 @@
       "task_id": "review:PALIMPSEST-net-change-audit",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T12:46:55.133282Z",
+      "id": "V3-PALIMPSEST-1e33f9ea-checkpoint",
+      "revision": 777,
+      "source_commit": "df14b7a4ebed403686c2939a4b771c9738fd4735",
+      "source_path": "ops/commands/V3-PALIMPSEST-1e33f9ea-checkpoint.json",
+      "task_id": "review:PALIMPSEST-net-change-audit",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34948,6 +34958,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-PALIMPSEST-1e33f9ea-checkpoint": {
+      "command_blob": "8165a3c47b0fe6c229d08d69c374e66783c151d3",
+      "fingerprint": "1cebc48ea455a38c072a7f6cb30d1274fe24b1813c13ac9cb1ac6b8bbf800a83",
+      "id": "V3-PALIMPSEST-1e33f9ea-checkpoint",
+      "recorded_at": "2026-12-22T12:46:55.133282Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-PALIMPSEST-1e33f9ea",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:PALIMPSEST-net-change-audit/V3-PALIMPSEST-1e33f9ea/RECONSTRUCTION.md",
+              "commit": "3dcabc6e1aa1ce5837b56b1ad59fb88c704a4439"
+            }
+          ],
+          "claimed_at": "2026-12-22T12:44:55.822012Z",
+          "expires_at": "2026-12-22T14:16:55.133282Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T12:46:55.133282Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:PALIMPSEST-net-change-audit"
+      },
+      "revision": 777,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "df14b7a4ebed403686c2939a4b771c9738fd4735",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-PALIMPSEST-1e33f9ea-claim": {
       "command_blob": "a8c6bc3a5b1a5f9464afc58bb5597bf3e0168501",
       "fingerprint": "257c38a8b63cc40f5b13c0086613159a04852703ba18daca4a759e903fce2ef7",
@@ -36201,7 +36240,7 @@
       "worker": "V3"
     }
   },
-  "revision": 776,
+  "revision": 777,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59091,10 +59130,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-PALIMPSEST-1e33f9ea",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:PALIMPSEST-net-change-audit/V3-PALIMPSEST-1e33f9ea/RECONSTRUCTION.md",
+            "commit": "3dcabc6e1aa1ce5837b56b1ad59fb88c704a4439"
+          }
+        ],
         "claimed_at": "2026-12-22T12:44:55.822012Z",
-        "expires_at": "2026-12-22T14:14:55.822012Z",
+        "expires_at": "2026-12-22T14:16:55.133282Z",
         "generation": 1,
-        "progress_at": "2026-12-22T12:44:55.822012Z",
+        "progress_at": "2026-12-22T12:46:55.133282Z",
         "worker": "V3"
       },
       "program": "palimpsest",
@@ -59148,5 +59193,5 @@
       "target_task": "review:PRISMATIC-histogram-resolution"
     }
   ],
-  "updated_at": "2026-12-22T12:44:55.822012Z"
+  "updated_at": "2026-12-22T12:46:55.133282Z"
 }
