@@ -14398,6 +14398,16 @@
       "task_id": "ZEROPOINT-reset-ambiguity",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T05:09:54.495368Z",
+      "id": "E1-complete-MARGIN-synthesis-r751-20261222",
+      "revision": 752,
+      "source_commit": "751ded56abbf798365426ada956100b79726ec0c",
+      "source_path": "ops/commands/E1-complete-MARGIN-synthesis-r751-20261222.json",
+      "task_id": "synthesis:review:MARGIN-joint-entropy-certificate",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20951,6 +20961,22 @@
       "revision": 711,
       "schema": "engineering-receipt-v1",
       "source_commit": "e00f62254b804c3c052b4a825410d556d42d5169",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-MARGIN-synthesis-r751-20261222": {
+      "command_blob": "ec12912b57200e51824c336e50333749c173ced1",
+      "fingerprint": "c61267b51bff5bc465082b5a3548a8cbea7ab36748424167cffa988da1fce4bc",
+      "id": "E1-complete-MARGIN-synthesis-r751-20261222",
+      "recorded_at": "2026-12-22T05:09:54.495368Z",
+      "response": {
+        "result_commit": "c67311c145028e9f2f37cc7c255eec019903c4b3",
+        "status": "completed",
+        "task_id": "synthesis:review:MARGIN-joint-entropy-certificate"
+      },
+      "revision": 752,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "751ded56abbf798365426ada956100b79726ec0c",
       "status": "accepted",
       "worker": "E1"
     },
@@ -35379,7 +35405,7 @@
       "worker": "V3"
     }
   },
-  "revision": 751,
+  "revision": 752,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57803,8 +57829,20 @@
     },
     {
       "ambition": "Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-MARGIN-synthesis-r749-20261222",
+          "claimed_at": "2026-12-22T04:07:56.482353Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T05:09:54.495368Z",
+          "expires_at": "2026-12-22T05:37:56.482353Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T04:07:56.482353Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T05:09:54.495368Z",
       "contributors": [
         "E1",
         "E2",
@@ -57818,19 +57856,35 @@
       "generation": 1,
       "id": "synthesis:review:MARGIN-joint-entropy-certificate",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-MARGIN-synthesis-r749-20261222",
-        "claimed_at": "2026-12-22T04:07:56.482353Z",
-        "expires_at": "2026-12-22T05:37:56.482353Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T04:07:56.482353Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "margin",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T05:09:54.495368Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "c67311c145028e9f2f37cc7c255eec019903c4b3",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "park",
+        "decision_changed": "Adopt explicit correction for downstream reuse without replacing the author artifacts or V3 verdict. Exact MI may be identifiable without recovering a joint table; one-cell policy sophistication is not intrinsically valuable. A new larger census alone does not address actual source linkage or acquisition economics.",
+        "limitations": "Synthesis of pinned finite evidence, not new independent review or computation of the census. V3 verdict revision-required remains intact; original immutable outputs contain the incorrect partition. Exact same-population marginals and linked source assumed. No real record linkage, source authentication, physical timing or universal price ranking. Prior named resource ledger exhausted.",
+        "outcome": "corrected-synthesis-park",
+        "report_path": "ops/runs/synthesis:review:MARGIN-joint-entropy-certificate/E1-MARGIN-synthesis-r749-20261222/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:MARGIN-joint-entropy-certificate/E1-MARGIN-synthesis-r749-20261222/RESULT.json",
+        "retry_condition": "Require a concrete same-population consumer with independently checkable linkage/authentication and named acquisition, validation and policy prices; predeclare matched full-joint versus fixed or multistep observation with exact stopping criteria and fresh bounded allocation. V1 is only a preliminary contributor-screen candidate, subject to actual exposure and review availability. Reconcile all downstream partition counts to the corrected stage sums before reuse.",
+        "summary": "Correct the aggregate to 429 unique-table, 71 multiple-table single-MI, 595 variable-MI margin pairs (1095 pairs, 2495 tables). V3 independently reproduced per-stage counts and all four acquisition fixtures. No minimax one-cell benefit over fixed in the four fixtures; two ternary fixtures retain their entire worst-case width. Smaller cell payload is not lower total cost.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
@@ -57841,5 +57895,5 @@
       "target_task": "review:MARGIN-joint-entropy-certificate"
     }
   ],
-  "updated_at": "2026-12-22T04:31:28.347813Z"
+  "updated_at": "2026-12-22T05:09:54.495368Z"
 }
