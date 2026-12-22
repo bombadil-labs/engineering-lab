@@ -1,0 +1,21 @@
+{
+  "task_id": "VERGE-shallow-ancestry",
+  "attempt_id": "E1-VERGE-r773-20261222",
+  "generation": 1,
+  "stage": "four-node exhaustive model",
+  "cursor": {
+    "graph_start": 0,
+    "graph_end_exclusive": 64,
+    "retention_masks": "1..15",
+    "pairs": "all retained ordered pairs including reflexive"
+  },
+  "reserved_logical_operations": 200000,
+  "cumulative_reserved": 200000,
+  "remaining": 100000,
+  "accounting": "Charge entire reservation. Named operations: graph edge probe, closure triple update, retention group, boundary parent check, ordered pair probe, DFS visit and parent read, two comparisons. Bound below.",
+  "bound": "64*(6+64+15*(1+6+16)+80*(30+2))=190400; 200000 conservative ceiling. Store one witness per mismatch type, counters only; <8 MiB logical storage.",
+  "storage_limit_bytes": 8388608,
+  "integer_bits": 256,
+  "source": "24120e90f3353f3abdefae3405dbaa54eec3efa9",
+  "admission_revision": 774
+}
