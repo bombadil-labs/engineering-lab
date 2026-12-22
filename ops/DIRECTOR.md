@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T18:47:47.859021Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 796
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ca5ff36457bf44e50af4a98a0cfeee584372aaca/ops/POOL.json)
+Observed: 2026-12-22T19:06:31.572792Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 797
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fa0f2a146d345b3cf4553d5ea6e763ba2bca9950/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,6 +11,7 @@ Observed: 2026-12-22T18:47:47.859021Z · trusted main 4580f74c2db4a830538eafd93a
 | review:GLASS-structural-image-certificate | ready / 73h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | SUTURE-http-range-identity | running / 0h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Immutable published specifications RFC 9110 (June 2022) sections 8.8.1, 13.1.5, 14 and 15.3.7.3 https://www.rfc-editor.org/rfc/rfc9110.html and RFC 9111 sections 3.3–3.4 https://www.rfc-editor.org/rfc/rfc9111.html. Consumer: synthetic read-only range |
 | review:NOTARY-append-proof-cache | ready / 0h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| RAVEL-utf8-coordinate-index | ready / 0h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Source: RFC 3629 November 2003 sections 3–4 and 10, https://www.rfc-editor.org/rfc/rfc3629.html; use its strict one-to-four-octet grammar for the bounded fixtures. Define a synthetic text diagnostic adapter, not grapheme clusters, normalization, UTF- |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -41,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 249, 'complete': 232, 'propose': 40, 'recover': 15, 'checkpoint': 259, 'recover_complete': 1}.
+Accepted command counts: {'claim': 249, 'complete': 232, 'propose': 41, 'recover': 15, 'checkpoint': 259, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 32, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
