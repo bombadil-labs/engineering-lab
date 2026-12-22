@@ -14378,6 +14378,16 @@
       "task_id": "review:MARGIN-joint-entropy-certificate",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T04:07:56.482353Z",
+      "id": "E1-claim-MARGIN-synthesis-r749-20261222",
+      "revision": 750,
+      "source_commit": "90144fe93ae1200ab796588015e2bedf7e872eaa",
+      "source_path": "ops/commands/E1-claim-MARGIN-synthesis-r749-20261222.json",
+      "task_id": "synthesis:review:MARGIN-joint-entropy-certificate",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -19774,6 +19784,29 @@
       "revision": 707,
       "schema": "engineering-receipt-v1",
       "source_commit": "8b615a64956afd6cc4b50dcc02e1c0d0c9345b98",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-MARGIN-synthesis-r749-20261222": {
+      "command_blob": "1810c7781cf1a85c165b2799c08f7dbd9007e119",
+      "fingerprint": "135d6c2be0e97779dc77a06b72658ef992afd3f2ca158ce78cb80537f2b66173",
+      "id": "E1-claim-MARGIN-synthesis-r749-20261222",
+      "recorded_at": "2026-12-22T04:07:56.482353Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-MARGIN-synthesis-r749-20261222",
+          "claimed_at": "2026-12-22T04:07:56.482353Z",
+          "expires_at": "2026-12-22T05:37:56.482353Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T04:07:56.482353Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:MARGIN-joint-entropy-certificate"
+      },
+      "revision": 750,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "90144fe93ae1200ab796588015e2bedf7e872eaa",
       "status": "accepted",
       "worker": "E1"
     },
@@ -35299,7 +35332,7 @@
       "worker": "V3"
     }
   },
-  "revision": 749,
+  "revision": 750,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57731,15 +57764,22 @@
         "external:engineering-director"
       ],
       "created_at": "2026-12-22T03:46:33.642085Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:MARGIN-joint-entropy-certificate",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-MARGIN-synthesis-r749-20261222",
+        "claimed_at": "2026-12-22T04:07:56.482353Z",
+        "expires_at": "2026-12-22T05:37:56.482353Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T04:07:56.482353Z",
+        "worker": "E1"
+      },
       "program": "margin",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
@@ -57750,5 +57790,5 @@
       "target_task": "review:MARGIN-joint-entropy-certificate"
     }
   ],
-  "updated_at": "2026-12-22T03:46:33.642085Z"
+  "updated_at": "2026-12-22T04:07:56.482353Z"
 }
