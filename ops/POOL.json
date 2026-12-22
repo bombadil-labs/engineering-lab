@@ -14718,6 +14718,16 @@
       "task_id": "NOTARY-append-proof-cache",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T14:46:57.460731Z",
+      "id": "E3-claim-PALIMPSEST-synthesis-r783-20261222",
+      "revision": 784,
+      "source_commit": "50b8f2b4a79cf403d2f5890e384966aa07db8c54",
+      "source_path": "ops/commands/E3-claim-PALIMPSEST-synthesis-r783-20261222.json",
+      "task_id": "synthesis:review:PALIMPSEST-net-change-audit",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -28756,6 +28766,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-PALIMPSEST-synthesis-r783-20261222": {
+      "command_blob": "1d90421999ada04211e5eb4cc6f5402f0fe78256",
+      "fingerprint": "56496ddae9313dba9fb987a46997845b92fd06868c0ea11748c1ff5aefc3a61b",
+      "id": "E3-claim-PALIMPSEST-synthesis-r783-20261222",
+      "recorded_at": "2026-12-22T14:46:57.460731Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-PALIMPSEST-synthesis-r783-20261222",
+          "claimed_at": "2026-12-22T14:46:57.460731Z",
+          "expires_at": "2026-12-22T16:16:57.460731Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T14:46:57.460731Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:PALIMPSEST-net-change-audit"
+      },
+      "revision": 784,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "50b8f2b4a79cf403d2f5890e384966aa07db8c54",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-POLIS-incremental-summary-r47-20261214T1438Z": {
       "command_blob": "83ad282bd3b941e1bef5a89041d0d614e2ee5365",
       "fingerprint": "431fb169f0da60483845ec62f80f7120ccfb5d4b5e995dd7d973ea7fd5c834b6",
@@ -36415,7 +36448,7 @@
       "worker": "V3"
     }
   },
-  "revision": 783,
+  "revision": 784,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59490,15 +59523,22 @@
         "external:SQLite-session-documentation-contributors"
       ],
       "created_at": "2026-12-22T13:48:02.603651Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:PALIMPSEST-net-change-audit",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-PALIMPSEST-synthesis-r783-20261222",
+        "claimed_at": "2026-12-22T14:46:57.460731Z",
+        "expires_at": "2026-12-22T16:16:57.460731Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T14:46:57.460731Z",
+        "worker": "E3"
+      },
       "program": "palimpsest",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3ca717b3b03c40d1d8660dc2f4123be33e710892",
@@ -59536,5 +59576,5 @@
       "target_task": "VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T14:25:50.942910Z"
+  "updated_at": "2026-12-22T14:46:57.460731Z"
 }
