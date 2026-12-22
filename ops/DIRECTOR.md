@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T23:49:36.450019Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 807
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/72d79f3b3d8fb0b9583ece1bb4209a5d0dca6894/ops/POOL.json)
+Observed: 2026-12-22T23:53:51.416011Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 808
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1c3fedc545f838fdebc5e4f553afd30dbea3f422/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,7 +11,7 @@ Observed: 2026-12-22T23:49:36.450019Z · trusted main 4580f74c2db4a830538eafd93a
 | review:GLASS-structural-image-certificate | ready / 78h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:NOTARY-append-proof-cache | ready / 5h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | RAVEL-utf8-coordinate-index | running / 4h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Source: RFC 3629 November 2003 sections 3–4 and 10, https://www.rfc-editor.org/rfc/rfc3629.html; use its strict one-to-four-octet grammar for the bounded fixtures. Define a synthetic text diagnostic adapter, not grapheme clusters, normalization, UTF- |
-| review:SUTURE-http-range-identity | ready / 0h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:SUTURE-http-range-identity | running / 0h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -20,7 +20,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 - [review:NOTARY-append-proof-cache](https://github.com/bombadil-labs/engineering-lab/commit/6821770060c67ffeed053e95986bcb7d5cf46d1d) — V1, V2, V3
-- [review:SUTURE-http-range-identity](https://github.com/bombadil-labs/engineering-lab/commit/70a5b28179daa9f89d77aa6be3f3bbbbb2fcfe7e) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - SUTURE-http-range-identity: Six ideal matched groups: guarded 240/240 exact; unsafe 8/60 wrong. Guarded fault controls 34 exact, 6 refusals, 0 wrong; unsafe 2 wrong. All five dishonest-origin controls wrong outside trusted contract. Actual loopback If-Range matched 206/16 bytes; bounded-comparison-complete; limits: Finite synthetic trusted-origin fixtures, hand-written local HTTP origin, no production conformance, physical costs, security or independent review. Tariff sensitivity not measured prices. Global alternating schedule is confounded with key. Seed faul; [report](https://github.com/bombadil-labs/engineering-lab/blob/70a5b28179daa9f89d77aa6be3f3bbbbb2fcfe7e/ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/REPORT.md).
@@ -43,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 250, 'complete': 233, 'propose': 41, 'recover': 15, 'checkpoint': 267, 'recover_complete': 1}.
+Accepted command counts: {'claim': 251, 'complete': 233, 'propose': 41, 'recover': 15, 'checkpoint': 267, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 33, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
