@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T06:48:04.120990Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 758
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f4f92ee2d5dad372d8100411161c4dfca4cf9279/ops/POOL.json)
+Observed: 2026-12-22T06:49:36.099942Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 759
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/1252425f882370a86a2ce6a19413b40608ffe9f8/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,7 +10,7 @@ Observed: 2026-12-22T06:48:04.120990Z · trusted main 4580f74c2db4a830538eafd93a
 | review:ANCHOR-stationary-retraction | ready / 128h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 61h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISMATIC-histogram-resolution | running / 0h | Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes. — Source: prometheus/docs@2397028e2a89442aa38efd02d61b3c7cdff32b96:docs/specs/native_histograms.md, Schema and histogram fraction. Adjacent positive exponential buckets merge when reducing schema. Actual consumer is an archived finite latency-window th |
-| synthesis:review:ZEROPOINT-reset-ambiguity | ready / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:ZEROPOINT-reset-ambiguity | running / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 238, 'complete': 221, 'propose': 36, 'recover': 15, 'checkpoint': 247, 'recover_complete': 1}.
+Accepted command counts: {'claim': 239, 'complete': 221, 'propose': 36, 'recover': 15, 'checkpoint': 247, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 28, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
