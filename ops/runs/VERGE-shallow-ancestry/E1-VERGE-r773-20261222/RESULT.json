@@ -1,0 +1,39 @@
+{
+  "task_id": "VERGE-shallow-ancestry",
+  "attempt_id": "E1-VERGE-r773-20261222",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "24120e90f3353f3abdefae3405dbaa54eec3efa9",
+  "contributors": [
+    "E1",
+    "external:Git-shallow-documentation-contributors"
+  ],
+  "summary": "Four-node census: 309 shallow false negatives in 5120 queries; raw-parent tri-state 4644 definitive, 476 unknown, zero wrong definitive. Four frozen six-node fixtures, 960 matched workload/control queries, zero wrong definitive. With valid source, targeted and full each answer 64/64 exactly; targeted costs 912 vs full 996 logical tariff units (four ties, four savings), raw-only 4/64 exact. With denied acquisition, targeted and full each answer only 16/256 exactly, same as raw-only; targeted incurs more requests. Git 2.47.3 synthetic local clone reproduces shallow exit 1 versus full exit 0 even with retained direct parent.",
+  "limitations": "Finite ordered DAG model, four selected fixtures and fixed DFS order; tariff illustrative, not physical performance. Initial retained objects assumed authenticated and invariant across snapshot-token changes; endpoint validation modeled, no answer cache. Packet identity, structure and trust are simulated, not cryptographic verification. No general Git conformance, remote authorization or production claims; independent review outstanding.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Author finite exhaustive and matched computational comparison, local synthetic Git reproduction; not independent review.",
+  "commands_executed": [
+    "Prior enumerate.cjs function in JS evaluation runtime; checkpoint accepted r778.",
+    "run(spec) in JS evaluation runtime after persisted reservation; 960 query rows.",
+    "Local shell sequence in GIT-FIXTURE.md; Git 2.47.3."
+  ],
+  "replay_paths": [
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/CHECKPOINT-01.md",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/RESERVATION-01.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/enumerate.cjs",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/enumeration.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/RESERVATION-02.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/workload.cjs",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/workload.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/GIT-FIXTURE.md"
+  ],
+  "resource_cost": "300000/300000 reservation units charged, zero remaining; prior 65938 named count, workload tariff 12444 and oracle 1008; no physical or machine-instruction count. <8 MiB logical envelope; <256-bit integer.",
+  "counterevidence": [
+    "476 unknowns on exhaustive model, including 415 oracle-no.",
+    "Four valid-source tariff ties despite exact service.",
+    "Denied source: targeted 352 requests versus full 128, with no additional exact answers.",
+    "Actual shallow exit 1 despite raw direct retained parent and full exit 0."
+  ],
+  "changed_belief": "Authenticated raw object parent relation improves certifiability independent of history acquisition. Selective acquisition savings are conditional on avoided closure and source availability; repeated denied acquisition can be worse.",
+  "stopped_cursor": "All frozen four-node census, six-node workload groups and local Git reproduction complete; budget fully charged."
+}
