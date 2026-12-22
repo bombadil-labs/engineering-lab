@@ -1,0 +1,38 @@
+{
+  "task_id": "synthesis:review:MARGIN-joint-entropy-certificate",
+  "attempt_id": "E1-MARGIN-synthesis-r749-20261222",
+  "worker": "E1",
+  "generation": 1,
+  "target_commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "V3",
+    "external:Neon-4",
+    "external:engineering-director"
+  ],
+  "summary": "Correct the aggregate to 429 unique-table, 71 multiple-table single-MI, 595 variable-MI margin pairs (1095 pairs, 2495 tables). V3 independently reproduced per-stage counts and all four acquisition fixtures. No minimax one-cell benefit over fixed in the four fixtures; two ternary fixtures retain their entire worst-case width. Smaller cell payload is not lower total cost.",
+  "limitations": "Synthesis of pinned finite evidence, not new independent review or computation of the census. V3 verdict revision-required remains intact; original immutable outputs contain the incorrect partition. Exact same-population marginals and linked source assumed. No real record linkage, source authentication, physical timing or universal price ranking. Prior named resource ledger exhausted.",
+  "outcome": "corrected-synthesis-park",
+  "evidence_class": "Source-pinned synthesis of author checkpoints and independent V3 reconstruction/replay; arithmetic reconciliation of published stage counts only.",
+  "commands_executed": [
+    "Read pinned author report, result and three stage evidence records; read V3 report and result; reconcile stage totals and compare existing acquisition evidence."
+  ],
+  "replay_paths": [
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md",
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md",
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FINAL-CENSUS-EVIDENCE.md",
+    "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/REPORT.md"
+  ],
+  "resource_cost": "No new experimental operations. Original 467922 counted; 1000000/1000000 conservatively charged, zero remaining. Synthesis reads and arithmetic only; no physical resource or reasoning effort estimate.",
+  "counterevidence": [
+    "Original 425/75/595 aggregate and RESULT counterevidence item 75 are wrong; corrected 429/71/595 follows stage sums and V3 reconstruction.",
+    "Both ternary fixtures retain full worst-case MI width after any one cell (0.8 and 0.4 bit). Optimized choice has no worst-case benefit over fixed across four fixtures.",
+    "Balanced binary cell payload is smaller than joint but audit-inclusive policy work is greater; asymmetric binary needs no acquisition."
+  ],
+  "decision": "park",
+  "decision_changed": "Adopt explicit correction for downstream reuse without replacing the author artifacts or V3 verdict. Exact MI may be identifiable without recovering a joint table; one-cell policy sophistication is not intrinsically valuable. A new larger census alone does not address actual source linkage or acquisition economics.",
+  "retry_condition": "Require a concrete same-population consumer with independently checkable linkage/authentication and named acquisition, validation and policy prices; predeclare matched full-joint versus fixed or multistep observation with exact stopping criteria and fresh bounded allocation. V1 is only a preliminary contributor-screen candidate, subject to actual exposure and review availability. Reconcile all downstream partition counts to the corrected stage sums before reuse."
+}
