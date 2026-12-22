@@ -1,0 +1,9 @@
+# NOTARY G1: honest inclusion census
+
+Task NOTARY-append-proof-cache; attempt E2-NOTARY-r782-20261222; generation 1; contributor E2; source RFC 9162 authors, December 2021, sections 2.1.2–2.1.4. Frozen proposal aeb2a8b844f7e6c5fc5ce30fa5415643610678d6. Admission accepted r783; coordination r786; dispatch 4963e509fd312c00920d713506318c6107115c98; home 4580f74c2db4a830538eafd93ae7acf6caea122b.
+
+Executed `python /mnt/data/notary-e2/g1.py` in local sandbox; replay from this directory with `python g1.py`. G1-ROWS.json preserves fixture, size, root, each index, path length and positive outcome. Root oracle recursive and separate stack implementation agree at all 12 fixture heads. Iterative inclusion verifier accepts all 98 legal index/fixture pairs, including 49 repeated-value cases. Path lengths 1–4. Uneven trees include short rightmost paths (size 5 and 9). No discrepancies. These are positive controls only, not independent review or cryptographic assurance; repeated values require index binding, not uniqueness. Trusted heads are synthetic; head authentication/signatures outside model.
+
+G1-RESERVATION.json charged 20,000 named logical operations before execution. Instrumented count 5,012 (2,234 hashes), conservative charge 20,000 cumulative of 250,000, 230,000 remaining. Files well below 8 MiB. No paid compute. Not an end-to-end cost result: census counts intentionally include redundant oracle work. Actual machine/runtime routing unknown.
+
+Cursor: G1 complete; next G2 consistency transitions and negative/refusal controls; reserve before running. Later compare all three arms on frozen matched stationary and switching workloads with explicit cache granularity, validation, transition, retention and acquisition tariffs. Stop on discrepancy or budget limit. No cross-head cache reuse demonstrated yet.
