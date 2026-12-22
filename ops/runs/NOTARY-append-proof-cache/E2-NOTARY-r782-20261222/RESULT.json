@@ -1,0 +1,66 @@
+{
+  "task_id": "NOTARY-append-proof-cache",
+  "attempt_id": "E2-NOTARY-r782-20261222",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "aeb2a8b844f7e6c5fc5ce30fa5415643610678d6",
+  "contributors": [
+    "E2",
+    "external:RFC9162-authors"
+  ],
+  "summary": "On two synthetic fixtures and six tree sizes, 12/12 recursive/stack root comparisons and 98/98 indexed inclusions agree. G2 validates 10 honest append transitions, rejects 60 altered consistency proofs and 81 invalid inclusion controls, accepts 10 mixed cached/fresh paths and returns unknown for 10 missing-node controls. G3 compares incremental mirror, individual proofs and two proof-cache request granularities: 480/480 correct queries, 20 rejected invalid controls and 10 unknowns. Cache beats individual proofs under both tariffs in both workloads but beats mirror only in compute-priced stationary service. No universal savings; mirror wins both traffic cases and switching compute. Revalidation hashes are not saved by proof-node reuse.",
+  "limitations": "Finite synthetic 4,5,7,8,9,16-leaf heads; two equal-length seven-byte fixtures, fixed query sequences and one horizon. Trusted fixture heads; no signatures, real logs, CT endpoint conformance, global absence proof, malicious parser, cryptographic guarantee, measured memory/runtime, adaptive mirror or eviction. G3 uses implicit single-log session binding; G2 exercises explicit binding. Mirror assumes local verified prefix integrity. Tariffs are illustrative; logical framing/metadata and shared server tree preparation are modeled separately; named counters omit interpreter primitives. G2/G3 raw stdout not retained verbatim; exact replay scripts, observed summaries and SHA256 digests retained. No independent review.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Finite author-executed synthetic proof validation and matched modeled cost comparison; not independently reviewed.",
+  "commands_executed": [
+    "Prior admitted G1: python /mnt/data/notary-e2/g1.py",
+    "Prior admitted G2: python /mnt/data/notary-e2-g2/g2.py (stdout redirected)",
+    "Prior admitted G3: python /mnt/data/notary-e2-g3/g3.py > /mnt/data/notary-e2-g3/G3-ROWS.json",
+    "Final wake: read and integrate existing accepted checkpoints only; no experiment rerun."
+  ],
+  "replay_paths": [
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/g1.py",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-ROWS.json",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-CHECKPOINT.md",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-RESERVATION.json",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/g2.py",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-RESERVATION.json",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/g3.py",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md",
+    "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-RESERVATION.json"
+  ],
+  "resource_cost": "160000/250000 named logical operations conservatively charged; 90000 remaining. G1/G2/G3 instrumented 5012/3966/11924 (20902 total), reservations 20000/40000/100000 charged in full. Logical evidence below 8 MiB; no measured heap. No paid compute or new experimental work at completion.",
+  "counterevidence": [
+    "Mirror beats both cache variants under both traffic workloads and switching compute; cache only beats mirror under stationary compute.",
+    "Cache retains 377 stationary or 1145 switching bytes versus mirror 281 at these tiny leaf sizes.",
+    "Cache and individual proof arms incur identical client hash counts for the same workload; lookup, binding and request overhead remain.",
+    "Six changed-range stale-hash substitutions rejected; missing evidence produces unknown, not nonmembership.",
+    "Repeated leaf values do not certify unique event identity; head authenticity not established by inclusion."
+  ],
+  "changed_belief": "Authenticated interval reuse saves acquisition rather than verification. The comparison to a local mirror, not just an uncached proof service, determines whether reuse is worthwhile; switching and tiny leaves materially alter the answer.",
+  "stopped_cursor": "All frozen G1–G3 groups complete. No new run or scope extension; submit for separate review.",
+  "source_pins": [
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9162.html",
+      "document": "RFC 9162, December 2021, sections 2.1.2–2.1.4 and 11.3"
+    },
+    {
+      "commit": "aeb2a8b844f7e6c5fc5ce30fa5415643610678d6",
+      "path": "ops/commands/E2-propose-NOTARY-append-proof-cache-r778-20261222.json"
+    },
+    {
+      "commit": "27ea7ed3902ebb62abeb26f6daecd14bc5490b81",
+      "path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G1-CHECKPOINT.md"
+    },
+    {
+      "commit": "719b91173bdc7932960581f5c5cec449b3f3ab46",
+      "path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G2-CHECKPOINT.md"
+    },
+    {
+      "commit": "54b09274dc06f1224af104a83891be13d1afb2d4",
+      "path": "ops/runs/NOTARY-append-proof-cache/E2-NOTARY-r782-20261222/G3-CHECKPOINT.md"
+    }
+  ],
+  "capability_updates": []
+}
