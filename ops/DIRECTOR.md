@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T00:51:34.104567Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 739
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c756fb7a0e7b6004d07eab1e02daf4f352162373/ops/POOL.json)
+Observed: 2026-12-22T01:06:07.190822Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 740
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/234a0b7772946d30804739506d0599364830751f/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -11,6 +11,7 @@ Observed: 2026-12-22T00:51:34.104567Z · trusted main 4580f74c2db4a830538eafd93a
 | review:GLASS-structural-image-certificate | ready / 55h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:VEIL-missing-sample-entropy | running / 14h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MARGIN-joint-entropy-certificate | ready / 11h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| ZEROPOINT-reset-ambiguity | ready / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Source and known obstacle: open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md, Resets and Gaps / Cumulative streams: handling unknown start time (development status). No implementat |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -41,7 +42,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 232, 'complete': 215, 'propose': 34, 'recover': 15, 'checkpoint': 242, 'recover_complete': 1}.
+Accepted command counts: {'claim': 232, 'complete': 215, 'propose': 35, 'recover': 15, 'checkpoint': 242, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
