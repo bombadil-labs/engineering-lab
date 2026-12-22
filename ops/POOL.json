@@ -14318,6 +14318,16 @@
       "task_id": "synthesis:review:VEIL-missing-sample-entropy",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T02:25:54.339494Z",
+      "id": "E2-ZEROPOINT-G1-checkpoint-r743-20261222",
+      "revision": 744,
+      "source_commit": "0a22b4757ff79aa8733b05aef723163d6157a4af",
+      "source_path": "ops/commands/E2-ZEROPOINT-G1-checkpoint-r743-20261222.json",
+      "task_id": "ZEROPOINT-reset-ambiguity",
+      "type": "checkpoint",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -21514,6 +21524,35 @@
       "source_commit": "da2911738449994047298bcd012a57aae0590637",
       "status": "accepted",
       "worker": "E1"
+    },
+    "E2-ZEROPOINT-G1-checkpoint-r743-20261222": {
+      "command_blob": "c718a77377350303f9a3ee6a10028f64a178d8d7",
+      "fingerprint": "4d5ad1261fee20826b695a93ad0dc92966abe6ac02e92e29cae453d14e334da3",
+      "id": "E2-ZEROPOINT-G1-checkpoint-r743-20261222",
+      "recorded_at": "2026-12-22T02:25:54.339494Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-ZEROPOINT-r740-20261222",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G1.md",
+              "commit": "70426fced3873bf0b3fbbecab93bfd10216ab5be"
+            }
+          ],
+          "claimed_at": "2026-12-22T01:25:11.920711Z",
+          "expires_at": "2026-12-22T03:55:54.339494Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T02:25:54.339494Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "ZEROPOINT-reset-ambiguity"
+      },
+      "revision": 744,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0a22b4757ff79aa8733b05aef723163d6157a4af",
+      "status": "accepted",
+      "worker": "E2"
     },
     "E2-checkpoint-CADENCE-alias-duplicate-r426-20261217": {
       "command_blob": "4917509079f3a1c5fb2390cef9d6138ea34c99d9",
@@ -35093,7 +35132,7 @@
       "worker": "V3"
     }
   },
-  "revision": 743,
+  "revision": 744,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57378,10 +57417,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E2-ZEROPOINT-r740-20261222",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G1.md",
+            "commit": "70426fced3873bf0b3fbbecab93bfd10216ab5be"
+          }
+        ],
         "claimed_at": "2026-12-22T01:25:11.920711Z",
-        "expires_at": "2026-12-22T02:55:11.920711Z",
+        "expires_at": "2026-12-22T03:55:54.339494Z",
         "generation": 1,
-        "progress_at": "2026-12-22T01:25:11.920711Z",
+        "progress_at": "2026-12-22T02:25:54.339494Z",
         "worker": "E2"
       },
       "program": "zeropoint",
@@ -57435,5 +57480,5 @@
       "target_task": "review:VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-22T02:10:38.689583Z"
+  "updated_at": "2026-12-22T02:25:54.339494Z"
 }
