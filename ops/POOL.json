@@ -14758,6 +14758,16 @@
       "task_id": "NOTARY-append-proof-cache",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T15:42:47.724628Z",
+      "id": "E3-complete-PALIMPSEST-synthesis-r787-20261222",
+      "revision": 788,
+      "source_commit": "fe0ced6faa862a6a903cfee61ec9a65b0a053b63",
+      "source_path": "ops/commands/E3-complete-PALIMPSEST-synthesis-r787-20261222.json",
+      "task_id": "synthesis:review:PALIMPSEST-net-change-audit",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -29821,6 +29831,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-complete-PALIMPSEST-synthesis-r787-20261222": {
+      "command_blob": "250990cc4aadbabbeb3cc0c579c5aa5bb8c1e7e6",
+      "fingerprint": "0adcb58786123121f5096c62dc0ef3a5e703e1cf726b5bbf09ae30fd12b24f51",
+      "id": "E3-complete-PALIMPSEST-synthesis-r787-20261222",
+      "recorded_at": "2026-12-22T15:42:47.724628Z",
+      "response": {
+        "result_commit": "7e0f914a782c1ec291989889901699f8719c62e3",
+        "status": "completed",
+        "task_id": "synthesis:review:PALIMPSEST-net-change-audit"
+      },
+      "revision": 788,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "fe0ced6faa862a6a903cfee61ec9a65b0a053b63",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-POLIS-incremental-summary-r48-20261214T1438Z": {
       "command_blob": "9e7e89bf35f5f404539412b2815ba44b6944de05",
       "fingerprint": "ab61b0e1d506f0c7d852ffd3789cafcaf35e22990e4e9b65bcf0bee3ba76cc46",
@@ -36559,7 +36585,7 @@
       "worker": "V3"
     }
   },
-  "revision": 787,
+  "revision": 788,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59631,8 +59657,20 @@
     },
     {
       "ambition": "Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PALIMPSEST-synthesis-r783-20261222",
+          "claimed_at": "2026-12-22T14:46:57.460731Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T15:42:47.724628Z",
+          "expires_at": "2026-12-22T16:16:57.460731Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T14:46:57.460731Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T15:42:47.724628Z",
       "contributors": [
         "E1",
         "E3",
@@ -59643,19 +59681,32 @@
       "generation": 1,
       "id": "synthesis:review:PALIMPSEST-net-change-audit",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-PALIMPSEST-synthesis-r783-20261222",
-        "claimed_at": "2026-12-22T14:46:57.460731Z",
-        "expires_at": "2026-12-22T16:16:57.460731Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T14:46:57.460731Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "palimpsest",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T15:42:47.724628Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "7e0f914a782c1ec291989889901699f8719c62e3",
+        "contributors": [
+          "E1",
+          "E3",
+          "V3",
+          "external:SQLite-session-documentation-contributors"
+        ],
+        "decision": "park",
+        "decision_changed": "Finite identifiability and the reported equal-service tariff comparison are upheld within scope. Further enumeration of the same model does not resolve the real audit capture, provenance or caching contract.",
+        "limitations": "Single-key four-transition model, 19 selected traces, hypothetical logical tariffs, uncached archive, original lost pricing rows unavailable, no SQLite conformance or physical benchmark, no independent execution of every validator branch. No new experiment or review.",
+        "outcome": "parked-pending-consumer-contract",
+        "report_path": "ops/runs/synthesis:review:PALIMPSEST-net-change-audit/E3-PALIMPSEST-synthesis-r783-20261222/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PALIMPSEST-net-change-audit/E3-PALIMPSEST-synthesis-r783-20261222/RESULT.json",
+        "retry_condition": "Resume with a named committed-history auditor or permitted local SQLite fixture, explicit committed-transaction/session identity and exactness contract, genuine event capture and trustworthy archive binding, frozen representative switching workloads and explicit cache lifetime/invalidation. Compare raw, persistent summaries and verified retrieval plus cached deletion count with matched coverage and measured acquisition, verification, retention and invalidation costs; test rollback, reinsertion and plausible false archive. Preserve E1/E3/V3 and external documentation attribution, check actual independent coverage (V1/V2 preliminary only), and obtain separate admission. No customer access, deployment or paid compute.",
+        "summary": "Scoped reviewed evidence establishes that endpoint-only compaction loses query-specific history information; persistent summaries recover the two fixed queries but switching workloads alter complete-service economics. Park pending a concrete audit consumer and authentic acquisition contract.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "3ca717b3b03c40d1d8660dc2f4123be33e710892",
@@ -59706,5 +59757,5 @@
       "target_task": "VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T15:29:01.294276Z"
+  "updated_at": "2026-12-22T15:42:47.724628Z"
 }
