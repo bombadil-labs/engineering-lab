@@ -1,14 +1,14 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T01:25:18.673019Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 741
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ce9073558fec9490c4f267d4eeae9e1b5b33581f/ops/POOL.json)
+Observed: 2026-12-22T01:37:56.105400Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 741
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d11f701ee1ef07d01c14086f0c20049e24426de5/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 179h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 123h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 55h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 56h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:VEIL-missing-sample-entropy | running / 14h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:MARGIN-joint-entropy-certificate | ready / 12h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | ZEROPOINT-reset-ambiguity | running / 0h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Source and known obstacle: open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md, Resets and Gaps / Cumulative streams: handling unknown start time (development status). No implementat |
