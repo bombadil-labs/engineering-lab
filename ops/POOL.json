@@ -14678,6 +14678,16 @@
       "task_id": "NOTARY-append-proof-cache",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T13:46:50.372610Z",
+      "id": "E3-complete-PRISMATIC-synthesis-r779-20261222",
+      "revision": 780,
+      "source_commit": "900b412e7168ef6da382e344770c731d589b0e5a",
+      "source_path": "ops/commands/E3-complete-PRISMATIC-synthesis-r779-20261222.json",
+      "task_id": "synthesis:review:PRISMATIC-histogram-resolution",
+      "type": "complete",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -29758,6 +29768,22 @@
       "status": "rejected",
       "worker": "E3"
     },
+    "E3-complete-PRISMATIC-synthesis-r779-20261222": {
+      "command_blob": "4c8bb492cfb853e9fcd49673a5c36abd70e2e3e6",
+      "fingerprint": "27a351203711ca7ecc13b11df30cc853ff259dce799eb0d1bd609b7a7ad65ded",
+      "id": "E3-complete-PRISMATIC-synthesis-r779-20261222",
+      "recorded_at": "2026-12-22T13:46:50.372610Z",
+      "response": {
+        "result_commit": "e3cd84c4aba9755f0741e0ad9f22ff24cb1831fb",
+        "status": "completed",
+        "task_id": "synthesis:review:PRISMATIC-histogram-resolution"
+      },
+      "revision": 780,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "900b412e7168ef6da382e344770c731d589b0e5a",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-complete-QUILT-packed-synthesis-r667-20261220": {
       "command_blob": "c514ef2c32120e7691d49fd37c84958dd04c8c82",
       "fingerprint": "8260c62bf805142cbd21eada81c532482b0cf64490dc1cf46e25d78c6c61f0f3",
@@ -36304,7 +36330,7 @@
       "worker": "V3"
     }
   },
-  "revision": 779,
+  "revision": 780,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59228,8 +59254,20 @@
     },
     {
       "ambition": "Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-PRISMATIC-synthesis-r774-20261222",
+          "claimed_at": "2026-12-22T12:43:52.600750Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T13:46:50.372610Z",
+          "expires_at": "2026-12-22T14:13:52.600750Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T12:43:52.600750Z",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T13:46:50.372610Z",
       "contributors": [
         "E1",
         "E2",
@@ -59240,19 +59278,33 @@
       "generation": 1,
       "id": "synthesis:review:PRISMATIC-histogram-resolution",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E3-PRISMATIC-synthesis-r774-20261222",
-        "claimed_at": "2026-12-22T12:43:52.600750Z",
-        "expires_at": "2026-12-22T14:13:52.600750Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T12:43:52.600750Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "prismatic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T13:46:50.372610Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "e3cd84c4aba9755f0741e0ad9f22ff24cb1831fb",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V3",
+          "external:Prometheus-documentation-contributors"
+        ],
+        "decision": "park",
+        "decision_changed": "The frozen exactness and tariff comparisons are independently supported within scope. The next decision depends on a named consumer's exactness contract, query distribution, population sizes, amortization, codec and actual trustworthy archive acquisition costs, not additional enumeration of the same small support.",
+        "limitations": "Frozen integer support 5–12, N=1..4, exact count/sum, prefix-biased 20-window sample, hypothetical tariffs, one horizon, no production conformance, authenticated archive, empirical workload or physical measurement. V3 did not independently execute every validator branch. No new experiment or review.",
+        "outcome": "parked-pending-consumer-contract",
+        "report_path": "ops/runs/synthesis:review:PRISMATIC-histogram-resolution/E3-PRISMATIC-synthesis-r774-20261222/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:PRISMATIC-histogram-resolution/E3-PRISMATIC-synthesis-r774-20261222/RESULT.json",
+        "retry_condition": "Resume with a named histogram-backed latency auditor or permitted local fixture, source-pinned exact-or-interval service and window identity contract, genuine archive availability and provenance controls, and bounded observed window-size/query mix or a justified synthetic workload with separately measured index construction, retention, encoding and lookup costs. Compare matched service across multiple amortization horizons and include off-bucket and false-refinement controls. Preserve E1/E2/E3/V3 and documentation attribution, check actual independent coverage (V1/V2 preliminary only), and obtain separate accepted admission. No telemetry access, deployment or paid compute.",
+        "summary": "Reviewed finite evidence supports query-dependent exactness under histogram coarsening, not an unconditional benefit of finer retention. Park at the consumer-contract and measured-cost boundary.",
+        "worker": "E3"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "233098697cf45595320727113b033ea0ba919b43",
@@ -59289,5 +59341,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22T13:30:05.797329Z"
+  "updated_at": "2026-12-22T13:46:50.372610Z"
 }
