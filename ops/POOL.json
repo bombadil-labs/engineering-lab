@@ -14708,6 +14708,16 @@
       "task_id": "VERGE-shallow-ancestry",
       "type": "complete",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T14:25:50.942910Z",
+      "id": "E2-claim-NOTARY-r782-20261222",
+      "revision": 783,
+      "source_commit": "d37bbf3363bd19e75946336214fdaec38a843651",
+      "source_path": "ops/commands/E2-claim-NOTARY-r782-20261222.json",
+      "task_id": "NOTARY-append-proof-cache",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -25338,6 +25348,29 @@
       "revision": 355,
       "schema": "engineering-receipt-v1",
       "source_commit": "b651bba5d8a1f51ce98416c29402d4220e36b533",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-claim-NOTARY-r782-20261222": {
+      "command_blob": "017fed42946bf49f79262f6b9bd22f5e830fa449",
+      "fingerprint": "bafeeb027a7ef59244f5b3ece3064fa55082b881ce035afecea3c9bd64d48e95",
+      "id": "E2-claim-NOTARY-r782-20261222",
+      "recorded_at": "2026-12-22T14:25:50.942910Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-NOTARY-r782-20261222",
+          "claimed_at": "2026-12-22T14:25:50.942910Z",
+          "expires_at": "2026-12-22T15:55:50.942910Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T14:25:50.942910Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "NOTARY-append-proof-cache"
+      },
+      "revision": 783,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "d37bbf3363bd19e75946336214fdaec38a843651",
       "status": "accepted",
       "worker": "E2"
     },
@@ -36382,7 +36415,7 @@
       "worker": "V3"
     }
   },
-  "revision": 782,
+  "revision": 783,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59422,16 +59455,23 @@
         "external:RFC9162-authors"
       ],
       "created_at": "2026-12-22T13:30:05.797329Z",
-      "generation": 0,
+      "generation": 1,
       "id": "NOTARY-append-proof-cache",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-NOTARY-r782-20261222",
+        "claimed_at": "2026-12-22T14:25:50.942910Z",
+        "expires_at": "2026-12-22T15:55:50.942910Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T14:25:50.942910Z",
+        "worker": "E2"
+      },
       "program": "notary",
       "recovery": [],
       "result": null,
       "scope": "Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing per RFC, known trusted fixture heads (signature verification outside model, disclose cost exclusion), exact leaf index and size. Independent raw recursive tree/root oracle and proof verifier; compare complete mirror, individually fetched inclusion paths, and authenticated proof-node cache keyed by log identity, absolute subtree range and exact head; allow cross-head reuse only with explicit valid consistency proof and complete fresh root reconstruction, never trust cache metadata alone. Frozen sizes 4,5,7,8,9,16 and append transitions 4->5->7->8->9->16; two deterministic leaf sequences (unique indexed labels and repeated values), all legal leaf indices for correctness census; stationary repeated index 0 and switching indices [0,n-1,floor(n/2),1] at each head, each repeated twice, identical query lists across arms. For cache arm predeclare exact request granularity and reuse/eviction, include cold start, bytes retained/transmitted, requests, hash invocations including complete verifier, consistency proof acquisition and checking, leaf acquisition, cache lookup/binding, rejected attempts and missing data. Compare at least two explicit tariffs; distinguish server cost from client cost, no performance or cryptographic security claim based on finite fixtures. Controls: wrong leaf/index/size/root, swapped or truncated path, stale proof node at changed range, wrong log binding, invalid consistency proof, unavailable uncached node, cache poisoning and repeated leaf value; return unknown when evidence missing, reject invalid, never silently accept. Verify all positive results against raw independent oracle; test honest controls and expected negative/refusal outcomes. Falsifier: any invalid positive, or no savings for cache on matched complete service under either declared tariff. No real logs, production certificates, secret data, or remote compute.",
       "selection_reason": "Dispatch 4963e509fd312c00920d713506318c6107115c98; home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination 45e87e546b64d5d642efa944b71f2f48e918cb00 r778. All 191 E2 command blobs match canonical receipts, no E2 owner. PRISMATIC synthesis owned by E3; no ready investigation/synthesis. Last 20 investigation starts: 3 continuation, 11 exploration, 6 obstacle; directed work underrepresented but no ready directed task or eligible obstacle with documented retry gate met. P2 exploration, high observation interest. Distinct authenticated proof-cache question, not a relabeling of parked history/summary programs. No adopted prior implementation; V1–V3 preliminary contributor-screen candidates only, actual overlap unresolved.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 250000 cumulative named logical operations, including hashing, proof generation, validation, comparisons, acquisition proxies and failure cases; 8 MiB logical artifact/storage cap, fixed sizes and fixtures only. Precharge complete matched groups with durable reservations and cursors, charge lost reservations in full. Stop on unexplained discrepancy, unsafe reservation, resource cap, or frozen completion. No paid compute, external deployment, actual log probing, or execution before separate accepted claim.",
       "success": "Reproducible matched workload evidence with exact inclusion verification, explicit unknown/reject cases and full named cost ledger; show which workload and tariff favors which arm, or demonstrate no useful advantage. Report assumptions and counterevidence; distinguish trusted head identity, append-only consistency and individual inclusion. Preserve all fixture rows and replay code.",
       "target_commit": "aeb2a8b844f7e6c5fc5ce30fa5415643610678d6",
@@ -59496,5 +59536,5 @@
       "target_task": "VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T14:10:28.894319Z"
+  "updated_at": "2026-12-22T14:25:50.942910Z"
 }
