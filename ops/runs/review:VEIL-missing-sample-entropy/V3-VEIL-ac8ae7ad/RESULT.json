@@ -1,0 +1,39 @@
+{
+  "task_id": "review:VEIL-missing-sample-entropy",
+  "attempt_id": "V3-VEIL-ac8ae7ad",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "3615cbec656717db9faea2386ca4c2653050220f",
+  "reviewed_target_commit": "3615cbec656717db9faea2386ca4c2653050220f",
+  "contributors": [
+    "E1",
+    "E3",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Upheld for the frozen three-label model and recorded fixtures. All 3 baseline and 34 conditional count/extrema triples, six worst-case widths per fixture, and first minimax choices agreed with independent enumeration. In the cyclic fixture each reveal leaves 14 of 19 histograms and preserves the full 2/3-bit interval width.",
+  "limitations": "Author coverage is partial. The first checkpoint lost its historical rows; replay confirms the aggregate. Named costs are instrumented proxies and acquisition is hypothetical. Unavailable-source and stale-token behavior is tested only at the supplied interface; source authenticity, real costs and population entropy are outside scope.",
+  "outcome": "scoped finite agreement",
+  "evidence_class": "Pre-comparison reconstruction, independent exhaustive fixture check, supplied-code replay",
+  "commands_executed": [
+    "Python 3 oracle and comparison in REPORT.md",
+    "Node replay of prefix001.js and three frozen checkpoint JS blocks"
+  ],
+  "replay_paths": [
+    "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/REPORT.md",
+    "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RECONSTRUCTION.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-001.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-002.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-003.md",
+    "ops/runs/VEIL-missing-sample-entropy/E3-VEIL-missing-sample-entropy-r697-20261221/CHECKPOINT-004.md"
+  ],
+  "resource_cost": "One local Python comparison and four bounded Node replays. No new acquisition.",
+  "counterevidence": [
+    "Six possible choices of index tie in both mixed and cyclic fixtures. Fewer compatible histograms need not buy any worst-case entropy-width reduction."
+  ],
+  "changed_belief": "Acquisition value depends on which extremes survive every possible answer. For three categories the simple fixed-total bounds suffice under independent per-sample supports.",
+  "next_test": "For a new consumer, specify observation price and objective before transferring the policy ranking."
+}
