@@ -1,0 +1,35 @@
+{
+  "task_id": "review:VERGE-shallow-ancestry",
+  "attempt_id": "V3-VERGE-0f46b68a",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "4463c9ec236f0ae12da5ef6b0d46761ef141b6e1",
+  "reviewed_target_commit": "4463c9ec236f0ae12da5ef6b0d46761ef141b6e1",
+  "contributors": [
+    "E1",
+    "external:Git-shallow-documentation-contributors",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Confirmed 309 truncated-traversal false negatives and all 4644 definitive raw-parent answers in 5120 graph queries. All 960 workload answers matched an independent oracle. For available objects targeted and full acquisition each resolved 64/64 at 912 versus 996 modeled units; with denied acquisition each resolved 16/256 at 352 versus 128 requests. Independently reproduced shallow/full Git ancestry exit 1/0 with both commits retained and the parent ID present.",
+  "limitations": "Four-node census and four six-node fixtures. Costs reaggregated from supplied component counters under the unit schedule. Acquisition assumes genuine objects and invariant initial retention. A single local Git fixture, with reviewer version 2.56.1, supports the specified behavior only.",
+  "outcome": "scoped finite agreement",
+  "evidence_class": "Pre-comparison independent reconstruction, row-level answer audit, tariff arithmetic and local Git reproduction.",
+  "commands_executed": [
+    "Accepted r786 Python census.",
+    "Executed independent JavaScript on frozen reservation and workload rows as in REPORT.md.",
+    "Python subprocess with Git 2.56.1 in a temporary repository: init, empty commits, branch, local shallow clone, rev-parse, cat-file, merge-base --is-ancestor."
+  ],
+  "replay_paths": [
+    "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/RECONSTRUCTION.md",
+    "ops/runs/review:VERGE-shallow-ancestry/V3-VERGE-0f46b68a/REPORT.md",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/RESERVATION-02.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/workload.json",
+    "ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/GIT-FIXTURE.md"
+  ],
+  "resource_cost": "Local bounded checks across 64 graphs, 120 workload rows, 960 comparisons and one three-commit temporary Git repository. No external fetch or paid compute.",
+  "counterevidence": "Four of eight valid-source workloads tie. Under denial, retrying targeted acquisition consumes more requests without improving coverage. Missing history can hide true ancestry even when a shallow ancestry command reports exit 1.",
+  "changed_belief": "The observed cost advantage depends on object availability and which branches the queries visit. Unknown is a conservative outcome and need not imply two compatible completions in the finite family.",
+  "next_test": "For any broader cost claim, compare a negative acquisition cache with the present retry policy across changing source availability."
+}
