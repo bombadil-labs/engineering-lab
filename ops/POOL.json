@@ -14548,6 +14548,16 @@
       "task_id": "PALIMPSEST-net-change-audit",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-22T10:31:43.934869Z",
+      "id": "E2-PRISMATIC-complete-r766-20261222",
+      "revision": 767,
+      "source_commit": "86f71bd23238dbd5336cb2ac962415a2a3ac8e08",
+      "source_path": "ops/commands/E2-PRISMATIC-complete-r766-20261222.json",
+      "task_id": "PRISMATIC-histogram-resolution",
+      "type": "complete",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -21926,6 +21936,22 @@
       "revision": 765,
       "schema": "engineering-receipt-v1",
       "source_commit": "f340f65f737ff346aac1548663d0019b8fbec3d0",
+      "status": "accepted",
+      "worker": "E2"
+    },
+    "E2-PRISMATIC-complete-r766-20261222": {
+      "command_blob": "6f30e7c27cb22f15cafe98edb65537b7cf1ea2c1",
+      "fingerprint": "86d982fefabc3ef691c22c3a2cfc1ee93c107e778b9d93aefad38387422ab621",
+      "id": "E2-PRISMATIC-complete-r766-20261222",
+      "recorded_at": "2026-12-22T10:31:43.934869Z",
+      "response": {
+        "result_commit": "67003adefab918b073b358dda22e876d287f4851",
+        "status": "completed",
+        "task_id": "PRISMATIC-histogram-resolution"
+      },
+      "revision": 767,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "86f71bd23238dbd5336cb2ac962415a2a3ac8e08",
       "status": "accepted",
       "worker": "E2"
     },
@@ -35872,7 +35898,7 @@
       "worker": "V3"
     }
   },
-  "revision": 766,
+  "revision": 767,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -58452,8 +58478,34 @@
     },
     {
       "ambition": "Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E2-PRISMATIC-r756-20261222",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G1.md",
+              "commit": "ca708912e5d6cb41e9bd03328b4003c77cb451b1"
+            },
+            {
+              "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G2.md",
+              "commit": "6622d74ed4c2c39b76cad53927eff49129036196"
+            },
+            {
+              "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G3.md",
+              "commit": "f9614a9863dbe5c16aa86bd6070a7e1a176595a6"
+            }
+          ],
+          "claimed_at": "2026-12-22T06:29:57.946551Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T10:31:43.934869Z",
+          "expires_at": "2026-12-22T10:52:21.114813Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T09:22:21.114813Z",
+          "worker": "E2"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T10:31:43.934869Z",
       "contributors": [
         "E1",
         "external:Prometheus-documentation-contributors"
@@ -58462,34 +58514,31 @@
       "generation": 1,
       "id": "PRISMATIC-histogram-resolution",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E2-PRISMATIC-r756-20261222",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G1.md",
-            "commit": "ca708912e5d6cb41e9bd03328b4003c77cb451b1"
-          },
-          {
-            "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G2.md",
-            "commit": "6622d74ed4c2c39b76cad53927eff49129036196"
-          },
-          {
-            "checkpoint_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G3.md",
-            "commit": "f9614a9863dbe5c16aa86bd6070a7e1a176595a6"
-          }
-        ],
-        "claimed_at": "2026-12-22T06:29:57.946551Z",
-        "expires_at": "2026-12-22T10:52:21.114813Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T09:22:21.114813Z",
-        "worker": "E2"
-      },
+      "owner": null,
       "program": "prismatic",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T10:31:43.934869Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "67003adefab918b073b358dda22e876d287f4851",
+        "contributors": [
+          "E1",
+          "E2",
+          "external:Prometheus-documentation-contributors"
+        ],
+        "decision_changed": "",
+        "limitations": "Integer values 5–12, N=1..4, exact count/sum, synthetic positive buckets, and 20 prefix-biased selected windows only. Tariffs and named operation counts are illustrative; no empirical workload weights, codec, runtime, physical storage, production telemetry or conformance. Fine and on-demand return certified intervals rather than exact counts for three switching requests. Ephemeral query cache memory not separately priced; one horizon. Archive availability is a matched assumption, not authenticated; plausible false fine packet can pass validation. Initial G4 execution output lost at artifact assembly, entire reservation charged; bounded retry preserved, no reliance on lost output. No independent review.",
+        "outcome": "bounded-comparison-complete",
+        "report_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/REPORT.md",
+        "result_path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RESULT.json",
+        "retry_condition": "",
+        "summary": "Across 494 bounded nonempty latency multisets, matched tuple and frequency-vector oracles agree. Coarse exact counts at thresholds 5,7,8,11 are 139,139,494,139; fine counts 494,255,494,494. In the frozen 20-window service comparison all arms give 80/80 stationary exact answers; switching raw 80/80, coarse 60/80, fine and archive-backed on-demand 77/80, on-demand absent archive 60/80. For stationary marginal service coarse is cheaper than fine or raw; cold finite-index cost reverses that. Switching raw is exact and cheaper than fine in the declared tariffs; on-demand costs more than retained fine for equal partial-exact coverage. Plausible incorrect refinement passes structural validation.",
+        "worker": "E2"
+      },
       "scope": "Source: prometheus/docs@2397028e2a89442aa38efd02d61b3c7cdff32b96:docs/specs/native_histograms.md, Schema and histogram fraction. Adjacent positive exponential buckets merge when reducing schema. Actual consumer is an archived finite latency-window threshold count, not production PromQL or a counter-reset test. Freeze synthetic integer latency observations in {5,6,7,8,9,10,11,12}, multiset size N=1..4. Fine schema 1 positive buckets (4,4sqrt2], (4sqrt2,8], (8,8sqrt2], (8sqrt2,16]; coarse schema 0 merges the first two and last two; classify integers by exact squared boundary tests. Every histogram includes exact N and sum; do not omit sum or infer arbitrary real-valued population guarantees from this restricted support. Compare exhaustive sorted multiset oracle with independent bounded integer frequency-vector enumeration grouped by supplied summaries; certify compatible min/max count at integer thresholds 5,7,8,11 (equivalent to fine boundaries 4sqrt2 and 8sqrt2 for 5 and 11 on this support only). Compare raw archive retention, coarse only, fine retention, and coarse plus genuine on-demand fine retrieval; unavailable source must yield honest coarse bounds/refusal, not invented split. Model one fixed 8 query repeated four times and one switching sequence 8,5,11,7 on each selected archived window; freeze lexicographic first 16 multiset windows plus explicit collision pair (5,8) vs (6,7) and an off-fine-boundary ambiguity if one exists, recording selection and actual coverage. Include exact count/sum, schema and epoch identifiers, modeled payload bits, source build and retention, bucket merge, lookup requests, validation and query operations; charge all arms under matched source-retention and service conditions, state hypothetical tariffs and don't rank incomplete service as equivalent. Controls: empty windows, invalid counts or sums, wrong schema, stale window ID, impossible fine/coarse relation, equal-sum collision, exact coarse boundary and off-fine boundary; metadata checks are not authentication. Do not adopt QUILT, MARGIN, SHUFFLE or ZEROPOINT algorithms or pending review evidence; earlier work is related context, not a prerequisite or independent verdict. No actual telemetry access, deployment, novelty, production conformance or physical cost claims.",
       "selection_reason": "Dispatch 2b634c40b24f80b8aa8c18db8990f39d73d0d4c3; home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination da0daca3cf794e8f470c39a408d3a177cb4ce96c r755. All 194 E1 commands match canonical receipt blobs; MARGIN accepted and parked. No engineer owner or ready engineering task; two slots free. Last 20 investigation starts: 4 continuation, 10 exploration, 6 obstacle. Directed underrepresented but unavailable; P2 exploration, high observation interest. Source-derived threshold-count consumer with resolution loss and changing queries, not entropy projection or counter restart; no reopening parked work or relying on pending review. V1–V3 preliminary contributor-screen candidates subject to actual exposure.",
-      "status": "running",
+      "status": "completed",
       "stop": "Maximum 300,000 cumulative named logical operations including enumeration, grouping, validation, lookup and denied cases; 8 MiB conservative logical storage, 256-bit integer cap. Precharge bounded complete matched groups, durably record cursor and reservation, charge full reservation on lost accounting, stop on first unexplained mismatch, unsafe reservation, cap or frozen completion. No paid compute, external writes outside own lane or execution before separate accepted claim.",
       "success": "Exact compatible threshold-count extrema and witnesses agree between both enumerators for each frozen valid summary group or yield a minimized discrepancy. Show whether sum plus coarse buckets resolves each threshold, whether fine recovery can be sufficient, and the measured logical cost/coverage frontier for matched stationary versus switching requests. Preserve refusal cases and any failure of fine retention to resolve off-boundary requests; distinguish modeled price from deployed performance.",
       "target_commit": "27e1d56a43b82a3ceed4ebf4e282f57dc578128d",
@@ -58597,7 +58646,35 @@
       "target_paths": [
         "ops/commands/E1-propose-PALIMPSEST-net-change-audit-r761-20261222.json"
       ]
+    },
+    {
+      "ambition": "Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "external:Prometheus-documentation-contributors"
+      ],
+      "created_at": "2026-12-22T10:31:43.934869Z",
+      "generation": 0,
+      "id": "review:PRISMATIC-histogram-resolution",
+      "kind": "review",
+      "owner": null,
+      "program": "prismatic",
+      "recovery": [],
+      "result": null,
+      "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
+      "status": "ready",
+      "stop": "Missing evidence or conflict: no approval.",
+      "success": "Scoped verdict with actual independent checks",
+      "target_commit": "67003adefab918b073b358dda22e876d287f4851",
+      "target_paths": [
+        "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/REPORT.md",
+        "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RESULT.json"
+      ],
+      "target_task": "PRISMATIC-histogram-resolution"
     }
   ],
-  "updated_at": "2026-12-22T09:42:23.096821Z"
+  "updated_at": "2026-12-22T10:31:43.934869Z"
 }
