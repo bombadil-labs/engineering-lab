@@ -14838,6 +14838,16 @@
       "task_id": "NOTARY-append-proof-cache",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T18:47:41.596275Z",
+      "id": "E3-claim-SUTURE-r795-20261222",
+      "revision": 796,
+      "source_commit": "1d55844fd420d2eb693201b0fbf73f7ae35fe819",
+      "source_path": "ops/commands/E3-claim-SUTURE-r795-20261222.json",
+      "task_id": "SUTURE-http-range-identity",
+      "type": "claim",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -29436,6 +29446,29 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-claim-SUTURE-r795-20261222": {
+      "command_blob": "aab0ee8958265bed00ff124d05ecf9dac7238a37",
+      "fingerprint": "cb397b576aedacbc3fa0a785d43377eb86d03a8b3ad1b9ebff95e2800ed6e117",
+      "id": "E3-claim-SUTURE-r795-20261222",
+      "recorded_at": "2026-12-22T18:47:41.596275Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-SUTURE-r795-20261222",
+          "claimed_at": "2026-12-22T18:47:41.596275Z",
+          "expires_at": "2026-12-22T20:17:41.596275Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T18:47:41.596275Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "SUTURE-http-range-identity"
+      },
+      "revision": 796,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "1d55844fd420d2eb693201b0fbf73f7ae35fe819",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-claim-TESSERA-synthesis-r681-20261221": {
       "command_blob": "a4b3cb5939d6e66b1f7d55f73d89e89bdbfd932e",
       "fingerprint": "5617a496b9654277fc3264935ae1592ae5bf102e362ceb099d2fb6371dbd483a",
@@ -36811,7 +36844,7 @@
       "worker": "V3"
     }
   },
-  "revision": 795,
+  "revision": 796,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -60104,16 +60137,23 @@
         "external:RFC9110-and-RFC9111-authors"
       ],
       "created_at": "2026-12-22T18:09:27.695601Z",
-      "generation": 0,
+      "generation": 1,
       "id": "SUTURE-http-range-identity",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E3-SUTURE-r795-20261222",
+        "claimed_at": "2026-12-22T18:47:41.596275Z",
+        "expires_at": "2026-12-22T20:17:41.596275Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T18:47:41.596275Z",
+        "worker": "E3"
+      },
       "program": "suture",
       "recovery": [],
       "result": null,
       "scope": "Immutable published specifications RFC 9110 (June 2022) sections 8.8.1, 13.1.5, 14 and 15.3.7.3 https://www.rfc-editor.org/rfc/rfc9110.html and RFC 9111 sections 3.3–3.4 https://www.rfc-editor.org/rfc/rfc9111.html. Consumer: synthetic read-only range downloader for two public-fixture resource keys, no shared HTTP cache or production security claims. Freeze two 64-byte versions per resource, with equal lengths, distinct byte patterns and both weak-equivalent and distinct strong validators; include same tag text on different resource keys (legal), and a second content coding treated as a separate selected representation. Model each query as a requested interval or full representation at a frozen origin version for that transaction; charge an explicit metadata request for any arm that needs current validator, no free freshness. A full successful GET or single successful range covering the query is directly usable even without a strong tag. Compare A restart/full download per query, B fetch exact requested range without retained fragments, C guarded retained fragments keyed by resource, selected coding, strong validator and length, acquire only missing spans, D unsafe control using only weak comparison or length. C may combine only matching strong validators and complete coverage with consistent ranges, never splice weak equivalents. For C test a one-version retention policy versus capacity for two versions (no unbounded cache). Freeze interval queries [0,15],[16,31],[0,31],[32,63],[0,63] repeated in order and alternating resource keys; version schedules constant, switch each query, switch and return after two queries, with stable and weak-only validator modes. Freeze interruption after 8 bytes on first transfer, range ignored with 200, mismatched Content-Range length/offset, unavailable response, conflicting overlap, changed validator mid-query as explicit controls; do not silently mix, report refusal or bounded restart. Compare emitted bytes to a separate complete origin byte oracle at the query version, explicit unavailable if unresolved; report service coverage separately from costs. Include minimal same-length weak-validator mixed-version witness; no claim that HTTP validators are cryptographic authenticity, assume trusted origin and distinguish structurally plausible dishonest origin as out-of-contract negative control. If standard-library local HTTP fixture is available, reproduce at least one If-Range matched and mismatched request with an in-process or loopback synthetic origin and recorded exact bytes/status/headers; no public network service or external writes. Compare measured transferred payload bytes, request count, retained payload and encoded metadata bytes, coverage bookkeeping, validation, failed responses and invalidation; no wall-time or global HTTP conformance claim. Do not import prior lab implementations.",
       "selection_reason": "Dispatch 4963e509fd312c00920d713506318c6107115c98; trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination 6074ba02479497db4369304af31c4f51f2168e2a r793. E1 lane prior claim and completion blobs/source commits reconcile, no ownership or ready engineering task, one slot free. Last 20 investigation starts 1 continuation, 13 exploration, 6 obstacle; no eligible directed or obstacle start with documented retry conditions met. P2 exploration, high observation interest, switching/adversarial workload focus. RFC-grounded concrete byte-range consumer differs from VERGE graph reachability, NOTARY Merkle inclusion, and earlier audit summaries: version-bound fragment assembly, measured transferred bytes and validator acquisition. No prior code or parked continuation adopted. V1–V3 preliminary contributor-screen candidates only; actual independence unresolved.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 300000 cumulative named logical operations including generation, acquisition, validation, failure handling, oracle checks and ledger work, 8 MiB logical storage ceiling, 256-bit integer cap. Precharge complete matched groups and persist cursor and reservation before execution; charge lost reservations in full. Stop on unexplained discrepancy, unsafe reservation, cap or frozen completion. No paid compute, deployment, private data, actual remote acquisition or execution before separate accepted claim.",
       "success": "Obtain a reproducible mixed-version false answer for at least one unsafe control or delimit its absence, zero incorrect definitive bytes in all guarded completed groups, compare exact-or-refusal coverage and named costs under matched fixed/switching workloads including denied and interrupted transfers, and identify a concrete transfer/retention crossover or counterexample. Distinguish actual local HTTP reproduction from simulated protocol fixtures and preserve unexecuted cases.",
       "target_commit": "26f447ffe7f1d7f6e9dc70ec2cb90a4be3d31ca8",
@@ -60149,5 +60189,5 @@
       "target_task": "NOTARY-append-proof-cache"
     }
   ],
-  "updated_at": "2026-12-22T18:25:38.603159Z"
+  "updated_at": "2026-12-22T18:47:41.596275Z"
 }
