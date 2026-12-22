@@ -1,0 +1,26 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E2-propose-NOTARY-append-proof-cache-r778-20261222",
+  "type": "propose",
+  "expected_revision": 778,
+  "task_id": "NOTARY-append-proof-cache",
+  "attempt_id": "E2-NOTARY-proposal-r778-20261222",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Dispatch 4963e509fd312c00920d713506318c6107115c98; home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination 45e87e546b64d5d642efa944b71f2f48e918cb00 r778. All 191 E2 command blobs match canonical receipts, no E2 owner. PRISMATIC synthesis owned by E3; no ready investigation/synthesis. Last 20 investigation starts: 3 continuation, 11 exploration, 6 obstacle; directed work underrepresented but no ready directed task or eligible obstacle with documented retry gate met. P2 exploration, high observation interest. Distinct authenticated proof-cache question, not a relabeling of parked history/summary programs. No adopted prior implementation; V1–V3 preliminary contributor-screen candidates only, actual overlap unresolved.",
+    "task": {
+      "id": "NOTARY-append-proof-cache",
+      "kind": "investigation",
+      "program": "notary",
+      "ambition": "Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats independent proof acquisition or mirroring once validation and tree-head transitions are priced.",
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "external:RFC9162-authors"
+      ],
+      "scope": "Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing per RFC, known trusted fixture heads (signature verification outside model, disclose cost exclusion), exact leaf index and size. Independent raw recursive tree/root oracle and proof verifier; compare complete mirror, individually fetched inclusion paths, and authenticated proof-node cache keyed by log identity, absolute subtree range and exact head; allow cross-head reuse only with explicit valid consistency proof and complete fresh root reconstruction, never trust cache metadata alone. Frozen sizes 4,5,7,8,9,16 and append transitions 4->5->7->8->9->16; two deterministic leaf sequences (unique indexed labels and repeated values), all legal leaf indices for correctness census; stationary repeated index 0 and switching indices [0,n-1,floor(n/2),1] at each head, each repeated twice, identical query lists across arms. For cache arm predeclare exact request granularity and reuse/eviction, include cold start, bytes retained/transmitted, requests, hash invocations including complete verifier, consistency proof acquisition and checking, leaf acquisition, cache lookup/binding, rejected attempts and missing data. Compare at least two explicit tariffs; distinguish server cost from client cost, no performance or cryptographic security claim based on finite fixtures. Controls: wrong leaf/index/size/root, swapped or truncated path, stale proof node at changed range, wrong log binding, invalid consistency proof, unavailable uncached node, cache poisoning and repeated leaf value; return unknown when evidence missing, reject invalid, never silently accept. Verify all positive results against raw independent oracle; test honest controls and expected negative/refusal outcomes. Falsifier: any invalid positive, or no savings for cache on matched complete service under either declared tariff. No real logs, production certificates, secret data, or remote compute.",
+      "success": "Reproducible matched workload evidence with exact inclusion verification, explicit unknown/reject cases and full named cost ledger; show which workload and tariff favors which arm, or demonstrate no useful advantage. Report assumptions and counterevidence; distinguish trusted head identity, append-only consistency and individual inclusion. Preserve all fixture rows and replay code.",
+      "stop": "At most 250000 cumulative named logical operations, including hashing, proof generation, validation, comparisons, acquisition proxies and failure cases; 8 MiB logical artifact/storage cap, fixed sizes and fixtures only. Precharge complete matched groups with durable reservations and cursors, charge lost reservations in full. Stop on unexplained discrepancy, unsafe reservation, resource cap, or frozen completion. No paid compute, external deployment, actual log probing, or execution before separate accepted claim."
+    }
+  }
+}
