@@ -1,16 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T15:48:43.005297Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 789
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/dfaf3dd8feb66949de04e8ca0a0e59254998495c/ops/POOL.json)
+Observed: 2026-12-22T16:07:47.383609Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 790
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/04ecebfbe4e8904dab97f9b3d059d17876ba6699/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 193h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 137h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 138h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 70h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | NOTARY-append-proof-cache | running / 2h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing p |
-| synthesis:review:VERGE-shallow-ancestry | ready / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| synthesis:review:VERGE-shallow-ancestry | running / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -40,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 247, 'complete': 230, 'propose': 39, 'recover': 15, 'checkpoint': 257, 'recover_complete': 1}.
+Accepted command counts: {'claim': 248, 'complete': 230, 'propose': 39, 'recover': 15, 'checkpoint': 257, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 31, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
