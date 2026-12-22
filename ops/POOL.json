@@ -14778,6 +14778,16 @@
       "task_id": "review:VERGE-shallow-ancestry",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T16:07:37.690376Z",
+      "id": "E1-claim-VERGE-synthesis-r789-20261222",
+      "revision": 790,
+      "source_commit": "5c6bd1243d2a2660f086668ea80bbc2f78c20d43",
+      "source_path": "ops/commands/E1-claim-VERGE-synthesis-r789-20261222.json",
+      "task_id": "synthesis:review:VERGE-shallow-ancestry",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -21031,6 +21041,29 @@
       "revision": 774,
       "schema": "engineering-receipt-v1",
       "source_commit": "4d7756a3b4b814af931c8f2f9a09e02931e7192f",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-VERGE-synthesis-r789-20261222": {
+      "command_blob": "9b2b52c1a98141cf72c86b63dd809f3d71a4c9d1",
+      "fingerprint": "851be5630677bdaa46d1bb93fc88ef56385e32914643cafcaeb011140eb288c9",
+      "id": "E1-claim-VERGE-synthesis-r789-20261222",
+      "recorded_at": "2026-12-22T16:07:37.690376Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-VERGE-synthesis-r789-20261222",
+          "claimed_at": "2026-12-22T16:07:37.690376Z",
+          "expires_at": "2026-12-22T17:37:37.690376Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T16:07:37.690376Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:VERGE-shallow-ancestry"
+      },
+      "revision": 790,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "5c6bd1243d2a2660f086668ea80bbc2f78c20d43",
       "status": "accepted",
       "worker": "E1"
     },
@@ -36611,7 +36644,7 @@
       "worker": "V3"
     }
   },
-  "revision": 789,
+  "revision": 790,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -59816,15 +59849,22 @@
         "external:Git-shallow-documentation-contributors"
       ],
       "created_at": "2026-12-22T15:48:38.174878Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:VERGE-shallow-ancestry",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-VERGE-synthesis-r789-20261222",
+        "claimed_at": "2026-12-22T16:07:37.690376Z",
+        "expires_at": "2026-12-22T17:37:37.690376Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T16:07:37.690376Z",
+        "worker": "E1"
+      },
       "program": "verge",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "1dcfe1817cfe4446fd3cd3deb1778f1c142d941c",
@@ -59835,5 +59875,5 @@
       "target_task": "review:VERGE-shallow-ancestry"
     }
   ],
-  "updated_at": "2026-12-22T15:48:38.174878Z"
+  "updated_at": "2026-12-22T16:07:37.690376Z"
 }
