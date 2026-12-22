@@ -1,0 +1,66 @@
+{
+  "task_id": "PRISMATIC-histogram-resolution",
+  "attempt_id": "E2-PRISMATIC-r756-20261222",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "27e1d56a43b82a3ceed4ebf4e282f57dc578128d",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:Prometheus-documentation-contributors"
+  ],
+  "summary": "Across 494 bounded nonempty latency multisets, matched tuple and frequency-vector oracles agree. Coarse exact counts at thresholds 5,7,8,11 are 139,139,494,139; fine counts 494,255,494,494. In the frozen 20-window service comparison all arms give 80/80 stationary exact answers; switching raw 80/80, coarse 60/80, fine and archive-backed on-demand 77/80, on-demand absent archive 60/80. For stationary marginal service coarse is cheaper than fine or raw; cold finite-index cost reverses that. Switching raw is exact and cheaper than fine in the declared tariffs; on-demand costs more than retained fine for equal partial-exact coverage. Plausible incorrect refinement passes structural validation.",
+  "limitations": "Integer values 5–12, N=1..4, exact count/sum, synthetic positive buckets, and 20 prefix-biased selected windows only. Tariffs and named operation counts are illustrative; no empirical workload weights, codec, runtime, physical storage, production telemetry or conformance. Fine and on-demand return certified intervals rather than exact counts for three switching requests. Ephemeral query cache memory not separately priced; one horizon. Archive availability is a matched assumption, not authenticated; plausible false fine packet can pass validation. Initial G4 execution output lost at artifact assembly, entire reservation charged; bounded retry preserved, no reliance on lost output. No independent review.",
+  "outcome": "bounded-comparison-complete",
+  "evidence_class": "Finite author-executed matched enumeration, controls and modeled cost comparison; not independently reviewed.",
+  "commands_executed": [
+    "G1–G3 bounded JavaScript sorted tuple and frequency-vector enumerations in available runtime, source and full rows in respective RECONSTRUCTION files.",
+    "G4 first bounded JavaScript calculation ran but artifact assembly failed, result not preserved; full 80000 charge.",
+    "G4 bounded JavaScript retry, preserved exact executed source and output in RECONSTRUCTION-G4.md."
+  ],
+  "replay_paths": [
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G1.md",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G2.md",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G3.md",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RESERVATION-G4.json",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RESERVATION-G4-retry.json",
+    "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G4.md"
+  ],
+  "resource_cost": "290000/300000 logical units conservatively charged; 10000 remaining. G1 20000, G2 35000, G3 85000, initial G4 lost 80000, G4 retry 70000 (55942 instrumented). Logical storage envelope 8 MiB, bounded integers 256-bit, not physical measurements.",
+  "counterevidence": [
+    "{5,8} and {6,7} share coarse counts, N and sum but differ in threshold-5 count.",
+    "{6,8} and {7,7} share fine counts, N and sum but differ in threshold-7 count.",
+    "Archive-backed on-demand fine service still ambiguous at threshold 7; absent archive denies 20 lookup attempts in selected switching sequence.",
+    "Plausible false fine refinement from equal-sum collision passes schema, feasibility, epoch and coarse merge checks and gives a wrong exact count.",
+    "Fine retention has no unconditional cost advantage; raw beats fine in the selected tiny-window model, and cold index construction changes stationary ranking."
+  ],
+  "changed_belief": "The boundary between exact and ambiguous counts follows the observation contract, not just a higher histogram resolution. Exact sum narrows but does not eliminate off-boundary ambiguity. Query switching can make acquisition/validation more expensive than retaining detail; provenance is an independent requirement.",
+  "stopped_cursor": "Frozen N=1..4 census, selected-window stationary/switching costs under both availability conditions, 12 controls complete; no further execution.",
+  "source_pins": [
+    {
+      "commit": "27e1d56a43b82a3ceed4ebf4e282f57dc578128d",
+      "path": "ops/commands/E1-propose-PRISMATIC-histogram-resolution-r755-20261222.json"
+    },
+    {
+      "repository": "prometheus/docs",
+      "commit": "2397028e2a89442aa38efd02d61b3c7cdff32b96",
+      "path": "docs/specs/native_histograms.md"
+    },
+    {
+      "commit": "ca708912e5d6cb41e9bd03328b4003c77cb451b1",
+      "path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G1.md"
+    },
+    {
+      "commit": "6622d74ed4c2c39b76cad53927eff49129036196",
+      "path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G2.md"
+    },
+    {
+      "commit": "f9614a9863dbe5c16aa86bd6070a7e1a176595a6",
+      "path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G3.md"
+    },
+    {
+      "commit": "36a3747ba1d387ddd87ab463ac4d91aab0d5a037",
+      "path": "ops/runs/PRISMATIC-histogram-resolution/E2-PRISMATIC-r756-20261222/RECONSTRUCTION-G4.md"
+    }
+  ]
+}
