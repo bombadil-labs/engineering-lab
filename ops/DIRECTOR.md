@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T14:47:05.196956Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 784
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/5531fd827a5c8fbd946f11a5e95e9017e967a36c/ops/POOL.json)
+Observed: 2026-12-22T14:51:04.417296Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 785
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/dbc7fe6a98e41c9e5313411b3f29096b68cb8476/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,8 +10,8 @@ Observed: 2026-12-22T14:47:05.196956Z · trusted main 4580f74c2db4a830538eafd93a
 | review:ANCHOR-stationary-retraction | ready / 136h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 69h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | NOTARY-append-proof-cache | running / 1h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Source RFC 9162 (December 2021), sections 2.1.2–2.1.4 and 11.3, https://www.rfc-editor.org/rfc/rfc9162.html. Synthetic indexed leaf-inclusion auditor, not production CT compliance or global absence proof. Use domain-separated SHA-256 Merkle hashing p |
-| synthesis:review:PALIMPSEST-net-change-audit | running / 0h | Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
-| review:VERGE-shallow-ancestry | ready / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:PALIMPSEST-net-change-audit | running / 1h | Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions. — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:VERGE-shallow-ancestry | running / 0h | Enable a CI consumer of incomplete Git commit history to certify ancestry or return explicit uncertainty, and price selective history acquisition versus full graph retention when requested commit pairs change. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -19,7 +19,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:VERGE-shallow-ancestry](https://github.com/bombadil-labs/engineering-lab/commit/4463c9ec236f0ae12da5ef6b0d46761ef141b6e1) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - VERGE-shallow-ancestry: Four-node census: 309 shallow false negatives in 5120 queries; raw-parent tri-state 4644 definitive, 476 unknown, zero wrong definitive. Four frozen six-node fixtures, 960 matched workload/control queries, zero wrong definitive. With valid source, ta; bounded-comparison-complete; limits: Finite ordered DAG model, four selected fixtures and fixed DFS order; tariff illustrative, not physical performance. Initial retained objects assumed authenticated and invariant across snapshot-token changes; endpoint validation modeled, no answer ca; [report](https://github.com/bombadil-labs/engineering-lab/blob/4463c9ec236f0ae12da5ef6b0d46761ef141b6e1/ops/runs/VERGE-shallow-ancestry/E1-VERGE-r773-20261222/REPORT.md).
@@ -42,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 246, 'complete': 228, 'propose': 39, 'recover': 15, 'checkpoint': 255, 'recover_complete': 1}.
+Accepted command counts: {'claim': 247, 'complete': 228, 'propose': 39, 'recover': 15, 'checkpoint': 255, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 31, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
