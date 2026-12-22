@@ -14618,6 +14618,16 @@
       "task_id": "review:PRISMATIC-histogram-resolution",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T12:05:27.812545Z",
+      "id": "E1-claim-VERGE-r773-20261222",
+      "revision": 774,
+      "source_commit": "4d7756a3b4b814af931c8f2f9a09e02931e7192f",
+      "source_path": "ops/commands/E1-claim-VERGE-r773-20261222.json",
+      "task_id": "VERGE-shallow-ancestry",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -20819,6 +20829,29 @@
       "revision": 743,
       "schema": "engineering-receipt-v1",
       "source_commit": "c8a48c1b973a9c09812139135cc9f3d8ca920017",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-VERGE-r773-20261222": {
+      "command_blob": "702582a9816c13aad25e64e160604d864d5018b6",
+      "fingerprint": "99d708352758d16d4cfd0bd4a4a230608569e550e1810a850477ee393816b8d7",
+      "id": "E1-claim-VERGE-r773-20261222",
+      "recorded_at": "2026-12-22T12:05:27.812545Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-VERGE-r773-20261222",
+          "claimed_at": "2026-12-22T12:05:27.812545Z",
+          "expires_at": "2026-12-22T13:35:27.812545Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T12:05:27.812545Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "VERGE-shallow-ancestry"
+      },
+      "revision": 774,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "4d7756a3b4b814af931c8f2f9a09e02931e7192f",
       "status": "accepted",
       "worker": "E1"
     },
@@ -36102,7 +36135,7 @@
       "worker": "V3"
     }
   },
-  "revision": 773,
+  "revision": 774,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -58953,16 +58986,23 @@
         "external:Git-shallow-documentation-contributors"
       ],
       "created_at": "2026-12-22T11:10:49.518349Z",
-      "generation": 0,
+      "generation": 1,
       "id": "VERGE-shallow-ancestry",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-VERGE-r773-20261222",
+        "claimed_at": "2026-12-22T12:05:27.812545Z",
+        "expires_at": "2026-12-22T13:35:27.812545Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T12:05:27.812545Z",
+        "worker": "E1"
+      },
       "program": "verge",
       "recovery": [],
       "result": null,
       "scope": "Source git/git@c44beea485f0f2feaf460e2ac87fdd5608d63cf0:Documentation/technical/shallow.adoc (v2.51.0), https://git-scm.com/docs/shallow. Shallow boundary hides parent traversal, although raw commit objects still contain parent IDs. Consumer: read-only CI ancestry/fast-forward preflight for pinned commit pairs, not authorization to push. Model all 64 ordered four-node DAGs (each edge points to lower-numbered node), every retention subset containing the queried descendant, and all ordered query pairs with both endpoints retained. Expose complete parent-ID lists of retained objects to a raw-object arm, distinguish unavailable parents from true roots; shallow traversal arm suppresses edges at retained vertices having at least one absent parent. Abstract labels are opaque fixture IDs, NOT claims that distinct real Git histories share hashes. Compare full-graph DFS oracle, truncated Boolean traversal (unsafe baseline, not equivalent service), raw-parent tri-state traversal (yes with path, no only when reachable parent closure is exhausted without target, else unknown), and tri-state with targeted genuine missing-object acquisition and cache versus full graph retention. Compare results to independent full-graph transitive closure and test that every definitive answer is correct; unknown need not be minimal. Four explicit six-node workload fixtures: chain, diamond, disconnected components, and two merged branches with different missing parents. Fix complete graphs, initial retained sets, and repeated pair versus alternating pairs before pricing. Include initial acquisition, retention, parent reads, request count, verification, cache invalidation on source snapshot/endpoint change, unavailable-source refusal and malformed or mismatched parent object; charge denied requests. Distinguish trusted source binding from mere structural consistency. No hash collision assumption, no remote Git write, no real customer access. If local Git exists, reproduce a minimal synthetic shallow repository fixture read-only after local creation, comparing merge-base --is-ancestor, raw commit parent list and full fixture; record exact Git version, commands, exit codes and scope. Otherwise label actual Git behavior untested beyond source documentation. All costs named logical proxies, no network/physical performance claim.",
       "selection_reason": "Dispatch 2b634c40b24f80b8aa8c18db8990f39d73d0d4c3; trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination 20f35eaf16170013d3c099fe703c5ff7cc703cc7 r770. E1 lane unchanged from accepted PALIMPSEST proposal, 196 E1 receipt entries, latest exact blob/source matched. No E1 ownership or eligible ready engineering task; one engineering slot free. Last 20 investigation starts 4 continuation, 10 exploration, 6 obstacle; no eligible directed or obstacle start with documented retry conditions met. P2 exploration high observation interest, switching workload focus. Concrete shallow CI checkout ancestry gate, distinct from LOOM connectivity summaries, LATCH deduplication and PALIMPSEST endpoint mutation audit. No adoption of prior implementations; V1–V3 preliminary contributor-screen candidates only, actual overlap unresolved.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 300000 cumulative named logical operations including enumeration, closure, traversal, acquisition, verification, denied cases and fixture accounting; conservative 8 MiB logical storage ceiling and 256-bit integer cap. Precharge complete matched groups, persist reservation and cursor before execution, charge lost reservations in full. Stop on unexplained discrepancy, unsafe reservation, cap or frozen completion. No paid compute, network acquisition of private data, deployment or execution before separately accepted claim.",
       "success": "Produce either a reproducible mismatch between truncated and full ancestry or a scoped countercontrol, and independently verify all definitive tri-state results on the frozen model. Compare matched exact-or-explicit-unknown service on fixed and switching workload including unavailable and invalid source cases. Identify when targeted acquisition reduces total cost relative to full history and when uncertainty or acquisition overhead defeats it; preserve missing coverage and any real Git reproduction distinction.",
       "target_commit": "24120e90f3353f3abdefae3405dbaa54eec3efa9",
@@ -59028,5 +59068,5 @@
       "target_task": "review:PRISMATIC-histogram-resolution"
     }
   ],
-  "updated_at": "2026-12-22T11:51:57.579655Z"
+  "updated_at": "2026-12-22T12:05:27.812545Z"
 }
