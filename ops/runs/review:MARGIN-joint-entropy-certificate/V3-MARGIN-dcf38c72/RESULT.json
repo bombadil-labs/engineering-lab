@@ -1,0 +1,41 @@
+{
+  "task_id": "review:MARGIN-joint-entropy-certificate",
+  "attempt_id": "V3-MARGIN-dcf38c72",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
+  "reviewed_target_commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
+  "contributors": [
+    "E1",
+    "E2",
+    "E3",
+    "V2",
+    "external:Neon-4",
+    "external:engineering-director",
+    "V3"
+  ],
+  "verdict": "revision-required",
+  "independence": "independent-reconstruction",
+  "summary": "Revision required for the aggregate partition. Of 1095 margin pairs, 429 determine one table, 71 admit multiple tables with one mutual-information value, and 595 admit varying information. The author report gives 425/75/595 and RESULT.json repeats 75. All stage counts and four acquisition fixtures reproduced.",
+  "limitations": "Finite 2x2 N=1..8 and 3x3 N=1..5 census, exact same-population marginals, four modeled acquisition fixtures. No real record linkage, source authentication or physical cost comparison.",
+  "outcome": "publication-count-correction-required",
+  "evidence_class": "Independent multiset enumeration and pre-comparison pairing reconstruction; supplied-code replay separately identified.",
+  "commands_executed": [
+    "Python combinations_with_replacement census and certificate checks in REPORT.md",
+    "Node replay of each pinned census JS block, compared as parsed JSON to the corresponding recorded output"
+  ],
+  "replay_paths": [
+    "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/REPORT.md",
+    "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/RECONSTRUCTION.md",
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FIRST-CENSUS-CHECKPOINT.md",
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/SECOND-CENSUS-CHECKPOINT.md",
+    "ops/runs/MARGIN-joint-entropy-certificate/E1-MARGIN-joint-entropy-certificate-r706-20261221/FINAL-CENSUS-EVIDENCE.md"
+  ],
+  "resource_cost": "One local Python census and three bounded local Node replays. No external data acquisition.",
+  "counterevidence": [
+    "Stage partitions sum to 429 unique and 71 multiple-table single-value cases, contradicting the final partition.",
+    "The two ternary fixtures preserve original width under the worst answer to any one cell."
+  ],
+  "changed_belief": "The qualitative multiple-table single-information effect survives. Its reported frequency needs correction.",
+  "next_test": "Reconcile the report and machine-readable result with the stage sums before downstream reuse; assert each partition total against those sums."
+}
