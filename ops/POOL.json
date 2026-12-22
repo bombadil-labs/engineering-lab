@@ -14858,6 +14858,16 @@
       "task_id": "RAVEL-utf8-coordinate-index",
       "type": "propose",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T19:27:36.544489Z",
+      "id": "E2-claim-RAVEL-r797-20261222",
+      "revision": 798,
+      "source_commit": "6e6dd3beb845a04587367ff101e7bdef8cf3df57",
+      "source_path": "ops/commands/E2-claim-RAVEL-r797-20261222.json",
+      "task_id": "RAVEL-utf8-coordinate-index",
+      "type": "claim",
+      "worker": "E2"
     }
   ],
   "late_results": [],
@@ -26089,6 +26099,29 @@
       "status": "accepted",
       "worker": "E2"
     },
+    "E2-claim-RAVEL-r797-20261222": {
+      "command_blob": "2216cfd2c46319e708d60936280b36ca8c358889",
+      "fingerprint": "d79baebb5f34ea784441c060b4c70e1f6cc9bf37bdb700e7a541b93b35760deb",
+      "id": "E2-claim-RAVEL-r797-20261222",
+      "recorded_at": "2026-12-22T19:27:36.544489Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E2-RAVEL-r797-20261222",
+          "claimed_at": "2026-12-22T19:27:36.544489Z",
+          "expires_at": "2026-12-22T20:57:36.544489Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T19:27:36.544489Z",
+          "worker": "E2"
+        },
+        "status": "running",
+        "task_id": "RAVEL-utf8-coordinate-index"
+      },
+      "revision": 798,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "6e6dd3beb845a04587367ff101e7bdef8cf3df57",
+      "status": "accepted",
+      "worker": "E2"
+    },
     "E2-claim-REED-r383-20261216": {
       "command_blob": "6be563d53d802b99601de2aaeb7da3096d7f8069",
       "fingerprint": "acef3fbd16397b355fef01424e72a7b876c3507786747c40f7021d3975e18adf",
@@ -36869,7 +36902,7 @@
       "worker": "V3"
     }
   },
-  "revision": 797,
+  "revision": 798,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -60222,16 +60255,23 @@
         "external:F-Yergeau-RFC3629"
       ],
       "created_at": "2026-12-22T19:06:21.276540Z",
-      "generation": 0,
+      "generation": 1,
       "id": "RAVEL-utf8-coordinate-index",
       "kind": "investigation",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E2-RAVEL-r797-20261222",
+        "claimed_at": "2026-12-22T19:27:36.544489Z",
+        "expires_at": "2026-12-22T20:57:36.544489Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T19:27:36.544489Z",
+        "worker": "E2"
+      },
       "program": "ravel",
       "recovery": [],
       "result": null,
       "scope": "Source: RFC 3629 November 2003 sections 3–4 and 10, https://www.rfc-editor.org/rfc/rfc3629.html; use its strict one-to-four-octet grammar for the bounded fixtures. Define a synthetic text diagnostic adapter, not grapheme clusters, normalization, UTF-16 offsets or production Unicode conformance. Contract: immutable byte snapshots, authenticated snapshot identity supplied by trusted local fixture; full document validity required for any definitive coordinate result. EOF is a valid boundary; an interior byte yields explicit nonboundary, invalid UTF-8 yields invalid-document, unavailable bytes or unverifiable identity yields unknown. Compare A full strict decode and scan per query, B validate once and retain dense scalar-to-byte and byte-to-scalar tables, C validate once and retain sparse paired byte/scalar checkpoints every 4 or 16 scalars plus terminal offset, binary search and bounded local rescan, D unsafe local leading-byte count or stale-index control. Charge all validation, index construction, snapshot metadata checks, binary searches, rescans, rejected and unavailable queries, invalidation, retained data and encoded index bytes. Distinguish trusted immutable identity from content verification; include a separately priced rehash-before-use variant if local digest implementation available, but no cryptographic security guarantee. Freeze alphabet of one representative from each legal byte width plus boundary code points (U+007F, U+0080, U+07FF, U+0800, U+D7FF, U+E000, U+FFFF, U+10000, U+10FFFF); exhaustive sequences of length 0–3 over four widths and selected boundary fixtures. Freeze malformed controls: isolated continuation, overlong, surrogate, beyond U+10FFFF, truncation, invalid suffix after valid prefix. Use separate standard-library strict decode and encoded-prefix offsets as oracle where available; independently implement grammar scan. Test every scalar and byte position incl EOF and one out-of-range on small fixtures, then four frozen 64-scalar width-pattern fixtures (ASCII, alternating 1/4, clustered 1/4, mixed widths), same-byte-length distinct versions with shifted boundaries (e.g. widths 1,4 vs 4,1), fixed direction and alternating query direction, repeated versus switching snapshot workloads at 4/16/64 query horizons, retention capacity one versus two snapshots. Include stale same-length identity, unavailable snapshot, and corrupt checkpoint negative controls; structurally valid but dishonest identity/metadata beyond trusted fixture must be marked out of contract or verified at explicit cost. Never claim local suffix validity proves whole-document validity. Freeze workload and tariffs before execution, precharge matched groups, preserve all partial and failed cases. No external data or private text.",
       "selection_reason": "Dispatch 4963e509fd312c00920d713506318c6107115c98; trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination a46a8496844519f6318ad7f1330b4634d26a975c r796. SUTURE proposal accepted r794; E3 owns its investigation, E1 has no owner or pending command, one slot free and no ready engineer task. Recent 20 investigation starts: 1 continuation, 13 exploration, 6 obstacle; no ready directed or obstacle task and no observed new reopening authorization or consumer contract for parked lines. P2 exploration, high observation interest, switching workload focus. Distinct coordinate conversion service, not a rebranding of ancestry, HTTP ranges, entropy or audit work. V1–V3 preliminary contributor-screen candidates; actual independence remains to be checked. No prior implementation adopted.",
-      "status": "ready",
+      "status": "running",
       "stop": "At most 300000 cumulative named logical operations including fixture generation, validation, oracle, lookup, invalidation, failed work and ledger; 8 MiB logical storage ceiling, 256-bit integer cap. Persist cursor and reservation before executing any complete matched group, charge lost reservations in full. Stop on unexplained discrepancy, unsafe preflight or cap; preserve unexecuted groups. No paid compute, deployment, external network acquisition, or execution before separate accepted claim.",
       "success": "Obtain reproducible counterexample to an unsafe coordinate or validation shortcut, compare zero incorrect definitive outputs in guarded completed groups against independent strict oracle (including invalid, interior and unavailable outcomes), and identify a named operation/retention crossover or counterexample for dense versus sparse indexing and repeated versus switching workload. Report actual local decoder agreement separately from abstract counts and explicitly delimit trusted identity and metadata assumptions.",
       "target_commit": "c908a076b7ce5e9436840ef361a9292c21905013",
@@ -60240,5 +60280,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22T19:06:21.276540Z"
+  "updated_at": "2026-12-22T19:27:36.544489Z"
 }
