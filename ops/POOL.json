@@ -14298,6 +14298,16 @@
       "task_id": "ZEROPOINT-reset-ambiguity",
       "type": "claim",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T01:55:17.179005Z",
+      "id": "V3-VEIL-ac8ae7ad-complete",
+      "revision": 742,
+      "source_commit": "9929358679e5de0439c6260762ff5fa31551613e",
+      "source_path": "ops/commands/V3-VEIL-ac8ae7ad-complete.json",
+      "task_id": "review:VEIL-missing-sample-entropy",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34848,6 +34858,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-VEIL-ac8ae7ad-complete": {
+      "command_blob": "05b6d8acb029ff24fb0967906fca3f30a49cc9a0",
+      "fingerprint": "1c50542efd4a8adae7d52b0d5dbdb7180ce13a74ca8e7e081d0d7bd39913dfd6",
+      "id": "V3-VEIL-ac8ae7ad-complete",
+      "recorded_at": "2026-12-22T01:55:17.179005Z",
+      "response": {
+        "result_commit": "7c8a66acfd45b11d53b43f347c182a92520703fd",
+        "status": "completed",
+        "task_id": "review:VEIL-missing-sample-entropy"
+      },
+      "revision": 742,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "9929358679e5de0439c6260762ff5fa31551613e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-WEAVE-checkpoint-e8c04e15": {
       "command_blob": "2f9f36542949e916b838a90e18951753c2134c08",
       "fingerprint": "4044b1d7d717fcfa3096c958ff718d2f5bf2ccbcf4eb3613bb7f88ba8a7687c9",
@@ -35034,7 +35060,7 @@
       "worker": "V3"
     }
   },
-  "revision": 741,
+  "revision": 742,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -56862,8 +56888,26 @@
     },
     {
       "ambition": "Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertainty.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-VEIL-ac8ae7ad",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RECONSTRUCTION.md",
+              "commit": "bf165302e8f826f5332b48775761a2dab958a2a3"
+            }
+          ],
+          "claimed_at": "2026-12-22T00:50:13.074748Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T01:55:17.179005Z",
+          "expires_at": "2026-12-22T02:21:25.707598Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T00:51:25.707598Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T01:55:17.179005Z",
       "contributors": [
         "E1",
         "E3",
@@ -56874,25 +56918,33 @@
       "generation": 1,
       "id": "review:VEIL-missing-sample-entropy",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-VEIL-ac8ae7ad",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RECONSTRUCTION.md",
-            "commit": "bf165302e8f826f5332b48775761a2dab958a2a3"
-          }
-        ],
-        "claimed_at": "2026-12-22T00:50:13.074748Z",
-        "expires_at": "2026-12-22T02:21:25.707598Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T00:51:25.707598Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "veil",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T01:55:17.179005Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "7c8a66acfd45b11d53b43f347c182a92520703fd",
+        "contributors": [
+          "E1",
+          "E3",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Author coverage is partial. The first checkpoint lost its historical rows; replay confirms the aggregate. Named costs are instrumented proxies and acquisition is hypothetical. Unavailable-source and stale-token behavior is tested only at the supplied interface; source authenticity, real costs and population entropy are outside scope.",
+        "outcome": "scoped finite agreement",
+        "report_path": "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/REPORT.md",
+        "result_path": "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RESULT.json",
+        "retry_condition": "",
+        "summary": "Upheld for the frozen three-label model and recorded fixtures. All 3 baseline and 34 conditional count/extrema triples, six worst-case widths per fixture, and first minimax choices agreed with independent enumeration. In the cyclic fixture each reveal leaves 14 of 19 histograms and preserves the full 2/3-bit interval width.",
+        "verdict": "upheld",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "3615cbec656717db9faea2386ca4c2653050220f",
@@ -57311,7 +57363,37 @@
       "target_paths": [
         "ops/commands/E1-propose-ZEROPOINT-reset-ambiguity-r739-20261222.json"
       ]
+    },
+    {
+      "ambition": "Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertainty.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E3",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-22T01:55:17.179005Z",
+      "generation": 0,
+      "id": "synthesis:review:VEIL-missing-sample-entropy",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "veil",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "7c8a66acfd45b11d53b43f347c182a92520703fd",
+      "target_paths": [
+        "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/REPORT.md",
+        "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RESULT.json"
+      ],
+      "target_task": "review:VEIL-missing-sample-entropy"
     }
   ],
-  "updated_at": "2026-12-22T01:25:11.920711Z"
+  "updated_at": "2026-12-22T01:55:17.179005Z"
 }
