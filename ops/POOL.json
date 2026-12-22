@@ -14248,6 +14248,16 @@
       "task_id": "synthesis:review:TESSERA-priced-append-contract",
       "type": "claim",
       "worker": "E1"
+    },
+    {
+      "at": "2026-12-22T00:11:55.995227Z",
+      "id": "E1-complete-TESSERA-priced-synthesis-r736-20261222",
+      "revision": 737,
+      "source_commit": "c11e4b82ac740d96f6e9dd82f7baa21307229d6b",
+      "source_path": "ops/commands/E1-complete-TESSERA-priced-synthesis-r736-20261222.json",
+      "task_id": "synthesis:review:TESSERA-priced-append-contract",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -21235,6 +21245,22 @@
       "revision": 174,
       "schema": "engineering-receipt-v1",
       "source_commit": "34c65a5c55a21c64a58fe42439a3afc73f3e4884",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-TESSERA-priced-synthesis-r736-20261222": {
+      "command_blob": "20f02daa5a120b58796860d9f0cf10f510324b10",
+      "fingerprint": "9301326ee0a1a64095ff412d3c017326c009de30a992a7e2cf1987bbf64bff3b",
+      "id": "E1-complete-TESSERA-priced-synthesis-r736-20261222",
+      "recorded_at": "2026-12-22T00:11:55.995227Z",
+      "response": {
+        "result_commit": "12d1969ce5dc44c03a270d8e5514d89315e63a75",
+        "status": "completed",
+        "task_id": "synthesis:review:TESSERA-priced-append-contract"
+      },
+      "revision": 737,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c11e4b82ac740d96f6e9dd82f7baa21307229d6b",
       "status": "accepted",
       "worker": "E1"
     },
@@ -34878,7 +34904,7 @@
       "worker": "V3"
     }
   },
-  "revision": 736,
+  "revision": 737,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57043,8 +57069,20 @@
     },
     {
       "ambition": "Enable exact empirical temporal conditional-entropy queries over concatenated ordered data blocks without recovering the full event log, and determine what additional boundary and lag information must be retained when the observation contract changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-TESSERA-priced-synthesis-r735-20261221",
+          "claimed_at": "2026-12-21T23:12:16.856808Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T00:11:55.995227Z",
+          "expires_at": "2026-12-22T00:42:16.856808Z",
+          "generation": 1,
+          "progress_at": "2026-12-21T23:12:16.856808Z",
+          "worker": "E1"
+        }
+      ],
       "category": "obstacle",
+      "completed_at": "2026-12-22T00:11:55.995227Z",
       "contributors": [
         "E1",
         "E2",
@@ -57059,19 +57097,36 @@
       "generation": 1,
       "id": "synthesis:review:TESSERA-priced-append-contract",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-TESSERA-priced-synthesis-r735-20261221",
-        "claimed_at": "2026-12-21T23:12:16.856808Z",
-        "expires_at": "2026-12-22T00:42:16.856808Z",
-        "generation": 1,
-        "progress_at": "2026-12-21T23:12:16.856808Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "tessera",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T00:11:55.995227Z",
+        "capability_updates": [],
+        "category": "obstacle",
+        "commit": "12d1969ce5dc44c03a270d8e5514d89315e63a75",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V1",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision": "park",
+        "decision_changed": "Compare costs only for equivalent complete service under actual observation and source-retention contracts. Fixed-lag closure alone does not justify summary representation or authenticate source.",
+        "limitations": "Only all-zero singleton n16 workloads priced; 168 defined answers zero entropy. No general ranking, physical performance, authenticated source or nonconstant cost evidence. No fresh independent review or new experiment.",
+        "outcome": "resource-bounded scoped evidence; park",
+        "report_path": "ops/runs/synthesis:review:TESSERA-priced-append-contract/E1-TESSERA-priced-synthesis-r735-20261221/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:TESSERA-priced-append-contract/E1-TESSERA-priced-synthesis-r735-20261221/RESULT.json",
+        "retry_condition": "Concrete consumer with retention and genuine-source acquisition/verification contract, director-documented independent coverage and separate bounded allocation; prospective nonconstant matched changing-lag workload with explicit refusal, verification costs and full-group preflight. No further work on original allocation.",
+        "summary": "Preserve scoped V3 confirmation of 192 outcomes. Raw is cheapest among complete services in all three constant n16 workloads; dual alone answers both lags among summary-only arms without source; available upgrade nearly ties dual. Park.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "d5e2739f03879ecab94c2d328c8611195ccecc19",
@@ -57082,5 +57137,5 @@
       "target_task": "review:TESSERA-priced-append-contract"
     }
   ],
-  "updated_at": "2026-12-21T23:12:16.856808Z"
+  "updated_at": "2026-12-22T00:11:55.995227Z"
 }
