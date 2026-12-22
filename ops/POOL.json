@@ -14368,6 +14368,16 @@
       "task_id": "ZEROPOINT-reset-ambiguity",
       "type": "checkpoint",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T03:46:33.642085Z",
+      "id": "V3-MARGIN-dcf38c72-complete",
+      "revision": 749,
+      "source_commit": "2e8b52310ca646b8afb3a99a51c010f0230c0c0c",
+      "source_path": "ops/commands/V3-MARGIN-dcf38c72-complete.json",
+      "task_id": "review:MARGIN-joint-entropy-certificate",
+      "type": "complete",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -34043,6 +34053,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-MARGIN-dcf38c72-complete": {
+      "command_blob": "c11b4a1b800069ff36602f6cc74b52ac7c00d4d7",
+      "fingerprint": "95bc4d75886546b6afcba0415553bc9938975b5940246673dac2c511a5025ff6",
+      "id": "V3-MARGIN-dcf38c72-complete",
+      "recorded_at": "2026-12-22T03:46:33.642085Z",
+      "response": {
+        "result_commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
+        "status": "completed",
+        "task_id": "review:MARGIN-joint-entropy-certificate"
+      },
+      "revision": 749,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "2e8b52310ca646b8afb3a99a51c010f0230c0c0c",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-MIRROR-bbef17bf-stage1": {
       "command_blob": "0706931afa4dd1ceea1a3f4d62018feb4145d69f",
       "fingerprint": "c036f00ef246e64a41757ab856a5951f95a1886df81e5f789da94d8b5dac98cd",
@@ -35273,7 +35299,7 @@
       "worker": "V3"
     }
   },
-  "revision": 748,
+  "revision": 749,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57169,8 +57195,26 @@
     },
     {
       "ambition": "Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-MARGIN-dcf38c72",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/RECONSTRUCTION.md",
+              "commit": "0b9609fdef9bf2114580ec81a7d038b849068afe"
+            }
+          ],
+          "claimed_at": "2026-12-22T02:54:07.579451Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-22T03:46:33.642085Z",
+          "expires_at": "2026-12-22T04:25:15.482594Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T02:55:15.482594Z",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-22T03:46:33.642085Z",
       "contributors": [
         "E1",
         "E2",
@@ -57183,25 +57227,35 @@
       "generation": 1,
       "id": "review:MARGIN-joint-entropy-certificate",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-MARGIN-dcf38c72",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/RECONSTRUCTION.md",
-            "commit": "0b9609fdef9bf2114580ec81a7d038b849068afe"
-          }
-        ],
-        "claimed_at": "2026-12-22T02:54:07.579451Z",
-        "expires_at": "2026-12-22T04:25:15.482594Z",
-        "generation": 1,
-        "progress_at": "2026-12-22T02:55:15.482594Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "margin",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-22T03:46:33.642085Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
+        "contributors": [
+          "E1",
+          "E2",
+          "E3",
+          "V2",
+          "V3",
+          "external:Neon-4",
+          "external:engineering-director"
+        ],
+        "decision_changed": "",
+        "limitations": "Finite 2x2 N=1..8 and 3x3 N=1..5 census, exact same-population marginals, four modeled acquisition fixtures. No real record linkage, source authentication or physical cost comparison.",
+        "outcome": "publication-count-correction-required",
+        "report_path": "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/REPORT.md",
+        "result_path": "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/RESULT.json",
+        "retry_condition": "",
+        "summary": "Revision required for the aggregate partition. Of 1095 margin pairs, 429 determine one table, 71 admit multiple tables with one mutual-information value, and 595 admit varying information. The author report gives 425/75/595 and RESULT.json repeats 75. All stage counts and four acquisition fixtures reproduced.",
+        "verdict": "revision-required",
+        "worker": "V3"
+      },
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "completed",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "a9ace265ea6df815bd2ebf888b5a25fc2b86bbad",
@@ -57662,7 +57716,39 @@
         "ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/RESULT.json"
       ],
       "target_task": "review:VEIL-missing-sample-entropy"
+    },
+    {
+      "ambition": "Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts.",
+      "attempts": [],
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "E2",
+        "E3",
+        "V2",
+        "V3",
+        "external:Neon-4",
+        "external:engineering-director"
+      ],
+      "created_at": "2026-12-22T03:46:33.642085Z",
+      "generation": 0,
+      "id": "synthesis:review:MARGIN-joint-entropy-certificate",
+      "kind": "synthesis",
+      "owner": null,
+      "program": "margin",
+      "recovery": [],
+      "result": null,
+      "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
+      "status": "ready",
+      "stop": "Do not promote an unverified or contradicted claim.",
+      "success": "Evidence-based decision and exact next packet or retry condition",
+      "target_commit": "9ca48b94c23b5c26cb2a2506246a6331466a6565",
+      "target_paths": [
+        "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/REPORT.md",
+        "ops/runs/review:MARGIN-joint-entropy-certificate/V3-MARGIN-dcf38c72/RESULT.json"
+      ],
+      "target_task": "review:MARGIN-joint-entropy-certificate"
     }
   ],
-  "updated_at": "2026-12-22T03:22:31.118487Z"
+  "updated_at": "2026-12-22T03:46:33.642085Z"
 }
