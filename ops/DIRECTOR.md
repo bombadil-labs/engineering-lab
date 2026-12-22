@@ -1,15 +1,15 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T02:26:04.575933Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 744
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/45fe254f59e098b86a582f87432b6518d3b9b6b5/ops/POOL.json)
+Observed: 2026-12-22T02:54:14.386502Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 745
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/103533e8421db7184d3f10b505cc543daeacb519/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 180h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:ANCHOR-stationary-retraction | ready / 124h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 56h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:MARGIN-joint-entropy-certificate | ready / 13h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 57h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:MARGIN-joint-entropy-certificate | running / 13h | Enable an auditor with exact separate categorical marginals but no paired records to certify the feasible range of empirical mutual information and quantify the cost of resolving uncertainty through separately acquired joint-cell counts. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | ZEROPOINT-reset-ambiguity | running / 1h | Enable an exact or explicitly incomplete cumulative-counter increment audit after a lost restart marker, comparing the cost and reliability of retaining reset metadata versus acquiring a missing baseline. — Source and known obstacle: open-telemetry/opentelemetry-specification@0600e6cfbf0b01174c853d478395bc1a099547fa:specification/metrics/data-model.md, Resets and Gaps / Cumulative streams: handling unknown start time (development status). No implementat |
 | synthesis:review:VEIL-missing-sample-entropy | running / 0h | Certify the exact finite range of empirical categorical entropy when some sample values are missing but the number and permitted supports of missing samples are known, and price the value of acquiring additional observations versus retaining uncertai — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 
@@ -19,7 +19,6 @@ Contributor screen only. Check both queues, holds and actual independence before
   - Claim-specific assessment BABEL-unknown-gap-claim-v1: New finite unknown-gap common-book and reliable-tag comparison; historical moving-observer contributor identity remains unresolved.. Historical contributors retained; read trusted CONTROL and check own context.
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
-- [review:MARGIN-joint-entropy-certificate](https://github.com/bombadil-labs/engineering-lab/commit/a9ace265ea6df815bd2ebf888b5a25fc2b86bbad) — V1, V3
 
 ## Recent evidence, decisions and negative results
 - review:VEIL-missing-sample-entropy: Upheld for the frozen three-label model and recorded fixtures. All 3 baseline and 34 conditional count/extrema triples, six worst-case widths per fixture, and first minimax choices agreed with independent enumeration. In the cyclic fixture each revea; upheld; limits: Author coverage is partial. The first checkpoint lost its historical rows; replay confirms the aggregate. Named costs are instrumented proxies and acquisition is hypothetical. Unavailable-source and stale-token behavior is tested only at the supplied; [report](https://github.com/bombadil-labs/engineering-lab/blob/7c8a66acfd45b11d53b43f347c182a92520703fd/ops/runs/review:VEIL-missing-sample-entropy/V3-VEIL-ac8ae7ad/REPORT.md).
@@ -42,7 +41,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 4; late evidence: 0.
-Accepted command counts: {'claim': 234, 'complete': 216, 'propose': 35, 'recover': 15, 'checkpoint': 243, 'recover_complete': 1}.
+Accepted command counts: {'claim': 235, 'complete': 216, 'propose': 35, 'recover': 15, 'checkpoint': 243, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 27, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
