@@ -1,15 +1,16 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-22T07:45:11.876299Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 761
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7d3d15ae459f6eaf16be67bec186379504ae8808/ops/POOL.json)
+Observed: 2026-12-22T08:07:07.338797Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 762
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/b977ae6e5b5525bf28ae1356fd535afd6100ddc2/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
 | review:TRANSFER-BABEL-unknown-gap | ready / 185h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 129h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 130h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 62h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | PRISMATIC-histogram-resolution | running / 1h | Enable a latency-budget auditor to certify exact threshold-count bounds after irreversible histogram resolution reduction and price retained fine buckets versus on-demand refinement when the requested service threshold changes. — Source: prometheus/docs@2397028e2a89442aa38efd02d61b3c7cdff32b96:docs/specs/native_histograms.md, Schema and histogram fraction. Adjacent positive exponential buckets merge when reducing schema. Actual consumer is an archived finite latency-window th |
+| PALIMPSEST-net-change-audit | ready / 0h | Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions. — Source sqlite/sqlite@4f2185f595b57b2c003b2420b8bd225ea8905c81:ext/session/sqlite3session.h, sqlite3session_changeset contract; public https://www.sqlite.org/session/sqlite3session_changeset.html. Single non-null integer primary key, one non-key value |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -39,7 +40,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 3; late evidence: 0.
-Accepted command counts: {'claim': 239, 'complete': 222, 'propose': 36, 'recover': 15, 'checkpoint': 248, 'recover_complete': 1}.
+Accepted command counts: {'claim': 239, 'complete': 222, 'propose': 37, 'recover': 15, 'checkpoint': 248, 'recover_complete': 1}.
 Rejected commands: 22.
 Completed investigation categories: {'continuation': 30, 'exploration': 28, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
