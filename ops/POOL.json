@@ -14418,6 +14418,16 @@
       "task_id": "ZEROPOINT-reset-ambiguity",
       "type": "complete",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-22T05:50:16.520138Z",
+      "id": "V3-ZEROPOINT-926258c5-claim",
+      "revision": 754,
+      "source_commit": "09b8e2fd88b240cdedf168c9d4e7cecdef55359e",
+      "source_path": "ops/commands/V3-ZEROPOINT-926258c5-claim.json",
+      "task_id": "review:ZEROPOINT-reset-ambiguity",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -35313,6 +35323,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-ZEROPOINT-926258c5-claim": {
+      "command_blob": "89f72f1be9e28d57333eb21765a78d4ca55b2b09",
+      "fingerprint": "77e16d81c57f057ce04429496a9d6858da69917b89c5c5e26469404ec7ba4d43",
+      "id": "V3-ZEROPOINT-926258c5-claim",
+      "recorded_at": "2026-12-22T05:50:16.520138Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-ZEROPOINT-926258c5",
+          "claimed_at": "2026-12-22T05:50:16.520138Z",
+          "expires_at": "2026-12-22T07:20:16.520138Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T05:50:16.520138Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:ZEROPOINT-reset-ambiguity"
+      },
+      "revision": 754,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "09b8e2fd88b240cdedf168c9d4e7cecdef55359e",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-babel-motion-claim-20261214-b": {
       "command_blob": "772df1acb6480ed5ea405dc70b25b5bf504ae2c6",
       "fingerprint": "037a98334a46c4b278ee8edcb9f03fd8215d8a8deed0e930444293c89a10589d",
@@ -35431,7 +35464,7 @@
       "worker": "V3"
     }
   },
-  "revision": 753,
+  "revision": 754,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -57953,15 +57986,22 @@
         "external:OpenTelemetry-specification-contributors"
       ],
       "created_at": "2026-12-22T05:25:53.079972Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:ZEROPOINT-reset-ambiguity",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-ZEROPOINT-926258c5",
+        "claimed_at": "2026-12-22T05:50:16.520138Z",
+        "expires_at": "2026-12-22T07:20:16.520138Z",
+        "generation": 1,
+        "progress_at": "2026-12-22T05:50:16.520138Z",
+        "worker": "V3"
+      },
       "program": "zeropoint",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "c188408c771731cb3f42c95f6eb357b6a95eb336",
@@ -57972,5 +58012,5 @@
       "target_task": "ZEROPOINT-reset-ambiguity"
     }
   ],
-  "updated_at": "2026-12-22T05:25:53.079972Z"
+  "updated_at": "2026-12-22T05:50:16.520138Z"
 }
