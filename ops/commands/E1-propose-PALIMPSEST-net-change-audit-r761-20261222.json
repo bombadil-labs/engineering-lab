@@ -1,0 +1,26 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E1-propose-PALIMPSEST-net-change-audit-r761-20261222",
+  "type": "propose",
+  "expected_revision": 761,
+  "task_id": "PALIMPSEST-net-change-audit",
+  "attempt_id": "E1-PALIMPSEST-proposal-r761-20261222",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "Dispatch 2b634c40b24f80b8aa8c18db8990f39d73d0d4c3; trusted home 4580f74c2db4a830538eafd93ae7acf6caea122b; coordination de5e9a81b8069f0f85124135e742ce5846bba50d r761. E1 lane unchanged since accepted PRISMATIC proposal; 195 E1 receipt entries, latest exact blob and source match. No E1 owner or ready engineering work; one engineer slot free. Last 20 investigation starts 4 continuation, 10 exploration, 6 obstacle; directed unavailable, P2 exploration high observation interest. New endpoint-replication versus committed-history audit consumer, distinct from LATCH delivery, BRAID scheduling, SHUFFLE histogram order, and ZEROPOINT restart metadata. No adoption of prior implementations or pending reviewer work. Preliminary V1–V3 contributor-screen candidates only, subject to actual overlap.",
+    "task": {
+      "id": "PALIMPSEST-net-change-audit",
+      "kind": "investigation",
+      "program": "palimpsest",
+      "ambition": "Determine which committed-history audit queries remain identifiable after endpoint-only database changeset compaction, and price retained audit metadata against raw history when an auditor switches questions.",
+      "category": "exploration",
+      "contributors": [
+        "E1",
+        "external:SQLite-session-documentation-contributors"
+      ],
+      "scope": "Source sqlite/sqlite@4f2185f595b57b2c003b2420b8bd225ea8905c81:ext/session/sqlite3session.h, sqlite3session_changeset contract; public https://www.sqlite.org/session/sqlite3session_changeset.html. Single non-null integer primary key, one non-key value, session always enabled, all transitions committed, no triggers, conflicts, rollback, indirect changes or concurrent writers. Finite abstract model, not SQLite binary format or conformance. Initial state and each of four successive committed observations in {absent,0,1,2}; same-state step is no change. All 4^5=1024 traces. Net endpoint representation is known initial state plus absent/insert/delete/update net record; changes reverting to initial state emit no net record. Two exact audit queries: whether value 2 occurred at any committed observation (including initial), and number of present-to-absent transitions. Compare raw observations, endpoint only, endpoint plus first-query flag, endpoint plus both query summaries, and flag plus on-demand genuine archived observations. Group all traces by each supplied observation and compare exact compatible answers with a separately implemented transition-DP oracle; report minimized collisions and countercontrols, not inferred intermediate events. Fixed repeated first query versus switching first/second/first/second over lexicographic first 16 traces plus explicit same-start/end excursion 0,2,0,0,0 and constant 0 trace, and deletion/reinsert excursion 0,absent,0,0,0; preserve selection. Include initial/end state, session ID and known horizon; missing source returns exact feasible sets or explicit refusal, not invented history. Compare matched complete-service costs with named logical event reads, writes, summary updates, lookup, verification, retained/transient bits and archive build/retention where required; charge source maintenance and invalid/denied paths. Hypothetical tariff only, no physical performance or security assurance. Controls: missing/stale session ID, wrong horizon, inconsistent endpoint/flag/count and plausible but false archive with matching endpoints (consistency is not authentication). No real database/customer access, no adoption of previous algorithms, no deployment. An actual SQLite reproduction, if unavailable locally, is explicitly outside this abstract test rather than implied.",
+      "success": "Independent enumeration and transition DP agree on compatible audit answer sets or produce a minimal discrepancy. Demonstrate whether net changeset plus initial state certifies either history query, when retained flags suffice, and when a switching consumer requires extra source or persistent summary. Compare only equivalent service coverage and preserve ambiguity, refusals, hypothetical pricing and authentication limitations.",
+      "stop": "At most 250000 cumulative named logical operations including enumeration, DP, lookup, verification and denied cases; 8 MiB conservative logical storage, 256-bit integer cap. Precharge complete bounded matched groups, retain durable reservation and cursor before execution, charge full lost reservation; stop on unexplained discrepancy, unsafe reservation, cap or frozen completion. No paid compute, deployment, external writes beyond own lane or execution before separately accepted claim."
+    }
+  }
+}
