@@ -1,0 +1,39 @@
+{
+  "task_id": "review:ZEROPOINT-reset-ambiguity",
+  "attempt_id": "V3-ZEROPOINT-926258c5",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "c188408c771731cb3f42c95f6eb357b6a95eb336",
+  "reviewed_target_commit": "c188408c771731cb3f42c95f6eb357b6a95eb336",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:OpenTelemetry-specification-contributors",
+    "V3"
+  ],
+  "verdict": "upheld",
+  "independence": "independent-reconstruction",
+  "summary": "Upheld for the frozen single-writer histories and declared tariff. All 1416 arm-specific observation keys across the five groups had the independently enumerated candidate totals and multiplicities. Across 675 cases, counter-only was exact in 201, kind-only in 287, trusted baseline or matching archive in 675. Absent archive falls back to counter-only.",
+  "limitations": "Completeness of stationary delivery must be known to interpret a missing marker as a true reset. Equal weights over histories and delivery groups are synthetic. A plausible false baseline can survive consistency checks. Costs omit archive creation and are hypothetical; no collector conformance or measured performance claim.",
+  "outcome": "scoped finite agreement",
+  "evidence_class": "Independent reconstruction and key-by-key enumeration; supplied-code replays and tariff reconciliation.",
+  "commands_executed": [
+    "Python observation-key comparison in REPORT.md",
+    "Node replay of G1, G2, G3 and G4 frozen JS blocks"
+  ],
+  "replay_paths": [
+    "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/REPORT.md",
+    "ops/runs/review:ZEROPOINT-reset-ambiguity/V3-ZEROPOINT-926258c5/RECONSTRUCTION.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G1.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G2.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/CHECKPOINT-G3.md",
+    "ops/runs/ZEROPOINT-reset-ambiguity/E2-ZEROPOINT-r740-20261222/REPORT.md"
+  ],
+  "resource_cost": "One local Python comparison and four bounded Node replays. No archive or external services acquired.",
+  "counterevidence": [
+    "A feasible false baseline passes validation; a valid number and epoch alone cannot authenticate the source.",
+    "The archive loses its modeled cost advantage with wider framing and yields only 201 exact cases when absent."
+  ],
+  "changed_belief": "In the equal-weight model the archive ranking changes between 10 and 11 bits per epoch field; completeness is also information, separately from the counter stream.",
+  "next_test": "For transfer to an adapter, measure framing, marker-delivery guarantees and archive availability before choosing retention versus lookup."
+}
