@@ -14968,6 +14968,16 @@
       "task_id": "review:SUTURE-http-range-identity",
       "type": "claim",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-22T23:55:01.599968Z",
+      "id": "V3-SUTURE-8dc6fa8a-checkpoint",
+      "revision": 809,
+      "source_commit": "c696e2c97334e33db6fdc8bafcb98849bcc6e190",
+      "source_path": "ops/commands/V3-SUTURE-8dc6fa8a-checkpoint.json",
+      "task_id": "review:SUTURE-http-range-identity",
+      "type": "checkpoint",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -36692,6 +36702,35 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-SUTURE-8dc6fa8a-checkpoint": {
+      "command_blob": "8b7ae71a704e14f0ce6613320a47f8cb58998878",
+      "fingerprint": "78a1c25b00ddc65f303b266219bbea1dfd18a8ddc1e0b85b5677c6c01d2632d3",
+      "id": "V3-SUTURE-8dc6fa8a-checkpoint",
+      "recorded_at": "2026-12-22T23:55:01.599968Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-SUTURE-8dc6fa8a",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:SUTURE-http-range-identity/V3-SUTURE-8dc6fa8a/RECONSTRUCTION.md",
+              "commit": "95788a73756e6d83ecbe23bb75beb285273f48c9"
+            }
+          ],
+          "claimed_at": "2026-12-22T23:53:47.021041Z",
+          "expires_at": "2026-12-23T01:25:01.599968Z",
+          "generation": 1,
+          "progress_at": "2026-12-22T23:55:01.599968Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:SUTURE-http-range-identity"
+      },
+      "revision": 809,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "c696e2c97334e33db6fdc8bafcb98849bcc6e190",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-SUTURE-8dc6fa8a-claim": {
       "command_blob": "d33a7d55e7bdb077e7c95cc63143c14d22324795",
       "fingerprint": "22589db59b9326731dbe55f5d9b47892ab112cef4acb96e09f66313d0ffd1a65",
@@ -37321,7 +37360,7 @@
       "worker": "V3"
     }
   },
-  "revision": 808,
+  "revision": 809,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -60772,10 +60811,16 @@
       "kind": "review",
       "owner": {
         "attempt_id": "V3-SUTURE-8dc6fa8a",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/review:SUTURE-http-range-identity/V3-SUTURE-8dc6fa8a/RECONSTRUCTION.md",
+            "commit": "95788a73756e6d83ecbe23bb75beb285273f48c9"
+          }
+        ],
         "claimed_at": "2026-12-22T23:53:47.021041Z",
-        "expires_at": "2026-12-23T01:23:47.021041Z",
+        "expires_at": "2026-12-23T01:25:01.599968Z",
         "generation": 1,
-        "progress_at": "2026-12-22T23:53:47.021041Z",
+        "progress_at": "2026-12-22T23:55:01.599968Z",
         "worker": "V3"
       },
       "program": "suture",
@@ -60793,5 +60838,5 @@
       "target_task": "SUTURE-http-range-identity"
     }
   ],
-  "updated_at": "2026-12-22T23:53:47.021041Z"
+  "updated_at": "2026-12-22T23:55:01.599968Z"
 }
