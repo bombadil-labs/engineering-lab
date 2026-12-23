@@ -15068,6 +15068,16 @@
       "task_id": "STRATA-delta-materialization",
       "type": "propose",
       "worker": "E2"
+    },
+    {
+      "at": "2026-12-23T02:43:08.207574Z",
+      "id": "E3-checkpoint-FORKTRACE-G1-bound-r818-20261223",
+      "revision": 819,
+      "source_commit": "a6784a0eb5036894629d2d20c7097091edf080b4",
+      "source_path": "ops/commands/E3-checkpoint-FORKTRACE-G1-bound-r818-20261223.json",
+      "task_id": "FORKTRACE-dynamic-readset-pruning",
+      "type": "checkpoint",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -28019,6 +28029,35 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-checkpoint-FORKTRACE-G1-bound-r818-20261223": {
+      "command_blob": "87e8f584222b2c0e6ec6c74d5a09742698f600d7",
+      "fingerprint": "692be782795d694a272e467ceffdb6bfee1439c8bd8b80c8c85598de0b60daad",
+      "id": "E3-checkpoint-FORKTRACE-G1-bound-r818-20261223",
+      "recorded_at": "2026-12-23T02:43:08.207574Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E3-FORKTRACE-r813-20261223",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/RECONSTRUCTION.md",
+              "commit": "64fe2dae81778d7401a9874406c42ba787dea654"
+            }
+          ],
+          "claimed_at": "2026-12-23T01:45:31.773071Z",
+          "expires_at": "2026-12-23T04:13:08.207574Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T02:43:08.207574Z",
+          "worker": "E3"
+        },
+        "status": "running",
+        "task_id": "FORKTRACE-dynamic-readset-pruning"
+      },
+      "revision": 819,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "a6784a0eb5036894629d2d20c7097091edf080b4",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-checkpoint-GRAFT-census-r313-20261216": {
       "command_blob": "3f7c8ad17919599cbdce4151838abed19ccac764",
       "fingerprint": "a3864a483abc70fe960795b1e84b7f8b0da0cfb606f1be1037def1716b7a3992",
@@ -37626,7 +37665,7 @@
       "worker": "V3"
     }
   },
-  "revision": 818,
+  "revision": 819,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -61267,10 +61306,16 @@
       "kind": "investigation",
       "owner": {
         "attempt_id": "E3-FORKTRACE-r813-20261223",
+        "checkpoints": [
+          {
+            "checkpoint_path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/RECONSTRUCTION.md",
+            "commit": "64fe2dae81778d7401a9874406c42ba787dea654"
+          }
+        ],
         "claimed_at": "2026-12-23T01:45:31.773071Z",
-        "expires_at": "2026-12-23T03:15:31.773071Z",
+        "expires_at": "2026-12-23T04:13:08.207574Z",
         "generation": 1,
-        "progress_at": "2026-12-23T01:45:31.773071Z",
+        "progress_at": "2026-12-23T02:43:08.207574Z",
         "worker": "E3"
       },
       "program": "forktrace",
@@ -61313,5 +61358,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T02:29:43.239997Z"
+  "updated_at": "2026-12-23T02:43:08.207574Z"
 }
