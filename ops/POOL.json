@@ -15048,6 +15048,16 @@
       "task_id": "review:RAVEL-utf8-coordinate-index",
       "type": "checkpoint",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-23T02:05:19.827993Z",
+      "id": "E1-complete-SUTURE-synthesis-r816-20261223",
+      "revision": 817,
+      "source_commit": "f4297079ccc179f8de774d7a87e4f9a75811a01a",
+      "source_path": "ops/commands/E1-complete-SUTURE-synthesis-r816-20261223.json",
+      "task_id": "synthesis:review:SUTURE-http-range-identity",
+      "type": "complete",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -22195,6 +22205,22 @@
       "revision": 174,
       "schema": "engineering-receipt-v1",
       "source_commit": "34c65a5c55a21c64a58fe42439a3afc73f3e4884",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-complete-SUTURE-synthesis-r816-20261223": {
+      "command_blob": "698d7c8bb513d109c6d11e1efd7e0c31c07c7fad",
+      "fingerprint": "6a80dba8e34832552781e102865416c2dad87b24b00bf5d2bd2dd559ed8878d8",
+      "id": "E1-complete-SUTURE-synthesis-r816-20261223",
+      "recorded_at": "2026-12-23T02:05:19.827993Z",
+      "response": {
+        "result_commit": "9a11e18a0baa5a37dee0b5562254da63d6965620",
+        "status": "completed",
+        "task_id": "synthesis:review:SUTURE-http-range-identity"
+      },
+      "revision": 817,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "f4297079ccc179f8de774d7a87e4f9a75811a01a",
       "status": "accepted",
       "worker": "E1"
     },
@@ -37575,7 +37601,7 @@
       "worker": "V3"
     }
   },
-  "revision": 816,
+  "revision": 817,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -61143,8 +61169,20 @@
     },
     {
       "ambition": "Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the transfer.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E1-SUTURE-synthesis-r811-20261223",
+          "claimed_at": "2026-12-23T01:10:17.850449Z",
+          "disposition": "completed",
+          "ended_at": "2026-12-23T02:05:19.827993Z",
+          "expires_at": "2026-12-23T02:40:17.850449Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T01:10:17.850449Z",
+          "worker": "E1"
+        }
+      ],
       "category": "exploration",
+      "completed_at": "2026-12-23T02:05:19.827993Z",
       "contributors": [
         "E1",
         "E3",
@@ -61155,19 +61193,32 @@
       "generation": 1,
       "id": "synthesis:review:SUTURE-http-range-identity",
       "kind": "synthesis",
-      "owner": {
-        "attempt_id": "E1-SUTURE-synthesis-r811-20261223",
-        "claimed_at": "2026-12-23T01:10:17.850449Z",
-        "expires_at": "2026-12-23T02:40:17.850449Z",
-        "generation": 1,
-        "progress_at": "2026-12-23T01:10:17.850449Z",
-        "worker": "E1"
-      },
+      "owner": null,
       "program": "suture",
       "recovery": [],
-      "result": null,
+      "result": {
+        "at": "2026-12-23T02:05:19.827993Z",
+        "capability_updates": [],
+        "category": "exploration",
+        "commit": "9a11e18a0baa5a37dee0b5562254da63d6965620",
+        "contributors": [
+          "E1",
+          "E3",
+          "V3",
+          "external:RFC9110-and-RFC9111-authors"
+        ],
+        "decision": "park",
+        "decision_changed": "Fresh exact range rather than restart is the relevant baseline. Independently confirmed finite crossovers 6r+H<192 and 8r+H<96 give conditional decision surfaces but not a measured preference. Another arbitrary tariff sweep will not establish consumer value.",
+        "limitations": "Finite synthetic trusted-origin fixtures; 40 ideal rows lack serialized bytes; fault seed oracle and actual loopback HTTP not independently reproduced. Global alternate trace aliases key and version. Tariffs illustrative; no production correctness, security or performance claim. No new experiment or independent review in synthesis.",
+        "outcome": "parked-pending-measured-consumer-contract",
+        "report_path": "ops/runs/synthesis:review:SUTURE-http-range-identity/E1-SUTURE-synthesis-r811-20261223/REPORT.md",
+        "result_path": "ops/runs/synthesis:review:SUTURE-http-range-identity/E1-SUTURE-synthesis-r811-20261223/RESULT.json",
+        "retry_condition": "Resume when a named read-only versioned artifact downloader or specified local fixture supplies trusted origin, selected-representation identity, freshness/interruption rules, equal-service exact-or-refusal objective, workload and measurable request/retention/validation costs. Freeze counterbalanced per-key changes and switch-return independently of query/key; independently oracle-check seed and final bytes, including 200 fallback, 206 consistency, wrong overlap and mid-query changes. Compare fresh exact range, restart and bounded one/two-version retention; charge requests, refusals, retries, headers and bookkeeping. Separate admission and bounded reservation required; retain E1/E3/V3 and external attribution; V1/V2 preliminary candidates only, actual independence unverified. No external writes or paid compute.",
+        "summary": "Narrowed review independently reproduces 240 ideal payload/request counts and 200 serialized byte arrays. Guarded retention has a conditional advantage against fresh exact range, not universal superiority. Park pending a measured consumer contract.",
+        "worker": "E1"
+      },
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "running",
+      "status": "completed",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "99fa4bc21eeae43a737567beaf0972a29de1008d",
@@ -61211,5 +61262,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T01:55:15.477668Z"
+  "updated_at": "2026-12-23T02:05:19.827993Z"
 }
