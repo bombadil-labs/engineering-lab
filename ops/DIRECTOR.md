@@ -1,17 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-23T02:05:27.372917Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 817
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/ef4bdb039be902bd5e8fd41275e667fb456337bc/ops/POOL.json)
+Observed: 2026-12-23T02:29:52.153006Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 818
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/930bd9d614febeb0ca53fb2bfac05afca49489e7/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 203h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 147h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 204h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 148h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 80h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:NOTARY-append-proof-cache | ready / 7h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:NOTARY-append-proof-cache | ready / 8h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAVEL-utf8-coordinate-index | running / 1h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| FORKTRACE-dynamic-readset-pruning | running / 0h | Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency cha — Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance cl |
+| FORKTRACE-dynamic-readset-pruning | running / 1h | Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency cha — Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance cl |
+| STRATA-delta-materialization | ready / 0h | Determine when selective observation of immutable delta-encoded objects can avoid full materialization without weakening the exact content-identity contract, and when retained validated representations pay for their acquisition and custody. — Source motivation only: git/git@94f057755b7941b321fd11fec1b2e3ca5313a4e0:Documentation/gitformat-pack.adoc, Deltified representation (copy/insert, bases may themselves be deltas, canonical reconstruction). Synthetic byte-array chains, not a Git parse |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -42,7 +43,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 42, 'recover': 15, 'checkpoint': 269, 'recover_complete': 1}.
+Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 43, 'recover': 15, 'checkpoint': 269, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 34, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
