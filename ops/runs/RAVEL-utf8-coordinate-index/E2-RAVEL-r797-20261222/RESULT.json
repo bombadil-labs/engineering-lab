@@ -1,0 +1,75 @@
+{
+  "task_id": "RAVEL-utf8-coordinate-index",
+  "attempt_id": "E2-RAVEL-r797-20261222",
+  "worker": "E2",
+  "generation": 1,
+  "target_commit": "c908a076b7ce5e9436840ef361a9292c21905013",
+  "contributors": [
+    "E1",
+    "E2",
+    "external:F-Yergeau-RFC3629"
+  ],
+  "summary": "The bounded UTF-8 coordinate adapter passes all completed guarded comparisons: G1 strict-decoder agreement 110/110 and full-scan classification 1380/1380; G2 separate classification oracle 4140/4140 on small fixtures; G3 long probes 300/300 and guard controls 18/18; G4 six matched economic groups, 240/240 arm-query answers. Unsafe prefix leading-byte count gives 426 wrong definitive answers in G1. Unit-operation costs reverse with retention: at both 4 and 16 queries scan wins switching/capacity-one, sparse wins stationary and switching/capacity-two. At horizon 16 sparse4 costs 734 stationary and 1039 switching/capacity-two versus scan 4431; sparse4 costs 5225 switching/capacity-one versus scan 4431. No universal crossover.",
+  "limitations": "Finite synthetic fixtures, selected probes and abstract named-operation costs, not production conformance or timing. G1 shares classification helper, independently replaced in G2; G4 width-enumeration oracle is not a fresh standard-library decoder. Identity and index custody are trusted fixture assumptions; G3 corruption rejection uses a trusted seal, not authentication by metadata alone. No per-hit rehash/seal pricing, isolated direction comparison, 64-query workloads or all originally frozen pattern pairs. G4 changed the planned tariffs to unit named operations and separate peak index bytes; original combined Twork/Tspace tariffs not executed. G2 partial long prefix overlaps G3 and is not independent evidence. No independent review.",
+  "outcome": "bounded-partial-comparison",
+  "evidence_class": "Finite author-executed synthetic grammar, coordinate and guard comparisons with modeled operation/storage costs; not independently reviewed.",
+  "commands_executed": [
+    "Prior G1: python /mnt/data/ravel-e2-g1/g1.py > /mnt/data/ravel-e2-g1/G1-ROWS.json",
+    "Prior G2: python /mnt/data/ravel-e2-g2/g2.py > /mnt/data/ravel-e2-g2/G2-ROWS.json",
+    "Prior G3: cd /mnt/data/ravel-e2-g3; python g3.py > G3-ROWS.json",
+    "Prior G4: frozen g4 function executed in available JavaScript runtime; node g4.cjs is replay, not observed invocation",
+    "Final wake: read and integrate accepted checkpoints only"
+  ],
+  "replay_paths": [
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/g1.py",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/g2.py",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/g3.py",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/g4.cjs",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G1-RESERVATION.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G2-RESERVATION.json",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G3-RESERVATION.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G4-RESERVATION.json",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G1-CHECKPOINT.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G2-CHECKPOINT.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G3-CHECKPOINT.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G4-CHECKPOINT.md",
+    "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G4-ROWS.json"
+  ],
+  "resource_cost": "270000/300000 named logical operations conservatively charged (50000/70000/30000/120000 precharges), no refund; 30000 unspent. Instrumented 44978+70000+12521+56422=183921 including partial failed work. Logical evidence below 8 MiB as recorded in checkpoints; no measured heap. No new experiment in final wake.",
+  "counterevidence": [
+    "Unsafe count yields 426 wrong definitive outputs, including interior-byte and invalid-document cases.",
+    "Full scan beats every indexed arm on both capacity-one switching groups; caching is not automatically cheaper.",
+    "Dense costs 1334 versus scan 891 on short switching/capacity-two group; sparse16 wins short stationary but sparse4 wins long stationary.",
+    "G2 hit hard reservation limit before completing first long group; no refund or hidden rerun.",
+    "Trusted snapshot identity does not alone establish index integrity. No security guarantee."
+  ],
+  "changed_belief": "Validation and observation are separate obligations: coordinate boundary, whole-document validity, identity and index integrity need distinct evidence. Retaining enough validated representations, rather than indexing alone, determines whether amortization survives switching.",
+  "stopped_cursor": "Close with partial scope: packet's bounded success witnesses obtained, but remaining 30000 does not safely cover the remaining matched horizon/direction/pattern/rehash matrix under prior precharge rules. No fresh reservation or experiment; preserve omissions. Future separately admitted work should isolate direction and retention and price authenticated revalidation; do not extrapolate.",
+  "source_pins": [
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc3629.html",
+      "document": "RFC 3629, November 2003, sections 3–4 and 10"
+    },
+    {
+      "commit": "c908a076b7ce5e9436840ef361a9292c21905013",
+      "path": "ops/commands/E1-propose-RAVEL-utf8-coordinate-index-r796-20261222.json"
+    },
+    {
+      "commit": "2efd3638999547467496bc933fb68a54f2105b01",
+      "path": "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G1-CHECKPOINT.md"
+    },
+    {
+      "commit": "883e7ebe2470c70b4c1a407a08490aacc8a3ba61",
+      "path": "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G2-CHECKPOINT.md"
+    },
+    {
+      "commit": "04b9893db7ccea86705be34991656d8e92e656ee",
+      "path": "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G3-CHECKPOINT.md"
+    },
+    {
+      "commit": "9c3383480eb37cb19af0cfead69920d5253a34c5",
+      "path": "ops/runs/RAVEL-utf8-coordinate-index/E2-RAVEL-r797-20261222/G4-CHECKPOINT.md"
+    }
+  ],
+  "capability_updates": []
+}
