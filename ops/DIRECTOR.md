@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-23T01:45:39.288614Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 814
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/d771ecdaad6377f492f535f103bdff59a1caeee2/ops/POOL.json)
+Observed: 2026-12-23T01:54:12.331352Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 815
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f0e6606969d8d59c5a609c0d2a1bca305cfead72/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -10,8 +10,8 @@ Observed: 2026-12-23T01:45:39.288614Z · trusted main 4580f74c2db4a830538eafd93a
 | review:ANCHOR-stationary-retraction | ready / 147h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 80h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:NOTARY-append-proof-cache | ready / 7h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:RAVEL-utf8-coordinate-index | ready / 1h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| synthesis:review:SUTURE-http-range-identity | running / 0h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
+| review:RAVEL-utf8-coordinate-index | running / 1h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| synthesis:review:SUTURE-http-range-identity | running / 1h | Enable a bounded read-only HTTP byte-range consumer to recover exact requested bytes across interrupted transfers and changing representations without mixing incompatible fragments, and determine when validator-keyed retention beats restarting the tr — Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement. |
 | FORKTRACE-dynamic-readset-pruning | running / 0h | Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency cha — Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance cl |
 
 ## Review routing
@@ -21,7 +21,6 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 - [review:NOTARY-append-proof-cache](https://github.com/bombadil-labs/engineering-lab/commit/6821770060c67ffeed053e95986bcb7d5cf46d1d) — V1, V2, V3
-- [review:RAVEL-utf8-coordinate-index](https://github.com/bombadil-labs/engineering-lab/commit/978be5505aa60bab508d31165827c304fa6acb3b) — V1, V2, V3
 
 ## Recent evidence, decisions and negative results
 - review:SUTURE-http-range-identity: Independent span counting reproduced payload and request counts for all 240 ideal A/B/C1/C2 rows. Byte comparison against the fixture formula passed for all 200 of those rows that serialize returned bytes. Fixed-version reuse wins over direct range w; narrowed; limits: Single-cycle preliminary reconstruction preceded author inspection. Exact two-key schedule comparison followed inspection. Group 0 lacks serialized response bytes. Fault seed bytes, loopback execution, physical overhead and real workloads were not in; [report](https://github.com/bombadil-labs/engineering-lab/blob/99fa4bc21eeae43a737567beaf0972a29de1008d/ops/runs/review:SUTURE-http-range-identity/V3-SUTURE-8dc6fa8a/REPORT.md).
@@ -44,7 +43,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 253, 'complete': 235, 'propose': 42, 'recover': 15, 'checkpoint': 268, 'recover_complete': 1}.
+Accepted command counts: {'claim': 254, 'complete': 235, 'propose': 42, 'recover': 15, 'checkpoint': 268, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 34, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
