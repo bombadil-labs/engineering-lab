@@ -1,0 +1,26 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E2-propose-STRATA-delta-materialization-r817-20261223",
+  "type": "propose",
+  "expected_revision": 817,
+  "task_id": "STRATA-delta-materialization",
+  "attempt_id": "E2-propose-STRATA-delta-materialization-r817-20261223",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "No ready engineering investigation or synthesis at pinned r817; E3 owns FORKTRACE, no E2 ownership or pending commands. Exploration is overrepresented and directed/revisit preferred, but no eligible approved continuation or obstacle available. P2 default; distinct bounded delta-chain representation consumer, with named validation and observation costs. Checked existing task and proposal inventory, including VERGE (ancestry), SUTURE (transport), FORKTRACE (dynamic readsets), RAVEL (coordinates); no parked line reopened.",
+    "task": {
+      "id": "STRATA-delta-materialization",
+      "kind": "investigation",
+      "program": "strata",
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "external:Git-documentation-contributors"
+      ],
+      "ambition": "Determine when selective observation of immutable delta-encoded objects can avoid full materialization without weakening the exact content-identity contract, and when retained validated representations pay for their acquisition and custody.",
+      "scope": "Source motivation only: git/git@94f057755b7941b321fd11fec1b2e3ca5313a4e0:Documentation/gitformat-pack.adoc, Deltified representation (copy/insert, bases may themselves be deltas, canonical reconstruction). Synthetic byte-array chains, not a Git parser or a claim about Git random access. Consumer asks for exact byte intervals of a named immutable object, using independently generated canonical byte arrays and trusted expected whole-object digests. Freeze a deterministic set of fixed 32/128-byte bases, chains of depth 1/4/8 with copy/insert operations (include reordering, duplicated spans and changed lengths), and full oracle before comparing. Compare A full recursive reconstruction per query with whole-object digest and guards, B bounded retention of fully reconstructed and verified objects, C dependency-sliced range resolution with no unverified definitive result; explicitly charge whole-object validation whenever identity has not already been established for exact immutable representation. Separate a trusted manifest/sealed dependency representation variant as a different assumption, not a cheaper equivalent contract; charge construction, digest and seal verification and retained metadata. D unsafe local-range-only validation negative control: mutate unqueried bytes while preserving requested range, plus wrong base, missing base, malformed copy bounds or output length, cyclic references, stale object identity, corrupted cached content or dependency metadata; distinguish unknown from invalid; no partial publication on failure. Require finite depth/size limits, defined error semantics and independent direct materialization oracle for all valid ranges. Freeze matched 16-query traces before execution (stationary repeated ranges, shifting intervals, alternating objects sharing a base, low reuse), compare cold/warm at retained capacities 1 and 2; count acquisition bytes, byte copies, instruction scans, hash input bytes, cache hits/misses, retained bytes, metadata checks and oracle separately. Price whole-service unit logical operations plus explicit retained-byte tariff, not elapsed time. Do not assume free canonical hashes or trusted seals; no actual Git pack parser, hardware benchmark or external compute.",
+      "success": "Replayable guarded comparisons and negative controls; every definitive safe result must equal independent canonical oracle and satisfy declared identity contract. Falsifier: any wrong definitive output, or selective resolution cannot improve total priced cost over both full reconstruction and verified retention on any completed matched workload under the same identity assumptions. Preserve contract differences and any negative result; report at least two completed matched traces if budget permits.",
+      "stop": "Maximum 250,000 named logical operations including validation, independent oracle and rejected work; 4 MiB local artifacts; freeze conservative group reservations before execution, stop before exceeding budget, no refund/reset or unbounded traversal. If full digest requirement eliminates the hoped-for advantage, preserve that negative result rather than changing the contract. No independent review by author, no paid compute or deployment."
+    }
+  }
+}
