@@ -15028,6 +15028,16 @@
       "task_id": "FORKTRACE-dynamic-readset-pruning",
       "type": "claim",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-23T01:54:05.892816Z",
+      "id": "V3-RAVEL-96dcd136-claim",
+      "revision": 815,
+      "source_commit": "bbfcfb8dc1d0b9ed46bc9826254f9220b0d5d407",
+      "source_path": "ops/commands/V3-RAVEL-96dcd136-claim.json",
+      "task_id": "review:RAVEL-utf8-coordinate-index",
+      "type": "claim",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -36489,6 +36499,29 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-RAVEL-96dcd136-claim": {
+      "command_blob": "71db57e1b2253229d4b54638039f1afb957a7dcd",
+      "fingerprint": "19220b896439e219f67b091994dcad75fea6b5f861651cf5550f6d032ef14047",
+      "id": "V3-RAVEL-96dcd136-claim",
+      "recorded_at": "2026-12-23T01:54:05.892816Z",
+      "response": {
+        "owner": {
+          "attempt_id": "V3-RAVEL-96dcd136",
+          "claimed_at": "2026-12-23T01:54:05.892816Z",
+          "expires_at": "2026-12-23T03:24:05.892816Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T01:54:05.892816Z",
+          "worker": "V3"
+        },
+        "status": "running",
+        "task_id": "review:RAVEL-utf8-coordinate-index"
+      },
+      "revision": 815,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "bbfcfb8dc1d0b9ed46bc9826254f9220b0d5d407",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-REED-claim-1a59b118": {
       "command_blob": "3bf89b5df582e2d2bf28902da6dc2f3eb44c92e5",
       "fingerprint": "15b5e6ccc31d0982e449f5c1a0807389863c8172a3b49176016410648d23eab0",
@@ -37503,7 +37536,7 @@
       "worker": "V3"
     }
   },
-  "revision": 814,
+  "revision": 815,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -61038,15 +61071,22 @@
         "external:F-Yergeau-RFC3629"
       ],
       "created_at": "2026-12-23T00:30:24.813347Z",
-      "generation": 0,
+      "generation": 1,
       "id": "review:RAVEL-utf8-coordinate-index",
       "kind": "review",
-      "owner": null,
+      "owner": {
+        "attempt_id": "V3-RAVEL-96dcd136",
+        "claimed_at": "2026-12-23T01:54:05.892816Z",
+        "expires_at": "2026-12-23T03:24:05.892816Z",
+        "generation": 1,
+        "progress_at": "2026-12-23T01:54:05.892816Z",
+        "worker": "V3"
+      },
       "program": "ravel",
       "recovery": [],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "ready",
+      "status": "running",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "978be5505aa60bab508d31165827c304fa6acb3b",
@@ -61126,5 +61166,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T01:45:31.773071Z"
+  "updated_at": "2026-12-23T01:54:05.892816Z"
 }
