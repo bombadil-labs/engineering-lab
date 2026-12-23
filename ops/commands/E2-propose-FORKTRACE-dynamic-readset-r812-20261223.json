@@ -1,0 +1,26 @@
+{
+  "schema": "engineering-command-v1",
+  "id": "E2-propose-FORKTRACE-dynamic-readset-r812-20261223",
+  "type": "propose",
+  "expected_revision": 812,
+  "task_id": "FORKTRACE-dynamic-readset-pruning",
+  "attempt_id": "E2-propose-FORKTRACE-dynamic-readset-r812-20261223",
+  "data": {
+    "within_mandate": true,
+    "selection_reason": "No ready engineer investigation or synthesis; active E1 synthesis and pending reviews are not eligible. Last 20 investigation starts have 0 continuation, 4 obstacle and 16 exploration; no approved directed/revisit packet available. Distinct source-derived dynamic readset consumer, P2 default, exploration; observation and validation economics. Checked prior proposal IDs and parked LENS/SEAL/FUSE boundaries; this is not a continuation of those lines or RAVEL.",
+    "task": {
+      "id": "FORKTRACE-dynamic-readset-pruning",
+      "kind": "investigation",
+      "program": "forktrace",
+      "ambition": "Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency changes.",
+      "category": "exploration",
+      "contributors": [
+        "E2",
+        "external:Bazel-Skyframe-documentation-contributors"
+      ],
+      "scope": "Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance claim. Distinct synthetic consumer: local deterministic derived-value cache over atomic, correctly delivered single-bit edits to four immutable logical input cells s,a,b,c; intermediate u=(s? a:b), downstream v=u XOR c. Query u or v. Compare A clean evaluation per query; B cache with conservative static possible-read set {s,a,b} for u and {u,c} for v, invalidate/rebuild and prune downstream on equal u; C dynamic exact observed-read set {s,selected branch}, replace readset even on equal u, and prune downstream only on equal value; D deliberately unsafe C retaining old readset when u equals prior u. Define a precise lazy evaluation/dirty policy and matched root-query semantics before execution, no free propagation or freshness. Exhaust all 16 initial bit states and all 16 ordered pairs of single-cell toggles, query both roots after every edit; independently evaluate direct Boolean expressions and log explicit read sets, check every definitive result. Include initial s=0,a=b=0,c=0, switch s then change a: equal intermediate output on switch does not justify old dependency set. Preserve first unsafe mismatch; test inactive-branch edit, switch back, equal-output downstream pruning, missing active input vs missing inactive input, unknown edit sequence/snapshot identity, corrupted or missing dependency metadata, and rejection without publishing a partial cache. Treat source delivery and trusted cache seal as explicit assumptions; syntactically plausible forged readset is not authenticated by metadata checks. For matched economics freeze 16-event workloads from all-zero state: repeated query v with every fourth event toggling inactive branch; selector-switch plus alternating selected branch edits; alternating root u/v with c edits; write-heavy workload with one final root query. Define exact sequences before any evaluation, price both queries and edits, initial acquisition, notification validation, actual reads, dependency-edge insertion/deletion, invalidation, comparisons, cache storage and independent oracle separately. Compare cold and retained-cache workloads at unit-operation and explicit retained-byte tariffs; if source unavailable report coverage separately. Do not import prior lab algorithms, reopen parked lines, claim physical timings, or silently assume complete observation. No external compute or real build data.",
+      "success": "Reproducible frozen traces, independent exact oracle agreement for all completed safe-arm cases and explicit counterexamples or absence within bounded census for unsafe pruning. Quantify whether dynamic readset savings survive replacement, verification and retention costs on at least two complete matched workloads. Falsifier: any wrong definitive safe-arm answer, or dynamic tracking fails to improve total priced cost over both clean and static evaluation under either declared complete-service tariff. Preserve negative and incomplete results.",
+      "stop": "At most 250,000 named logical operations including independent oracle, validation and rejected work, and 4 MiB local artifacts. Freeze resource bounds per matched group before execution; stop before group if conservative charge would exceed remaining reservation. No budget reset, no physical benchmark, no review by author. Report partial coverage and strongest counterexample."
+    }
+  }
+}
