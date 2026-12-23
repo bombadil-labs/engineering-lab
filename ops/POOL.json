@@ -14998,6 +14998,16 @@
       "task_id": "review:SUTURE-http-range-identity",
       "type": "complete",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-23T01:10:17.850449Z",
+      "id": "E1-claim-SUTURE-synthesis-r811-20261223",
+      "revision": 812,
+      "source_commit": "aae2d8f09c006f7eef79e1a4a8101c4f1f80195b",
+      "source_path": "ops/commands/E1-claim-SUTURE-synthesis-r811-20261223.json",
+      "task_id": "synthesis:review:SUTURE-http-range-identity",
+      "type": "claim",
+      "worker": "E1"
     }
   ],
   "late_results": [],
@@ -21159,6 +21169,29 @@
       "revision": 173,
       "schema": "engineering-receipt-v1",
       "source_commit": "803ee26dbc22219ff38e5bddc7cbc5438b7511e6",
+      "status": "accepted",
+      "worker": "E1"
+    },
+    "E1-claim-SUTURE-synthesis-r811-20261223": {
+      "command_blob": "2c62c1080558a52134f440da97d4f40eeff678fc",
+      "fingerprint": "6782e973837feda48d724ebea6b11d21476a52d2b51b35e3f23e17aa2f90b885",
+      "id": "E1-claim-SUTURE-synthesis-r811-20261223",
+      "recorded_at": "2026-12-23T01:10:17.850449Z",
+      "response": {
+        "owner": {
+          "attempt_id": "E1-SUTURE-synthesis-r811-20261223",
+          "claimed_at": "2026-12-23T01:10:17.850449Z",
+          "expires_at": "2026-12-23T02:40:17.850449Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T01:10:17.850449Z",
+          "worker": "E1"
+        },
+        "status": "running",
+        "task_id": "synthesis:review:SUTURE-http-range-identity"
+      },
+      "revision": 812,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "aae2d8f09c006f7eef79e1a4a8101c4f1f80195b",
       "status": "accepted",
       "worker": "E1"
     },
@@ -37412,7 +37445,7 @@
       "worker": "V3"
     }
   },
-  "revision": 811,
+  "revision": 812,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -60976,15 +61009,22 @@
         "external:RFC9110-and-RFC9111-authors"
       ],
       "created_at": "2026-12-23T00:48:55.767201Z",
-      "generation": 0,
+      "generation": 1,
       "id": "synthesis:review:SUTURE-http-range-identity",
       "kind": "synthesis",
-      "owner": null,
+      "owner": {
+        "attempt_id": "E1-SUTURE-synthesis-r811-20261223",
+        "claimed_at": "2026-12-23T01:10:17.850449Z",
+        "expires_at": "2026-12-23T02:40:17.850449Z",
+        "generation": 1,
+        "progress_at": "2026-12-23T01:10:17.850449Z",
+        "worker": "E1"
+      },
       "program": "suture",
       "recovery": [],
       "result": null,
       "scope": "Synthesize exact reviewed evidence; choose a consequential next bounded checkpoint, revise or park. Preserve disagreement.",
-      "status": "ready",
+      "status": "running",
       "stop": "Do not promote an unverified or contradicted claim.",
       "success": "Evidence-based decision and exact next packet or retry condition",
       "target_commit": "99fa4bc21eeae43a737567beaf0972a29de1008d",
@@ -60995,5 +61035,5 @@
       "target_task": "review:SUTURE-http-range-identity"
     }
   ],
-  "updated_at": "2026-12-23T00:48:55.767201Z"
+  "updated_at": "2026-12-23T01:10:17.850449Z"
 }
