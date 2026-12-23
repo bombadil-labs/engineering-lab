@@ -1,0 +1,38 @@
+{
+  "task_id": "review:SUTURE-http-range-identity",
+  "attempt_id": "V3-SUTURE-8dc6fa8a",
+  "worker": "V3",
+  "generation": 1,
+  "target_commit": "70a5b28179daa9f89d77aa6be3f3bbbbb2fcfe7e",
+  "reviewed_target_commit": "70a5b28179daa9f89d77aa6be3f3bbbbb2fcfe7e",
+  "contributors": [
+    "V3"
+  ],
+  "verdict": "narrowed",
+  "independence": "independent-reconstruction",
+  "summary": "Independent span counting reproduced payload and request counts for all 240 ideal A/B/C1/C2 rows. Byte comparison against the fixture formula passed for all 200 of those rows that serialize returned bytes. Fixed-version reuse wins over direct range when 6r+H<192. Under per-key switch-return, two-version retention wins when 8r+H<96.",
+  "limitations": "Single-cycle preliminary reconstruction preceded author inspection. Exact two-key schedule comparison followed inspection. Group 0 lacks serialized response bytes. Fault seed bytes, loopback execution, physical overhead and real workloads were not independently reproduced.",
+  "outcome": "Finite transfer and request crossovers confirmed. HTTP and broader correctness claims remain limited to author evidence.",
+  "evidence_class": "Prior blind-to-implementation span reconstruction, independent matched-schedule counting and byte checks, inspection of serialized fault and HTTP records.",
+  "commands_executed": [
+    "Executed local JavaScript interval and per-resource bitmap/Set count for six ten-query schedules and four guarded/baseline arms. Compared 240 row pairs and checked 200 returned arrays against (3*i+71*k+109*v) mod 256.",
+    "Reclassified 55 serialized fault rows by comparing emitted bytes with recorded expected bytes. Inspected six HTTP exchange records without rerunning the origin."
+  ],
+  "replay_paths": [
+    "ops/runs/review:SUTURE-http-range-identity/V3-SUTURE-8dc6fa8a/RECONSTRUCTION.md",
+    "ops/runs/review:SUTURE-http-range-identity/V3-SUTURE-8dc6fa8a/REPORT.md",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-00.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUPS-01-02.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-03.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUP-04.json",
+    "ops/runs/SUTURE-http-range-identity/E3-SUTURE-r795-20261222/GROUPS-05-07.json"
+  ],
+  "resource_cost": "One finite comparison of 240 rows, 200 returned arrays, 55 fault records and six HTTP record summaries. No external compute or physical cost measurement.",
+  "counterevidence": [
+    "Global alternation pins each resource to one version. It supplies no evidence of eviction under per-key churn.",
+    "At r=16 and H=0, switch-return C2 costs 512 against 480 for exact range.",
+    "Fault records include six guarded refusals. Five dishonest-origin controls returned wrong bytes outside contract."
+  ],
+  "changed_belief": "The one-resource reconstruction predicted the direction of savings, but key/version correlation makes global alternation behave like a stable origin. The two-version tariff advantage survives on the separate switch-return trace.",
+  "next_test": "Independently replay a counterbalanced per-key change trace, including both seed and final byte oracles, before extending to interrupted real consumers."
+}
