@@ -1,7 +1,7 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-23T02:36:44.100374Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 818
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/36170f8b4e5af508546acd911ce96e82e2da238a/ops/POOL.json)
+Observed: 2026-12-23T02:43:14.048709Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 819
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/c01c0b80f1cde8b0ca98ab481a653a5b4b90a2c9/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
@@ -43,7 +43,7 @@ These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 43, 'recover': 15, 'checkpoint': 269, 'recover_complete': 1}.
+Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 43, 'recover': 15, 'checkpoint': 270, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 34, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
