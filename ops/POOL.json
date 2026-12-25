@@ -15078,6 +15078,16 @@
       "task_id": "FORKTRACE-dynamic-readset-pruning",
       "type": "checkpoint",
       "worker": "E3"
+    },
+    {
+      "at": "2026-12-25T23:48:58.438557Z",
+      "id": "V3-RAVEL-recover-a432da34",
+      "revision": 820,
+      "source_commit": "0b937bfaf278b86a32bec2a09703b7872eba4fcc",
+      "source_path": "ops/commands/V3-RAVEL-recover-a432da34.json",
+      "task_id": "review:RAVEL-utf8-coordinate-index",
+      "type": "recover",
+      "worker": "V3"
     }
   ],
   "late_results": [],
@@ -36651,6 +36661,22 @@
       "status": "accepted",
       "worker": "V3"
     },
+    "V3-RAVEL-recover-a432da34": {
+      "command_blob": "6f405a524af4a5bd5a6d67bede6501a588fd2a70",
+      "fingerprint": "c31e53b96e68909939fa38722fd4b8c673f740e20d9dde8cfa294720f22a7f8f",
+      "id": "V3-RAVEL-recover-a432da34",
+      "recorded_at": "2026-12-25T23:48:58.438557Z",
+      "response": {
+        "saved_paths": 2,
+        "status": "ready",
+        "task_id": "review:RAVEL-utf8-coordinate-index"
+      },
+      "revision": 820,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "0b937bfaf278b86a32bec2a09703b7872eba4fcc",
+      "status": "accepted",
+      "worker": "V3"
+    },
     "V3-REED-claim-1a59b118": {
       "command_blob": "3bf89b5df582e2d2bf28902da6dc2f3eb44c92e5",
       "fingerprint": "15b5e6ccc31d0982e449f5c1a0807389863c8172a3b49176016410648d23eab0",
@@ -37665,7 +37691,7 @@
       "worker": "V3"
     }
   },
-  "revision": 819,
+  "revision": 820,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -61192,36 +61218,59 @@
     },
     {
       "ambition": "Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across changing query and document workloads.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "V3-RAVEL-96dcd136",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/review:RAVEL-utf8-coordinate-index/V3-RAVEL-96dcd136/RECONSTRUCTION.md",
+              "commit": "1351a63ddd8442fab9dfecb14ad38dff6f3a169a"
+            }
+          ],
+          "claimed_at": "2026-12-23T01:54:05.892816Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-25T23:48:58.438557Z",
+          "expires_at": "2026-12-23T03:25:15.477668Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T01:55:15.477668Z",
+          "recovered_by": "V3",
+          "worker": "V3"
+        }
+      ],
       "category": "exploration",
       "contributors": [
         "E1",
         "E2",
+        "V3",
         "external:F-Yergeau-RFC3629"
       ],
       "created_at": "2026-12-23T00:30:24.813347Z",
-      "generation": 1,
+      "generation": 2,
       "id": "review:RAVEL-utf8-coordinate-index",
       "kind": "review",
-      "owner": {
-        "attempt_id": "V3-RAVEL-96dcd136",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/review:RAVEL-utf8-coordinate-index/V3-RAVEL-96dcd136/RECONSTRUCTION.md",
-            "commit": "1351a63ddd8442fab9dfecb14ad38dff6f3a169a"
-          }
-        ],
-        "claimed_at": "2026-12-23T01:54:05.892816Z",
-        "expires_at": "2026-12-23T03:25:15.477668Z",
-        "generation": 1,
-        "progress_at": "2026-12-23T01:55:15.477668Z",
-        "worker": "V3"
-      },
+      "owner": null,
       "program": "ravel",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "V3-RAVEL-96dcd136",
+          "final_result": false,
+          "head": "0b937bfaf278b86a32bec2a09703b7872eba4fcc",
+          "lane": "ops/commands-v3",
+          "paths": [
+            {
+              "path": "ops/runs/review:RAVEL-utf8-coordinate-index/V3-RAVEL-96dcd136/RECONSTRUCTION.md",
+              "sha": "fd8458e446b5529445069eb6c1cba6e858af8d51"
+            },
+            {
+              "path": "ops/runs/review:RAVEL-utf8-coordinate-index/V3-RAVEL-96dcd136/REPORT.md",
+              "sha": "044f7ca4bc4e9a67624d5c758d72565563111687"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence.",
-      "status": "running",
+      "status": "ready",
       "stop": "Missing evidence or conflict: no approval.",
       "success": "Scoped verdict with actual independent checks",
       "target_commit": "978be5505aa60bab508d31165827c304fa6acb3b",
@@ -61358,5 +61407,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T02:43:08.207574Z"
+  "updated_at": "2026-12-25T23:48:58.438557Z"
 }
