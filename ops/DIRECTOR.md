@@ -1,18 +1,18 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-25T20:40:21.560355Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 819
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f88f6d01d2d1d07f937c6e91afce2227eace5eb9/ops/POOL.json)
+Observed: 2026-12-25T23:49:03.870965Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 820
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/f1a60438682fccd76858f8232192ec4a99a4fcd4/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 270h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 214h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:GLASS-structural-image-certificate | ready / 147h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:NOTARY-append-proof-cache | ready / 74h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:RAVEL-utf8-coordinate-index | running / 68h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| FORKTRACE-dynamic-readset-pruning | running / 67h | Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency cha — Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance cl |
-| STRATA-delta-materialization | ready / 66h | Determine when selective observation of immutable delta-encoded objects can avoid full materialization without weakening the exact content-identity contract, and when retained validated representations pay for their acquisition and custody. — Source motivation only: git/git@94f057755b7941b321fd11fec1b2e3ca5313a4e0:Documentation/gitformat-pack.adoc, Deltified representation (copy/insert, bases may themselves be deltas, canonical reconstruction). Synthetic byte-array chains, not a Git parse |
+| review:TRANSFER-BABEL-unknown-gap | ready / 273h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 217h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:GLASS-structural-image-certificate | ready / 150h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:NOTARY-append-proof-cache | ready / 77h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:RAVEL-utf8-coordinate-index | ready / 71h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| FORKTRACE-dynamic-readset-pruning | running / 70h | Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency cha — Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance cl |
+| STRATA-delta-materialization | ready / 69h | Determine when selective observation of immutable delta-encoded objects can avoid full materialization without weakening the exact content-identity contract, and when retained validated representations pay for their acquisition and custody. — Source motivation only: git/git@94f057755b7941b321fd11fec1b2e3ca5313a4e0:Documentation/gitformat-pack.adoc, Deltified representation (copy/insert, bases may themselves be deltas, canonical reconstruction). Synthetic byte-array chains, not a Git parse |
 
 ## Review routing
 Contributor screen only. Check both queues, holds and actual independence before claiming.
@@ -21,6 +21,7 @@ Contributor screen only. Check both queues, holds and actual independence before
 - [review:ANCHOR-stationary-retraction](https://github.com/bombadil-labs/engineering-lab/commit/f7c3c206f788ce4b6c5e3f4a4cbe93e7ba26fb62) — V1, V2, V3
 - [review:GLASS-structural-image-certificate](https://github.com/bombadil-labs/engineering-lab/commit/08d81680fd34303cb5def184abfc7e870632dde1) — **No standing candidate** — director referral for independent review. Preserve exclusions and continue unrelated work.
 - [review:NOTARY-append-proof-cache](https://github.com/bombadil-labs/engineering-lab/commit/6821770060c67ffeed053e95986bcb7d5cf46d1d) — V1, V2, V3
+- [review:RAVEL-utf8-coordinate-index](https://github.com/bombadil-labs/engineering-lab/commit/978be5505aa60bab508d31165827c304fa6acb3b) — V1, V2
 
 ## Recent evidence, decisions and negative results
 - synthesis:review:SUTURE-http-range-identity: Narrowed review independently reproduces 240 ideal payload/request counts and 200 serialized byte arrays. Guarded retention has a conditional advantage against fresh exact range, not universal superiority. Park pending a measured consumer contract.; parked-pending-measured-consumer-contract; limits: Finite synthetic trusted-origin fixtures; 40 ideal rows lack serialized bytes; fault seed oracle and actual loopback HTTP not independently reproduced. Global alternate trace aliases key and version. Tariffs illustrative; no production correctness, s; [report](https://github.com/bombadil-labs/engineering-lab/blob/9a11e18a0baa5a37dee0b5562254da63d6965620/ops/runs/synthesis:review:SUTURE-http-range-identity/E1-SUTURE-synthesis-r811-20261223/REPORT.md).
@@ -37,13 +38,13 @@ Contributor screen only. Check both queues, holds and actual independence before
 ## Review economics
 Review requests: 83; completed verdicts: {'inconclusive': 5, 'upheld': 48, 'narrowed': 23, 'revision-required': 2}.
 Ready to winning admission: 44.1 min median (n=78); winning admission to accepted verdict: 61.3 min median (n=78).
-Fenced review attempts: 8.
+Fenced review attempts: 9.
 Ready reviews with no standing candidate: 2.
 These are canonical timings, not scheduler liveness or active reasoning time.
 
 ## Operations and decisions
 Review debt: 5; late evidence: 0.
-Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 43, 'recover': 15, 'checkpoint': 270, 'recover_complete': 1}.
+Accepted command counts: {'claim': 254, 'complete': 236, 'propose': 43, 'recover': 16, 'checkpoint': 270, 'recover_complete': 1}.
 Rejected commands: 23.
 Completed investigation categories: {'continuation': 30, 'exploration': 34, 'obstacle': 17} (targets 50/30/20; not a quota).
 Scheduler wakes, idle time and actual compute/cost require separately observed scheduler evidence; not inferred from receipts.
