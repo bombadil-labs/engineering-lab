@@ -15088,6 +15088,16 @@
       "task_id": "review:RAVEL-utf8-coordinate-index",
       "type": "recover",
       "worker": "V3"
+    },
+    {
+      "at": "2026-12-26T00:44:36.080690Z",
+      "id": "E3-recover-FORKTRACE-r820-20261226",
+      "revision": 821,
+      "source_commit": "59bc839db06e93701addfa6fff53cf6a34906e10",
+      "source_path": "ops/commands/E3-recover-FORKTRACE-r820-20261226.json",
+      "task_id": "FORKTRACE-dynamic-readset-pruning",
+      "type": "recover",
+      "worker": "E3"
     }
   ],
   "late_results": [],
@@ -31419,6 +31429,22 @@
       "status": "accepted",
       "worker": "E3"
     },
+    "E3-recover-FORKTRACE-r820-20261226": {
+      "command_blob": "4883ff04c70779dbcf94f195f550159e158cb6b9",
+      "fingerprint": "717df9cfd2d72a3f9156433c132d83d2102e1df980fa2d7f2c6c462e88ccab6f",
+      "id": "E3-recover-FORKTRACE-r820-20261226",
+      "recorded_at": "2026-12-26T00:44:36.080690Z",
+      "response": {
+        "saved_paths": 2,
+        "status": "ready",
+        "task_id": "FORKTRACE-dynamic-readset-pruning"
+      },
+      "revision": 821,
+      "schema": "engineering-receipt-v1",
+      "source_commit": "59bc839db06e93701addfa6fff53cf6a34906e10",
+      "status": "accepted",
+      "worker": "E3"
+    },
     "E3-recover-LENS-r647-20261220": {
       "command_blob": "dd22bbba5fe0d25750cd5d5ade3202c3f30e3fc1",
       "fingerprint": "dcfefc3cd6fc68f68d4ab0efd37f306da3b9b0e0a54ba2230243c58a67fa473b",
@@ -37691,7 +37717,7 @@
       "worker": "V3"
     }
   },
-  "revision": 820,
+  "revision": 821,
   "schema": "engineering-pool-v1",
   "tasks": [
     {
@@ -61343,36 +61369,59 @@
     },
     {
       "ambition": "Identify when retaining a dynamically discovered dependency representation makes exact incremental evaluation cheaper than a clean evaluation, including the cost of validating and replacing the representation when output equality hides dependency changes.",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt_id": "E3-FORKTRACE-r813-20261223",
+          "checkpoints": [
+            {
+              "checkpoint_path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/RECONSTRUCTION.md",
+              "commit": "64fe2dae81778d7401a9874406c42ba787dea654"
+            }
+          ],
+          "claimed_at": "2026-12-23T01:45:31.773071Z",
+          "disposition": "fenced",
+          "ended_at": "2026-12-26T00:44:36.080690Z",
+          "expires_at": "2026-12-23T04:13:08.207574Z",
+          "generation": 1,
+          "progress_at": "2026-12-23T02:43:08.207574Z",
+          "recovered_by": "E3",
+          "worker": "E3"
+        }
+      ],
       "category": "exploration",
       "contributors": [
         "E2",
+        "E3",
         "external:Bazel-Skyframe-documentation-contributors"
       ],
       "created_at": "2026-12-23T01:28:43.878559Z",
-      "generation": 1,
+      "generation": 2,
       "id": "FORKTRACE-dynamic-readset-pruning",
       "kind": "investigation",
-      "owner": {
-        "attempt_id": "E3-FORKTRACE-r813-20261223",
-        "checkpoints": [
-          {
-            "checkpoint_path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/RECONSTRUCTION.md",
-            "commit": "64fe2dae81778d7401a9874406c42ba787dea654"
-          }
-        ],
-        "claimed_at": "2026-12-23T01:45:31.773071Z",
-        "expires_at": "2026-12-23T04:13:08.207574Z",
-        "generation": 1,
-        "progress_at": "2026-12-23T02:43:08.207574Z",
-        "worker": "E3"
-      },
+      "owner": null,
       "program": "forktrace",
-      "recovery": [],
+      "recovery": [
+        {
+          "attempt_id": "E3-FORKTRACE-r813-20261223",
+          "final_result": false,
+          "head": "59bc839db06e93701addfa6fff53cf6a34906e10",
+          "lane": "ops/commands-e3",
+          "paths": [
+            {
+              "path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/RECONSTRUCTION.md",
+              "sha": "f90550ccf943536dc631903ab10f0b58ed54686f"
+            },
+            {
+              "path": "ops/runs/FORKTRACE-dynamic-readset-pruning/E3-FORKTRACE-r813-20261223/census-failed.cjs",
+              "sha": "f37425e37d1d43e7ae594f9c34402567d47a0e04"
+            }
+          ]
+        }
+      ],
       "result": null,
       "scope": "Source motivation only: bazelbuild/bazel@209597f76496efde5f33c7291b345a6153310f7b:docs/reference/skyframe.mdx (Evaluation and Incrementality; dynamic dependencies, hermeticity and change pruning). No actual Bazel behavior or production performance claim. Distinct synthetic consumer: local deterministic derived-value cache over atomic, correctly delivered single-bit edits to four immutable logical input cells s,a,b,c; intermediate u=(s? a:b), downstream v=u XOR c. Query u or v. Compare A clean evaluation per query; B cache with conservative static possible-read set {s,a,b} for u and {u,c} for v, invalidate/rebuild and prune downstream on equal u; C dynamic exact observed-read set {s,selected branch}, replace readset even on equal u, and prune downstream only on equal value; D deliberately unsafe C retaining old readset when u equals prior u. Define a precise lazy evaluation/dirty policy and matched root-query semantics before execution, no free propagation or freshness. Exhaust all 16 initial bit states and all 16 ordered pairs of single-cell toggles, query both roots after every edit; independently evaluate direct Boolean expressions and log explicit read sets, check every definitive result. Include initial s=0,a=b=0,c=0, switch s then change a: equal intermediate output on switch does not justify old dependency set. Preserve first unsafe mismatch; test inactive-branch edit, switch back, equal-output downstream pruning, missing active input vs missing inactive input, unknown edit sequence/snapshot identity, corrupted or missing dependency metadata, and rejection without publishing a partial cache. Treat source delivery and trusted cache seal as explicit assumptions; syntactically plausible forged readset is not authenticated by metadata checks. For matched economics freeze 16-event workloads from all-zero state: repeated query v with every fourth event toggling inactive branch; selector-switch plus alternating selected branch edits; alternating root u/v with c edits; write-heavy workload with one final root query. Define exact sequences before any evaluation, price both queries and edits, initial acquisition, notification validation, actual reads, dependency-edge insertion/deletion, invalidation, comparisons, cache storage and independent oracle separately. Compare cold and retained-cache workloads at unit-operation and explicit retained-byte tariffs; if source unavailable report coverage separately. Do not import prior lab algorithms, reopen parked lines, claim physical timings, or silently assume complete observation. No external compute or real build data.",
       "selection_reason": "No ready engineer investigation or synthesis; active E1 synthesis and pending reviews are not eligible. Last 20 investigation starts have 0 continuation, 4 obstacle and 16 exploration; no approved directed/revisit packet available. Distinct source-derived dynamic readset consumer, P2 default, exploration; observation and validation economics. Checked prior proposal IDs and parked LENS/SEAL/FUSE boundaries; this is not a continuation of those lines or RAVEL.",
-      "status": "running",
+      "status": "ready",
       "stop": "At most 250,000 named logical operations including independent oracle, validation and rejected work, and 4 MiB local artifacts. Freeze resource bounds per matched group before execution; stop before group if conservative charge would exceed remaining reservation. No budget reset, no physical benchmark, no review by author. Report partial coverage and strongest counterexample.",
       "success": "Reproducible frozen traces, independent exact oracle agreement for all completed safe-arm cases and explicit counterexamples or absence within bounded census for unsafe pruning. Quantify whether dynamic readset savings survive replacement, verification and retention costs on at least two complete matched workloads. Falsifier: any wrong definitive safe-arm answer, or dynamic tracking fails to improve total priced cost over both clean and static evaluation under either declared complete-service tariff. Preserve negative and incomplete results.",
       "target_commit": "6edf7cd6c4f288e8d8b4ac20e9da7111cbe4ddb6",
@@ -61407,5 +61456,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T23:48:58.438557Z"
+  "updated_at": "2026-12-26T00:44:36.080690Z"
 }
