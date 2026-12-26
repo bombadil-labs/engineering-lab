@@ -1,13 +1,13 @@
 # Engineering Lab · director briefing
 
-Observed: 2026-12-26T00:44:45.629578Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 821
-[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/fe83083609f36a77887e0869b709bdb182d856c2/ops/POOL.json)
+Observed: 2026-12-26T01:22:09.156077Z · trusted main 4580f74c2db4a830538eafd93ae7acf6caea122b · canonical revision 821
+[Source POOL](https://github.com/bombadil-labs/engineering-lab/blob/7429e33fdd3fa859a5be37df25639201147a6f81/ops/POOL.json)
 
 ## Portfolio and review debt
 | Task | Status / age | Ambition / next checkpoint |
 |---|---|---|
-| review:TRANSFER-BABEL-unknown-gap | ready / 274h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
-| review:ANCHOR-stationary-retraction | ready / 218h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:TRANSFER-BABEL-unknown-gap | ready / 275h | Identify which mathematical findings make previously expensive capabilities realizable. — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
+| review:ANCHOR-stationary-retraction | ready / 219h | Construct and price exact stationary-law retractions of finite stochastic evolution without collapsing distinct invariant states; distinguish explicit matrix, reusable factored representation and forward-only finite approximation, including singular  — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:GLASS-structural-image-certificate | ready / 151h | Make guarded orientation-sensitive algebraic representation conversion executable without a factoring or root-order oracle, and price the exact root-free construction and inverse against alternative coefficient-native and supplied-root implementation — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:NOTARY-append-proof-cache | ready / 78h | Enable a resource-limited append-only transparency-log auditor to certify selected leaf inclusions at authenticated evolving tree heads with explicit refusal on invalid or unavailable evidence, and determine whether proof-node retention beats indepen — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
 | review:RAVEL-utf8-coordinate-index | ready / 72h | Enable a read-only text diagnostic consumer to translate byte offsets and Unicode scalar indices exactly on versioned UTF-8 documents, including explicit interior-byte and invalid-document outcomes, and price sparse versus dense indexing across chang — Independently assess exact prototype and claim; reproduce decisive check, preserve counterevidence. |
